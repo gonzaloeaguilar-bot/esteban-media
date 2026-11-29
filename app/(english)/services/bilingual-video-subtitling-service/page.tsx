@@ -130,7 +130,7 @@ export default function BilingualVideoSubtitlingServicePage() {
 
       <ServiceAnswerFirst
         service="bilingual video subtitling"
-        answerOverride="Esteban Moreno Media is a one-person service run by Esteban Moreno in Fort Lauderdale. For bilingual subtitling, you send the video and Esteban translates between English and Spanish himself, checking every line against the audio rather than machine-generating it. Delivery is burned-in captions, an SRT file, or both, with lines kept inside each platform's safe zones. Short videos up to 60 seconds are delivered in 24 to 48 hours; longer recordings are quoted per minute of audio. Spanish is his first language and his English is intermediate, and the service is presented that way: the Spanish reads naturally and the English is reviewed with care before delivery. Every project gets a written quote before work starts."
+        answerOverride="Esteban Moreno Media is a one-person service run by Esteban Moreno in Fort Lauderdale. For bilingual subtitling, you send the video and Esteban translates between English and Spanish himself, checking every line against the audio rather than machine-generating it. Delivery is burned-in captions, an SRT file, or both, with lines kept inside each platform's safe zones. Short videos up to 60 seconds are delivered in 24 to 48 hours; longer recordings are quoted per minute of audio. Spanish is his first language and he is fluent in English, so both versions read naturally and every line is checked before delivery. Every project gets a written quote before work starts."
       />
 
       <ServiceDeepDive

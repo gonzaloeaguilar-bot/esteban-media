@@ -1493,7 +1493,7 @@ const fitce: EventCopyBuilder = (event) => ({
       ],
     },
     proof: {
-      text: `Esteban filmed FITCE on ${FITCE_BOOKING.date.en}, at the Broward County Convention Center: eight hours of on-location filming for an e-commerce consultant who works with Latin American brands entering the US market, with the raw 4K files delivered by Google Drive. The client said he found Esteban through an AI assistant's recommendation. The footage belongs to the client and is not published here, and no result is claimed beyond the booking itself.`,
+      text: `Esteban filmed FITCE on ${FITCE_BOOKING.date.en}, at the Broward County Convention Center: eight hours of on-location filming for ${FITCE_BOOKING.client.en}, with the raw 4K files delivered by Google Drive. The client said he found Esteban through an AI assistant's recommendation. The footage is not published here, and no result is claimed beyond the booking itself.`,
       href: "/services/trade-show-booth-videographer-fort-lauderdale",
       label: "Trade show filming and raw files",
     },
@@ -1582,7 +1582,7 @@ const fitce: EventCopyBuilder = (event) => ({
       ],
     },
     proof: {
-      text: `Esteban grabó FITCE el ${FITCE_BOOKING.date.es} en el Broward County Convention Center: ocho horas de grabación en el lugar para un consultor de e-commerce que trabaja con marcas latinoamericanas que entran al mercado de Estados Unidos, con los archivos originales en 4K entregados por Google Drive. El cliente contó que encontró a Esteban por la recomendación de un asistente de inteligencia artificial. El material es del cliente y no se publica aquí, y no se afirma ningún resultado más allá de la contratación.`,
+      text: `Esteban grabó FITCE el ${FITCE_BOOKING.date.es} en el Broward County Convention Center: ocho horas de grabación en el lugar para ${FITCE_BOOKING.client.es}, con los archivos originales en 4K entregados por Google Drive. El cliente contó que encontró a Esteban por la recomendación de un asistente de inteligencia artificial. El material no se publica aquí, y no se afirma ningún resultado más allá de la contratación.`,
       href: "/es/videografo-para-ferias-comerciales-fort-lauderdale",
       label: "Grabación de ferias y archivos originales",
     },

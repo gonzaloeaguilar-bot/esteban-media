@@ -1180,7 +1180,7 @@ const nicheWave8Pages: SpanishNichePage[] = [
       {
         question: "¿Podemos planear el video de la boda en español?",
         answer:
-          "Sí. El español es el idioma principal de trabajo de Esteban, y su inglés es intermedio, así que las familias bilingües pueden planear en el idioma que les quede más fácil. Dile qué votos o discursos son en cada idioma para planear los subtítulos desde el principio, si los quieres.",
+          "Sí. El español es el idioma principal de trabajo de Esteban y habla inglés con fluidez, así que las familias bilingües pueden planear en el idioma que les quede más fácil. Dile qué votos o discursos son en cada idioma para planear los subtítulos desde el principio, si los quieres.",
       },
     ],
   },
@@ -1446,7 +1446,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     eyebrow: "Miami-Dade / atención en español",
     h1: "Video en Miami-Dade, definido proyecto por proyecto.",
     lead:
-      "Esteban tiene proyectos publicados y verificables realizados en Miami. Para una nueva idea en locación, la disponibilidad y el alcance se conversan de forma individual según [Fort Lauderdale como base, tres condados como área de servicio](/es/areas); la atención es principalmente en español y su inglés es intermedio.",
+      "Esteban tiene proyectos publicados y verificables realizados en Miami. Para una nueva idea en locación, la disponibilidad y el alcance se conversan de forma individual según [Fort Lauderdale como base, tres condados como área de servicio](/es/areas); la atención es principalmente en español y también habla inglés con fluidez.",
     keyword: "videógrafo en Miami",
     location: "Miami-Dade",
     availability: "confirmed",
@@ -1813,7 +1813,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         question: "¿Cómo se coordinan las consultas y revisiones del proyecto?",
         answer:
-          "Esteban atiende principalmente en español con nivel intermedio de inglés. Las consultas se inician compartiendo el objetivo del restaurante, el material disponible y la ubicación, lo que permite evaluar el alcance de forma clara y sin demoras.",
+          "Esteban atiende principalmente en español y habla inglés con fluidez. Las consultas se inician compartiendo el objetivo del restaurante, el material disponible y la ubicación, lo que permite evaluar el alcance de forma clara y sin demoras.",
       },
       {
         question: "¿Esta página ofrece fotografía de alimentos o sesiones fotográficas?",
