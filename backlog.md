@@ -405,3 +405,7 @@ Production is live. This file tracks repository implementation; account/access w
 # 2026-11-22 — Caption-guide attribution repair
 
 - [x] Route the caption guide's done-for-you card and mobile action through the existing allowlisted contact source, preserve the direct WhatsApp fallback, open the server-rendered brief only for the exact source/fragment, refresh page dates, and verify local raw/rendered behavior. Local only; production and T+7 outcome read remain pending authorization/release.
+## 2026-11-29 — Demand-wave caption guide to Reels bridge
+
+- [x] Open PR #861: add the bilingual, server-rendered `caption_guide_reels_editing_service` link from the high-impression caption guide to the matching Fort Lauderdale Reels-editing pages. Evidence: candidate queue 2026-11-29 (`/services/reels-editor-fort-lauderdale`: 56 impressions, position 8.41, 0 clicks; caption guide: 229 impressions, position 8.01).
+- [ ] After PR #861 merges and deploys: check raw canonical EN/ES HTML for the new links, then compare GSC page/query CTR and attributable `caption_guide_reels_editing_service` clicks at T+28. Do not claim outcome before that read.
