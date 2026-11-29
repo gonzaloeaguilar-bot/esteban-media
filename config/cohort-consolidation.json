@@ -765,6 +765,26 @@
       "from": "/es/video-de-unboxing-y-demostracion-de-producto-south-florida",
       "to": "/es/video-de-demostracion-de-producto-miami",
       "reason": "0 Google impressions, 0 GA4 sessions, 0 lead events 2026-08-28..2026-11-26; Submitted and indexed (URL Inspection 2026-11-26); first shipped on or before 2026-10-22; re-evaluated after today's PRs merged: unboxing and demo video is product demo video"
+    },
+    {
+      "from": "/services/growth-funnel-audit",
+      "to": "/services/landing-page-design",
+      "reason": "0 Google impressions/clicks (GSC live API), 0 GA4 sessions, 0 contact/lead events 2026-08-29..2026-11-27; indexed per index watch 2026-11-29; first shipped on or before 2026-10-22; both language halves qualify; funnel audit is a conversion-website offer; landing page design is the same intent and earns (9 impressions, 1 session in 90 days)"
+    },
+    {
+      "from": "/es/auditoria-de-funnel-y-datos",
+      "to": "/es/landing-page-para-negocios",
+      "reason": "0 Google impressions/clicks (GSC live API), 0 GA4 sessions, 0 contact/lead events 2026-08-29..2026-11-27; indexed per index watch 2026-11-29; first shipped on or before 2026-10-22; both language halves qualify; Spanish twin of the funnel-audit merge; follows its English pair to the landing-page twin"
+    },
+    {
+      "from": "/services/custom-operations-automation",
+      "to": "/services/ai-lead-capture-automation",
+      "reason": "0 Google impressions/clicks (GSC live API), 0 GA4 sessions, 0 contact/lead events 2026-08-29..2026-11-27; indexed per index watch 2026-11-29; first shipped on or before 2026-10-22; both language halves qualify; operations automation is lead and workflow automation; AI lead capture automation is the same intent and earns (2 impressions in 90 days)"
+    },
+    {
+      "from": "/es/automatizacion-de-operaciones",
+      "to": "/es/captura-y-automatizacion-de-clientes-con-ia",
+      "reason": "0 Google impressions/clicks (GSC live API), 0 GA4 sessions, 0 contact/lead events 2026-08-29..2026-11-27; indexed per index watch 2026-11-29; first shipped on or before 2026-10-22; both language halves qualify; Spanish twin of the operations-automation merge; follows its English pair to the AI lead-capture twin"
     }
   ],
   "deferralReason": "All 19 MERGE decisions are guide URLs, and the 2026-08-12 clustering ran per-language: the EN and ES clusters picked different winners for the same concept. Propagating each merge to its language counterpart would merge two surviving winners away (/guides/how-to-mix-audio-for-social-video and /guides/drone-video-editing-guidelines-florida) and create redirect chains. Choosing one winner per concept across both languages is an editorial decision, not a mechanical one, so the merges are deferred to a follow-up rather than executed unsafely here. The 40 noindex decisions are independent of pairing and ship now.",
@@ -839,5 +859,13 @@
       "/es/videografo-para-bodas-de-destino-palm-beach": "city row on the wedding-packages page (not a today-PR hold)",
       "/es/fotografia-de-producto-con-ia-miami": "cross-sold from its target, would self-link (not a today-PR hold)"
     }
+  },
+  "prune20261129": {
+    "executedOn": "2026-11-29",
+    "orderedBy": "Gonzalo (chat 2026-11-29: \"Direct do it\")",
+    "window": "2026-08-29..2026-11-27 (90 days)",
+    "rule": "Same rule as prune20261126: 0 GSC impressions/clicks, 0 GA4 sessions and 0 contact/lead events in 90 days, indexed, first shipped on/before 2026-10-22, both halves of the language pair qualify, merged into the closest same-language same-intent page that earns signal.",
+    "merged": 4,
+    "evidence": "vault client-esteban-media/wiki/esteban-60-gaps-from-data-2026-11-29.md (prune re-check 2026-11-29)"
   }
 }
