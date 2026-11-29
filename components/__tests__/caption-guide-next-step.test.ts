@@ -34,6 +34,18 @@ describe("CaptionGuideNextStep", () => {
     expect(esHtml).toContain("Lee reseñas públicas en Google antes de consultar");
   });
 
+  it("routes caption readers to the matching Fort Lauderdale Reels editing service in both languages", () => {
+    const enHtml = renderToStaticMarkup(createElement(CaptionGuideNextStep, { locale: "en" }));
+    expect(enHtml).toContain('data-cta="caption_guide_reels_editing_service"');
+    expect(enHtml).toContain('href="/services/reels-editor-fort-lauderdale"');
+    expect(enHtml).toContain("Need the Reel edited too?");
+
+    const esHtml = renderToStaticMarkup(createElement(CaptionGuideNextStep, { locale: "es" }));
+    expect(esHtml).toContain('data-cta="caption_guide_reels_editing_service"');
+    expect(esHtml).toContain('href="/es/editor-de-reels-fort-lauderdale"');
+    expect(esHtml).toContain("¿También necesitas editar el Reel?");
+  });
+
   it("keeps the Spanish source-preserving contact path", () => {
     const html = renderToStaticMarkup(createElement(CaptionGuideNextStep, { locale: "es" }));
     expect(html).toContain('href="/es/contacto?source=caption-guide#video-brief"');

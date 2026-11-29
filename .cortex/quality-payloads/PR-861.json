@@ -1,0 +1,48 @@
+{
+  "project": "esteban-media",
+  "target_type": "pr",
+  "target_id": "PR-861",
+  "status": "review_pending",
+  "evidence": {
+    "obsidian_context": "Fresh demand queue /Users/gonzalo/.local/state/esteban-media-seo-geo/candidates-2026-11-29.json: /services/reels-editor-fort-lauderdale has 56 impressions, position 8.41 and 0 clicks; the caption-styles guide has 229 impressions at position 8.01 in the same 28-day window.",
+    "project_routing": "Repo gonzaloeaguilar-bot/esteban-media, isolated worktree .worktrees/demand-wave-vsl-depth-20261129, branch feat/demand-wave-vsl-depth-20261129, commit 8653628bd554118a6963a75662f7927d44dbc45b. Move class: internal-link intent bridge; no new URL, redirect, noindex, canonical, sitemap or price change.",
+    "hard_stops_checked": "Checked and clear. The server-rendered EN and ES copy only points readers to existing language-matched Reels-editing routes. No invented clients, prices, results, reviews, availability, street address, drone claim or aggregate rating.",
+    "verification": "pnpm lint exited 0 with 27 pre-existing warnings and no errors; pnpm typecheck exited 0; pnpm test exited 0 with 237 files and 4115 tests passing; pnpm rail-adoption:check exited 0 with 3 tests passing; git diff --check clean. pnpm lastmod:update ran and made no ledger change because shared templates are intentionally excluded from page-specific source hashes. pnpm build compiled successfully and completed type validation with the same pre-existing warning set.",
+    "reviewer_ensemble": {
+      "builder": {
+        "status": "ok",
+        "note": "Codex implemented the bilingual server-rendered intent bridge and its regression test under the supplied CTO dispatch."
+      },
+      "skeptic": {
+        "status": "ok",
+        "note": "Deterministic review: rendered EN and ES outputs pin the language-matched href and event name; no inventory, price or unsupported-claim source changed."
+      },
+      "taste": {
+        "status": "ok",
+        "note": "The link appears after the self-serve versus done-for-you decision, uses plain language and remains a compact secondary action."
+      }
+    },
+    "reviewer_disagreement_reviewed": "The candidate queue labelled the Fort Lauderdale page content_depth, but source inspection found five depth sections, five FAQs, matching metadata and bilingual treatment already present. The chosen bridge fixes the verified navigation gap without duplicating prose.",
+    "winner_rationale": "Link the 229-impression caption guide to the existing 56-impression, near-top-10 Fort Lauderdale Reels service because a reader who has decided not to style captions alone has a direct next decision. This is a smaller, reversible move than more page copy and creates no inventory debt.",
+    "tests_or_validation": "pnpm lint; pnpm typecheck; pnpm test (237 files / 4115 tests); pnpm rail-adoption:check (3 tests); pnpm lastmod:update; git diff --check; pnpm build compile and type-validation stages.",
+    "debt_delta": "Adds one regression test and one measurable internal-link event. No dependency, route, schema, redirect or configuration debt.",
+    "obsidian_handoff": "Workspace-policy exception: this bounded provider call may write only under /Users/gonzalo/code/esteban-media, so the coordinator must record PR #861, the candidate evidence, and a 28-day GSC/event follow-up in the Esteban Obsidian vault."
+  },
+  "reviewer_ensemble": {
+    "builder": {
+      "status": "ok",
+      "note": "Codex implemented the bilingual server-rendered intent bridge and its regression test under the supplied CTO dispatch."
+    },
+    "skeptic": {
+      "status": "ok",
+      "note": "Deterministic rendered-output and scope review passed."
+    },
+    "taste": {
+      "status": "ok",
+      "note": "The compact secondary action fits the existing decision surface."
+    }
+  },
+  "winner_rationale": "A high-impression caption guide now routes readers who want help to the existing near-top-10 Fort Lauderdale Reels service, without adding content volume or URLs.",
+  "reviewer_disagreement_reviewed": "The automated content-depth label did not match the inspected target page, so this PR fixes the actual discovery-to-service path instead.",
+  "tests_or_validation": "pnpm lint; pnpm typecheck; pnpm test (237 files / 4115 tests); pnpm rail-adoption:check; pnpm lastmod:update; git diff --check; pnpm build compile and type-validation stages."
+}
