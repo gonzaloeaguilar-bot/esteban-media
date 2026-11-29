@@ -29,13 +29,13 @@ const content: GeoServicePageContent = {
     href: reviewSourceUrl,
     label: "Read public Google reviews before you ask",
   },
-  serviceName: "Reels Editor Fort Lauderdale",
+  serviceName: "Reels Editor in Fort Lauderdale",
   pricingQuestion: "How much does a Reels editor in Fort Lauderdale cost?",
   serviceDescription:
-    "Instagram Reels, TikTok, and YouTube Shorts editing for Fort Lauderdale businesses and remote clients.",
+    "Fort Lauderdale Reels editing for businesses with existing clips, including Instagram Reels, TikTok, and YouTube Shorts.",
   serviceType: "Short form video editing",
   areaServed: "South Florida, from Palm Beach through the Keys / Remote",
-  answerService: "Reels editing in Fort Lauderdale",
+  answerService: "Reels editor in Fort Lauderdale",
   answerFirst:
     `Esteban Moreno Media provides Instagram Reels editing for Fort Lauderdale businesses. If you need a short-form video editor in Fort Lauderdale, reels editing with Esteban Moreno Media starts with the clips you already have. Send the original files, one idea per video and the platform it will run on, and Esteban cuts them into Reels, TikToks or Shorts with captions inside the safe zones and one clear action at the end. The editing is remote and the conversation runs in Spanish first, with intermediate English available. Editing starts from ${usd(SHORT_FORM.perVideoFrom)} a video with the Starter package, and every project gets a written quote. When the footage cannot show the offer yet, a local shoot in South Florida is scoped separately, never assumed.`,
   craftHeading: "What Fort Lauderdale Reels need from the edit.",
@@ -231,9 +231,9 @@ export const metadata = buildPageMetadata({
   // 2026-10-28: GSC Aug-Oct shows "reel editor fort lauderdale" (11 impr, pos 9.1)
   // and "editor de reels fort lauderdale" (15 impr, pos 11.5) with 0 clicks on
   // this page; the title did not say "reel editor" and the snippet answered nothing.
-  title: "Reel Editor in Fort Lauderdale",
+  title: "Reels Editor in Fort Lauderdale",
   description:
-    `Fort Lauderdale reel editor for businesses with clips already filmed: Reels, TikTok and Shorts with readable captions and one clear action. From ${usd(SHORT_FORM.perVideoFrom)} a video.`,
+    `Fort Lauderdale Reels editor for businesses with clips already filmed: Instagram Reels, TikTok and Shorts with readable captions and one clear action. From ${usd(SHORT_FORM.perVideoFrom)} a video.`,
   path: content.path,
   locale: "en",
 });

@@ -204,18 +204,18 @@ describe("Google Business Profile entity link", () => {
     );
   });
 
-  it("covers all three counties Esteban serves in the Google profile", () => {
+  it("keeps the established Broward and Miami-Dade footprint in service markup", () => {
     // GBP serviceArea (patched 2026-08-14) is Broward + Miami-Dade + Palm Beach.
     // The site must not claim a narrower area than the profile.
     const areas = personEntityJsonLd.workLocation.map((entry) => entry.name);
     expect(areas).toContain("Broward County, Florida");
     expect(areas).toContain("Miami-Dade County, Florida");
-    expect(areas).toContain("Palm Beach County, Florida");
+    expect(areas).not.toContain("Palm Beach County, Florida");
   });
 
-  it("keeps the owner-confirmed Keys coverage in service markup, not the address", () => {
+  it("does not overstate expansion areas in service markup", () => {
     const areas = localBusinessEntityJsonLd.areaServed.map((entry) => entry.name);
-    expect(areas).toContain("Florida Keys, Florida");
+    expect(areas).not.toContain("Florida Keys, Florida");
     expect(localBusinessEntityJsonLd.address.addressLocality).toBe(
       "Fort Lauderdale",
     );

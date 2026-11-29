@@ -22,6 +22,7 @@ const HUBS: Record<Locale, { href: string; label: string }[]> = {
   en: [
     { href: "/guides", label: "Video guides" },
     { href: "/pricing", label: "Pricing" },
+    { href: "/services/reels-editor-fort-lauderdale", label: "Reels editor in Fort Lauderdale" },
     { href: "/services/short-form-video-editor-miami", label: "Short-form video editor in Miami" },
   ],
   es: [

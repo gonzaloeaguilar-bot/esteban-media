@@ -4,6 +4,11 @@
 - [ ] After merge + deploy: curl the 2 quinceañera 301s, raw-HTML check of `/es/cuanto-cobra-un-videografo-en-miami`, run analytics-gate.mjs on the changed URLs, and read GA4 contact_click by lead_type/landing_page at T+14.
 - [ ] Refresh the stale Spanish text-parity baseline (stale since 2026-10-29) and resolve the services-config ladder false positive it triggers.
 
+## 2026-11-29 — Fort Lauderdale homepage and Reels intent repair
+
+- [x] Refine the existing homepage and Fort Lauderdale Reels owner page without adding URLs: exact service/city metadata across search and social cards, an English homepage route to the dedicated Reels service, corrected entity language wording, consistent Reels service/schema labels, and refreshed page dates. Live GSC read: homepage `editor de video fort lauderdale` 37 impressions, position 2.65, 0 clicks; dedicated Reels page `editor de reels fort lauderdale` 41 impressions, position 9.15, 0 clicks.
+- [ ] After merge and deployment, verify canonical raw HTML for `/` and `/services/reels-editor-fort-lauderdale`; at T+28 compare the same query-page rows. Traffic and inquiry effect remain unmeasured.
+
 ## 2026-11-25 — Priority-growth owned_site_ctr on HVAC & Contractor Video Production Florida (priority-growth:2026-11-25:esteban)
 
 - [x] Implement `owned_site_ctr` priority-growth recommendation on `/services/contractor-video-marketing-florida`: align title and meta description to target "hvac video production fl" / trade contractor searches, add targeted ServiceAnswerFirst override for HVAC compressor and duct installations, and render compact `ClientReviews` Google proof. Verified with `pnpm lastmod:update`, `pnpm vitest run`, `pnpm lint`, `pnpm typecheck`, `pnpm rail-adoption:check`, `pnpm build`, and `priority-growth-project-verify.sh`.
