@@ -3625,7 +3625,7 @@ export const WEDDING_DEPTH: NicheWave8Depth = {
     {
       question: "Can we plan our wedding video in Spanish?",
       answer:
-        "Yes. Spanish is Esteban's first working language, and his English is intermediate, so bilingual families can plan in whichever language is easier. Tell him which speeches or vows are in which language so captions, if you want them, are planned from the start.",
+        "Yes. Spanish is Esteban's first working language and he is fluent in English, so bilingual families can plan in whichever language is easier. Tell him which speeches or vows are in which language so captions, if you want them, are planned from the start.",
     },
   ],
   relatedHeading: "Related services for weddings and celebrations.",

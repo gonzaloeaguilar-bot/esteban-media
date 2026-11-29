@@ -134,8 +134,8 @@ export default function MedicalPracticeVideoMarketingPage() {
                 filmed on a phone between appointments.
               </p>
               <p className="mt-4 text-sm leading-6 text-[#252a2d]">
-                Spanish is Esteban&apos;s working language, with intermediate
-                English also available.
+                Esteban works in Spanish first and is fluent in
+                English.
               </p>
             </div>
           </div>

@@ -13,7 +13,7 @@
 //   - the only new owner facts are the 2026-10-14 ones (filming from $80 per
 //     hour, editing per video, vlogs yes, Latin American clients remote);
 //   - no client, result, follower count, drone work or on-camera UGC is claimed;
-//     English is "intermediate".
+//     language: native Spanish, fluent English (owner-confirmed 2026-11-29).
 //
 // Shape: one question-shaped H2 per section, the answer in the first sentence,
 // 100-180 words, rendered by <OwnerFactAnswers path=... /> (server-rendered).
@@ -144,7 +144,7 @@ const SHORT_EDITOR_MIAMI_ES: OwnerFactSection = {
   heading: "¿Buscas un editor de videos cortos en Miami?",
   paragraphs: [
     `Esteban Moreno Media es un editor de videos cortos en Miami y Fort Lauderdale que edita Reels, TikToks y YouTube Shorts a partir de los clips que tú grabas, desde ${perVideo} por video con el paquete Arranque. Si publicas cada semana, el mismo servicio va ${shortFormWeeklyText("es")}, con un mínimo de ${T.minimumWeeks} semanas, y cada video semanal dura hasta ${T.maxVideoSeconds} segundos.`,
-    `La edición es a distancia, así que no importa en qué parte de Miami-Dade estés: envías los archivos originales, Esteban corta las pausas, ordena la historia, pone subtítulos dentro de la zona segura y exporta en vertical 9:16. Si además necesitas que alguien grabe en tu negocio, la grabación va ${filmingPriceText("es")}. Todo se habla en español, y su inglés es intermedio para proyectos bilingües. Las tarifas publicadas del mercado para un video corto van de ${market("es")}.`,
+    `La edición es a distancia, así que no importa en qué parte de Miami-Dade estés: envías los archivos originales, Esteban corta las pausas, ordena la historia, pone subtítulos dentro de la zona segura y exporta en vertical 9:16. Si además necesitas que alguien grabe en tu negocio, la grabación va ${filmingPriceText("es")}. Todo se habla en español, y su inglés es fluido para proyectos bilingües. Las tarifas publicadas del mercado para un video corto van de ${market("es")}.`,
   ],
 };
 

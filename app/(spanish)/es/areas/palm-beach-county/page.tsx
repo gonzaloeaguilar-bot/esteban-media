@@ -64,7 +64,7 @@ const questions = [
   {
     question: "¿Todo el proyecto se puede manejar en español?",
     answer:
-      "Sí. El español es el idioma principal de Esteban. También puede comunicarse en inglés a nivel intermedio.",
+      "Sí. El español es el idioma principal de Esteban. También habla inglés con fluidez, así que el proyecto puede llevarse en cualquiera de los dos idiomas.",
   },
   {
     question: "¿Qué información ayuda a revisar un proyecto local?",
