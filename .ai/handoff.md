@@ -1,3 +1,12 @@
+## 2026-11-29 — Priority-growth owned-site CTR candidate (local-only)
+
+- Work ID: `priority-growth:2026-11-29:esteban`; immutable brief SHA-256 `b7e70625ff061a181cad006fd13a43f46829557db8b00f2eeaf8d8b71f33db8d`.
+- Evidence: GSC window ending 2026-11-25 recorded 0 clicks from 7 impressions for `editor de videos cortos miami` on `/es/editor-de-video-corto-para-redes-miami`, despite position 1. The existing result title did not expose the published starting price.
+- Change: the existing Spanish short-video owner page now emits `Editor de Videos Cortos Miami | $100`; its description retains the editor role and Miami-Dade, and states Reels, TikTok, Shorts, supplied clips, Spanish attention, readable captions, and the published `desde $100 por video` price from `SHORT_FORM`. No new page, schema claim, or price source was added. `app/__tests__/page-metadata.test.ts` locks the served title, description length, and canonical route.
+- Date ledger: `pnpm lastmod:update` refreshed only `/es/editor-de-video-corto-para-redes-miami` to 2026-11-29.
+- Checks before commit: `npm test` 237 files / 4,115 tests PASS; `pnpm typecheck` PASS; `pnpm lint` PASS; `pnpm rail-adoption:check` PASS; `pnpm build` PASS; `git diff --check` PASS. Initial title exceeded the effective 60-character search-title budget (full suite caught it); replaced with the 59-character branded title rather than weakening the guard.
+- Next: create exactly one candidate commit, run `priority-growth-project-verify.sh --site esteban --repo . --baseline 37a851dd8d47f481f8d838122e70959dec92a2c0 --require-commit`, then hand the commit to the adapter for independent review/release. Candidate only: not pushed, merged, deployed, or measured.
+
 ## 2026-11-26 — Prune follow-up: one survivor per zero-signal cluster (branch seo/prune-followup)
 
 - 24 more indexed zero-signal pages 301 (statusCode 301) to a cluster survivor; sitemap 551 -> 527 (533 after #851 added 6 case-study URLs); freeze count/sha, lastmod ledger, GSC watch set (-24), llms-base and text-parity baseline (203 routes) follow. Fresh evidence: GSC 90d 2026-08-28..11-26 (0 impressions on every source), GA4 0 sessions / 0 lead events, URL Inspection: every source Submitted and indexed.

@@ -138,6 +138,22 @@ describe("complete page metadata", () => {
     );
   });
 
+  it("makes the ranking Miami short-video result explicit about service, language, and starting price", () => {
+    const metadata = buildSpanishNicheMetadata(
+      "editor-de-video-corto-para-redes-miami",
+    );
+
+    expect(metadata.title).toBe("Editor de Videos Cortos Miami | $100");
+    expect(metadata.description).toBe(
+      "Editor de videos cortos en Miami-Dade para Reels, TikTok y Shorts con tus propios clips. Atención en español y subtítulos legibles, desde $100 por video.",
+    );
+    expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
+    expect(metadata.description?.length).toBeLessThanOrEqual(160);
+    expect(metadata.alternates?.canonical).toBe(
+      "/es/editor-de-video-corto-para-redes-miami",
+    );
+  });
+
   it("verifies desk recommendations page metadata and self-canonical", async () => {
     const { metadata } = await import(
       "../(english)/desk-recommendations/page"
