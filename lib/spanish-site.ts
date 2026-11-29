@@ -2326,8 +2326,8 @@ export const spanishNichePages: SpanishNichePage[] = [
   {
     slug: "editor-de-video-corto-para-redes-miami",
     title: "Editor de video corto para redes en Miami",
-    metadataTitle: "Editor de Video Corto Reels Miami",
-    description: `Editor de videos cortos y reels para influencers, creadores y negocios en Miami-Dade. Reels, TikTok y Shorts desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+    metadataTitle: `Editor de Videos Cortos Miami | ${usd(SHORT_FORM.perVideoFrom)}`,
+    description: `Editor de videos cortos en Miami-Dade para Reels, TikTok y Shorts con tus propios clips. Atención en español y subtítulos legibles, desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     eyebrow: "Video Corto / Reels",
     updated: "2026-10-08",
     sectionsDisclosure: "Videos cortos para influencers y negocios: costo, grabar con el celular y contacto",

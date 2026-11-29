@@ -158,6 +158,11 @@
 
 # Esteban Moreno Media — Backlog
 
+## 2026-11-29 — Priority-growth owned-site CTR: Spanish Miami short-video page
+
+- [x] Refine the existing `/es/editor-de-video-corto-para-redes-miami` search result for `editor de videos cortos miami` (GSC 2026-11-25: position 1, 7 impressions, 0 clicks): concise service-and-price title, specific Spanish snippet, regression coverage, and page-date ledger update.
+- [ ] Adapter: independently review the committed candidate, then release through its governed path. After release, confirm the canonical raw HTML title/description and compare a like-for-like GSC query × page window; clicks and inquiries remain unmeasured until then.
+
 ## 2026-11-20 — Gains From Geebs Shorts content depth
 
 - [x] Prepare the bilingual content-depth refinement for `/portfolio/gains-from-geebs-shorts`: intent-specific H1/metadata, answer-first public-upload context, three server-rendered native-details FAQs, existing related-service/case-study links, and refreshed page-date ledger. Local checks: typecheck, full test suite (213 files / 3,932 tests), build, and raw local production-build HTML.
