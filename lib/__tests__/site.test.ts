@@ -24,7 +24,7 @@ describe("site contact details", () => {
 
   it("publishes Esteban's canonical YouTube channel", () => {
     expect(site.youtube).toBe(
-      "https://www.youtube.com/@estebanmorenolopez3811",
+      "https://www.youtube.com/@estebanmorenomedia",
     );
   });
 

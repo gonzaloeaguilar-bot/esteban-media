@@ -40,12 +40,12 @@ export const personEntityJsonLd = {
   image: absoluteUrl("/about/esteban-on-location.jpg"),
   // The Google Business Profile is the business listing, not the person; it
   // stays on the #business sameAs only (SEO/GEO audit 2026-10-10, fix 7).
-  sameAs: [site.instagram, site.youtube, site.linkedin],
+  sameAs: [site.instagram, site.linkedin],
   jobTitle: "Video editor and content creator",
   worksFor: {
     "@id": entityIds.business,
   },
-  knowsLanguage: ["Spanish", "English (intermediate)"],
+  knowsLanguage: ["Spanish", "English"],
   workLocation: [
     { "@type": "City", name: "Fort Lauderdale, Florida" },
     { "@type": "AdministrativeArea", name: "Broward County, Florida" },
@@ -123,7 +123,6 @@ export const localBusinessEntityJsonLd = {
   areaServed: entityServiceAreas,
   sameAs: [
     site.instagram,
-    site.youtube,
     site.googleBusinessProfile,
     site.bingPlaces,
     site.yelp,
@@ -141,13 +140,13 @@ export const localBusinessEntityJsonLd = {
     site.linkedinCompany,
   ],
   knowsLanguage: ["en", "es"],
-  availableLanguage: ["Spanish", "English (intermediate)"],
+  availableLanguage: ["Spanish", "English"],
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "project inquiries",
     email: site.email,
     telephone: site.phone.e164,
-    availableLanguage: ["Spanish", "English (intermediate)"],
+    availableLanguage: ["Spanish", "English"],
   },
   founder: {
     "@id": entityIds.person,

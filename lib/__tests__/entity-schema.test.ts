@@ -20,7 +20,7 @@ describe("shared entity graph", () => {
       "@id": entityIds.person,
       name: "Esteban Moreno López",
       alternateName: "Esteban Moreno",
-      sameAs: [site.instagram, site.youtube, site.linkedin],
+      sameAs: [site.instagram, site.linkedin],
       worksFor: { "@id": entityIds.business },
       jobTitle: "Video editor and content creator",
     });

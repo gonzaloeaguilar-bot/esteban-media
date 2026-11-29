@@ -43,7 +43,7 @@ export const site = {
     href: "tel:+13054974478",
   },
   instagram: "https://www.instagram.com/steeban1/",
-  youtube: "https://www.youtube.com/@estebanmorenolopez3811",
+  youtube: "https://www.youtube.com/@estebanmorenomedia",
   // Esteban's personal LinkedIn, rebuilt 2026-10-14 (headline "Short-Form Video
   // Editor (Reels, TikTok, Shorts) in Fort Lauderdale & Miami"). curl_cffi
   // (impersonate=chrome) returned 999 on 2026-10-14, LinkedIn's bot wall, which
