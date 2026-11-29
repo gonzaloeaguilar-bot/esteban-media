@@ -109,7 +109,7 @@ export const site = {
   microsoftClarityProjectId: process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID,
   location: "Fort Lauderdale, FL",
   description:
-    "Esteban Moreno Media: video editing, AI-assisted content and social planning. Fort Lauderdale base; Spanish-first, intermediate English available.",
+    "Esteban Moreno Media: video editing, AI-assisted content and social planning. Fort Lauderdale base; Spanish-first, fluent English available.",
 };
 
 export type Service = {

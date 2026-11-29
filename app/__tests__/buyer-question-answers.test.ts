@@ -139,12 +139,13 @@ describe("buyer-question-answers", () => {
     expect(remote).not.toContain("24 to 48-hour");
   });
 
-  it("states intermediate English, never fluency", () => {
+  // Owner-confirmed 2026-11-29: Esteban is bilingual (native Spanish, fluent English).
+  it("states the bilingual fact: fluent English, Spanish-first", () => {
     for (const id of IDS) {
-      expect(buyerQuestion(id, "en").answer).toContain("intermediate English");
-      expect(buyerQuestion(id, "es").answer).toContain("inglés intermedio");
+      expect(buyerQuestion(id, "en").answer).toContain("fluent English");
+      expect(buyerQuestion(id, "es").answer).toContain("inglés fluido");
       for (const locale of LOCALES) {
-        expect(buyerQuestion(id, locale).answer).not.toMatch(/fluent|fluido|nativo/i);
+        expect(buyerQuestion(id, locale).answer).not.toMatch(/intermediate English|inglés intermedio/i);
       }
     }
   });

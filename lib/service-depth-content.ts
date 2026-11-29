@@ -3227,7 +3227,7 @@ export const PRECONSTRUCTION_DEPTH: NicheWave8Depth = {
     {
       question: "Who approves the disclaimers and the English and Spanish copy?",
       answer:
-        "The developer does. Esteban places disclaimers, rendering labels and sales claims exactly as your counsel or marketing team supplies them, and he does not write legal language. He works Spanish first, with intermediate English, so the English captions should be checked by someone on your side before publishing. That review is part of the plan, and it keeps every version consistent with the sales materials.",
+        "The developer does. Esteban places disclaimers, rendering labels and sales claims exactly as your counsel or marketing team supplies them, and he does not write legal language. He works Spanish first, with fluent English, so the English captions should be checked by someone on your side before publishing. That review is part of the plan, and it keeps every version consistent with the sales materials.",
     },
     {
       question: "Can Esteban film the sales gallery or the model unit?",
@@ -3393,7 +3393,7 @@ export const MORTGAGE_BROKER_DEPTH: NicheWave8Depth = {
     {
       question: "Should mortgage videos be in Spanish, English or both?",
       answer:
-        "In the language your clients use when they call you. Many South Florida loan officers serve Spanish-speaking families first, so Spanish-first videos with English captions, or separate English cuts, are common. Esteban works Spanish first, with intermediate English, so English scripts and captions should be reviewed by someone on your team before they go out.",
+        "In the language your clients use when they call you. Many South Florida loan officers serve Spanish-speaking families first, so Spanish-first videos with English captions, or separate English cuts, are common. Esteban works Spanish first, with fluent English, so English scripts and captions should be reviewed by someone on your team before they go out.",
     },
   ],
   relatedHeading: "Related services for financial professionals.",
@@ -3737,7 +3737,7 @@ export const FOUNDER_BRAND_DEPTH: NicheWave8Depth = {
     {
       question: "Can the videos be in Spanish and in English?",
       answer:
-        "Yes. Esteban works mainly in Spanish, with intermediate English for bilingual projects, and captions can go in either language. If you record the same idea twice, once in each language, each version is edited on its own rather than translated in subtitles only.",
+        "Yes. Esteban works mainly in Spanish, with fluent English for bilingual projects, and captions can go in either language. If you record the same idea twice, once in each language, each version is edited on its own rather than translated in subtitles only.",
     },
     {
       question: "How much does founder video editing cost?",

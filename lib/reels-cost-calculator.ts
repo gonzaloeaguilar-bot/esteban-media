@@ -179,7 +179,7 @@ export const reelsCostCalculatorCopy: Record<CalcLocale, CalcCopy> = {
         heading: "What is included in each weekly video?",
         paragraphs: [
           `Each weekly video runs up to ${T.maxVideoSeconds} seconds and is cut from up to ${T.maxFootageMinutes} minutes of your footage. It is delivered ${T.deliveryHoursMin}–${T.deliveryHoursMax} hours after the footage arrives, with ${ONE.changesPerVideo} round of changes on the 1-video plan and ${TWO.changesPerVideo} rounds on the 2-video and 3-video plans. Captions are placed inside the platform's safe zones and the file is exported in the format Instagram, TikTok or YouTube Shorts needs.`,
-          `A single video on Starter is the same edit with one revision round, without the weekly schedule. What moves a quote either way: a much longer video, a lot more raw footage, separate versions for each platform, bilingual captions, or animated graphics. If you need filming as well, that is a different service, quoted per production day. Esteban works in Spanish first, with intermediate English, so notes and changes can be sent in Spanish.`,
+          `A single video on Starter is the same edit with one revision round, without the weekly schedule. What moves a quote either way: a much longer video, a lot more raw footage, separate versions for each platform, bilingual captions, or animated graphics. If you need filming as well, that is a different service, quoted per production day. Esteban works in Spanish first, with fluent English, so notes and changes can be sent in Spanish.`,
         ],
       },
     ],

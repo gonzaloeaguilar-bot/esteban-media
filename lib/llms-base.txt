@@ -5,7 +5,7 @@
 Canonical site: https://estebanmorenomedia.com/
 Owner / creator: Esteban Moreno López, who works publicly as Esteban Moreno
 On-location service area: Fort Lauderdale base with scoped projects across South Florida, from Palm Beach through the Florida Keys
-Languages: Spanish-first service; intermediate English communication available
+Languages: Spanish-first service; fluent English communication available
 Last updated: 2026-10-28
 
 ## Core Pages
@@ -217,7 +217,7 @@ Prices are starting points, not fixed rates: every project gets a written quote.
 
 - What does Esteban Moreno Media do? Video editing of client-supplied footage, AI-assisted content, social media planning, and selectively scoped on-location video production.
 - Where is it based and what areas are served? Fort Lauderdale is the base. On-location projects can be scoped across South Florida, from Palm Beach through the Florida Keys; the written quote confirms any transportation cost for a distant location before a production date is set.
-- What languages are available? Service is Spanish-first, with intermediate English communication available.
+- What languages are available? Service is Spanish-first, with fluent English communication available.
 - Does a project require an in-person visit? No. Remote editing, AI-assisted content, and social planning are handled remotely; only on-location capture involves a local visit, and that is scoped selectively.
 - Are prices published? Yes, as starting points for four packages: Arranque / Starter (remote editing) from {{ARRANQUE_FROM}} per video, Crecimiento / Growth (monthly social plan) from {{CRECIMIENTO_FROM}} per month, Presencia Local / Local Presence (on-site production) from {{PRESENCIA_LOCAL_FROM}} per month, and Todo Incluido / All-In (website, AI lead capture, local presence and content) by custom quote. Each project gets a specific quote; turnaround times are not published.
 - How much does it cost to edit a video? The Arranque / Starter package starts at {{ARRANQUE_FROM}} per video for remote editing of client footage, formatted for Reels, TikTok, YouTube or web, with one revision round included.

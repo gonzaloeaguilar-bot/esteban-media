@@ -339,7 +339,7 @@ export const spanishSite = {
   /** The Spanish HOME only: anchored on the published starting price (lib/pricing.ts). */
   homeDescription: `Esteban Moreno Media: edita videos para negocios en Fort Lauderdale y Miami desde ${PACKAGE_PRICES.arranque.kind === "from" ? usd(PACKAGE_PRICES.arranque.amount) : "un precio a cotizar"} por video. Atención en español. Cotiza por WhatsApp.`,
   contactLead:
-    "Comparte la meta, el condado, el material disponible, las referencias y el uso previsto. La atención es principalmente en español y también hay comunicación disponible en inglés intermedio.",
+    "Comparte la meta, el condado, el material disponible, las referencias y el uso previsto. La atención es principalmente en español y también hay comunicación disponible en inglés fluido.",
 };
 
 export type SpanishService = {
@@ -570,7 +570,7 @@ const nicheWave8Pages: SpanishNichePage[] = [
         heading: "¿Qué cambia entre la versión en español y la versión en inglés?",
         paragraphs: [
           "La imagen suele quedarse igual y cambian las palabras. Los textos en pantalla se reescriben en lugar de traducirse palabra por palabra, porque una frase que vende en inglés puede sonar rígida en español, y el español ocupa más espacio, así que los títulos se ajustan para no salir de la zona segura del formato vertical. También se revisan las medidas, la moneda y la llamada a la acción para cada público: un comprador del exterior necesita saber a quién escribir y en qué idioma.",
-          "Si un asesor habla a cámara, el clip puede llevar subtítulos en el otro idioma en vez de doblaje. Esteban trabaja primero en español, con inglés intermedio, así que alguien del equipo revisa el inglés final. Ningún precio, disponibilidad ni fecha de entrega aparece si el desarrollador no entrega el texto exacto.",
+          "Si un asesor habla a cámara, el clip puede llevar subtítulos en el otro idioma en vez de doblaje. Esteban trabaja primero en español, con inglés fluido, así que alguien del equipo revisa el inglés final. Ningún precio, disponibilidad ni fecha de entrega aparece si el desarrollador no entrega el texto exacto.",
         ],
       },
     ],
@@ -782,7 +782,7 @@ const nicheWave8Pages: SpanishNichePage[] = [
       {
         question: "¿Los videos deben ser en español, en inglés o en ambos?",
         answer:
-          "En el idioma en que te llaman tus clientes. Muchos oficiales de préstamos de South Florida atienden primero a familias hispanas. Esteban trabaja primero en español, con inglés intermedio, así que alguien de tu equipo revisa los textos en inglés antes de publicar.",
+          "En el idioma en que te llaman tus clientes. Muchos oficiales de préstamos de South Florida atienden primero a familias hispanas. Esteban trabaja primero en español, con inglés fluido, así que alguien de tu equipo revisa los textos en inglés antes de publicar.",
       },
     ],
   },
@@ -970,7 +970,7 @@ const nicheWave8Pages: SpanishNichePage[] = [
       {
         question: "¿Los videos pueden ir en español y en inglés?",
         answer:
-          "Sí. Esteban trabaja principalmente en español, con inglés intermedio para proyectos bilingües, y los subtítulos pueden ir en cualquiera de los dos idiomas. Si grabas la misma idea dos veces, una en cada idioma, cada versión se edita por separado en lugar de traducirse solo en subtítulos.",
+          "Sí. Esteban trabaja principalmente en español, con inglés fluido para proyectos bilingües, y los subtítulos pueden ir en cualquiera de los dos idiomas. Si grabas la misma idea dos veces, una en cada idioma, cada versión se edita por separado en lugar de traducirse solo en subtítulos.",
       },
       {
         question: "¿Cuánto cuesta editar videos de marca personal?",
@@ -1487,7 +1487,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         question: "¿Esteban trabaja en español?",
         answer:
-          "Sí. El español es su idioma principal y también puede mantener comunicación de trabajo en inglés intermedio.",
+          "Sí. El español es su idioma principal y también puede mantener comunicación de trabajo en inglés fluido.",
       },
       {
         question: "¿Cubre todo Miami-Dade?",
@@ -1530,7 +1530,7 @@ export const spanishNichePages: SpanishNichePage[] = [
         // Row 72 (2026-10-14): autocomplete "videografo cerca de mi"; no page said "cerca de".
         heading: "¿Cómo encontrar un videógrafo cerca de mí en Fort Lauderdale?",
         paragraphs: [
-          `Si buscas un videógrafo cerca de mí desde Fort Lauderdale o Broward, Esteban Moreno Media tiene aquí su base y atiende en español primero, con inglés intermedio. No hay un estudio abierto al público: la grabación se hace en tu negocio o en la locación del proyecto, como servicio pagado con alcance y cotización por proyecto, ${filmingPriceText("es")}. Un día de producción en tu negocio, con preproducción, grabación y edición, va ${priceSentence("es", "presencia-local").toLowerCase()}.`,
+          `Si buscas un videógrafo cerca de mí desde Fort Lauderdale o Broward, Esteban Moreno Media tiene aquí su base y atiende en español primero, con inglés fluido. No hay un estudio abierto al público: la grabación se hace en tu negocio o en la locación del proyecto, como servicio pagado con alcance y cotización por proyecto, ${filmingPriceText("es")}. Un día de producción en tu negocio, con preproducción, grabación y edición, va ${priceSentence("es", "presencia-local").toLowerCase()}.`,
           `Antes de contratar a un videógrafo cercano conviene confirmar tres cosas: si el material que ya tienes alcanza para editar sin grabar de nuevo, quién se queda con los archivos originales y cuántas rondas de cambios incluye la edición. Si ya tienes clips, la edición es remota y parte del paquete Arranque, ${esShortForm}; para videos cortos, mira el [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale).`,
         ],
       },
@@ -1685,7 +1685,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         question: "¿Los reels pueden ser bilingües o incluir subtítulos?",
         answer:
-          "El español es el idioma principal de atención de Esteban y cuenta con inglés intermedio. Se pueden incorporar subtítulos dinámicos en español, inglés o versiones adaptadas según las necesidades de la audiencia del negocio en Miami.",
+          "El español es el idioma principal de atención de Esteban y cuenta con inglés fluido. Se pueden incorporar subtítulos dinámicos en español, inglés o versiones adaptadas según las necesidades de la audiencia del negocio en Miami.",
       },
       {
         question: "¿Se realiza grabación en locación para Reels en Miami-Dade?",
@@ -2404,7 +2404,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     eyebrow: "Miami / Edición en español",
     h1: "Editor de video en Miami en español para negocios, marcas y creadores.",
     lead:
-      "Esteban edita video de forma remota para negocios y marcas de Miami-Dade. Su idioma principal de trabajo es el español, con inglés intermedio para proyectos bilingües. Puedes enviar material existente o consultar producción en locación de forma selectiva.",
+      "Esteban edita video de forma remota para negocios y marcas de Miami-Dade. Su idioma principal de trabajo es el español, con inglés fluido para proyectos bilingües. Puedes enviar material existente o consultar producción en locación de forma selectiva.",
     keyword: "editor de video Miami",
     location: "Miami-Dade / Remoto",
     availability: "confirmed",
@@ -2427,7 +2427,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         heading: "¿Cómo es el servicio de edición de video en español?",
         paragraphs: [
-          "El español es el idioma principal de trabajo y atención de Esteban Moreno Media, con comunicación de trabajo disponible en inglés intermedio para proyectos bilingües en el sur de Florida. Esto permite que dueños de negocios, equipos de marketing y creadores en Miami expliquen la meta comercial, el tono y las referencias de estilo sin barreras de idioma ni intermediarios.",
+          "El español es el idioma principal de trabajo y atención de Esteban Moreno Media, con comunicación de trabajo disponible en inglés fluido para proyectos bilingües en el sur de Florida. Esto permite que dueños de negocios, equipos de marketing y creadores en Miami expliquen la meta comercial, el tono y las referencias de estilo sin barreras de idioma ni intermediarios.",
           "La edición en español asegura que los modismos, los ganchos de apertura y el ritmo de la narrativa conecten de forma auténtica con la audiencia hispanohablante de Miami-Dade y Broward. Ya sea para videos promocionales, explicativos de servicios o contenido para redes sociales, el proceso de revisión y ajustes se coordina directamente en tu idioma, facilitando entregas precisas y alineadas con la visión de tu marca.",
         ],
       },
@@ -2471,7 +2471,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         question: "¿Esteban trabaja proyectos de edición completamente en español?",
         answer:
-          "Sí. El español es su idioma principal de trabajo y también hay comunicación de trabajo disponible en inglés intermedio para proyectos bilingües.",
+          "Sí. El español es su idioma principal de trabajo y también hay comunicación de trabajo disponible en inglés fluido para proyectos bilingües.",
       },
       {
         question: "¿Puedo enviar grabaciones hechas con mi celular?",
@@ -2564,7 +2564,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     h1: "Producción de video y contenido comercial en Doral.",
     lead:
       "Ofrecemos servicios de producción, videografía corporativa y edición remota para distribuidores, agencias de logística y marcas comerciales en Doral, dentro de nuestras [áreas de servicio de edición y producción de video](/es/areas).",
-    answerFirst: `La producción de video B2B en Doral cubre presentaciones comerciales, recorridos de instalaciones y videos de producto para distribuidores, logística y marcas. Esteban Moreno Media tiene base en Fort Lauderdale y atiende Doral y Miami-Dade como negocio de área de servicio, sin estudio abierto al público. La grabación se realiza en tu instalación de Doral cuando el proyecto necesita imágenes nuevas; los días completos de producción parten desde ${esLocalFrom}. Si ya existe material útil, la edición se hace a distancia desde Fort Lauderdale y parte desde ${esStarterFrom} por video con el paquete Arranque. Antes de grabar, se confirma por escrito la ubicación, el acceso, las versiones finales y cualquier traslado. La atención es en español primero, con inglés intermedio disponible.`,
+    answerFirst: `La producción de video B2B en Doral cubre presentaciones comerciales, recorridos de instalaciones y videos de producto para distribuidores, logística y marcas. Esteban Moreno Media tiene base en Fort Lauderdale y atiende Doral y Miami-Dade como negocio de área de servicio, sin estudio abierto al público. La grabación se realiza en tu instalación de Doral cuando el proyecto necesita imágenes nuevas; los días completos de producción parten desde ${esLocalFrom}. Si ya existe material útil, la edición se hace a distancia desde Fort Lauderdale y parte desde ${esStarterFrom} por video con el paquete Arranque. Antes de grabar, se confirma por escrito la ubicación, el acceso, las versiones finales y cualquier traslado. La atención es en español primero, con inglés fluido disponible.`,
     keyword: "producción de video en Doral",
     location: "Doral / Miami-Dade",
     availability: "confirmed",
@@ -2744,7 +2744,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         heading: "¿Quién edita Reels para negocios en Pembroke Pines?",
         paragraphs: [
-          `Esteban Moreno Media edita Reels de Instagram, TikToks y YouTube Shorts para negocios y creadores de Pembroke Pines a partir de los clips que ellos mismos graban. Esteban Moreno es editor de video con base en Fort Lauderdale y trabaja a distancia: envías los archivos originales y una línea sobre cada idea, y recibes los cortes verticales con subtítulos dentro de las zonas seguras y una acción clara al final. Pembroke Pines queda en el suroeste del condado de Broward, al oeste de Hollywood por Pines Boulevard, el mismo condado de su base, así que se puede cotizar una grabación en locación cuando haga falta material nuevo. Su idioma de trabajo es el español, con inglés intermedio. El paquete Arranque cuesta desde ${esStarterFrom} por video, con una ronda de cambios; si publicas cada semana, es ${esWeekly}, con un mínimo de ${ARRANQUE_WEEKLY_TERMS.minimumWeeks} semanas. Para ver cómo funciona la edición, revisa la página de [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale).`,
+          `Esteban Moreno Media edita Reels de Instagram, TikToks y YouTube Shorts para negocios y creadores de Pembroke Pines a partir de los clips que ellos mismos graban. Esteban Moreno es editor de video con base en Fort Lauderdale y trabaja a distancia: envías los archivos originales y una línea sobre cada idea, y recibes los cortes verticales con subtítulos dentro de las zonas seguras y una acción clara al final. Pembroke Pines queda en el suroeste del condado de Broward, al oeste de Hollywood por Pines Boulevard, el mismo condado de su base, así que se puede cotizar una grabación en locación cuando haga falta material nuevo. Su idioma de trabajo es el español, con inglés fluido. El paquete Arranque cuesta desde ${esStarterFrom} por video, con una ronda de cambios; si publicas cada semana, es ${esWeekly}, con un mínimo de ${ARRANQUE_WEEKLY_TERMS.minimumWeeks} semanas. Para ver cómo funciona la edición, revisa la página de [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale).`,
         ],
       },
     ],
@@ -3477,7 +3477,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     lead:
       "Traducción precisa, sincronización al ritmo de la voz y subtítulos legibles para audiencias bilingües en Estados Unidos y Latinoamérica.",
     answerFirst:
-      "El subtitulado bilingüe lo hace Esteban Moreno Media desde Fort Lauderdale. Envías el video y recibes los subtítulos en español y en inglés revisados línea por línea contra el audio, no generados por una máquina: el texto dice lo que la persona dijo, en el orden en que lo dijo. Esteban trabaja en español primero, con inglés intermedio, y así se presenta el servicio: el español sale natural y el inglés se revisa con cuidado antes de entregar. La entrega puede ser con los subtítulos quemados en el video, como archivo SRT o en los dos formatos, con las líneas dentro de las zonas seguras de cada plataforma. Cada proyecto recibe una cotización por escrito antes de empezar.",
+      "El subtitulado bilingüe lo hace Esteban Moreno Media desde Fort Lauderdale. Envías el video y recibes los subtítulos en español y en inglés revisados línea por línea contra el audio, no generados por una máquina: el texto dice lo que la persona dijo, en el orden en que lo dijo. Esteban trabaja en español primero, con inglés fluido, y así se presenta el servicio: el español sale natural y el inglés se revisa con cuidado antes de entregar. La entrega puede ser con los subtítulos quemados en el video, como archivo SRT o en los dos formatos, con las líneas dentro de las zonas seguras de cada plataforma. Cada proyecto recibe una cotización por escrito antes de empezar.",
     keyword: "servicio de subtitulado bilingüe de video",
     location: "Remoto / Miami / Fort Lauderdale",
     availability: "confirmed",
@@ -4276,7 +4276,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     h1: "Video comercial y demostraciones para productos de Amazon en Miami.",
     lead:
       "Producción en ciclorama e iluminación de estudio de alta fidelidad para destacar funciones, desempaques y cumplimiento de directrices en Amazon.",
-    answerFirst: `La producción de video para productos de Amazon en Miami crea demostraciones para fichas, Brand Stores y contenido vertical de Amazon Inspire. Esteban Moreno Media tiene base en Fort Lauderdale y estructura cada video para que las medidas, beneficios, desempaque y uso se entiendan sin depender del audio. Si tu marca ya tiene clips originales, la edición remota parte desde ${esStarterFrom} por video con el paquete Arranque. Para productos que necesitan filmación práctica, los días completos de producción parten desde ${esLocalFrom} con el paquete Presencia Local. Antes de filmar se confirma el formato, las funciones que deben verse y las versiones finales. La atención es en español primero, con inglés intermedio disponible para equipos de marca que lo necesiten.`,
+    answerFirst: `La producción de video para productos de Amazon en Miami crea demostraciones para fichas, Brand Stores y contenido vertical de Amazon Inspire. Esteban Moreno Media tiene base en Fort Lauderdale y estructura cada video para que las medidas, beneficios, desempaque y uso se entiendan sin depender del audio. Si tu marca ya tiene clips originales, la edición remota parte desde ${esStarterFrom} por video con el paquete Arranque. Para productos que necesitan filmación práctica, los días completos de producción parten desde ${esLocalFrom} con el paquete Presencia Local. Antes de filmar se confirma el formato, las funciones que deben verse y las versiones finales. La atención es en español primero, con inglés fluido disponible para equipos de marca que lo necesiten.`,
     keyword: "video para productos de Amazon en Miami",
     location: "Miami / Doral / Coral Gables",
     availability: "confirmed",
@@ -5809,7 +5809,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         heading: "¿Quién edita Reels para negocios en Boca Raton?",
         paragraphs: [
-          `Esteban Moreno Media edita Reels de Instagram, TikToks y YouTube Shorts para negocios y creadores de Boca Raton a partir de los clips que ellos mismos graban. Esteban Moreno es editor de video con base en Fort Lauderdale y trabaja a distancia: subes los archivos originales a una carpeta compartida, escribes una línea sobre lo que debe decir cada video y dónde se va a publicar, y recibes los cortes verticales con subtítulos dentro de las zonas seguras y una acción clara al final. Su idioma de trabajo es el español, con inglés intermedio, así que puedes explicar la idea y dar los cambios en español aunque los subtítulos vayan en inglés. Boca Raton queda en el extremo sur de Palm Beach County, al otro lado del canal Hillsboro desde Deerfield Beach, en Broward. Para ver cómo funciona la edición, revisa la página de [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale).`,
+          `Esteban Moreno Media edita Reels de Instagram, TikToks y YouTube Shorts para negocios y creadores de Boca Raton a partir de los clips que ellos mismos graban. Esteban Moreno es editor de video con base en Fort Lauderdale y trabaja a distancia: subes los archivos originales a una carpeta compartida, escribes una línea sobre lo que debe decir cada video y dónde se va a publicar, y recibes los cortes verticales con subtítulos dentro de las zonas seguras y una acción clara al final. Su idioma de trabajo es el español, con inglés fluido, así que puedes explicar la idea y dar los cambios en español aunque los subtítulos vayan en inglés. Boca Raton queda en el extremo sur de Palm Beach County, al otro lado del canal Hillsboro desde Deerfield Beach, en Broward. Para ver cómo funciona la edición, revisa la página de [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale).`,
         ],
       },
       {
@@ -6262,7 +6262,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     h1: "Transforma webinars grabados en clips virales para redes sociales.",
     lead:
       "Extrae los mejores consejos e ideas de tus eventos virtuales y conviertenlos en reels con subtítulos animados de alto impacto.",
-    answerFirst: `La edición de clips para webinars convierte grabaciones de Zoom, ponencias y eventos virtuales en videos cortos para LinkedIn, YouTube Shorts e Instagram Reels. Esteban Moreno Media tiene base en Fort Lauderdale y hace la selección y edición a distancia: compartes la grabación original o el enlace en la nube, y Esteban identifica momentos útiles, agrega subtítulos y entrega cortes 4:5, 1:1 o verticales 9:16. La edición remota parte desde ${esStarterFrom} por video con el paquete Arranque; los flujos semanales y los lotes de varios clips se cotizan por proyecto. Para equipos que publican liderazgo de pensamiento de forma recurrente, el alcance se define antes de editar. La atención es en español primero, con inglés intermedio disponible para equipos remotos.`,
+    answerFirst: `La edición de clips para webinars convierte grabaciones de Zoom, ponencias y eventos virtuales en videos cortos para LinkedIn, YouTube Shorts e Instagram Reels. Esteban Moreno Media tiene base en Fort Lauderdale y hace la selección y edición a distancia: compartes la grabación original o el enlace en la nube, y Esteban identifica momentos útiles, agrega subtítulos y entrega cortes 4:5, 1:1 o verticales 9:16. La edición remota parte desde ${esStarterFrom} por video con el paquete Arranque; los flujos semanales y los lotes de varios clips se cotizan por proyecto. Para equipos que publican liderazgo de pensamiento de forma recurrente, el alcance se define antes de editar. La atención es en español primero, con inglés fluido disponible para equipos remotos.`,
     keyword: "edición de clips para webinars",
     location: "Miami-Dade / Broward",
     availability: "confirmed",
@@ -6441,7 +6441,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         question: "¿Se puede atender el proyecto en español?",
         answer:
-          "Sí. La atención principal de Esteban es en español, con comunicación de trabajo disponible en inglés intermedio cuando el proyecto lo necesita.",
+          "Sí. La atención principal de Esteban es en español, con comunicación de trabajo disponible en inglés fluido cuando el proyecto lo necesita.",
       },
     ],
   },
@@ -6458,7 +6458,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     h1: "Editor de Reels y videos cortos en Fort Lauderdale para convertir tus clips en videos claros.",
     lead:
       "Si buscas un editor de Reels, un editor de videos cortos o un editor de video en Fort Lauderdale y ya tienes clips, empieza con tres cosas: archivos originales, una idea por video y la red donde vas a publicar. En esta página están los pasos para editar videos cortos a distancia desde Broward en español primero; la grabación local se cotiza por proyecto cuando hace falta material nuevo.",
-    answerFirst: `Esteban Moreno Media ofrece edición de Instagram Reels para negocios en Fort Lauderdale. Si buscas un editor de videos cortos en Fort Lauderdale, Esteban edita con los archivos originales que ya tienes, una idea por video y la red donde vas a publicar; los convierte en Reels, TikToks o Shorts con subtítulos dentro de las zonas seguras y una acción clara al final. La edición es remota y la conversación es en español primero, con inglés intermedio disponible. El paquete Arranque parte desde ${esStarterFrom} por video y cada proyecto recibe una cotización escrita. Cuando los clips todavía no muestran la oferta, una grabación local en South Florida se define y cotiza por separado; no se asume dentro de la edición. Así el alcance, las versiones y la fecha de entrega quedan claros antes de empezar.`,
+    answerFirst: `Esteban Moreno Media ofrece edición de Instagram Reels para negocios en Fort Lauderdale. Si buscas un editor de videos cortos en Fort Lauderdale, Esteban edita con los archivos originales que ya tienes, una idea por video y la red donde vas a publicar; los convierte en Reels, TikToks o Shorts con subtítulos dentro de las zonas seguras y una acción clara al final. La edición es remota y la conversación es en español primero, con inglés fluido disponible. El paquete Arranque parte desde ${esStarterFrom} por video y cada proyecto recibe una cotización escrita. Cuando los clips todavía no muestran la oferta, una grabación local en South Florida se define y cotiza por separado; no se asume dentro de la edición. Así el alcance, las versiones y la fecha de entrega quedan claros antes de empezar.`,
     keyword: "editor de video en Fort Lauderdale",
     location: "Fort Lauderdale / Broward County",
     availability: "confirmed",
@@ -6483,7 +6483,7 @@ export const spanishNichePages: SpanishNichePage[] = [
         // was served by the EN page; this page did not answer its own query.
         heading: "¿Dónde encontrar un editor de Reels en Fort Lauderdale?",
         paragraphs: [
-          `Esteban Moreno Media es un editor de Reels en Fort Lauderdale: tiene aquí su base y atiende en español primero, con inglés intermedio para proyectos bilingües. Si buscas un editor de Reels cerca de mí desde Broward, la distancia importa menos de lo que parece, porque la edición es remota: envías los clips del teléfono por un enlace y recibes el Reel con subtítulos, ritmo y formato 9:16, sin visita. La edición de Reels parte del paquete Arranque, ${esShortForm}.`,
+          `Esteban Moreno Media es un editor de Reels en Fort Lauderdale: tiene aquí su base y atiende en español primero, con inglés fluido para proyectos bilingües. Si buscas un editor de Reels cerca de mí desde Broward, la distancia importa menos de lo que parece, porque la edición es remota: envías los clips del teléfono por un enlace y recibes el Reel con subtítulos, ritmo y formato 9:16, sin visita. La edición de Reels parte del paquete Arranque, ${esShortForm}.`,
           `La cercanía sí cuenta cuando hace falta grabar en tu negocio. La grabación en locación es un servicio pagado, ${filmingPriceText("es")}, con alcance y cotización por proyecto, y un día de producción completo en tu negocio va ${priceSentence("es", "presencia-local").toLowerCase()}. Si tu negocio está en Miami-Dade, el [editor de Reels en Miami](/es/editor-de-reels-miami) explica lo mismo para esa zona.`,
         ],
       },
@@ -6644,7 +6644,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         question: "¿Se puede trabajar directamente en español?",
         answer:
-          "Sí. Esteban atiende principalmente en español y también puede manejar comunicación de trabajo en inglés intermedio.",
+          "Sí. Esteban atiende principalmente en español y también puede manejar comunicación de trabajo en inglés fluido.",
       },
       {
         question: "¿La grabación en Miami está incluida?",
@@ -6670,7 +6670,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     eyebrow: "Consultorios / Quiropráctica / Fisioterapia",
     h1: "Video para consultorios médicos en Miami y Broward.",
     lead:
-      "Esteban edita el material que el propio consultorio graba en sus salas, y considera jornadas en locación de forma selectiva. Envía los clips que ya tienes, indica cuáles cuentan con autorización firmada del paciente y recibes un siguiente paso concreto. La atención es principalmente en español y también hay comunicación en inglés intermedio. Como referencia, Esteban grabó, registró el sonido y editó en locación un video para una clínica dental de Miami: [caso Healthy Smile](/es/casos-de-estudio/healthy-smile).",
+      "Esteban edita el material que el propio consultorio graba en sus salas, y considera jornadas en locación de forma selectiva. Envía los clips que ya tienes, indica cuáles cuentan con autorización firmada del paciente y recibes un siguiente paso concreto. La atención es principalmente en español y también hay comunicación en inglés fluido. Como referencia, Esteban grabó, registró el sonido y editó en locación un video para una clínica dental de Miami: [caso Healthy Smile](/es/casos-de-estudio/healthy-smile).",
     // Prune follow-up 2026-11-26: survivor of a zero-signal cluster (config/cohort-consolidation.json#prune20261126Followup).
     answerQuestion: "¿Qué consultorios y clínicas atiende Esteban y cuánto cuesta?",
     answerFirst: `Esteban Moreno Media edita video para consultorios y clínicas de salud en Miami-Dade y Broward: medicina general y concierge, quiropráctica y fisioterapia, clínicas estéticas, cirugía plástica, restauración capilar y spas de bienestar. Un video editado con el material del consultorio parte desde ${esStarterFrom} (paquete Arranque) y la grabación en locación se cotiza ${survivorFilmingText("es")}. Un paciente reconocible solo aparece con su autorización escrita, que conserva el consultorio.`,
@@ -6893,7 +6893,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         question: "¿En qué idiomas trabaja Esteban?",
         answer:
-          "Esteban trabaja en español primero, con comunicación en inglés intermedio, así que un brief bilingüe o un video en español es sencillo. No dice tener fluidez completa en inglés, y no es un servicio de traducción a otros idiomas.",
+          "Esteban trabaja en español primero, con comunicación en inglés fluido, así que un brief bilingüe o un video en español es sencillo. No dice tener fluidez completa en inglés, y no es un servicio de traducción a otros idiomas.",
       },
     ],
   },
@@ -10176,7 +10176,7 @@ export const spanishTrustQuestions = [
   {
     question: "¿Qué hace diferente a Esteban?",
     answer:
-      "Ofrece atención directa en español, comunicación disponible en inglés intermedio y un portafolio público limitado a proyectos y créditos verificables.",
+      "Ofrece atención directa en español, comunicación disponible en inglés fluido y un portafolio público limitado a proyectos y créditos verificables.",
   },
 ];
 
@@ -10192,7 +10192,7 @@ export const spanishOpportunitySignals = [
   {
     label: "Atención",
     value: "Español primero",
-    detail: "Comunicación directa en español; inglés intermedio disponible.",
+    detail: "Comunicación directa en español; inglés fluido disponible.",
     icon: Languages,
   },
   {

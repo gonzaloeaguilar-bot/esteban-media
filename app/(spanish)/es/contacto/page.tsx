@@ -38,7 +38,7 @@ const faqs = [
     question:
       "¿En qué idioma se coordinan las consultas y revisiones del proyecto?",
     answer:
-      "Todo se coordina en español. Si prefieres, también puedo trabajar en inglés intermedio para definir el alcance y revisar los cambios.",
+      "Todo se coordina en español. Si prefieres, también puedo trabajar en inglés fluido para definir el alcance y revisar los cambios.",
   },
   {
     question:

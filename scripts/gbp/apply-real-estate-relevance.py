@@ -46,7 +46,7 @@ DESCRIPTION = (
     "content creation, social media content planning, and selectively scoped "
     "on-location production. Work includes real estate agents and brokerages who need "
     "listing walkthroughs, neighborhood pieces and agent-brand Reels cut from footage "
-    "they already have. Spanish-first service is available, with intermediate English "
+    "they already have. Spanish-first service is available, with fluent English "
     "support, so a bilingual South Florida audience can be served from one shoot. "
     "Projects are tailored for entrepreneurs, local businesses, and agencies."
 )

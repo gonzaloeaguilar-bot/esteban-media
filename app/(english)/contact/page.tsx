@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "In which languages can we communicate during the project?",
     answer:
-      "Direct project communication is Spanish-first, with intermediate English communication available for briefs, creative scoping, and revision rounds.",
+      "Direct project communication is Spanish-first, with fluent English communication available for briefs, creative scoping, and revision rounds.",
   },
   {
     question: "Is on-location videography available in Miami, Broward, and Palm Beach?",

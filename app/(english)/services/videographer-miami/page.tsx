@@ -61,7 +61,7 @@ const content: GeoServicePageContent = {
   depth: [
     {
       question: "How do you hire a videographer in Miami?",
-      body: `Start with what the video is for, then ask for a written quote that separates filming time from editing. Esteban Moreno Media is based in Fort Lauderdale and takes Miami-Dade projects one by one, so the location and the date are confirmed when you ask. Filming is ${filmingPriceText("en")}, and editing is priced per video, from ${usd(SHORT_FORM.perVideoFrom)} on the Starter package. A full production day at your business, with planning, filming and the edit, is the Local Presence package, ${local}. Send the address, the goal, where the video will be published and a reference you like. Esteban replies with the hours he would film, the number of finished videos and the rounds of changes, before the date is booked. Communication is Spanish-first, with intermediate English for bilingual projects.`,
+      body: `Start with what the video is for, then ask for a written quote that separates filming time from editing. Esteban Moreno Media is based in Fort Lauderdale and takes Miami-Dade projects one by one, so the location and the date are confirmed when you ask. Filming is ${filmingPriceText("en")}, and editing is priced per video, from ${usd(SHORT_FORM.perVideoFrom)} on the Starter package. A full production day at your business, with planning, filming and the edit, is the Local Presence package, ${local}. Send the address, the goal, where the video will be published and a reference you like. Esteban replies with the hours he would film, the number of finished videos and the rounds of changes, before the date is booked. Communication is Spanish-first, with fluent English for bilingual projects.`,
     },
     {
       question: "Do you need a videographer, or only an editor?",
@@ -87,7 +87,7 @@ const content: GeoServicePageContent = {
     {
       question: "Can I brief the videographer in Spanish?",
       answer:
-        "Yes. Esteban's working language is Spanish, with intermediate English, so the brief, the shoot and the changes can all be in Spanish.",
+        "Yes. Esteban's working language is Spanish, with fluent English, so the brief, the shoot and the changes can all be in Spanish.",
     },
     {
       question: "What should I send before asking for a quote?",

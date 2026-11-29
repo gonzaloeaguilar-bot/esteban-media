@@ -151,7 +151,7 @@ export default function LensPage() {
           <p className="mt-4 text-base leading-relaxed text-[#ddd4c8]">
             Tell me what the business needs people to understand, and I will tell
             you what it takes to film it, what it costs, and what you get.
-            Spanish-first, with intermediate English available.
+            Spanish-first, with fluent English available.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link

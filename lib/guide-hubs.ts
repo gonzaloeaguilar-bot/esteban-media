@@ -210,7 +210,7 @@ export const guideHubPairs: readonly GuidePair[] = [
         {
           heading: "Who can edit the videos, and what does it cost?",
           paragraphs: [
-            `Esteban Moreno Media edits food and places videos from the clips you film. Esteban is a video editor based in Fort Lauderdale who works remotely with creators in Miami and Broward, in Spanish first with intermediate English. The [Starter package](/pricing/starter) is from ${once} per video with one revision round, and posting every week it is ${shortFormWeeklyText("en")}. Published market rates for a short-form edit run ${market} per video, so compare what each offer includes, not only the price.`,
+            `Esteban Moreno Media edits food and places videos from the clips you film. Esteban is a video editor based in Fort Lauderdale who works remotely with creators in Miami and Broward, in Spanish first with fluent English. The [Starter package](/pricing/starter) is from ${once} per video with one revision round, and posting every week it is ${shortFormWeeklyText("en")}. Published market rates for a short-form edit run ${market} per video, so compare what each offer includes, not only the price.`,
             "To start, send three things: the account angle, two or three visits' worth of original clips, and where you post. Use the [budget calculator](/calculator) for an estimate, or go straight to [contact](/contact). Esteban replies with the option that fits and a quote before any editing begins.",
           ],
         },
@@ -219,7 +219,7 @@ export const guideHubPairs: readonly GuidePair[] = [
         { question: "Do I need a camera to start a food account?", answer: "No. A recent phone filming in vertical is enough to start. Clean the lens, film near a window when you can, and record short clips so the edit has choices." },
         { question: "What does editing a food video cost?", answer: `Esteban's Starter is from ${once} per video. If you post weekly, it is ${shortFormWeeklyText("en")}, with a ${T.minimumWeeks}-week minimum.` },
         { question: "Do I have to say a meal was free?", answer: "If a restaurant gives you anything for the post, say so clearly where viewers will notice it, on screen and out loud, not only in the caption." },
-        { question: "Can I brief the editor in Spanish?", answer: "Yes. Esteban's working language is Spanish, with intermediate English, so you can send ideas, voice notes and feedback in Spanish." },
+        { question: "Can I brief the editor in Spanish?", answer: "Yes. Esteban's working language is Spanish, with fluent English, so you can send ideas, voice notes and feedback in Spanish." },
       ],
     },
     es: {
@@ -265,7 +265,7 @@ export const guideHubPairs: readonly GuidePair[] = [
         {
           heading: "¿Quién edita los videos y cuánto cuesta?",
           paragraphs: [
-            `Esteban Moreno Media edita videos de comida y lugares con los clips que tú grabas. Esteban es editor de video con base en Fort Lauderdale, trabaja a distancia con creadores de Miami y Broward, y su idioma de trabajo es el español, con inglés intermedio. El [paquete Arranque](/es/precios/arranque) cuesta desde ${once} por video con una ronda de cambios, y si publicas cada semana es ${shortFormWeeklyText("es")}. Las tarifas publicadas del mercado para editar un video corto van de ${market} por video, así que compara lo que incluye cada oferta, no solo el precio.`,
+            `Esteban Moreno Media edita videos de comida y lugares con los clips que tú grabas. Esteban es editor de video con base en Fort Lauderdale, trabaja a distancia con creadores de Miami y Broward, y su idioma de trabajo es el español, con inglés fluido. El [paquete Arranque](/es/precios/arranque) cuesta desde ${once} por video con una ronda de cambios, y si publicas cada semana es ${shortFormWeeklyText("es")}. Las tarifas publicadas del mercado para editar un video corto van de ${market} por video, así que compara lo que incluye cada oferta, no solo el precio.`,
             "Para empezar, manda tres cosas: el enfoque de la cuenta, los clips originales de dos o tres visitas y dónde publicas. Usa la [calculadora de presupuesto](/es/calculadora) para una estimación o escribe directo por [contacto](/es/contacto). Esteban responde con la opción que encaja y una cotización antes de editar.",
           ],
         },
@@ -274,7 +274,7 @@ export const guideHubPairs: readonly GuidePair[] = [
         { question: "¿Necesito una cámara para empezar una cuenta de comida?", answer: "No. Un celular reciente grabando en vertical basta para empezar. Limpia el lente, graba cerca de una ventana cuando puedas y haz clips cortos para que la edición tenga opciones." },
         { question: "¿Cuánto cuesta editar un video de comida?", answer: `El Arranque de Esteban cuesta desde ${once} por video. Si publicas cada semana, es ${shortFormWeeklyText("es")}, con un mínimo de ${T.minimumWeeks} semanas.` },
         { question: "¿Tengo que decir que la comida fue gratis?", answer: "Si un restaurante te da algo a cambio de la publicación, dilo con claridad donde el público lo note, en pantalla y en voz alta, no solo en el texto de la publicación." },
-        { question: "¿Puedo explicarle el proyecto al editor en español?", answer: "Sí. El idioma principal de trabajo de Esteban es el español, con inglés intermedio, así que puedes mandar ideas, notas de voz y cambios en español." },
+        { question: "¿Puedo explicarle el proyecto al editor en español?", answer: "Sí. El idioma principal de trabajo de Esteban es el español, con inglés fluido, así que puedes mandar ideas, notas de voz y cambios en español." },
       ],
     },
   },
@@ -448,7 +448,7 @@ export const guideHubPairs: readonly GuidePair[] = [
           heading: "When is it worth paying a video editor, and what does it cost?",
           paragraphs: [
             `When you can keep filming but editing is what makes you miss weeks. Esteban Moreno Media edits short videos for creators and influencers, including accounts that are just starting: from ${once} per video on the [Starter package](/pricing/starter), or ${shortFormWeeklyText("en")} if you post every week, with a ${T.minimumWeeks}-week minimum and each weekly video delivered in ${T.deliveryHoursMin}–${T.deliveryHoursMax} hours. Published market rates for a short-form edit run ${market} per video, so compare what each offer includes, not only the price.`,
-            "Esteban is a video editor based in Fort Lauderdale who works remotely, in Spanish first with intermediate English, so you can send clips, voice notes and changes in Spanish. To start, send your topic, two or three videos' worth of original clips and where you post. The [content creator editing page](/services/content-creator-video-editing-miami) explains how a filming day becomes a week of posts.",
+            "Esteban is a video editor based in Fort Lauderdale who works remotely, in Spanish first with fluent English, so you can send clips, voice notes and changes in Spanish. To start, send your topic, two or three videos' worth of original clips and where you post. The [content creator editing page](/services/content-creator-video-editing-miami) explains how a filming day becomes a week of posts.",
           ],
         },
       ],
@@ -518,7 +518,7 @@ export const guideHubPairs: readonly GuidePair[] = [
           heading: "¿Cuándo vale la pena pagar un editor de video y cuánto cuesta?",
           paragraphs: [
             `Cuando puedes seguir grabando pero la edición es lo que te hace perder semanas. Esteban Moreno Media edita videos cortos para creadores e influencers, también para cuentas que están empezando: desde ${once} por video con el [paquete Arranque](/es/precios/arranque), o ${shortFormWeeklyText("es")} si publicas cada semana, con un mínimo de ${T.minimumWeeks} semanas y cada video semanal entregado en ${T.deliveryHoursMin} a ${T.deliveryHoursMax} horas. Las tarifas publicadas del mercado para editar un video corto van de ${market} por video, así que compara lo que incluye cada oferta, no solo el precio.`,
-            "Esteban es editor de video con base en Fort Lauderdale, trabaja a distancia y su idioma de trabajo es el español, con inglés intermedio, así que puedes mandar clips, notas de voz y cambios en español. Para empezar, envía tu tema, los clips originales de dos o tres videos y dónde publicas. La página de [edición de video para creadores de contenido](/es/edicion-de-video-para-creadores-de-contenido-miami) explica cómo un día de grabación se convierte en una semana de publicaciones.",
+            "Esteban es editor de video con base en Fort Lauderdale, trabaja a distancia y su idioma de trabajo es el español, con inglés fluido, así que puedes mandar clips, notas de voz y cambios en español. Para empezar, envía tu tema, los clips originales de dos o tres videos y dónde publicas. La página de [edición de video para creadores de contenido](/es/edicion-de-video-para-creadores-de-contenido-miami) explica cómo un día de grabación se convierte en una semana de publicaciones.",
           ],
         },
       ],

@@ -29,7 +29,7 @@ export const personEntityJsonLd = {
   name: site.founder.fullName,
   alternateName: site.founder.name,
   description:
-    "Spanish-first video editor and content creator based in Fort Lauderdale, with intermediate English communication available.",
+    "Spanish-first video editor and content creator based in Fort Lauderdale, with fluent English communication available.",
   // Round 2 (2026-10-14): autocomplete for "esteban moreno" lists other people
   // with the name; this line and the visible "Who is Esteban Moreno?" section on
   // /about say which one this is.

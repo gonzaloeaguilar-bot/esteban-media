@@ -23,7 +23,7 @@ import {
  * Claim discipline is the same as lib/service-depth-content.ts: no price, no
  * turnaround, no guarantee, no result, no statistic without a source. Esteban
  * does not hold a Part 107 certificate, so nothing here offers to fly a drone,
- * and his working language is Spanish with intermediate English, so nothing here
+ * and his working language is Spanish with fluent English, so nothing here
  * claims full fluency in both.
  */
 
