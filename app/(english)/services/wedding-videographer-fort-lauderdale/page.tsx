@@ -116,7 +116,7 @@ export default function Page() {
                 </Link>
               </div>
               <p className="mt-5 max-w-2xl text-sm leading-6 text-[#5a6066]">
-                Based in Fort Lauderdale, filming on location across Broward and Miami-Dade, and editing remotely. Spanish-first, with intermediate English.
+                Based in Fort Lauderdale, filming on location across Broward and Miami-Dade, and editing remotely. Spanish-first, with fluent English.
               </p>
             </div>
             <aside className="rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-6" data-section="wedding-answer">

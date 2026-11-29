@@ -109,7 +109,7 @@ describe("Pembroke Pines Spanish page has the city Reels answer (round 6)", () =
     const n = words(text);
     expect(n).toBeGreaterThanOrEqual(100);
     expect(n).toBeLessThanOrEqual(180);
-    expect(text).toContain("inglés intermedio");
+    expect(text).toContain("inglés fluido");
     expect(text).toMatch(/\$100/);
   });
 });

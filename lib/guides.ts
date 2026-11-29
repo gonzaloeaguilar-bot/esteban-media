@@ -2957,7 +2957,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "What should communication with an editor look like before you hire?",
           paragraphs: [
             "Good scoping questions arrive before any price does: what the video is for, where it will be published, how long it should run, what footage exists, who approves it and when it is needed. An editor who quotes without asking those is guessing, and the guess usually shows up later as extra rounds or a surprise invoice.",
-            "Language matters in South Florida, so confirm it plainly instead of assuming. Esteban works Spanish-first with intermediate English: briefs, calls and notes in Spanish are his strongest channel, and English-language projects are handled in writing where it helps precision. For a published example of on-location work, see [Healthy Smile Miami](/portfolio/healthy-smile), a dental clinic's social videos filmed and edited on assignment with 300 Bees, and its [case study](/case-studies/healthy-smile). Agree in writing on the number of revision rounds and how feedback will be sent.",
+            "Language matters in South Florida, so confirm it plainly instead of assuming. Esteban works Spanish-first with fluent English: briefs, calls and notes in Spanish are his strongest channel, and English-language projects are handled in writing where it helps precision. For a published example of on-location work, see [Healthy Smile Miami](/portfolio/healthy-smile), a dental clinic's social videos filmed and edited on assignment with 300 Bees, and its [case study](/case-studies/healthy-smile). Agree in writing on the number of revision rounds and how feedback will be sent.",
           ],
         },
       ],
@@ -2989,7 +2989,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "¿Cómo debería ser la comunicación con un editor antes de contratarlo?",
           paragraphs: [
             "Las buenas preguntas de alcance llegan antes que el precio: para qué es el video, dónde se publicará, cuánto debe durar, qué material existe, quién lo aprueba y para cuándo se necesita. Un editor que cotiza sin preguntar eso está adivinando, y la adivinanza suele aparecer después como rondas extra o una factura inesperada.",
-            "En South Florida el idioma importa, así que confírmalo sin suponer. Esteban trabaja primero en español y tiene un inglés intermedio: los briefs, las llamadas y las notas en español son su canal más fuerte, y los proyectos en inglés se apoyan en lo escrito para ganar precisión. Como ejemplo de trabajo en locación, mira [Healthy Smile Miami](/es/portafolio/healthy-smile), videos para redes de una clínica dental grabados y editados por encargo de 300 Bees, y su [caso de estudio](/es/casos-de-estudio/healthy-smile). Para edición remota en español, revisa el servicio de [editor de video en Miami](/es/editor-de-video-miami).",
+            "En South Florida el idioma importa, así que confírmalo sin suponer. Esteban trabaja primero en español y tiene un inglés fluido: los briefs, las llamadas y las notas en español son su canal más fuerte, y los proyectos en inglés se apoyan en lo escrito para ganar precisión. Como ejemplo de trabajo en locación, mira [Healthy Smile Miami](/es/portafolio/healthy-smile), videos para redes de una clínica dental grabados y editados por encargo de 300 Bees, y su [caso de estudio](/es/casos-de-estudio/healthy-smile). Para edición remota en español, revisa el servicio de [editor de video en Miami](/es/editor-de-video-miami).",
           ],
         },
       ],

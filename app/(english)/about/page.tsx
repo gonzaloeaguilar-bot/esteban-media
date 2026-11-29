@@ -27,7 +27,7 @@ export const metadata = buildPageMetadata({
 });
 
 const principles = [
-  "Personal, direct communication in Spanish, with intermediate English available.",
+  "Personal, direct communication in Spanish, with fluent English available.",
   "Real proof only. No invented logos, testimonials, or view-count promises.",
   "Published portfolio credits stay limited to the work that can be verified.",
 ];

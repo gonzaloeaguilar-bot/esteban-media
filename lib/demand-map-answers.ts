@@ -60,7 +60,7 @@ const VIDEOGRAPHER_COST_FTL: OwnerFactSection = {
   heading: "How much does a videographer cost in Fort Lauderdale?",
   paragraphs: [
     `A videographer in Fort Lauderdale with Esteban Moreno Media costs ${filmingPriceText("en")}, and editing is priced separately, from ${perVideo} per video on the Starter package. A full production day at your business, with planning, filming and the edit, is the Local Presence package, ${enLocal()}. Every shoot gets a written quote before the date is booked, so the hours, the place and the finished files are agreed first.`,
-    `Two lines on the quote keep the price easy to read: filming time and editing. An hour of filming that becomes three short videos is billed as the filming plus three edits, not as a package with a vague total. If you already have footage, there is no filming line and you pay for editing only. Esteban works from Fort Lauderdale across Broward and Miami-Dade, in Spanish first with intermediate English; for a shoot in Miami-Dade, see the [videographer in Miami](/services/videographer-miami) page.`,
+    `Two lines on the quote keep the price easy to read: filming time and editing. An hour of filming that becomes three short videos is billed as the filming plus three edits, not as a package with a vague total. If you already have footage, there is no filming line and you pay for editing only. Esteban works from Fort Lauderdale across Broward and Miami-Dade, in Spanish first with fluent English; for a shoot in Miami-Dade, see the [videographer in Miami](/services/videographer-miami) page.`,
   ],
 };
 
@@ -186,7 +186,7 @@ const UGC_EDITOR_MIAMI_ES: OwnerFactSection = {
   heading: "¿Buscas un editor de videos UGC en Miami?",
   paragraphs: [
     `Esteban Moreno Media es un editor de videos UGC en Miami y Fort Lauderdale para marcas de e-commerce: recibe los clips que graban tus clientes o creadores y los convierte en anuncios y Reels con gancho, subtítulos y llamado a la acción. Un video UGC corto cuesta desde ${perVideo} con el paquete Arranque; un lote de anuncios con varias versiones se cotiza en el rango de e-commerce de la calculadora, ${band("ecommerce", "es")}.`,
-    `La edición es a distancia, así que la marca puede estar en Miami o en otro estado: envías los archivos originales y las reglas de la marca, y recibes cada versión exportada en vertical 9:16. Si la campaña necesita varias aperturas para probar cuál funciona mejor, pídelo en el brief, porque cada apertura es una versión distinta. Todo se habla en español, con inglés intermedio para marcas bilingües.`,
+    `La edición es a distancia, así que la marca puede estar en Miami o en otro estado: envías los archivos originales y las reglas de la marca, y recibes cada versión exportada en vertical 9:16. Si la campaña necesita varias aperturas para probar cuál funciona mejor, pídelo en el brief, porque cada apertura es una versión distinta. Todo se habla en español, con inglés fluido para marcas bilingües.`,
   ],
 };
 

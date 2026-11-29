@@ -40,7 +40,7 @@ export const metadata: Metadata = {
       "Video Editor in Fort Lauderdale | Esteban Moreno Media",
   },
   description:
-    "Video editor in Fort Lauderdale for editing, local capture and social content. Spanish-first; intermediate English available.",
+    "Video editor in Fort Lauderdale for editing, local capture and social content. Spanish-first; fluent English available.",
   // Next REPLACES a nested openGraph/twitter object instead of merging it with
   // the root layout's, so spreading the root defaults is what keeps og:image,
   // og:url, og:type, og:site_name, og:locale and the large twitter card on "/".
@@ -50,13 +50,13 @@ export const metadata: Metadata = {
     ...englishRootMetadata.openGraph,
     title: "Video Editor in Fort Lauderdale | Esteban Moreno Media",
     description:
-      "Video editor in Fort Lauderdale for editing, local capture and social content. Spanish-first; intermediate English available.",
+      "Video editor in Fort Lauderdale for editing, local capture and social content. Spanish-first; fluent English available.",
   },
   twitter: {
     ...englishRootMetadata.twitter,
     title: "Video Editor in Fort Lauderdale | Esteban Moreno Media",
     description:
-      "Video editor in Fort Lauderdale for editing, local capture and social content. Spanish-first; intermediate English available.",
+      "Video editor in Fort Lauderdale for editing, local capture and social content. Spanish-first; fluent English available.",
   },
 };
 

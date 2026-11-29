@@ -35,7 +35,7 @@ const experiments = [
   {
     city: "Kissimmee",
     title: "Spanish-first event and organizer footage",
-    body: "When an organizer already has phone or camera clips, the edit can turn that material into a short recap, announcement, or social sequence. Decide first which language each audience needs, whether captions should be Spanish, English, or both, and what message has been approved. Esteban works Spanish-first, with intermediate English for bilingual project communication; a bilingual result is scoped from the actual footage and review needs rather than promised as a generic template.",
+    body: "When an organizer already has phone or camera clips, the edit can turn that material into a short recap, announcement, or social sequence. Decide first which language each audience needs, whether captions should be Spanish, English, or both, and what message has been approved. Esteban works Spanish-first, with fluent English for bilingual project communication; a bilingual result is scoped from the actual footage and review needs rather than promised as a generic template.",
     source: "kissimmee-bilingual-event-edit",
   },
   {

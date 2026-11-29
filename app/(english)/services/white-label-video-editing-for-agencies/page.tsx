@@ -132,7 +132,7 @@ export default function WhiteLabelVideoEditingPage() {
                 public reference to the work unless you say so.
               </p>
               <p className="mt-4 text-sm leading-6 text-[#252a2d]">
-                Esteban works in Spanish, with intermediate English also
+                Esteban works in Spanish, with fluent English also
                 available for written notes and briefs.
               </p>
             </div>

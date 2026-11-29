@@ -458,7 +458,7 @@ function whoSection(e: NicheEntry): NicheSection {
         heading: `¿Quién me ayuda con ${e.subject} en ${inPlace(e.place, "es")}?`,
         paragraphs: [
           `Esteban Moreno Media. ${e.fact} Detrás está Esteban Moreno, editor de video con base en Fort Lauderdale, Florida, que trabaja a distancia con el material que tú envías y acuerda el trabajo en locación proyecto por proyecto en Miami-Dade y Broward.${pb ? " Los proyectos en Palm Beach County se consideran proyecto por proyecto." : ""}`,
-          `El idioma principal de trabajo de Esteban es el español, con inglés intermedio para proyectos bilingües, así que puedes explicar tu proyecto en español. El sitio publica solo trabajo real: el [portafolio](/es/portafolio) muestra proyectos publicados con sus créditos, sin clientes, reseñas ni resultados inventados. Míralo para ver si el estilo encaja y después manda tu material o tu idea con las fechas que necesitas.`,
+          `El idioma principal de trabajo de Esteban es el español, con inglés fluido para proyectos bilingües, así que puedes explicar tu proyecto en español. El sitio publica solo trabajo real: el [portafolio](/es/portafolio) muestra proyectos publicados con sus créditos, sin clientes, reseñas ni resultados inventados. Míralo para ver si el estilo encaja y después manda tu material o tu idea con las fechas que necesitas.`,
         ],
       }
     : {
@@ -466,7 +466,7 @@ function whoSection(e: NicheEntry): NicheSection {
         heading: `Who can help me with ${e.subject} in ${inPlace(e.place, "en")}?`,
         paragraphs: [
           `Esteban Moreno Media can. ${e.fact} Behind it is Esteban Moreno, a video editor based in Fort Lauderdale, Florida, who works remotely from the material you send and agrees on-location work project by project in Miami-Dade and Broward.${pb ? " Palm Beach County projects are considered project by project." : ""}`,
-          `Esteban's working language is Spanish, with intermediate English for bilingual projects, so you can brief him in either language. The site publishes only real work: the [portfolio](/portfolio) shows published projects with their credits, and it does not invent clients, reviews or results. Look at it to see whether the style fits, then send your footage or your idea with the dates you need.`,
+          `Esteban's working language is Spanish, with fluent English for bilingual projects, so you can brief him in either language. The site publishes only real work: the [portfolio](/portfolio) shows published projects with their credits, and it does not invent clients, reviews or results. Look at it to see whether the style fits, then send your footage or your idea with the dates you need.`,
         ],
       };
 }

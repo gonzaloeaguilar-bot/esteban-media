@@ -77,7 +77,7 @@ const REMOTE_EDITOR_DEPTH = {
     {
       question: "What languages does Esteban work in?",
       answer:
-        "Esteban works in Spanish first, with intermediate English communication available, so a bilingual brief or a Spanish-language video is straightforward. He does not claim full fluency in English, and this is not a translation service for other languages.",
+        "Esteban works in Spanish first, with fluent English communication available, so a bilingual brief or a Spanish-language video is straightforward. He does not claim full fluency in English, and this is not a translation service for other languages.",
     },
   ],
 } as const;

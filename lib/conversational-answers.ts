@@ -15,7 +15,7 @@
 //
 // Claim discipline: every price and term is read from lib/pricing.ts; the
 // phone and email from lib/site.ts; the language claim (Spanish first,
-// intermediate English) repeats lib/entity-schema.ts and AGENTS.md. No client,
+// fluent English) repeats lib/entity-schema.ts and AGENTS.md. No client,
 // result, review, follower count, turnaround promise beyond the published
 // weekly terms, or drone work is claimed.
 
@@ -39,7 +39,7 @@ export const REELS_MIAMI_CONVERSATIONAL_EN: readonly ConversationalEntry[] = [
   },
   {
     question: "Is there a Spanish-speaking Reels editor in Miami?",
-    body: `Yes. Esteban's working language is Spanish, with intermediate English for bilingual projects, so you can explain the idea, send voice notes and review the cut in Spanish. That matters for Miami businesses whose customers watch in Spanish, English or both: the captions, the on-screen text and the closing action have to read naturally in the language of the audience, not as a machine translation added at the end. A bilingual Reel does not always need two edits. Often one cut with Spanish captions and a short English line, or two versions with different first sentences, is enough. Say which audience each channel serves when you send the footage. You can call or message on WhatsApp at ${phone}, or read the same answer in Spanish on the [editor de Reels en Miami](/es/editor-de-reels-miami) page.`,
+    body: `Yes. Esteban's working language is Spanish, with fluent English for bilingual projects, so you can explain the idea, send voice notes and review the cut in Spanish. That matters for Miami businesses whose customers watch in Spanish, English or both: the captions, the on-screen text and the closing action have to read naturally in the language of the audience, not as a machine translation added at the end. A bilingual Reel does not always need two edits. Often one cut with Spanish captions and a short English line, or two versions with different first sentences, is enough. Say which audience each channel serves when you send the footage. You can call or message on WhatsApp at ${phone}, or read the same answer in Spanish on the [editor de Reels en Miami](/es/editor-de-reels-miami) page.`,
   },
 ];
 
@@ -50,7 +50,7 @@ export const REELS_MIAMI_CONVERSATIONAL_EN: readonly ConversationalEntry[] = [
 export const CREATOR_START_SECTION_EN: ConversationalSection = {
   heading: "Who helps a new influencer in Miami with their videos?",
   paragraphs: [
-    `Esteban Moreno Media works with people who are starting an account, not only with established creators. You film on your phone what the account is about, whether that is food, places, a routine or a small business, and Esteban does the editing: picks the strongest takes, cuts the pauses, adds readable captions and exports each video for Reels, TikTok or Shorts. He is based in Fort Lauderdale, edits remotely for creators in Miami and Broward, and works in Spanish first with intermediate English.`,
+    `Esteban Moreno Media works with people who are starting an account, not only with established creators. You film on your phone what the account is about, whether that is food, places, a routine or a small business, and Esteban does the editing: picks the strongest takes, cuts the pauses, adds readable captions and exports each video for Reels, TikTok or Shorts. He is based in Fort Lauderdale, edits remotely for creators in Miami and Broward, and works in Spanish first with fluent English.`,
     `Starting does not need professional equipment or a year of content planned; it needs three or four clear ideas, the original clips and one line about where each video will run. Send those first and Esteban replies with the option that fits before any editing begins. The guide [how to start a restaurant recommendation account in Miami](/guides/how-to-start-a-restaurant-recommendation-account-miami) walks through the first posts of a food account.`
   ],
 };
@@ -63,7 +63,7 @@ export const TIKTOK_SECTION_EN: ConversationalSection = {
   heading: "Who edits TikToks for businesses and creators in Miami?",
   paragraphs: [
     `Esteban Moreno Media edits TikToks from the footage you send, for Miami businesses and creators who post vertical video. TikTok is edited for its own interface: the buttons sit on the right and the caption runs along the bottom, so on-screen text stays higher and centred, and the first second has to show the subject rather than a logo. The same clip usually needs a different cover frame, and sometimes a different first line, before it goes to Reels or Shorts; those versions can come from one cut.`,
-    `Esteban works in Spanish first, with intermediate English, which suits accounts that post in both languages. A TikTok edit is priced like any Starter video: from ${once} per video, or ${shortFormWeeklyText("en")} when you post every week. For paid TikTok ads rather than organic posts, see [TikTok ad video editing](/services/tiktok-ad-video-editor-miami).`,
+    `Esteban works in Spanish first, with fluent English, which suits accounts that post in both languages. A TikTok edit is priced like any Starter video: from ${once} per video, or ${shortFormWeeklyText("en")} when you post every week. For paid TikTok ads rather than organic posts, see [TikTok ad video editing](/services/tiktok-ad-video-editor-miami).`,
   ],
 };
 
@@ -71,7 +71,7 @@ export const TIKTOK_SECTION_ES: ConversationalSection = {
   heading: "¿Quién edita TikToks para negocios y creadores en Miami?",
   paragraphs: [
     `Esteban Moreno Media edita TikToks con el material que envías, para negocios y creadores de Miami que publican video vertical. TikTok se edita para su propia interfaz: los botones están a la derecha y el texto de la publicación va abajo, así que los subtítulos se colocan más arriba y centrados, y el primer segundo tiene que mostrar el tema, no un logotipo. El mismo clip suele necesitar otra portada, y a veces otra primera frase, antes de ir a Reels o Shorts; esas versiones salen del mismo corte.`,
-    `Esteban trabaja primero en español, con inglés intermedio, algo útil para cuentas que publican en los dos idiomas. Un TikTok se cotiza como cualquier video del Arranque: desde ${once} por video, o ${shortFormWeeklyText("es")} si publicas cada semana. Para anuncios pagados en TikTok, revisa [edición de anuncios para TikTok](/es/editor-de-video-corto-para-redes-miami).`,
+    `Esteban trabaja primero en español, con inglés fluido, algo útil para cuentas que publican en los dos idiomas. Un TikTok se cotiza como cualquier video del Arranque: desde ${once} por video, o ${shortFormWeeklyText("es")} si publicas cada semana. Para anuncios pagados en TikTok, revisa [edición de anuncios para TikTok](/es/editor-de-video-corto-para-redes-miami).`,
   ],
 };
 
@@ -90,7 +90,7 @@ export const ES_REELS_MIAMI_CONVERSATIONAL: readonly ConversationalSection[] = [
   {
     heading: "¿Hay un editor de video que hable español en Miami?",
     paragraphs: [
-      `Sí. El idioma principal de trabajo de Esteban Moreno es el español, con inglés intermedio para proyectos bilingües. Puedes explicar la idea, mandar notas de voz y revisar el corte en español, sin traducir tu negocio para que alguien lo entienda. Eso importa en Miami, donde muchos clientes ven el contenido en español, en inglés o en los dos: los subtítulos, el texto en pantalla y el llamado a la acción tienen que sonar naturales para el público de cada canal, no como una traducción automática añadida al final.`,
+      `Sí. El idioma principal de trabajo de Esteban Moreno es el español, con inglés fluido para proyectos bilingües. Puedes explicar la idea, mandar notas de voz y revisar el corte en español, sin traducir tu negocio para que alguien lo entienda. Eso importa en Miami, donde muchos clientes ven el contenido en español, en inglés o en los dos: los subtítulos, el texto en pantalla y el llamado a la acción tienen que sonar naturales para el público de cada canal, no como una traducción automática añadida al final.`,
       `Un Reel bilingüe no siempre exige dos ediciones; a veces basta con subtítulos en español y una línea en inglés, o con dos versiones que cambian solo la primera frase. Di qué público atiende cada cuenta cuando envíes el material. La misma respuesta en inglés está en [Reels Editor Miami](/services/reels-editor-miami).`,
     ],
   },
@@ -107,7 +107,7 @@ export const ES_REELS_FORT_LAUDERDALE_CONVERSATIONAL: readonly ConversationalSec
   {
     heading: "¿Hay un editor de video que hable español en Fort Lauderdale?",
     paragraphs: [
-      `Sí. Esteban Moreno trabaja desde Fort Lauderdale y su idioma principal de trabajo es el español, con inglés intermedio para proyectos bilingües. Puedes llamarlo, mandar notas de voz por WhatsApp y revisar cada corte en español, desde el primer mensaje hasta la entrega. Para un negocio de Broward que atiende a clientes hispanos, eso evita perder matices: el gancho, los subtítulos y el texto en pantalla se escriben pensando en cómo habla tu cliente, no traducidos al final.`,
+      `Sí. Esteban Moreno trabaja desde Fort Lauderdale y su idioma principal de trabajo es el español, con inglés fluido para proyectos bilingües. Puedes llamarlo, mandar notas de voz por WhatsApp y revisar cada corte en español, desde el primer mensaje hasta la entrega. Para un negocio de Broward que atiende a clientes hispanos, eso evita perder matices: el gancho, los subtítulos y el texto en pantalla se escriben pensando en cómo habla tu cliente, no traducidos al final.`,
       `Si también publicas en inglés, se puede preparar una versión con subtítulos en inglés o una segunda apertura, y tú decides qué cuenta recibe cada una. Para ver el estilo antes de escribir, revisa el [portafolio](/es/portafolio), que solo muestra proyectos publicados con sus créditos. El número es ${phone} y el correo es ${site.email}.`,
     ],
   },
@@ -158,7 +158,7 @@ function cityReels(path: string, city: string, county: string, palmBeach: boolea
       heading: `Who edits Reels for businesses in ${city}?`,
       paragraphs: [
         `Esteban Moreno Media edits Instagram Reels, TikToks and YouTube Shorts for ${city} businesses and creators from the clips they film. ${fact} Esteban Moreno is a video editor based in Fort Lauderdale who works remotely: you send the original files and a line about each idea, and he returns vertical edits with readable captions inside the platforms' safe zones and one clear closing action. ${onLocation}`,
-        `His working language is Spanish, with intermediate English. Starter is from ${once} per video with one revision round, or ${shortFormWeeklyText("en")} with a ${T.minimumWeeks}-week minimum if you post weekly. Call or WhatsApp ${phone}, or read how the edit works on the [Reels editor in Fort Lauderdale](/services/reels-editor-fort-lauderdale) page.`,
+        `His working language is Spanish, with fluent English. Starter is from ${once} per video with one revision round, or ${shortFormWeeklyText("en")} with a ${T.minimumWeeks}-week minimum if you post weekly. Call or WhatsApp ${phone}, or read how the edit works on the [Reels editor in Fort Lauderdale](/services/reels-editor-fort-lauderdale) page.`,
       ],
     },
   };

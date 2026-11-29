@@ -80,7 +80,7 @@ export function eventScopeSection(locale: EventLocale): { heading: string; parag
       heading: "¿Cuánto cuesta el contenido para un evento y la grabación está incluida?",
       paragraphs: [
         `Los precios parten de los paquetes publicados. La edición de tu propio material es el paquete Arranque, ${starter}. Un calendario de contenido antes del evento, con edición durante el mes, es el plan Crecimiento, ${growth}. La grabación en locación es un servicio adicional pagado que se define por proyecto: el paquete Presencia Local empieza ${onSite}, y la cotización depende de los días, los lugares, el acceso y los entregables.`,
-        "Cada proyecto recibe una cotización por escrito antes del evento, porque el alcance tiene que estar claro antes de grabar el primer clip. Esteban trabaja primero en español, con inglés intermedio, desde Fort Lauderdale; la edición y la planificación son remotas, así que tu equipo puede enviar los archivos desde el mismo evento.",
+        "Cada proyecto recibe una cotización por escrito antes del evento, porque el alcance tiene que estar claro antes de grabar el primer clip. Esteban trabaja primero en español, con inglés fluido, desde Fort Lauderdale; la edición y la planificación son remotas, así que tu equipo puede enviar los archivos desde el mismo evento.",
       ],
     };
   }
@@ -88,7 +88,7 @@ export function eventScopeSection(locale: EventLocale): { heading: string; parag
     heading: "What does event content cost, and is filming included?",
     paragraphs: [
       `Prices start from the published packages. Editing your own footage is the Starter package, ${starter}. A pre-event content calendar with editing across the month is the Growth plan, ${growth}. On-location filming is a paid add-on scoped per project: the Local Presence package starts ${onSite}, and the quote depends on the days, locations, access and deliverables.`,
-      "Every project gets a written quote before the event, because the scope has to be clear before anyone records a clip. Esteban works Spanish-first, with intermediate English, from Fort Lauderdale; editing and planning are remote, so your team can send files straight from the event.",
+      "Every project gets a written quote before the event, because the scope has to be clear before anyone records a clip. Esteban works Spanish-first, with fluent English, from Fort Lauderdale; editing and planning are remote, so your team can send files straight from the event.",
     ],
   };
 }
@@ -1442,7 +1442,7 @@ const fitce: EventCopyBuilder = (event) => ({
       question: "How can international exhibitors capture qualified business leads at FITCE?",
       paragraphs: [
         "Plan your content before arriving in Fort Lauderdale so your presence turns into measurable trade inquiries. The Florida International Trade and Cultural Expo brings together consulates, trade commissioners, export agencies and private enterprises from dozens of nations at the Broward County Convention Center. Instead of letting booth interactions stay on the convention floor, record twenty-second delegate interviews, booth demos and bilateral discussions with a standard smartphone, then send the raw footage to a dedicated editor.",
-        `Esteban Moreno Media, based in Fort Lauderdale, structures your pre-event publishing schedule, edits original video into professional vertical clips with bilingual captions, and delivers highlight recaps for government sponsors and commercial partners. Because Esteban works Spanish-first with intermediate English, cross-border Latin American and Caribbean delegations communicate without linguistic friction. On-location raw filming starts from ${RAW_HALF_DAY} for a half-day session or ${RAW_FULL_DAY} for a full day, and post-production editing starts from ${FROM} per video.`,
+        `Esteban Moreno Media, based in Fort Lauderdale, structures your pre-event publishing schedule, edits original video into professional vertical clips with bilingual captions, and delivers highlight recaps for government sponsors and commercial partners. Because Esteban works Spanish-first with fluent English, cross-border Latin American and Caribbean delegations communicate without linguistic friction. On-location raw filming starts from ${RAW_HALF_DAY} for a half-day session or ${RAW_FULL_DAY} for a full day, and post-production editing starts from ${FROM} per video.`,
       ],
     },
     audience: {
@@ -1504,7 +1504,7 @@ const fitce: EventCopyBuilder = (event) => ({
       {
         question: "How are bilingual English and Spanish interviews handled for international delegates?",
         answer:
-          "Esteban operates Spanish-first with intermediate English, making bilingual delegate interviews seamless. Video clips are delivered with burned-in subtitles in either English, Spanish, or dual-language subtitle layouts optimized for LinkedIn and executive distribution.",
+          "Esteban operates Spanish-first with fluent English, making bilingual delegate interviews seamless. Video clips are delivered with burned-in subtitles in either English, Spanish, or dual-language subtitle layouts optimized for LinkedIn and executive distribution.",
       },
     ],
     related: [
@@ -1531,7 +1531,7 @@ const fitce: EventCopyBuilder = (event) => ({
       question: "¿Cómo pueden las delegaciones comerciales convertir su presencia en FITCE en alianzas reales?",
       paragraphs: [
         "Planifica el contenido antes de llegar a Fort Lauderdale para que tu inversión en la feria genere contactos comerciales verificables. La Expo Internacional de Comercio y Cultura de Florida (FITCE) reúne a consulados, comisionados de comercio, agencias de exportación y empresarios de decenas de países en el Centro de Convenciones de Broward. En lugar de limitar las reuniones al espacio del stand, graba entrevistas de veinte segundos con delegados, demostraciones de producto y firmas de acuerdos con un teléfono móvil y envía el material original a un editor.",
-        `Esteban Moreno Media, radicado en Fort Lauderdale, estructura tu cronograma previo, edita el material en videos verticales profesionales con subtítulos bilingües y entrega resúmenes ejecutivos para ministerios y socios comerciales. Al trabajar en español nativo con inglés intermedio, las delegaciones de América Latina y el Caribe colaboran sin barreras idiomáticas. La grabación en locación parte de ${RAW_HALF_DAY} por media jornada o ${RAW_FULL_DAY} por jornada completa, y la edición parte de ${FROM} por video.`,
+        `Esteban Moreno Media, radicado en Fort Lauderdale, estructura tu cronograma previo, edita el material en videos verticales profesionales con subtítulos bilingües y entrega resúmenes ejecutivos para ministerios y socios comerciales. Al trabajar en español nativo con inglés fluido, las delegaciones de América Latina y el Caribe colaboran sin barreras idiomáticas. La grabación en locación parte de ${RAW_HALF_DAY} por media jornada o ${RAW_FULL_DAY} por jornada completa, y la edición parte de ${FROM} por video.`,
       ],
     },
     audience: {
@@ -1593,7 +1593,7 @@ const fitce: EventCopyBuilder = (event) => ({
       {
         question: "¿Cómo se gestionan las entrevistas bilingües en español e inglés?",
         answer:
-          "Esteban trabaja primero en español y cuenta con inglés intermedio, facilitando la interlocución con delegaciones hispanohablantes e internacionales. Los videos se entregan con subtítulos incrustados en español, inglés o versión doble bilingüe para plataformas profesionales.",
+          "Esteban trabaja primero en español y cuenta con inglés fluido, facilitando la interlocución con delegaciones hispanohablantes e internacionales. Los videos se entregan con subtítulos incrustados en español, inglés o versión doble bilingüe para plataformas profesionales.",
       },
     ],
     related: [
@@ -2007,7 +2007,7 @@ export const EVENTS_HUB_COPY = {
       question: "How should a small business plan content around a South Florida event?",
       paragraphs: [
         "Start from the calendar, not from the week of the event. The major recurring events across Fort Lauderdale, Broward County, Boca Raton, Pompano Beach and Miami-Dade (trade expos, boat shows, Art Week, food festivals, tech conferences and civic gatherings) land in predictable seasonal windows every year, so the content can be planned weeks ahead: a posting calendar, a practical shot list your team can follow, and an agreed plan for recap edits afterwards.",
-        `Esteban Moreno Media plans that calendar, edits footage your team records into Reels, TikTok and Shorts with English or Spanish captions, and provides on-location raw filming starting from ${RAW_HALF_DAY} for a half-day or ${RAW_FULL_DAY} for a full day, with editing starting from ${FROM} per video. He works Spanish-first with intermediate English from Fort Lauderdale. Across Broward County and South Florida, Esteban covers major expo centers including the Broward County Convention Center, Mizner Park, and coastal festival venues with clear written quotes and transparent rates. None of these events is organized by or affiliated with Esteban Moreno Media; event names describe timing and geographic context only.`,
+        `Esteban Moreno Media plans that calendar, edits footage your team records into Reels, TikTok and Shorts with English or Spanish captions, and provides on-location raw filming starting from ${RAW_HALF_DAY} for a half-day or ${RAW_FULL_DAY} for a full day, with editing starting from ${FROM} per video. He works Spanish-first with fluent English from Fort Lauderdale. Across Broward County and South Florida, Esteban covers major expo centers including the Broward County Convention Center, Mizner Park, and coastal festival venues with clear written quotes and transparent rates. None of these events is organized by or affiliated with Esteban Moreno Media; event names describe timing and geographic context only.`,
       ],
     },
     seasons: {
@@ -2069,7 +2069,7 @@ export const EVENTS_HUB_COPY = {
       question: "¿Cómo debe planificar un pequeño negocio su contenido alrededor de un evento del sur de Florida?",
       paragraphs: [
         "Empieza por el calendario, no por la semana del evento. Los grandes eventos del año en Fort Lauderdale, el condado de Broward, Boca Raton, Pompano Beach y Miami-Dade (ferias internacionales, boat shows, Art Week, festivales y encuentros cívicos) caen en periodos estacionales predecibles, así que el contenido puede planificarse con semanas de anticipación: un calendario de publicaciones, una guía de tomas y un plan acordado para los videos resumen.",
-        `Esteban Moreno Media estructura ese calendario, edita el material que graba tu equipo para Reels, TikTok y Shorts con subtítulos en español o inglés, y ofrece grabación presencial en bruto desde ${RAW_HALF_DAY} por media jornada o ${RAW_FULL_DAY} por jornada completa, con edición desde ${FROM} por video. Trabaja desde Fort Lauderdale en español nativo con inglés intermedio. En todo el condado de Broward y el sur de Florida, cubre recintos como el Centro de Convenciones de Broward, Mizner Park y áreas costeras de festivales con tarifas transparentes y cotización previa por escrito. Ninguno de estos eventos es organizado por Esteban Moreno Media ni cuenta con su afiliación; los nombres solo describen las fechas y su entorno geográfico.`,
+        `Esteban Moreno Media estructura ese calendario, edita el material que graba tu equipo para Reels, TikTok y Shorts con subtítulos en español o inglés, y ofrece grabación presencial en bruto desde ${RAW_HALF_DAY} por media jornada o ${RAW_FULL_DAY} por jornada completa, con edición desde ${FROM} por video. Trabaja desde Fort Lauderdale en español nativo con inglés fluido. En todo el condado de Broward y el sur de Florida, cubre recintos como el Centro de Convenciones de Broward, Mizner Park y áreas costeras de festivales con tarifas transparentes y cotización previa por escrito. Ninguno de estos eventos es organizado por Esteban Moreno Media ni cuenta con su afiliación; los nombres solo describen las fechas y su entorno geográfico.`,
       ],
     },
     seasons: {

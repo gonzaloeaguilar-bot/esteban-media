@@ -6,7 +6,7 @@
 // is not removed: crawlers read it).
 //
 // Claim discipline: only what the site already publishes (Fort Lauderdale
-// base, Spanish-first with intermediate English, editing from supplied
+// base, Spanish-first with fluent English, editing from supplied
 // footage, on-location work scoped per project) plus general craft knowledge.
 // Prices are read from lib/pricing.ts / lib/packages.ts, never typed here.
 // Study figures come from data/studies/miami-restaurant-instagram-2026.json.
@@ -40,7 +40,7 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
     heading: "Can I hire a TikTok editor?",
     paragraphs: [
       "Yes. A TikTok editor is hired by the video or by the batch, and the work happens remotely from clips you already have: phone recordings, product demos, a founder talking to camera, or UGC from creators. You send the footage, the offer and the call to action; the editor cuts a hook for the first seconds, adds captions inside TikTok's safe zones and exports 9:16, plus 4:5 or 1:1 when the same ad also runs on Meta.",
-      `Esteban Moreno Media edits TikTok ads and organic TikToks from Fort Lauderdale for businesses in Miami and remote clients, Spanish-first with intermediate English. Starter is ${shortFormPriceText("en")}, and every project gets a written quote before the edit starts. To hire, send three things in one message: a link to the footage, what the video has to sell, and the date it has to go live.`,
+      `Esteban Moreno Media edits TikTok ads and organic TikToks from Fort Lauderdale for businesses in Miami and remote clients, Spanish-first with fluent English. Starter is ${shortFormPriceText("en")}, and every project gets a written quote before the edit starts. To hire, send three things in one message: a link to the footage, what the video has to sell, and the date it has to go live.`,
     ],
   },
   // Row 111: autocomplete "how to edit food videos", "video editing for restaurant".
@@ -62,7 +62,7 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
     heading: "Is there a UGC video editor in Fort Lauderdale?",
     paragraphs: [
       "Yes. Esteban Moreno Media is based in Fort Lauderdale and edits UGC for brands in Broward, Miami-Dade and remote clients. The editing itself does not depend on where the brand is: creators upload their clips to a shared folder, and the edits come back as ad variations with different hooks, captions and lengths for Meta and TikTok, so a Fort Lauderdale brand and one in another state get the same process.",
-      `Being local matters when the brand also needs product footage filmed, for example a product in use at the store or at an event. On-location filming is a paid service, ${filmingPriceShortText("en")}. Editing creator clips is Starter, ${shortFormPriceText("en")}. Communication is Spanish-first with intermediate English, and the [Fort Lauderdale service area page](/fort-lauderdale) lists what else is available close to the base.`,
+      `Being local matters when the brand also needs product footage filmed, for example a product in use at the store or at an event. On-location filming is a paid service, ${filmingPriceShortText("en")}. Editing creator clips is Starter, ${shortFormPriceText("en")}. Communication is Spanish-first with fluent English, and the [Fort Lauderdale service area page](/fort-lauderdale) lists what else is available close to the base.`,
     ],
   },
 

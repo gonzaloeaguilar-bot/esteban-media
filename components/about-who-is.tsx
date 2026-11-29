@@ -36,7 +36,7 @@ export function AboutWhoIs({ locale, path }: { locale: "en" | "es"; path: string
                 usa herramientas de IA cuando ayudan y graba en locación en proyectos seleccionados.
               </p>
               <p>
-                Atiende primero en español, con inglés intermedio. La mayoría de los proyectos son remotos:
+                Atiende primero en español, con inglés fluido. La mayoría de los proyectos son remotos:
                 envías el material que ya tienes y lo recibes editado. Editar un video cuesta desde {from}.
                 Para hablar con él, llama o escribe por WhatsApp al {site.phone.display}, o por correo a{" "}
                 {site.email}.
@@ -55,7 +55,7 @@ export function AboutWhoIs({ locale, path }: { locale: "en" | "es"; path: string
                 uses AI tools where they help, and films on location for selected projects.
               </p>
               <p>
-                He works in Spanish first, with intermediate English. Most projects are remote: you send the
+                He works in Spanish first, with fluent English. Most projects are remote: you send the
                 footage you already have and get it back edited. Editing one video starts at {from}. To reach
                 him, call or WhatsApp {site.phone.display}, or email {site.email}.
               </p>
