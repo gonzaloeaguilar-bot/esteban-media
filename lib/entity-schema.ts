@@ -16,11 +16,13 @@ export const entityIds = {
 // the business can scope work; it is deliberately separate from `address`,
 // which remains the Fort Lauderdale service-area-business locality.
 const entityServiceAreas = [
-  ...serviceAreas.map((area) => ({
+  // Palm Beach is an expansion area, not a core established service area.
+  // The public Palm Beach route states the project-by-project boundary; it must
+  // not receive equal LocalBusiness areaServed weight with Broward/Miami-Dade.
+  ...serviceAreas.filter((area) => area.name !== "Palm Beach County").map((area) => ({
     "@type": area.schemaType,
     name: area.name,
   })),
-  { "@type": "AdministrativeArea", name: "Florida Keys, Florida" },
 ] as const;
 
 export const personEntityJsonLd = {
@@ -50,7 +52,6 @@ export const personEntityJsonLd = {
     { "@type": "City", name: "Fort Lauderdale, Florida" },
     { "@type": "AdministrativeArea", name: "Broward County, Florida" },
     { "@type": "AdministrativeArea", name: "Miami-Dade County, Florida" },
-    { "@type": "AdministrativeArea", name: "Palm Beach County, Florida" },
   ],
   knowsAbout: [
     "AI-assisted content",

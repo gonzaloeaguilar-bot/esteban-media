@@ -15,4 +15,15 @@ describe("Fort Lauderdale video editor intent routing from Spanish home closing 
     expect(html).toContain('href="/es/produccion-de-video-fort-lauderdale"');
     expect(html).toContain("editor de video Fort Lauderdale");
   });
+
+  it("routes English home readers with existing clips to the dedicated Fort Lauderdale Reels owner", () => {
+    const html = renderToStaticMarkup(
+      React.createElement(HomeClosingLinks, {
+        locale: "en",
+      }),
+    );
+
+    expect(html).toContain('href="/services/reels-editor-fort-lauderdale"');
+    expect(html).toContain("Reels editor in Fort Lauderdale");
+  });
 });

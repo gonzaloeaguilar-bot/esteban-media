@@ -112,12 +112,12 @@ export default function ShortFormVideoEditorPage() {
                   editor de videos cortos en Fort Lauderdale
                 </Link>
                 ), or visit{" "}
-                <Link href="/services/youtube-long-form-video-editing" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
-                  YouTube long-form video editing
+                <Link href="/services/youtube-video-editing-service-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+                  YouTube video editor in Miami
                 </Link>{" "}
                 (and{" "}
-                <Link href="/es/edicion-de-video-largo-para-youtube" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
-                  edición de video para YouTube en español
+                <Link href="/es/servicio-de-edicion-de-video-para-youtube-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+                  editor de YouTube en Miami en español
                 </Link>
                 ) for full horizontal episodes. This page is the broader route when the same supplied footage needs versions for Reels, TikTok, or YouTube Shorts.
               </p>

@@ -63,16 +63,16 @@ describe("localized home metadata", () => {
 
     const englishHomeSource = source("app/(english)/page.tsx");
     expect(englishHomeSource).toContain(
-      'absolute:\n      "Fort Lauderdale Video Production & Editing | Esteban Moreno Media"',
+      'absolute:\n      "Video Editor in Fort Lauderdale | Esteban Moreno Media"',
     );
     expect(englishHomeSource).toContain(
-      "Fort Lauderdale Video Production & Editing",
+      "Video Editor in Fort Lauderdale",
     );
     expect(englishHomeSource).toContain(
-      "Spanish-first, English available.",
+      "Spanish-first; intermediate English available.",
     );
     expect(
-      englishHomeSource.match(/Spanish-first, English available\./g),
+      englishHomeSource.match(/Spanish-first; intermediate English available\./g),
     ).toHaveLength(3);
     expect(englishHomeSource).toContain("openGraph:");
     expect(englishHomeSource).toContain("twitter:");
@@ -92,10 +92,12 @@ describe("localized home metadata", () => {
     expect(og.type).toBe("website");
     expect(og.siteName).toBe(site.name);
     expect(og.locale).toBe("en_US");
-    expect(og.title).toBe("Fort Lauderdale Video Production & Editing | Esteban Moreno Media");
+    expect(og.title).toBe("Video Editor in Fort Lauderdale | Esteban Moreno Media");
+    expect(og.description).toContain("Spanish-first; intermediate English available.");
     expect(twitter.card).toBe("summary_large_image");
     expect(twitter.images).toEqual([socialImage.url]);
-    expect(twitter.title).toBe("Fort Lauderdale Video Production & Editing | Esteban Moreno Media");
+    expect(twitter.title).toBe("Video Editor in Fort Lauderdale | Esteban Moreno Media");
+    expect(twitter.description).toContain("intermediate English available.");
   });
 
   it("verifies brand entity presence and optimal character bounds for CTR", () => {
