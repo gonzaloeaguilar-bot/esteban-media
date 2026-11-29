@@ -356,7 +356,6 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                           name="phone"
                           type="tel"
                           autoComplete="tel"
-                          required
                           value={phone}
                           onChange={(event) => setPhone(event.target.value)}
                           className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-[#aaa29a] focus:border-[#f0b384] focus:outline-none"

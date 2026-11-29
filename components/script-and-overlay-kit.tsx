@@ -341,7 +341,6 @@ export function ScriptAndOverlayKit({ locale = "en" }: ScriptAndOverlayKitProps)
               <input
                 type="tel"
                 autoComplete="tel"
-                required
                 value={clientPhone}
                 onChange={(e) => setClientPhone(e.target.value)}
                 placeholder={isEs ? "Teléfono" : "Phone number"}

@@ -190,8 +190,11 @@ export function validateLeadPayload(payload: Partial<LeadPayload>): { valid: boo
   if (!payload.email || typeof payload.email !== "string" || !payload.email.includes("@")) {
     return { valid: false, error: "A valid email address is required." };
   }
-  if (!payload.phone || typeof payload.phone !== "string" || !payload.phone.trim()) {
-    return { valid: false, error: "A phone number is required." };
+  // Phone is optional (2026-11-29): email is the required reply channel. GA4
+  // showed 7 form starts -> 2 submits in 7 days; the notifier already handles
+  // a lead without a phone.
+  if (payload.phone !== undefined && payload.phone !== null && typeof payload.phone !== "string") {
+    return { valid: false, error: "Phone must be text." };
   }
   if (!payload.source || typeof payload.source !== "string") {
     return { valid: false, error: "Lead source identifier is required." };

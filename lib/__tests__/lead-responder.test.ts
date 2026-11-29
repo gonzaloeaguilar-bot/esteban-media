@@ -7,6 +7,11 @@ import {
 } from "../lead-responder";
 
 describe("lead-responder", () => {
+  it("accepts a lead without a phone (email is the required channel)", () => {
+    expect(validateLeadPayload({ name: "Client", email: "client@example.com", source: "home-path-funnel" })).toEqual({ valid: true });
+    expect(validateLeadPayload({ name: "Client", email: "nope", source: "home-path-funnel" }).valid).toBe(false);
+  });
+
   it("validates lead payload required fields", () => {
     expect(validateLeadPayload({})).toEqual({
       valid: false,

@@ -254,7 +254,6 @@ export function HomePathFunnel({
                 name="phone"
                 type="tel"
                 inputMode="tel"
-                required
                 autoComplete="tel"
                 enterKeyHint="send"
                 value={phone}
