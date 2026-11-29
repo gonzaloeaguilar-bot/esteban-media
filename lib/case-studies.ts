@@ -751,7 +751,7 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
         {
           heading: "Client Context & Independent Dealership Workflow",
           paragraphs: [
-            "Fort Lauderdale Auto Sales (FLAS) is an independent automotive dealership in Oakland Park, next to Fort Lauderdale in Broward County. The dealership specializes in quality pre-owned vehicles with flexible Buy-Here-Pay-Here (BHPH) financing tailored to local South Florida commuters and families. In competitive local markets, car buyers predominantly browse vehicle inventory on mobile devices outside standard business hours.",
+            "Fort Lauderdale Auto Sales (FLAS) is an independent automotive dealership in the Fort Lauderdale area of Broward County. The dealership specializes in quality pre-owned vehicles with flexible Buy-Here-Pay-Here (BHPH) financing tailored to local South Florida commuters and families. In competitive local markets, car buyers predominantly browse vehicle inventory on mobile devices outside standard business hours.",
             "Traditional dealership websites often rely on bloated third-party template platforms laden with intrusive popups, slow loading speeds, and complex multi-page financing forms that cause prospective car buyers to abandon their inquiry before submitting. FLAS needed a clean, ultra-responsive web platform that would load instantly on smartphones and provide immediate answers to customer questions about inventory availability, down payment requirements, and financing qualifications.",
             "Esteban designed and built the complete web system, pairing modern web architecture with a custom conversational AI concierge engine to streamline customer intake day and night.",
           ],
@@ -850,7 +850,7 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
         {
           heading: "Contexto del Cliente y Flujo de Trabajo Comercial",
           paragraphs: [
-            "Fort Lauderdale Auto Sales (FLAS) es un concesionario independiente de autos usados en Oakland Park, junto a Fort Lauderdale, en Broward County. El negocio se especializa en vehículos accesibles con financiamiento directo Buy-Here-Pay-Here (BHPH) para trabajadores y familias en Broward y Miami-Dade. En el sector automotriz local, la gran mayoría de compradores busca inventario desde sus teléfonos inteligentes en horarios no laborables.",
+            "Fort Lauderdale Auto Sales (FLAS) es un concesionario independiente de autos usados en el área de Fort Lauderdale, en Broward County. El negocio se especializa en vehículos accesibles con financiamiento directo Buy-Here-Pay-Here (BHPH) para trabajadores y familias en Broward y Miami-Dade. En el sector automotriz local, la gran mayoría de compradores busca inventario desde sus teléfonos inteligentes en horarios no laborables.",
             "Muchas páginas web de concesionarios tradicionales sufren de lentitud, plantillas sobrecargadas y formularios extensos que desaniman al usuario antes de enviar una consulta. FLAS necesitaba una presencia digital limpia, ultrarrápida en móviles y capaz de responder de inmediato dudas sobre vehículos disponibles, pago inicial y requisitos de financiamiento.",
             "Esteban diseñó e implementó la arquitectura web completa, integrando un concierge de IA conversacional para atender consultas de clientes durante el día y la noche.",
           ],
