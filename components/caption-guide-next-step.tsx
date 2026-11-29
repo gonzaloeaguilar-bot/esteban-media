@@ -21,6 +21,8 @@ const copy = {
     doneFallback: "Or ask directly on WhatsApp",
     whatsappMessage: "Hi Esteban, I read your caption styles guide and want help with captions for my video. The platform is ____ and the language is ____. ",
     localProofLabel: "Read public Google reviews before you ask",
+    serviceLabel: "Need the Reel edited too? See how Fort Lauderdale Reels editing works.",
+    serviceHref: "/services/reels-editor-fort-lauderdale",
   },
   es: {
     eyebrow: "Elige el siguiente paso",
@@ -35,6 +37,8 @@ const copy = {
     doneFallback: "O pedir directamente por WhatsApp",
     whatsappMessage: "Hola Esteban, leí tu guía de estilos de subtítulos y quiero ayuda con los subtítulos de mi video. La plataforma es ____ y el idioma es ____. ",
     localProofLabel: "Lee reseñas públicas en Google antes de consultar",
+    serviceLabel: "¿También necesitas editar el Reel? Mira cómo funciona la edición de Reels en Fort Lauderdale.",
+    serviceHref: "/es/editor-de-reels-fort-lauderdale",
   },
 } as const;
 
@@ -95,6 +99,15 @@ export function CaptionGuideNextStep({ locale }: { locale: Locale }) {
         </div>
       </div>
       <div className="mt-4 pt-4 border-t border-[#d6ccc0]/60">
+        <Link
+          href={text.serviceHref}
+          data-cta="caption_guide_reels_editing_service"
+          className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]"
+        >
+          {text.serviceLabel}
+          <ArrowRight className="size-4" aria-hidden="true" />
+        </Link>
+        <br />
         <a
           href={reviewSourceUrl}
           target="_blank"
