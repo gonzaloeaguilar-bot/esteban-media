@@ -5,13 +5,16 @@
  *
  * Claim rules this copy follows:
  *   - Esteban has not filmed these events; each page says so and cites only
- *     real portfolio items, described as what they are.
+ *     real portfolio items, described as what they are. Exception: FITCE,
+ *     which he filmed (verified booking, owner-approved proof, dates in
+ *     lib/verified-bookings.ts); that page states the booking facts only.
  *   - No affiliation or endorsement is implied; names are descriptive only.
  *   - On-location filming is a paid add-on scoped per project. The core offer
  *     is planning, editing the client's own footage and recap edits.
  *   - Prices come from lib/pricing.ts through priceSentence(); no turnaround
  *     or availability is promised.
  */
+import { FITCE_BOOKING } from "@/lib/verified-bookings";
 import type { CraftCard, RelatedService, ServiceFaq } from "@/components/service-depth";
 import {
   affiliationLabel,
@@ -1490,9 +1493,9 @@ const fitce: EventCopyBuilder = (event) => ({
       ],
     },
     proof: {
-      text: "Esteban has not filmed FITCE, and this page does not suggest he has. The closest published work is Homeowners, an executive video edited from supplied multi-camera recordings, and Banacol, corporate trade footage edited for commercial distribution across Latin America and the United States.",
-      href: "/portfolio/homeowners",
-      label: "Watch Homeowners",
+      text: `Esteban filmed FITCE on ${FITCE_BOOKING.date.en}, at the Broward County Convention Center: eight hours of on-location filming for an e-commerce consultant who works with Latin American brands entering the US market, with the raw 4K files delivered by Google Drive. The client said he found Esteban through an AI assistant's recommendation. The footage belongs to the client and is not published here, and no result is claimed beyond the booking itself.`,
+      href: "/services/trade-show-booth-videographer-fort-lauderdale",
+      label: "Trade show filming and raw files",
     },
     faqs: [
       ...sharedFaqs(event, "en"),
@@ -1579,9 +1582,9 @@ const fitce: EventCopyBuilder = (event) => ({
       ],
     },
     proof: {
-      text: "Esteban no ha grabado FITCE ni sus actividades oficiales, y esta página no lo insinúa. El trabajo publicado más cercano es Homeowners, un video editado a partir de material entregado por otro equipo, y Banacol, producción corporativa de exportación para mercados de Estados Unidos y América Latina.",
-      href: "/es/portafolio/homeowners",
-      label: "Ver Homeowners",
+      text: `Esteban grabó FITCE el ${FITCE_BOOKING.date.es} en el Broward County Convention Center: ocho horas de grabación en el lugar para un consultor de e-commerce que trabaja con marcas latinoamericanas que entran al mercado de Estados Unidos, con los archivos originales en 4K entregados por Google Drive. El cliente contó que encontró a Esteban por la recomendación de un asistente de inteligencia artificial. El material es del cliente y no se publica aquí, y no se afirma ningún resultado más allá de la contratación.`,
+      href: "/es/videografo-para-ferias-comerciales-fort-lauderdale",
+      label: "Grabación de ferias y archivos originales",
     },
     faqs: [
       ...sharedFaqs(event, "es"),
