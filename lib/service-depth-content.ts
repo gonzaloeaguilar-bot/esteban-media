@@ -363,12 +363,12 @@ export const AI_CHATBOT_LEAD_AUTOMATION_DEPTH: Depth = {
     {
       question: "What chatbots has Esteban Moreno Media already built?",
       answer:
-        "Four published projects, each with its own portfolio page. Fort Lauderdale Auto Sale runs a website concierge for Buy-Here-Pay-Here pre-qualification, inventory questions, and lead capture. Front Line Auto runs a service concierge for repair scheduling, service quotes, and bilingual intake. Gains From Geebs runs an Instagram DM bot for coaching inquiries and plan selection. TitanForge runs a DM bot for lead qualification, instant booking, and client intake.",
+        "Four published projects, each with its own portfolio page. Fort Lauderdale Auto Sales runs a website concierge for Buy-Here-Pay-Here pre-qualification, inventory questions, and lead capture. Front Line Auto runs a service concierge for repair scheduling, service quotes, and bilingual intake. Gains From Geebs runs an Instagram DM bot for coaching inquiries and plan selection. TitanForge runs a DM bot for lead qualification, instant booking, and client intake.",
     },
     {
       question: "Can the chatbot answer customers in English and Spanish?",
       answer:
-        "Yes. Bilingual intake is already in the published work: the Fort Lauderdale Auto Sale concierge handles English and Spanish shoppers, and the Front Line Auto concierge was built for bilingual service intake. The bot answers in the language the customer writes in, and the inquiry the team receives is organised the same way either way. Esteban works in Spanish first, so a Spanish-speaking business can run the whole project, from the first call to the review of every answer, in Spanish.",
+        "Yes. Bilingual intake is already in the published work: the Fort Lauderdale Auto Sales concierge handles English and Spanish shoppers, and the Front Line Auto concierge was built for bilingual service intake. The bot answers in the language the customer writes in, and the inquiry the team receives is organised the same way either way. Esteban works in Spanish first, so a Spanish-speaking business can run the whole project, from the first call to the review of every answer, in Spanish.",
     },
     {
       question: "Can I get an AI chatbot for WhatsApp?",
@@ -390,7 +390,7 @@ export const AI_CHATBOT_LEAD_AUTOMATION_DEPTH: Depth = {
     },
     {
       title: "FLAS AI Concierge Case Study",
-      detail: "How the Fort Lauderdale Auto Sale concierge pre-qualifies buyers and captures leads.",
+      detail: "How the Fort Lauderdale Auto Sales concierge pre-qualifies buyers and captures leads.",
       href: "/case-studies/flas-concierge",
     },
     {

@@ -120,7 +120,7 @@ const WEB_EN: readonly OwnerFactSection[] = [
     heading: "Do you build websites, landing pages and chatbots for small businesses?",
     paragraphs: [
       "Yes. Besides video, Esteban Moreno Media designs websites, landing pages and AI chatbots for local businesses, and the portfolio publishes five of these projects. [TitanForge](/portfolio/titanforge) has a web platform and an AI DM bot that handles lead qualification, booking and client intake in the chat. [Gains From Geebs](/portfolio/gains-from-geebs) is a fitness web app with interactive calculators and an Instagram DM chatbot that answers coaching questions and qualifies leads. [Frontline Auto](/portfolio/front-line-auto), a repair shop, has a website with an AI service concierge for repair scheduling, service quotes and intake in English and Spanish.",
-      "[Fort Lauderdale Auto Sale](/portfolio/flas-concierge), a Buy-Here-Pay-Here dealership, has a website with financing pre-qualification, live inventory and an AI concierge for lead capture. The fifth project, [AI lead chatbots](/portfolio/ai-lead-automation), documents two of those bots side by side: Geebs on Instagram and FLAS on the website. Each web project is quoted per project from its scope.",
+      "[Fort Lauderdale Auto Sales](/portfolio/flas-concierge), a Buy-Here-Pay-Here dealership, has a website with financing pre-qualification, live inventory and an AI concierge for lead capture. The fifth project, [AI lead chatbots](/portfolio/ai-lead-automation), documents two of those bots side by side: Geebs on Instagram and FLAS on the website. Each web project is quoted per project from its scope.",
     ],
   },
   {
@@ -144,7 +144,7 @@ const WEB_EN: readonly OwnerFactSection[] = [
     id: "web-design-examples",
     heading: "Where can I see examples of websites Esteban Moreno Media has designed?",
     paragraphs: [
-      "In the portfolio, one page per project. [Fort Lauderdale Auto Sale](/portfolio/flas-concierge) is a dealership site with a financing calculator suite, inventory filtering and an AI concierge; the [FLAS case study](/case-studies/flas-concierge) explains how it was built, from the mobile-first inventory cards to the hand-off to the sales team. [Frontline Auto](/portfolio/front-line-auto) is a repair shop site with service booking and bilingual intake. [Gains From Geebs](/portfolio/gains-from-geebs) is a fitness web app with interactive calculators, and [TitanForge](/portfolio/titanforge) is a web platform with client intake and booking.",
+      "In the portfolio, one page per project. [Fort Lauderdale Auto Sales](/portfolio/flas-concierge) is a dealership site with a financing calculator suite, inventory filtering and an AI concierge; the [FLAS case study](/case-studies/flas-concierge) explains how it was built, from the mobile-first inventory cards to the hand-off to the sales team. [Frontline Auto](/portfolio/front-line-auto) is a repair shop site with service booking and bilingual intake. [Gains From Geebs](/portfolio/gains-from-geebs) is a fitness web app with interactive calculators, and [TitanForge](/portfolio/titanforge) is a web platform with client intake and booking.",
       "Each of those sites also runs a chatbot; the [AI chatbot for small business](/services/ai-chatbot-for-small-business) page explains what those bots do.",
     ],
   },
@@ -156,7 +156,7 @@ const WEB_ES: readonly OwnerFactSection[] = [
     heading: "¿Haces sitios web, landing pages y chatbots para negocios?",
     paragraphs: [
       "Sí. Además de video, Esteban Moreno Media diseña sitios web, landing pages y chatbots con IA para negocios locales, y el portafolio publica cinco de esos proyectos. [TitanForge](/es/portafolio/titanforge) tiene una plataforma web y un bot de IA que precalifica prospectos, agenda y registra clientes en el chat. [Gains From Geebs](/es/portafolio/gains-from-geebs) es una aplicación web de fitness con calculadoras interactivas y un chatbot de Instagram DM que responde dudas de coaching y precalifica prospectos. [Frontline Auto](/es/portafolio/front-line-auto), un taller de reparación, tiene un sitio web con un concierge de IA para citas de reparación, cotizaciones y registro en inglés y en español.",
-      "[Fort Lauderdale Auto Sale](/es/portafolio/flas-concierge), un concesionario Buy-Here-Pay-Here, tiene un sitio web con precalificación de financiamiento, inventario en vivo y un concierge de IA para captar prospectos. El quinto proyecto, [chatbots de IA](/es/portafolio/ai-lead-automation), muestra dos de esos bots juntos: Geebs en Instagram y FLAS en el sitio web. Cada proyecto web se cotiza según su alcance.",
+      "[Fort Lauderdale Auto Sales](/es/portafolio/flas-concierge), un concesionario Buy-Here-Pay-Here, tiene un sitio web con precalificación de financiamiento, inventario en vivo y un concierge de IA para captar prospectos. El quinto proyecto, [chatbots de IA](/es/portafolio/ai-lead-automation), muestra dos de esos bots juntos: Geebs en Instagram y FLAS en el sitio web. Cada proyecto web se cotiza según su alcance.",
     ],
   },
   {
@@ -180,7 +180,7 @@ const WEB_ES: readonly OwnerFactSection[] = [
     id: "web-ejemplos",
     heading: "¿Dónde veo ejemplos de páginas web que ha diseñado?",
     paragraphs: [
-      "En el portafolio, una página por proyecto. [Fort Lauderdale Auto Sale](/es/portafolio/flas-concierge) es el sitio de un concesionario con calculadoras de financiamiento, filtro de inventario y un concierge con IA; el [caso de estudio de FLAS](/es/casos-de-estudio/flas-concierge) explica cómo se construyó, desde las tarjetas de inventario pensadas para el celular hasta el paso de cada consulta al equipo de ventas. [Frontline Auto](/es/portafolio/front-line-auto) es el sitio de un taller con reservas de servicio y atención bilingüe. [Gains From Geebs](/es/portafolio/gains-from-geebs) es una aplicación web de fitness con calculadoras interactivas, y [TitanForge](/es/portafolio/titanforge) es una plataforma web con registro de clientes y reservas.",
+      "En el portafolio, una página por proyecto. [Fort Lauderdale Auto Sales](/es/portafolio/flas-concierge) es el sitio de un concesionario con calculadoras de financiamiento, filtro de inventario y un concierge con IA; el [caso de estudio de FLAS](/es/casos-de-estudio/flas-concierge) explica cómo se construyó, desde las tarjetas de inventario pensadas para el celular hasta el paso de cada consulta al equipo de ventas. [Frontline Auto](/es/portafolio/front-line-auto) es el sitio de un taller con reservas de servicio y atención bilingüe. [Gains From Geebs](/es/portafolio/gains-from-geebs) es una aplicación web de fitness con calculadoras interactivas, y [TitanForge](/es/portafolio/titanforge) es una plataforma web con registro de clientes y reservas.",
       "Cada uno de esos sitios tiene además un chatbot; la página de [chatbot con IA para negocios](/es/chatbot-con-ia-para-negocios) explica qué hacen esos bots.",
     ],
   },

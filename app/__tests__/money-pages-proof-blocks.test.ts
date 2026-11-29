@@ -53,7 +53,7 @@ describe("proof blocks on three money pages", () => {
     }
 
     // Specific verified places used across the pages:
-    // - Fort Lauderdale Auto Sale / Fort Lauderdale Auto Sales
+    // - Fort Lauderdale Auto Sales / Fort Lauderdale Auto Sales
     // Port Everglades was removed on 2026-11-26: it only "existed" because the
     // old Banacol copy mentioned it in a generic South Florida paragraph.
     // Esteban never filmed there, so the venue line claimed work that was not
@@ -62,7 +62,7 @@ describe("proof blocks on three money pages", () => {
     // - Bar Door Monkey / Bar Door Monkey Miami
     // - Caro Sells Miami
     const expectedVenues = [
-      "Fort Lauderdale Auto Sale",
+      "Fort Lauderdale Auto Sales",
       "Healthy Smile Miami",
       "Bar Door Monkey",
       "Caro Sells Miami",

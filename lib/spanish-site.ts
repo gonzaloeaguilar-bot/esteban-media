@@ -4830,7 +4830,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     eyebrow: "Automotriz / Detailing",
     h1: "Videos de vehículos de alto nivel y servicios automotrices.",
     lead:
-      "Resaltamos el diseño y acabado de autos exóticos, servicios de detailing y ventas en concesionarios con ediciones en video de estilo cinematográfico. Todavía no hay un video de vehículos publicado; para un concesionario de Fort Lauderdale Esteban construyó el sitio web y el asistente conversacional: [caso Fort Lauderdale Auto Sale](/es/casos-de-estudio/flas-concierge).",
+      "Resaltamos el diseño y acabado de autos exóticos, servicios de detailing y ventas en concesionarios con ediciones en video de estilo cinematográfico. Todavía no hay un video de vehículos publicado; para un concesionario de Fort Lauderdale Esteban construyó el sitio web y el asistente conversacional: [caso Fort Lauderdale Auto Sales](/es/casos-de-estudio/flas-concierge).",
     // Prune follow-up 2026-11-26: survivor of a zero-signal cluster (config/cohort-consolidation.json#prune20261126Followup).
     answerQuestion: "¿Qué video automotriz edita Esteban y cuánto cuesta?",
     answerFirst: `Esteban Moreno Media edita video para concesionarios, agencias y rentas de autos exóticos y talleres de detailing, tint y wraps en Miami y Fort Lauderdale: recorridos del auto, detalles de interior, antes y después y Reels verticales. Un video editado con tus tomas parte desde ${esStarterFrom} (paquete Arranque) y la grabación en locación se cotiza ${survivorFilmingText("es")}.`,
