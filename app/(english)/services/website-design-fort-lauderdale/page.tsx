@@ -141,7 +141,7 @@ export default function WebsiteDesignFortLauderdalePage() {
     },
     {
       id: "flas-concierge",
-      title: "Fort Lauderdale Auto Sale (FLAS AI Concierge)",
+      title: "Fort Lauderdale Auto Sales (FLAS AI Concierge)",
       category: "Car Dealership & AI BHPH Financing",
       description:
         "Dealership web platform and intelligent AI concierge bot built for Buy-Here-Pay-Here financing pre-qualification, vehicle inventory lookup, and instant lead capture.",
@@ -153,7 +153,7 @@ export default function WebsiteDesignFortLauderdalePage() {
       title: "Conversational AI Lead Chatbots (Geebs & FLAS)",
       category: "Conversational AI & Lead Automation",
       description:
-        "Bespoke 24/7 conversational AI chatbots engineered for Geebs and Fort Lauderdale Auto Sale (FLAS) to automate customer inquiries, pre-qualify leads, and drive instant booked appointments.",
+        "Bespoke 24/7 conversational AI chatbots engineered for Geebs and Fort Lauderdale Auto Sales (FLAS) to automate customer inquiries, pre-qualify leads, and drive instant booked appointments.",
       tags: ["Geebs Coaching Bot", "FLAS Financing Bot", "24/7 AI Lead Capture"],
       href: "/portfolio/ai-lead-automation",
     },

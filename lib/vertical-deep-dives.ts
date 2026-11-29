@@ -53,7 +53,7 @@ export const AUTOMOTIVE_DEEP_DIVE: DeepDive = {
     {
       heading: "What automotive work has Esteban already published?",
       paragraphs: [
-        "Website and lead-capture work rather than a car commercial, and the difference matters when you compare proposals. For [Fort Lauderdale Auto Sale](/portfolio/flas-concierge), a Buy-Here-Pay-Here dealership, he built the dealership web system, a financing calculator suite and an AI concierge that handles financing pre-qualification and inventory questions. For [Frontline Auto Repair](/portfolio/front-line-auto) he built the shop's web platform, the service-booking screens and a concierge bot for repair scheduling and bilingual intake. Both are 2026 projects.",
+        "Website and lead-capture work rather than a car commercial, and the difference matters when you compare proposals. For [Fort Lauderdale Auto Sales](/portfolio/flas-concierge), a Buy-Here-Pay-Here dealership, he built the dealership web system, a financing calculator suite and an AI concierge that handles financing pre-qualification and inventory questions. For [Frontline Auto Repair](/portfolio/front-line-auto) he built the shop's web platform, the service-booking screens and a concierge bot for repair scheduling and bilingual intake. Both are 2026 projects.",
         "The portfolio does not yet hold a published vehicle video, so judge the editing on projects such as [Homeowners](/portfolio/homeowners), a social video he edited from footage supplied by the agency 300 Bees. If your dealership needs both the videos and the page they land on, the two halves can be scoped together.",
       ],
     },
@@ -175,7 +175,7 @@ export const AUTOMOTIVE_ES_SECTIONS: readonly SpanishNicheSection[] = [
   {
     heading: "¿Qué trabajo automotriz tiene Esteban publicado?",
     paragraphs: [
-      "Trabajo de sitio web y captación de clientes, no un comercial de autos, y la diferencia importa al comparar propuestas. Para [Fort Lauderdale Auto Sale](/es/portafolio/flas-concierge), un concesionario Buy-Here-Pay-Here, construyó el sistema web del concesionario, un conjunto de calculadoras de financiamiento y un conserje con IA que atiende la precalificación de financiamiento y las preguntas de inventario. Para [Frontline Auto Repair](/es/portafolio/front-line-auto) construyó la plataforma web del taller, las pantallas de reserva y un bot para agendar reparaciones con atención bilingüe. Ambos son proyectos de 2026.",
+      "Trabajo de sitio web y captación de clientes, no un comercial de autos, y la diferencia importa al comparar propuestas. Para [Fort Lauderdale Auto Sales](/es/portafolio/flas-concierge), un concesionario Buy-Here-Pay-Here, construyó el sistema web del concesionario, un conjunto de calculadoras de financiamiento y un conserje con IA que atiende la precalificación de financiamiento y las preguntas de inventario. Para [Frontline Auto Repair](/es/portafolio/front-line-auto) construyó la plataforma web del taller, las pantallas de reserva y un bot para agendar reparaciones con atención bilingüe. Ambos son proyectos de 2026.",
       "El portafolio todavía no tiene un video de vehículos publicado, así que juzga la edición con proyectos como [Homeowners](/es/portafolio/homeowners), un video social que editó con material de la agencia 300 Bees. Si tu concesionario necesita los videos y también la página donde llegan, ambas partes se pueden cotizar juntas.",
     ],
   },

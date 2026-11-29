@@ -105,7 +105,7 @@ const chatbotEn: WebAiServicePage = {
       question: "What does an AI chatbot for a small business actually do?",
       paragraphs: [
         "It does three jobs. First, it answers the questions your team answers all day: hours, location, prices you already publish, what to bring, how financing or booking works. Second, it asks a few qualifying questions, so a serious inquiry arrives with a name, a contact and what the person needs. Third, it hands that inquiry to a person instead of pretending to close it.",
-        "On the Fort Lauderdale Auto Sale project, the website concierge answers questions about inventory, Buy-Here-Pay-Here eligibility, the documents a buyer needs and lot hours. It is written to never promise a vehicle hold or quote a financing rate the dealership has not approved, and when a buyer is ready it collects their contact details and sends the inquiry to the sales team.",
+        "On the Fort Lauderdale Auto Sales project, the website concierge answers questions about inventory, Buy-Here-Pay-Here eligibility, the documents a buyer needs and lot hours. It is written to never promise a vehicle hold or quote a financing rate the dealership has not approved, and when a buyer is ready it collects their contact details and sends the inquiry to the sales team.",
       ],
       links: [{ href: "/case-studies/flas-concierge", label: "Read the FLAS concierge case study" }],
     },
@@ -138,7 +138,7 @@ const chatbotEn: WebAiServicePage = {
       id: "spanish",
       question: "Can the chatbot answer in Spanish?",
       paragraphs: [
-        "Yes. Bilingual intake is already in the published work: the Fort Lauderdale Auto Sale concierge handles English and Spanish shoppers, and the Front Line Auto concierge was built for bilingual service intake. The bot answers in the language the customer writes in, and the inquiry your team receives is organized the same way either way.",
+        "Yes. Bilingual intake is already in the published work: the Fort Lauderdale Auto Sales concierge handles English and Spanish shoppers, and the Front Line Auto concierge was built for bilingual service intake. The bot answers in the language the customer writes in, and the inquiry your team receives is organized the same way either way.",
         "Esteban works Spanish-first, so a Spanish-speaking business can run the whole project, from the first call to the review of every answer the bot gives, in Spanish. He also works remotely with businesses in Latin America. If your customers write in both languages, the review covers both versions of every answer, so the Spanish one is written for your customers and not translated word for word.",
       ],
       links: [{ href: CHATBOT_ES, label: "Leer esta página en español" }],
@@ -147,7 +147,7 @@ const chatbotEn: WebAiServicePage = {
       id: "built-before",
       question: "What chatbots has Esteban Moreno Media built before?",
       paragraphs: [
-        "Four published projects, each with its own portfolio page. Fort Lauderdale Auto Sale: a dealership website with an AI concierge for Buy-Here-Pay-Here pre-qualification, inventory questions and lead capture. Front Line Auto: an auto repair website with an AI service concierge for repair scheduling, service quotes and bilingual intake. Gains From Geebs: an interactive fitness site with an Instagram DM AI bot that answers coaching inquiries, helps people choose a workout plan and qualifies leads around the clock. TitanForge: a web platform with an AI DM bot for lead qualification, instant booking and client intake.",
+        "Four published projects, each with its own portfolio page. Fort Lauderdale Auto Sales: a dealership website with an AI concierge for Buy-Here-Pay-Here pre-qualification, inventory questions and lead capture. Front Line Auto: an auto repair website with an AI service concierge for repair scheduling, service quotes and bilingual intake. Gains From Geebs: an interactive fitness site with an Instagram DM AI bot that answers coaching inquiries, helps people choose a workout plan and qualifies leads around the clock. TitanForge: a web platform with an AI DM bot for lead qualification, instant booking and client intake.",
         "Fort Lauderdale Auto Sales also left a public review on Esteban's Google Business Profile, quoted below exactly as it was written.",
       ],
       links: [{ href: "/portfolio/ai-lead-automation", label: "See the conversational AI chatbot work" }],
@@ -156,7 +156,7 @@ const chatbotEn: WebAiServicePage = {
   projectsHeading: "Chatbots already built",
   projectsLead: "Each card opens the portfolio page with what that project included.",
   projects: [
-    { href: "/portfolio/flas-concierge", title: "Fort Lauderdale Auto Sale (FLAS AI Concierge)", fact: "Website concierge for Buy-Here-Pay-Here pre-qualification, inventory questions and lead capture." },
+    { href: "/portfolio/flas-concierge", title: "Fort Lauderdale Auto Sales (FLAS AI Concierge)", fact: "Website concierge for Buy-Here-Pay-Here pre-qualification, inventory questions and lead capture." },
     { href: "/portfolio/front-line-auto", title: "Frontline Auto Repair & AI Service Concierge", fact: "Repair scheduling, service quotes, maintenance questions and bilingual intake on the website." },
     { href: "/portfolio/gains-from-geebs", title: "Gains From Geebs Instagram DM AI Bot", fact: "Instagram DM bot for coaching inquiries, workout plan selection and lead qualification." },
     { href: "/portfolio/titanforge", title: "TitanForge Platform & AI Bot", fact: "AI DM bot for lead qualification, instant booking and client intake." },
@@ -240,7 +240,7 @@ const chatbotEs: WebAiServicePage = {
       question: "¿Qué hace un chatbot con IA para un negocio pequeño?",
       paragraphs: [
         "Hace tres trabajos. Primero, responde lo que tu equipo responde todo el día: horario, ubicación, los precios que ya publicas, qué traer, cómo funciona el financiamiento o la reserva. Segundo, hace unas pocas preguntas para calificar, así una consulta seria llega con nombre, contacto y lo que la persona necesita. Tercero, pasa esa consulta a una persona en vez de fingir que la cierra.",
-        "En el proyecto de Fort Lauderdale Auto Sale, el concierge del sitio web responde preguntas sobre inventario, requisitos de Buy-Here-Pay-Here, los documentos que necesita el comprador y el horario del lote. Está escrito para nunca prometer que aparta un carro ni dar una tasa de financiamiento que el concesionario no haya aprobado, y cuando el comprador está listo toma sus datos y envía la consulta al equipo de ventas.",
+        "En el proyecto de Fort Lauderdale Auto Sales, el concierge del sitio web responde preguntas sobre inventario, requisitos de Buy-Here-Pay-Here, los documentos que necesita el comprador y el horario del lote. Está escrito para nunca prometer que aparta un carro ni dar una tasa de financiamiento que el concesionario no haya aprobado, y cuando el comprador está listo toma sus datos y envía la consulta al equipo de ventas.",
       ],
       links: [{ href: "/es/casos-de-estudio/flas-concierge", label: "Leer el caso de estudio del concierge de FLAS" }],
     },
@@ -273,7 +273,7 @@ const chatbotEs: WebAiServicePage = {
       id: "espanol",
       question: "¿El chatbot puede responder en español?",
       paragraphs: [
-        "Sí. La atención bilingüe ya está en el trabajo publicado: el concierge de Fort Lauderdale Auto Sale atiende a compradores en inglés y en español, y el de Front Line Auto se construyó para recibir clientes de servicio en los dos idiomas. El bot responde en el idioma en que escribe el cliente, y la consulta que recibe tu equipo llega organizada igual en ambos casos.",
+        "Sí. La atención bilingüe ya está en el trabajo publicado: el concierge de Fort Lauderdale Auto Sales atiende a compradores en inglés y en español, y el de Front Line Auto se construyó para recibir clientes de servicio en los dos idiomas. El bot responde en el idioma en que escribe el cliente, y la consulta que recibe tu equipo llega organizada igual en ambos casos.",
         "Esteban trabaja primero en español, así que un negocio que trabaja en español puede llevar todo el proyecto en español, desde la primera llamada hasta la revisión de cada respuesta del bot. También trabaja de forma remota con negocios en Latinoamérica. Si tus clientes escriben en los dos idiomas, la revisión cubre las dos versiones de cada respuesta, para que la de español esté escrita para tus clientes y no traducida palabra por palabra.",
       ],
       links: [{ href: CHATBOT_EN, label: "Read this page in English" }],
@@ -282,7 +282,7 @@ const chatbotEs: WebAiServicePage = {
       id: "trabajos-anteriores",
       question: "¿Qué chatbots ha desarrollado Esteban Moreno Media?",
       paragraphs: [
-        "Como desarrollador de chatbots, Esteban Moreno Media tiene cuatro proyectos publicados, cada uno con su página en el portafolio. Fort Lauderdale Auto Sale: el sitio web de un concesionario con un concierge de IA para precalificar Buy-Here-Pay-Here, responder sobre inventario y captar clientes. Front Line Auto: el sitio web de un taller mecánico con un concierge de IA para agendar reparaciones, cotizar servicios y atender en dos idiomas. Gains From Geebs: un sitio interactivo de fitness con un bot de IA en los DM de Instagram que responde consultas de entrenamiento, ayuda a elegir un plan y califica clientes a toda hora. TitanForge: una plataforma web con un bot de IA en DM para calificar clientes, agendar al instante y registrar a cada cliente nuevo.",
+        "Como desarrollador de chatbots, Esteban Moreno Media tiene cuatro proyectos publicados, cada uno con su página en el portafolio. Fort Lauderdale Auto Sales: el sitio web de un concesionario con un concierge de IA para precalificar Buy-Here-Pay-Here, responder sobre inventario y captar clientes. Front Line Auto: el sitio web de un taller mecánico con un concierge de IA para agendar reparaciones, cotizar servicios y atender en dos idiomas. Gains From Geebs: un sitio interactivo de fitness con un bot de IA en los DM de Instagram que responde consultas de entrenamiento, ayuda a elegir un plan y califica clientes a toda hora. TitanForge: una plataforma web con un bot de IA en DM para calificar clientes, agendar al instante y registrar a cada cliente nuevo.",
         "Fort Lauderdale Auto Sales también dejó una reseña pública en el perfil de Google Business de Esteban, citada abajo tal como fue escrita, en inglés.",
       ],
       links: [{ href: "/es/portafolio/ai-lead-automation", label: "Ver el trabajo de chatbots con IA" }],
@@ -291,7 +291,7 @@ const chatbotEs: WebAiServicePage = {
   projectsHeading: "Chatbots ya construidos",
   projectsLead: "Cada tarjeta abre la página del portafolio con lo que incluyó ese proyecto.",
   projects: [
-    { href: "/es/portafolio/flas-concierge", title: "Fort Lauderdale Auto Sale (Concierge IA FLAS)", fact: "Concierge en el sitio web para precalificar Buy-Here-Pay-Here, responder sobre inventario y captar clientes." },
+    { href: "/es/portafolio/flas-concierge", title: "Fort Lauderdale Auto Sales (Concierge IA FLAS)", fact: "Concierge en el sitio web para precalificar Buy-Here-Pay-Here, responder sobre inventario y captar clientes." },
     { href: "/es/portafolio/front-line-auto", title: "Frontline Auto Repair y Concierge IA de Servicio", fact: "Agenda de reparaciones, cotizaciones de servicio y atención bilingüe en el sitio web." },
     { href: "/es/portafolio/gains-from-geebs", title: "Bot de IA de Gains From Geebs para Instagram DM", fact: "Bot en los DM de Instagram para consultas de entrenamiento, elección de plan y calificación de clientes." },
     { href: "/es/portafolio/titanforge", title: "Plataforma TitanForge y bot de IA", fact: "Bot de IA en DM para calificar clientes, agendar al instante y registrar clientes." },
@@ -392,7 +392,7 @@ const landingEn: WebAiServicePage = {
       question: "Who is a landing page for?",
       paragraphs: [
         "It fits any business that is about to spend money or attention sending people to one place. A restaurant launching a holiday menu or a catering offer. A real estate agent with one new listing, an open house or a home-valuation offer. A creator or coach selling one program. A Latino-owned business running ads in Spanish that need a page in Spanish to land on.",
-        "The published projects behind this service are full web systems that contain the same building blocks: Fort Lauderdale Auto Sale (inventory, financing calculators and lead capture), Gains From Geebs (interactive fitness calculators and coaching inquiries), TitanForge (client intake and booking) and Front Line Auto (repair booking). A landing page uses one of those blocks on its own.",
+        "The published projects behind this service are full web systems that contain the same building blocks: Fort Lauderdale Auto Sales (inventory, financing calculators and lead capture), Gains From Geebs (interactive fitness calculators and coaching inquiries), TitanForge (client intake and booking) and Front Line Auto (repair booking). A landing page uses one of those blocks on its own.",
       ],
     },
     {
@@ -416,7 +416,7 @@ const landingEn: WebAiServicePage = {
       id: "spanish",
       question: "Can the landing page be in Spanish?",
       paragraphs: [
-        "Yes: in Spanish, in English, or both with each version written for its own reader. Bilingual pages are part of the published work: the Fort Lauderdale Auto Sale site has bilingual interface elements for English and Spanish buyers in Broward, and this website publishes its service pages in English and Spanish, each linked to its pair.",
+        "Yes: in Spanish, in English, or both with each version written for its own reader. Bilingual pages are part of the published work: the Fort Lauderdale Auto Sales site has bilingual interface elements for English and Spanish buyers in Broward, and this website publishes its service pages in English and Spanish, each linked to its pair.",
         "Esteban works Spanish-first, so a Spanish-speaking owner can run the whole project in Spanish. He also works remotely with businesses in Latin America. For ads in Spanish, the landing page has to be in Spanish too: a Spanish ad that lands on an English page breaks the promise the ad just made.",
       ],
       links: [{ href: LANDING_ES, label: "Leer esta página en español" }],
@@ -425,7 +425,7 @@ const landingEn: WebAiServicePage = {
   projectsHeading: "Web work already built",
   projectsLead: "Each card opens the portfolio page with what that project included.",
   projects: [
-    { href: "/portfolio/flas-concierge", title: "Fort Lauderdale Auto Sale (FLAS AI Concierge)", fact: "Dealership website with a financing calculator suite, inventory filtering and lead capture." },
+    { href: "/portfolio/flas-concierge", title: "Fort Lauderdale Auto Sales (FLAS AI Concierge)", fact: "Dealership website with a financing calculator suite, inventory filtering and lead capture." },
     { href: "/portfolio/gains-from-geebs", title: "Gains From Geebs Web App & Instagram DM AI Bot", fact: "Interactive fitness platform with calculators and coaching inquiries." },
     { href: "/portfolio/titanforge", title: "TitanForge Platform & AI Bot", fact: "Custom web platform with client intake and instant booking." },
     { href: "/portfolio/front-line-auto", title: "Frontline Auto Repair & AI Service Concierge", fact: "Auto repair website with service booking and bilingual intake." },
@@ -524,7 +524,7 @@ const landingEs: WebAiServicePage = {
       question: "¿Para quién es una landing page?",
       paragraphs: [
         "Sirve a cualquier negocio que está por gastar dinero o atención en mandar gente a un solo lugar. Un restaurante que lanza un menú de temporada o un servicio de catering. Un agente inmobiliario con una propiedad nueva, una casa abierta o una oferta de valoración de vivienda. Un creador de contenido o coach que vende un solo programa. Un negocio latino que corre anuncios en español y necesita una página en español donde caigan.",
-        "Los proyectos publicados detrás de este servicio son sistemas web completos que contienen las mismas piezas: Fort Lauderdale Auto Sale (inventario, calculadoras de financiamiento y captura de clientes), Gains From Geebs (calculadoras de fitness interactivas y consultas de entrenamiento), TitanForge (registro de clientes y reservas) y Front Line Auto (reservas de servicio). Una landing page usa una de esas piezas por sí sola.",
+        "Los proyectos publicados detrás de este servicio son sistemas web completos que contienen las mismas piezas: Fort Lauderdale Auto Sales (inventario, calculadoras de financiamiento y captura de clientes), Gains From Geebs (calculadoras de fitness interactivas y consultas de entrenamiento), TitanForge (registro de clientes y reservas) y Front Line Auto (reservas de servicio). Una landing page usa una de esas piezas por sí sola.",
       ],
     },
     {
@@ -548,7 +548,7 @@ const landingEs: WebAiServicePage = {
       id: "espanol",
       question: "¿La landing page puede estar en español?",
       paragraphs: [
-        "Sí: en español, en inglés o en ambos, con cada versión escrita para su propio lector. Las páginas bilingües son parte del trabajo publicado: el sitio de Fort Lauderdale Auto Sale tiene elementos en inglés y español para los compradores de Broward, y este mismo sitio publica sus páginas de servicio en inglés y en español, cada una enlazada con su par.",
+        "Sí: en español, en inglés o en ambos, con cada versión escrita para su propio lector. Las páginas bilingües son parte del trabajo publicado: el sitio de Fort Lauderdale Auto Sales tiene elementos en inglés y español para los compradores de Broward, y este mismo sitio publica sus páginas de servicio en inglés y en español, cada una enlazada con su par.",
         "Esteban trabaja primero en español, así que un dueño de negocio que habla español puede llevar todo el proyecto en español. También trabaja de forma remota con negocios en Latinoamérica. Para anuncios en español, la landing page también tiene que estar en español: un anuncio en español que cae en una página en inglés rompe la promesa que el anuncio acaba de hacer.",
       ],
       links: [{ href: LANDING_EN, label: "Read this page in English" }],
@@ -557,7 +557,7 @@ const landingEs: WebAiServicePage = {
   projectsHeading: "Trabajo web ya construido",
   projectsLead: "Cada tarjeta abre la página del portafolio con lo que incluyó ese proyecto.",
   projects: [
-    { href: "/es/portafolio/flas-concierge", title: "Fort Lauderdale Auto Sale (Concierge IA FLAS)", fact: "Sitio web de concesionario con calculadoras de financiamiento, filtro de inventario y captura de clientes." },
+    { href: "/es/portafolio/flas-concierge", title: "Fort Lauderdale Auto Sales (Concierge IA FLAS)", fact: "Sitio web de concesionario con calculadoras de financiamiento, filtro de inventario y captura de clientes." },
     { href: "/es/portafolio/gains-from-geebs", title: "Gains From Geebs Web App y bot de IA para Instagram DM", fact: "Plataforma de fitness interactiva con calculadoras y consultas de entrenamiento." },
     { href: "/es/portafolio/titanforge", title: "Plataforma TitanForge y bot de IA", fact: "Plataforma web a medida con registro de clientes y reservas al instante." },
     { href: "/es/portafolio/front-line-auto", title: "Frontline Auto Repair y Concierge IA de Servicio", fact: "Sitio web de taller mecánico con reservas de servicio y atención bilingüe." },

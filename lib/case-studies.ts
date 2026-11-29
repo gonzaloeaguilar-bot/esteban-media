@@ -698,9 +698,9 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
   {
     id: "flas-concierge",
     en: {
-      title: "Fort Lauderdale Auto Sale: Dealership Web Architecture & Conversational AI Concierge",
+      title: "Fort Lauderdale Auto Sales: Dealership Web Architecture & Conversational AI Concierge",
       metadataTitle: "FLAS Case Study | Auto Dealership Web Design & AI Concierge",
-      client: "Fort Lauderdale Auto Sale (FLAS)",
+      client: "Fort Lauderdale Auto Sales (FLAS)",
       summary:
         "A full-stack web architecture and conversational AI concierge system engineered for an independent Buy-Here-Pay-Here automotive dealership in Fort Lauderdale, Broward County.",
       metaDescription:
@@ -711,15 +711,15 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
       location: "Fort Lauderdale, Broward County, Florida",
       deliverables: "Custom high-performance responsive web system, 24/7 AI financing concierge bot, inventory filtering UI",
       answer: {
-        question: "What was built for Fort Lauderdale Auto Sale (FLAS)?",
+        question: "What was built for Fort Lauderdale Auto Sales (FLAS)?",
         text:
-          "For Fort Lauderdale Auto Sale (FLAS), an independent buy-here-pay-here dealership in Broward County, the work in 2026 was a full website plus a conversational AI concierge. The site is a mobile-first, responsive Next.js system with a structured vehicle catalog and inventory filtering. The concierge answers inventory and financing questions around the clock, and the intake handles shoppers in English and in Spanish. The role listed for this project is web designer and AI systems integrator, covering the web architecture and the concierge integration. Dealership management published a public Google Business review about the communication and the web work, and that review is the only client verification this page cites. No traffic, lead or sales figures are claimed here.",
+          "For Fort Lauderdale Auto Sales (FLAS), an independent buy-here-pay-here dealership in Broward County, the work in 2026 was a full website plus a conversational AI concierge. The site is a mobile-first, responsive Next.js system with a structured vehicle catalog and inventory filtering. The concierge answers inventory and financing questions around the clock, and the intake handles shoppers in English and in Spanish. The role listed for this project is web designer and AI systems integrator, covering the web architecture and the concierge integration. Dealership management published a public Google Business review about the communication and the web work, and that review is the only client verification this page cites. No traffic, lead or sales figures are claimed here.",
       },
-      mediaUrl: "https://fortlauderdaleautosale.com",
+      mediaUrl: "https://www.fortlauderdaleautosales.com",
       posterUrl: "/portfolio/ai-lead-automation.jpg",
-      websiteUrl: "https://fortlauderdaleautosale.com",
+      websiteUrl: "https://www.fortlauderdaleautosales.com",
       reviewUrl: "https://maps.google.com/?cid=17781033282245239999",
-      reviewNote: "The dealership has published a verified public Google Business review praising the communication and web implementation.",
+      reviewNote: "The dealership left a public Google review (August 2026): \"Esteban has done great Media work for our company i highly recommend him for any project you have hes highly knowledgeable and very detail oriented.\"",
       serviceLink: {
         href: "/services/website-design-fort-lauderdale",
         label: "Website Design & AI Chatbots Service",
@@ -751,13 +751,13 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
         {
           heading: "Client Context & Independent Dealership Workflow",
           paragraphs: [
-            "Fort Lauderdale Auto Sale (FLAS) is an established independent automotive dealership operating on South Federal Highway in Fort Lauderdale. The dealership specializes in quality pre-owned vehicles with flexible Buy-Here-Pay-Here (BHPH) financing tailored to local South Florida commuters and families. In competitive local markets, car buyers predominantly browse vehicle inventory on mobile devices outside standard business hours.",
+            "Fort Lauderdale Auto Sales (FLAS) is an independent automotive dealership in Oakland Park, next to Fort Lauderdale in Broward County. The dealership specializes in quality pre-owned vehicles with flexible Buy-Here-Pay-Here (BHPH) financing tailored to local South Florida commuters and families. In competitive local markets, car buyers predominantly browse vehicle inventory on mobile devices outside standard business hours.",
             "Traditional dealership websites often rely on bloated third-party template platforms laden with intrusive popups, slow loading speeds, and complex multi-page financing forms that cause prospective car buyers to abandon their inquiry before submitting. FLAS needed a clean, ultra-responsive web platform that would load instantly on smartphones and provide immediate answers to customer questions about inventory availability, down payment requirements, and financing qualifications.",
             "Esteban designed and built the complete web system, pairing modern web architecture with a custom conversational AI concierge engine to streamline customer intake day and night.",
           ],
           callout: {
             title: "Verified Client Relationship",
-            text: "FLAS is an active commercial client in Fort Lauderdale. Management published a public Google review on their Google profile confirming the quality of the web and communication implementation.",
+            text: "FLAS is an active client in Broward County. The dealership left a public Google review in August 2026 recommending Esteban for his media work, knowledge and attention to detail.",
           },
         },
         {
@@ -797,9 +797,9 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
       ],
     },
     es: {
-      title: "Fort Lauderdale Auto Sale: Arquitectura Web para Concesionario e Integración de Concierge con IA",
+      title: "Fort Lauderdale Auto Sales: Arquitectura Web para Concesionario e Integración de Concierge con IA",
       metadataTitle: "Caso de Estudio FLAS | Diseño Web Automotriz y Concierge IA",
-      client: "Fort Lauderdale Auto Sale (FLAS)",
+      client: "Fort Lauderdale Auto Sales (FLAS)",
       summary:
         "Arquitectura web y sistema de concierge con IA conversacional desarrollado para un concesionario independiente Buy-Here-Pay-Here en Fort Lauderdale, Broward County.",
       metaDescription:
@@ -810,15 +810,15 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
       location: "Fort Lauderdale, Broward County, Florida",
       deliverables: "Sistema web responsivo de alto rendimiento, bot concierge de IA para consultas 24/7, catálogo de inventario",
       answer: {
-        question: "¿Qué se construyó para Fort Lauderdale Auto Sale (FLAS)?",
+        question: "¿Qué se construyó para Fort Lauderdale Auto Sales (FLAS)?",
         text:
-          "Para Fort Lauderdale Auto Sale (FLAS), un concesionario independiente de autos con financiamiento buy-here-pay-here en Broward County, el trabajo en 2026 fue un sitio web completo más un concierge conversacional con IA. El sitio es un sistema responsivo pensado primero para el celular, hecho en Next.js, con un catálogo estructurado de vehículos y filtros de inventario. El concierge responde preguntas sobre inventario y financiamiento a cualquier hora, y la atención recibe a compradores en inglés y en español. El rol de este proyecto es diseñador web e integrador de sistemas con IA, que cubre la arquitectura web y la integración del concierge. La gerencia del concesionario publicó una reseña pública en Google Business sobre la atención y el trabajo web, y esa reseña es la única verificación del cliente que cita esta página. Aquí no se declaran cifras de tráfico, prospectos ni ventas.",
+          "Para Fort Lauderdale Auto Sales (FLAS), un concesionario independiente de autos con financiamiento buy-here-pay-here en Broward County, el trabajo en 2026 fue un sitio web completo más un concierge conversacional con IA. El sitio es un sistema responsivo pensado primero para el celular, hecho en Next.js, con un catálogo estructurado de vehículos y filtros de inventario. El concierge responde preguntas sobre inventario y financiamiento a cualquier hora, y la atención recibe a compradores en inglés y en español. El rol de este proyecto es diseñador web e integrador de sistemas con IA, que cubre la arquitectura web y la integración del concierge. La gerencia del concesionario publicó una reseña pública en Google Business sobre la atención y el trabajo web, y esa reseña es la única verificación del cliente que cita esta página. Aquí no se declaran cifras de tráfico, prospectos ni ventas.",
       },
-      mediaUrl: "https://fortlauderdaleautosale.com",
+      mediaUrl: "https://www.fortlauderdaleautosales.com",
       posterUrl: "/portfolio/ai-lead-automation.jpg",
-      websiteUrl: "https://fortlauderdaleautosale.com",
+      websiteUrl: "https://www.fortlauderdaleautosales.com",
       reviewUrl: "https://maps.google.com/?cid=17781033282245239999",
-      reviewNote: "El concesionario publicó una reseña pública en su perfil de Google Business destacando la atención y el desarrollo web.",
+      reviewNote: "El concesionario dejó una reseña pública en Google (agosto de 2026) que destaca el trabajo de medios de Esteban, su conocimiento y su atención al detalle.",
       serviceLink: {
         href: "/es/diseno-web-fort-lauderdale",
         label: "Servicio de Diseño Web y Chatbots con IA",
@@ -850,13 +850,13 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
         {
           heading: "Contexto del Cliente y Flujo de Trabajo Comercial",
           paragraphs: [
-            "Fort Lauderdale Auto Sale (FLAS) es un concesionario de autos usados ubicado en South Federal Highway en Fort Lauderdale. El negocio se especializa en vehículos accesibles con financiamiento directo Buy-Here-Pay-Here (BHPH) para trabajadores y familias en Broward y Miami-Dade. En el sector automotriz local, la gran mayoría de compradores busca inventario desde sus teléfonos inteligentes en horarios no laborables.",
+            "Fort Lauderdale Auto Sales (FLAS) es un concesionario independiente de autos usados en Oakland Park, junto a Fort Lauderdale, en Broward County. El negocio se especializa en vehículos accesibles con financiamiento directo Buy-Here-Pay-Here (BHPH) para trabajadores y familias en Broward y Miami-Dade. En el sector automotriz local, la gran mayoría de compradores busca inventario desde sus teléfonos inteligentes en horarios no laborables.",
             "Muchas páginas web de concesionarios tradicionales sufren de lentitud, plantillas sobrecargadas y formularios extensos que desaniman al usuario antes de enviar una consulta. FLAS necesitaba una presencia digital limpia, ultrarrápida en móviles y capaz de responder de inmediato dudas sobre vehículos disponibles, pago inicial y requisitos de financiamiento.",
             "Esteban diseñó e implementó la arquitectura web completa, integrando un concierge de IA conversacional para atender consultas de clientes durante el día y la noche.",
           ],
           callout: {
             title: "Relación Comercial Verificada",
-            text: "FLAS es un cliente activo en Fort Lauderdale. Su gerencia publicó una reseña en su perfil de Google confirmando la calidad y comunicación en el proyecto web.",
+            text: "FLAS es un cliente activo en Broward County. El concesionario dejó una reseña pública en Google en agosto de 2026 que recomienda a Esteban por su trabajo de medios, su conocimiento y su atención al detalle.",
           },
         },
         {
@@ -1575,7 +1575,7 @@ export const caseStudiesIndexCopy = {
       {
         question: "What is in a case study on this site?",
         text:
-          "A case study here is a written breakdown of one delivered project, longer than the portfolio entry for the same video or site. Each one states the client, the role Esteban actually performed, the year and place where known, the deliverables, the problems that shaped the work, and the scoping questions a comparable project would start with. The website cases include Fort Lauderdale Auto Sale, Gains From Geebs, Caro Sells Miami, DuPont International Realty Florida and The Great Reviewer. The production and design cases keep their own role boundaries, including past agency work. Where the role was partial, the page says so; where a site is live but its business result is not measured, the page says that too.",
+          "A case study here is a written breakdown of one delivered project, longer than the portfolio entry for the same video or site. Each one states the client, the role Esteban actually performed, the year and place where known, the deliverables, the problems that shaped the work, and the scoping questions a comparable project would start with. The website cases include Fort Lauderdale Auto Sales, Gains From Geebs, Caro Sells Miami, DuPont International Realty Florida and The Great Reviewer. The production and design cases keep their own role boundaries, including past agency work. Where the role was partial, the page says so; where a site is live but its business result is not measured, the page says that too.",
       },
       {
         question: "Which case study is closest to your project?",
@@ -1629,7 +1629,7 @@ export const caseStudiesIndexCopy = {
       {
         question: "¿Qué incluye un caso de estudio en este sitio?",
         text:
-          "Un caso de estudio aquí es el desglose escrito de un proyecto entregado, más largo que la ficha del mismo video o sitio en el portafolio. Cada uno indica el cliente, el rol que Esteban realmente cumplió, el año y el lugar cuando se conocen, los entregables, los problemas que marcaron el trabajo y las preguntas de alcance con las que empezaría un proyecto parecido. Los casos web incluyen Fort Lauderdale Auto Sale, Gains From Geebs, Caro Sells Miami, DuPont International Realty Florida y The Great Reviewer. Los casos de producción y diseño conservan sus propios límites de rol, incluido el trabajo previo para agencias. Cuando el rol fue parcial, la página lo dice; cuando un sitio está activo pero no hay resultado comercial medido, también lo dice.",
+          "Un caso de estudio aquí es el desglose escrito de un proyecto entregado, más largo que la ficha del mismo video o sitio en el portafolio. Cada uno indica el cliente, el rol que Esteban realmente cumplió, el año y el lugar cuando se conocen, los entregables, los problemas que marcaron el trabajo y las preguntas de alcance con las que empezaría un proyecto parecido. Los casos web incluyen Fort Lauderdale Auto Sales, Gains From Geebs, Caro Sells Miami, DuPont International Realty Florida y The Great Reviewer. Los casos de producción y diseño conservan sus propios límites de rol, incluido el trabajo previo para agencias. Cuando el rol fue parcial, la página lo dice; cuando un sitio está activo pero no hay resultado comercial medido, también lo dice.",
       },
       {
         question: "¿Qué caso de estudio se parece más a tu proyecto?",
