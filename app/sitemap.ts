@@ -31,10 +31,11 @@ import { restaurantIgStudyPaths } from "@/lib/restaurant-ig-study";
  * five daily tool pairs, the two case-study hubs, /lens and /fort-lauderdale.
  */
 export const inventoryAdditions20261010Paths: readonly string[] = [
-  ...growthSystems.flatMap((system) => [
-    `/services/${system.slug}`,
-    `/es/${system.spanishSlug}`,
-  ]),
+  // Growth-system pairs merged by owner order 2026-11-29 (funnel audit,
+  // operations automation) 301 to their targets and leave this list.
+  ...growthSystems
+    .flatMap((system) => [`/services/${system.slug}`, `/es/${system.spanishSlug}`])
+    .filter((path) => !isConsolidatedPath(path)),
   "/daily-publish-prompt",
   "/daily-hook-planner",
   "/daily-shot-list-planner",

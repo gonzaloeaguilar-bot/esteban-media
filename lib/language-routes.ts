@@ -18,8 +18,6 @@ export const pairedLanguageRoutes: Record<string, string> = {
   "/services/conversion-websites": "/es/sitios-web-de-conversion",
   "/services/ai-lead-capture-automation": "/es/captura-y-automatizacion-de-clientes-con-ia",
   "/services/local-presence-seo": "/es/presencia-local-seo",
-  "/services/growth-funnel-audit": "/es/auditoria-de-funnel-y-datos",
-  "/services/custom-operations-automation": "/es/automatizacion-de-operaciones",
   "/services/creative-production": "/es/produccion-creativa",
   "/services/website-design-fort-lauderdale": "/es/diseno-web-fort-lauderdale",
   "/services/ai-chatbot-for-small-business": "/es/chatbot-con-ia-para-negocios",

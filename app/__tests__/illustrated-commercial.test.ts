@@ -39,7 +39,7 @@ describe.each(["en", "es"] as const)("illustrated commercial content (%s)", loca
       expect(html).toContain(escape(scene.preparation));
       return createHash("sha256").update(readFileSync(`public${scene.image}`)).digest("hex");
     });
-    expect(new Set(hashes).size).toBe(6);
+    expect(new Set(hashes).size).toBe(4); // audit + operations-automation offers retired 2026-11-29
     expect(html).toContain("<noscript>");
     expect(html).toContain(locale === "es" ? "Ilustraciones conceptuales creadas con IA." : "Concept illustrations created with AI.");
   });

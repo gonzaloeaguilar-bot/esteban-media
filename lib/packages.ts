@@ -217,8 +217,6 @@ const COPY: Record<Locale, Copy> = {
         { id: "kickstarter", title: "Video comercial o demo de producto", note: `Demo básico ${usd(COMMERCIAL_VIDEO_TIERS.basic.from)} · Video de marca ${usd(COMMERCIAL_VIDEO_TIERS.brandNarrative.from)} · Actores y estudio ${usd(COMMERCIAL_VIDEO_TIERS.actorsAndStudio.fromMin)}+`, href: "/es/editor-de-video-para-campanas-de-crowdfunding", icon: "camera" },
         { id: "mejora", title: "Mejora de fotos con IA", note: "Inmobiliaria y producto", href: "/es/fotos-con-ia-para-bienes-raices-miami", icon: "wand" },
         { id: "seo", title: "SEO local y visibilidad en buscadores de IA", href: "/es/presencia-local-seo", icon: "map" },
-        { id: "auditoria", title: "Auditoría de sitio, embudo y competencia", href: "/es/auditoria-de-funnel-y-datos", icon: "gauge" },
-        { id: "automatizacion", title: "Automatización de operaciones", note: "Integraciones y reportes", href: "/es/automatizacion-de-operaciones", icon: "workflow" },
       ],
     },
     process: {
@@ -273,8 +271,6 @@ const COPY: Record<Locale, Copy> = {
         { id: "kickstarter", title: "Commercial video or product demo", note: `Basic demo ${usd(COMMERCIAL_VIDEO_TIERS.basic.from)} · Brand film ${usd(COMMERCIAL_VIDEO_TIERS.brandNarrative.from)} · Actors and studio ${usd(COMMERCIAL_VIDEO_TIERS.actorsAndStudio.fromMin)}+`, href: "/services/crowdfunding-video-editor-miami", icon: "camera" },
         { id: "mejora", title: "AI photo enhancement", note: "Real estate and product", href: "/services/ai-real-estate-photo-enhancement", icon: "wand" },
         { id: "seo", title: "Local SEO and AI-search visibility", href: "/services/local-presence-seo", icon: "map" },
-        { id: "auditoria", title: "Website, funnel and competitor audit", href: "/services/growth-funnel-audit", icon: "gauge" },
-        { id: "automatizacion", title: "Operations automation", note: "Integrations and reporting", href: "/services/custom-operations-automation", icon: "workflow" },
       ],
     },
     process: {

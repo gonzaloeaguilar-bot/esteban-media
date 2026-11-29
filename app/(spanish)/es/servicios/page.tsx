@@ -31,8 +31,6 @@ const pilaresGrowth = [
   { titulo: "Sitios web que venden", detalle: "Sitios pensados para el celular y páginas enfocadas en una oferta, una forma clara de consultar y contenido listo para publicar.", icono: Laptop, href: "/es/sitios-web-de-conversion" },
   { titulo: "Captura y seguimiento con IA", detalle: "Chatbots y flujos de mensajes, correo y SMS que llevan cada consulta al siguiente paso. El consentimiento y los accesos se confirman antes de lanzar.", icono: Bot, href: "/es/captura-y-automatizacion-de-clientes-con-ia" },
   { titulo: "Presencia local", detalle: "Un plan para Google Business Profile, Maps, Apple, Yelp, marketplaces de industria y páginas que explican claramente un servicio local.", icono: MapPin, href: "/es/presencia-local-seo" },
-  { titulo: "Auditoría de datos y embudo", detalle: "Revisamos el recorrido del cliente, la medición y el trabajo manual antes de decidir qué construir primero.", icono: ChartLine, href: "/es/auditoria-de-funnel-y-datos" },
-  { titulo: "Automatización de operaciones", detalle: "Integraciones, reportes y operaciones asistidas por IA conectadas a herramientas aprobadas y con escalación humana.", icono: Workflow, href: "/es/automatizacion-de-operaciones" },
   { titulo: "Producción creativa", detalle: "Video, fotografía, edición y contenido para redes que le dan a tu web, tus campañas y tu seguimiento algo valioso que mostrar.", icono: ClipboardCheck, href: "/es/produccion-creativa" },
 ];
 

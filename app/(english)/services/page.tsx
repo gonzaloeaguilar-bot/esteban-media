@@ -91,20 +91,6 @@ const growthPillars = [
     href: "/services/local-presence-seo",
   },
   {
-    title: "Data & measurement audit",
-    detail:
-      "Audit the current journey, measurement, handoffs, and manual work before deciding which system should be built first.",
-    icon: ChartLine,
-    href: "/services/growth-funnel-audit",
-  },
-  {
-    title: "Custom operations automation",
-    detail:
-      "Project-scoped integrations, reporting workflows, and AI-assisted operations that connect approved tools and keep a human escalation path.",
-    icon: Workflow,
-    href: "/services/custom-operations-automation",
-  },
-  {
     title: "Creative production",
     detail:
       "Video, photography, editing, and social assets that give the website, campaigns, and follow-up system something worth converting around.",
