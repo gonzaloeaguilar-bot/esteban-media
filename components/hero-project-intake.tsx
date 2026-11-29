@@ -156,7 +156,6 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
           name="phone"
           type="tel"
           autoComplete="tel"
-          required
           value={phone}
           onChange={(event) => setPhone(event.target.value)}
           className="mt-1.5 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-3 text-base text-white placeholder:text-[#d8d0c7] focus:border-[#f0b384] focus:outline-none"
