@@ -1049,7 +1049,7 @@ const nicheWave8Pages: SpanishNichePage[] = [
     description:
       "Película de momentos destacados y clips para redes de tu quinceañera en Miami, Hialeah y Fort Lauderdale. Edición de tu material y grabación en el lugar como servicio adicional.",
     metaDescription:
-      "Video de momentos destacados y clips para redes de tu quinceañera en Miami y Fort Lauderdale. Esteban edita tu material; grabar en el lugar es un adicional.",
+      "Video de momentos destacados y clips para redes de tu quinceañera en Miami, Hialeah y Fort Lauderdale. Esteban edita tu material; grabar en el lugar es un adicional.",
     eyebrow: "Quinceañeras / Familias / Celebraciones",
     h1: "El video de la quinceañera: la película de la noche y los clips para redes.",
     lead:
