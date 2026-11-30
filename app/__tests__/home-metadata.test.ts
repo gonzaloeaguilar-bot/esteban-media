@@ -18,7 +18,7 @@ describe("localized home metadata", () => {
   it("publishes concise English and Spanish root metadata with brand entity", () => {
     expect(englishRootMetadata).toMatchObject({
       title: {
-        default: `Esteban Moreno | Video Editor in Fort Lauderdale | ${site.name}`,
+        default: `Video Editor in Fort Lauderdale · Editor de video en español | ${site.name}`,
         template: `%s | ${site.name}`,
       },
       description: site.description,

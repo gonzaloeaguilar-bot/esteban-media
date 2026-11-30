@@ -231,9 +231,12 @@ export const metadata = buildPageMetadata({
   // 2026-10-28: GSC Aug-Oct shows "reel editor fort lauderdale" (11 impr, pos 9.1)
   // and "editor de reels fort lauderdale" (15 impr, pos 11.5) with 0 clicks on
   // this page; the title did not say "reel editor" and the snippet answered nothing.
-  title: "Reels Editor in Fort Lauderdale",
+  // 2026-11-30: GSC 11-02..11-28 "editor de reels fort lauderdale" 35 impr, pos 9.3,
+  // 0 clicks on THIS English page (Google serves en-US to English-set browsers)
+  // while /es/editor-de-reels-fort-lauderdale sits at pos 75. Say it in Spanish too.
+  title: "Reels Editor in Fort Lauderdale · Editor de Reels en español",
   description:
-    `Fort Lauderdale Reels editor for businesses with clips already filmed: Instagram Reels, TikTok and Shorts with readable captions and one clear action. From ${usd(SHORT_FORM.perVideoFrom)} a video.`,
+    `Fort Lauderdale Reels editor for clips you already filmed: Reels, TikTok and Shorts with readable captions. From ${usd(SHORT_FORM.perVideoFrom)} a video. Editor de Reels en español.`,
   path: content.path,
   locale: "en",
 });
