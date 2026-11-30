@@ -46,7 +46,7 @@ describe("site contact details", () => {
 
   it("keeps homepage descriptions concise and source-faithful", () => {
     expect(site.description).toBe(
-      "Esteban Moreno Media: video editing, AI-assisted content and social planning. Fort Lauderdale base; Spanish-first, fluent English available.",
+      "Esteban Moreno Media: bilingual video editor in Fort Lauderdale for Reels, events and real estate. Editor de video en español e inglés. Fast written quote.",
     );
     expect(spanishSite.description).toBe(
       "Esteban Moreno Media: edición de video, contenido con IA y producción para redes en South Florida. En español y en inglés. Fort Lauderdale — cotiza rápido.",

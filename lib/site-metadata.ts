@@ -136,7 +136,7 @@ function buildRootMetadata(locale: "en" | "es"): Metadata {
   // Sistemas de Growth..."); appending site.name again double-branded /es.
   const title = isSpanish
     ? spanishSite.title
-    : `Esteban Moreno | Video Editor in Fort Lauderdale | ${site.name}`;
+    : `Video Editor in Fort Lauderdale · Editor de video en español | ${site.name}`;
   const description = isSpanish ? spanishSite.description : site.description;
 
   return {
