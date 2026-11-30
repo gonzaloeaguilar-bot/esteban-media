@@ -587,6 +587,38 @@ export const REVISION_ROUNDS = {
   filmOrProject: 150,
 } as const;
 
+/**
+ * Prices derived 2026-11-29 on the agency's instruction ("derive the
+ * missing prices from what we already have, and less than market competitors").
+ * Each is built from rates above and priced under the named South Florida
+ * competitor that AI answers ranked first (Perplexity, 2026-11-29):
+ * - listingReel $199: vertical reel up to 60 s, up to 1 hour at the property;
+ *   = lowest photo tier; under V1 Real Estate Photography's $250 reel.
+ * - listingWalkthrough $349: horizontal walkthrough + vertical cut, up to 2 hours
+ *   on site; from premiumListingVideoPerMinute x 2 cuts; under V1 $400 / Presence $600.
+ * - eventDay $1,800: up to 8 hours filming + 1-2 min recap + 5 interview/speaker
+ *   clips + raw 4K files; = fullDay 900 + youtube band low 450 + 5 x 100 (1,850)
+ *   rounded down; under VIDEO DEPT.'s $2,900 conference day / $3,000 package.
+ * - productVideo $300 per product, 3-product minimum: one half-day shoot at the
+ *   client's location; halfDay 500 / 3 + 100 edit = ~267; under Shootify $350.
+ * - contentDay $1,500: up to 8 hours filming + 10 edited vertical videos with
+ *   English/Spanish captions; fullDay 900 + 10 x 100 (1,900) bundled. Under Home &
+ *   Yacht Marketing's Content Day ($1,200 for 3 videos = $400/video, read on
+ *   homeandyachtmarketing.com/video-production 2026-11-29): here $150/video.
+ * Vault: client-esteban-media/wiki/esteban-win-all-50-plan-2026-11-29.
+ */
+export const DERIVED_PRICES = {
+  listingReel: 199,
+  listingReelMaxSeconds: 60,
+  listingWalkthrough: 349,
+  eventDay: 1800,
+  eventDayClips: 5,
+  productVideoPerProduct: 300,
+  productVideoMinimum: 3,
+  contentDay: 1500,
+  contentDayVideos: 10,
+} as const;
+
 /** Bilingual subtitling, sold per short video or per minute of long-form. */
 export const SUBTITLING_PRICES = {
   perShortVideo: 50,

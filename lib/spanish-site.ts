@@ -12,7 +12,7 @@ import { isConsolidatedPath } from "@/lib/consolidation";
 import { eventLanguageAlternates } from "@/lib/events";
 import { packageRoutes } from "@/lib/package-routes";
 import type { LucideIcon } from "lucide-react";
-import { AI_COMMERCIAL, aiCommercialPriceText, ARRANQUE_WEEKLY_OPTIONS, ARRANQUE_WEEKLY_TERMS, RAW_FILMING_RATES, CELEBRATION_FILM_BUNDLES, CREW_RECORDING_RATES, EXPANSION_SERVICES, FILMING_RATES, PACKAGE_PRICES, PRICING_BANDS, RESTAURANT_PROMO, SHORT_FORM, WEDDING_PACKAGES, filmingPriceText, priceTermsText, shortFormPriceText, shortFormWeeklyText, turnaroundFor, usd } from "@/lib/pricing";
+import { AI_COMMERCIAL, aiCommercialPriceText, ARRANQUE_WEEKLY_OPTIONS, ARRANQUE_WEEKLY_TERMS, RAW_FILMING_RATES, CELEBRATION_FILM_BUNDLES, CREW_RECORDING_RATES, EXPANSION_SERVICES, FILMING_RATES, PACKAGE_PRICES, PRICING_BANDS, RESTAURANT_PROMO, SHORT_FORM, WEDDING_PACKAGES, filmingPriceText, priceTermsText, shortFormPriceText, shortFormWeeklyText, turnaroundFor, usd, DERIVED_PRICES } from "@/lib/pricing";
 import {
   Anchor,
   Building2,
@@ -2957,7 +2957,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     eyebrow: "Eventos Corporativos Fort Lauderdale",
     h1: "Videografía y edición para conferencias y eventos en Fort Lauderdale.",
     lead:
-      `Esteban Moreno Media graba y edita video de convenciones, reuniones empresariales y conferencias en Fort Lauderdale y el Condado de Broward. En ${FITCE_BOOKING.monthYear.es} grabó FITCE, la Florida International Trade and Cultural Expo, en el Centro de Convenciones del Condado de Broward: ocho horas en el lugar, con los archivos originales en 4K entregados por Google Drive.`,
+      `Esteban Moreno Media graba y edita video de convenciones, reuniones empresariales y conferencias en Fort Lauderdale y el Condado de Broward. En ${FITCE_BOOKING.monthYear.es} grabó FITCE, la Florida International Trade and Cultural Expo, en el Centro de Convenciones del Condado de Broward: ocho horas en el lugar, con los archivos originales en 4K entregados por Google Drive. El paquete de día de evento (jornada completa de grabación, resumen de 1 a 2 minutos, ${DERIVED_PRICES.eventDayClips} clips de entrevistas y los archivos originales) cuesta ${usd(DERIVED_PRICES.eventDay)}.`,
     keyword: "video de eventos corporativos en Fort Lauderdale",
     location: "Fort Lauderdale / Broward",
     availability: "confirmed",
@@ -3384,7 +3384,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     eyebrow: "Lote de Contenido / Redes Sociales",
     h1: "Jornadas de grabación de contenido en lote para marcas en Miami.",
     lead:
-      "Produce un mes de videos para redes en una sola sesión de rodaje con cámara profesional, iluminación suave y sonido inalámbrico.",
+      `Esteban Moreno Media graba una jornada completa de contenido para marcas en Miami y Broward y entrega ${DERIVED_PRICES.contentDayVideos} videos verticales editados con subtítulos en español o inglés por ${usd(DERIVED_PRICES.contentDay)}: un mes de publicaciones de una sola sesión, con sonido inalámbrico y dirección frente a cámara.`,
     keyword: "videógrafo para día de contenido en Miami",
     location: "Miami-Dade / Broward",
     availability: "confirmed",
