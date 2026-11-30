@@ -2139,7 +2139,7 @@ export const PORTED_SERVICE_FAQS: Readonly<Record<string, readonly ServiceFaq[]>
     {
       question: "Where is Amazon product filming conducted in Miami?",
       answer:
-        "Filming takes place on clean cyclorama studio backdrops in Miami, tabletop lighting stages, or practical lifestyle environments across South Florida.",
+        "Filming takes place at your location in South Florida: a clean tabletop setup for product shots, or the practical lifestyle spaces where the product is used.",
     },
   ],
   "/services/cosmetics-product-video-miami": [

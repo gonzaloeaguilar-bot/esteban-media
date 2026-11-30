@@ -21,7 +21,7 @@ import { COMMERCIAL_VIDEO_TIERS, DERIVED_PRICES, PACKAGE_PRICES, usd } from "@/l
 export const metadata = buildPageMetadata({
   title: "Amazon Product Video Miami",
   description:
-    "Amazon product video production in Miami: white cyclorama studio filming, unboxing demonstrations, 16:9 main listing videos, and vertical Amazon Inspire clips.",
+    "Amazon product video production in Miami: filming at your location, unboxing demonstrations, 16:9 main listing videos, and vertical Amazon Inspire clips.",
   path: "/services/amazon-product-video-production-miami",
   locale: "en",
 });
@@ -38,7 +38,7 @@ export default function AmazonProductVideoMiamiPage() {
         path: "/services/amazon-product-video-production-miami",
         name: "Amazon Product Video Miami",
         description:
-          "Amazon product video production, Brand Store showcase films, and vertical Inspire product reels filmed on studio cycloramas in Miami.",
+          "Amazon product video production, Brand Store showcase films, and vertical Inspire product reels filmed at the client's location in Miami.",
         crumb: "Amazon Product Video Miami",
       }),
       {
