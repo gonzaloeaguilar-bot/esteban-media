@@ -15,6 +15,8 @@
 export const FITCE_BOOKING = {
   date: { en: "November 19, 2026", es: "19 de noviembre de 2026" },
   monthYear: { en: "November 2026", es: "noviembre de 2026" },
+  venue: { en: "the Broward County Convention Center", es: "el Centro de Convenciones del Condado de Broward" },
+  hoursOnLocation: 8,
   client: {
     en: "an e-commerce consultant who works with Latin American brands entering the US market",
     es: "un consultor de e-commerce que trabaja con marcas latinoamericanas que entran al mercado de Estados Unidos",
