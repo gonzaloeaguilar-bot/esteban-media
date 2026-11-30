@@ -106,7 +106,7 @@ export const REAL_ESTATE_MEDIA = {
     },
     {
       id: "listing-reel",
-      name: { en: "Vertical listing reel (up to 60 seconds)", es: "Reel vertical de la propiedad (hasta 60 segundos)" },
+      name: { en: `Vertical listing reel (up to ${DERIVED_PRICES.listingReelMaxSeconds} seconds)`, es: `Reel vertical de la propiedad (hasta ${DERIVED_PRICES.listingReelMaxSeconds} segundos)` },
       amount: DERIVED_PRICES.listingReel,
     },
     {
