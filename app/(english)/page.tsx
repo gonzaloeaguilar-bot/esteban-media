@@ -35,12 +35,15 @@ export const metadata: Metadata = {
   // Read the same three queries in GSC after 2026-11-06. If clicks are still
   // zero, the snippet was not the constraint and this should be reverted rather
   // than iterated: 0.8 impressions a day cannot carry more work than this.
+  // 2026-11-30: GSC 11-02..11-28 "editor de video fort lauderdale" shows this
+  // English page at pos 2.7 (36 impr, 0 clicks). Spanish searchers see an English
+  // snippet; say "en español" in it. Measure the same query 14/28 days after merge.
   title: {
     absolute:
-      "Video Editor in Fort Lauderdale | Esteban Moreno Media",
+      "Video Editor in Fort Lauderdale · Editor de video en español | Esteban Moreno Media",
   },
   description:
-    "Video editor in Fort Lauderdale for editing, local capture and social content. Spanish-first; fluent English available.",
+    "Video editor in Fort Lauderdale for Reels, events and real estate. Bilingual: editor de video en español e inglés.",
   // Next REPLACES a nested openGraph/twitter object instead of merging it with
   // the root layout's, so spreading the root defaults is what keeps og:image,
   // og:url, og:type, og:site_name, og:locale and the large twitter card on "/".
@@ -48,15 +51,15 @@ export const metadata: Metadata = {
   // with no image and a "summary" card (SEO/GEO audit 2026-10-10, finding 1).
   openGraph: {
     ...englishRootMetadata.openGraph,
-    title: "Video Editor in Fort Lauderdale | Esteban Moreno Media",
+    title: "Video Editor in Fort Lauderdale · Editor de video en español | Esteban Moreno Media",
     description:
-      "Video editor in Fort Lauderdale for editing, local capture and social content. Spanish-first; fluent English available.",
+      "Video editor in Fort Lauderdale for Reels, events and real estate. Bilingual: editor de video en español e inglés.",
   },
   twitter: {
     ...englishRootMetadata.twitter,
-    title: "Video Editor in Fort Lauderdale | Esteban Moreno Media",
+    title: "Video Editor in Fort Lauderdale · Editor de video en español | Esteban Moreno Media",
     description:
-      "Video editor in Fort Lauderdale for editing, local capture and social content. Spanish-first; fluent English available.",
+      "Video editor in Fort Lauderdale for Reels, events and real estate. Bilingual: editor de video en español e inglés.",
   },
 };
 
