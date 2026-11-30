@@ -1144,11 +1144,11 @@ export const AMAZON_PRODUCT_DEEP_DIVE: DeepDive = {
 
 export const COSMETICS_PRODUCT_DEEP_DIVE: DeepDive = {
   id: "cosmetics-product-video",
-  title: "How does studio macro cinematography showcase cosmetics and skincare in Miami?",
+  title: "How does close-up product video showcase cosmetics and skincare in Miami?",
   destinations: "Macro pipette drips, velvety cream textures, true skin tones, and short-form ad reels.",
   sections: [
     {
-      heading: "How does studio macro cinematography showcase cosmetics and skincare in Miami?",
+      heading: "How does close-up product video showcase cosmetics and skincare in Miami?",
       paragraphs: [
         "Cosmetics labels, clean skincare brands, and beauty product founders across Miami Beach, Wynwood, and Downtown Miami rely on close-up product video to capture the radiant texture, viscosity, and application of beauty formulations. Flat product photography cannot convey the velvety richness of moisturizing creams, the fluid suspension of facial serums, or the pearlescent finish of liquid highlighters. Esteban films beauty products in close-up at your location, with soft, even lighting, so the texture reads clearly on a phone screen. Camera passes capture pipette dropper drips, cream swirls, gentle pump disbursements, and smooth on-skin absorption under flattering daylight-balanced lighting. Every shoot preserves natural, pore-accurate skin tones while preventing harsh specular reflections on cosmetic glass bottles and metallic packaging. For related luxury product cinematography, explore our [luxury watch video Miami](/services/luxury-watch-video-miami); to review production day rates, visit our [pricing page](/pricing).",
       ],
