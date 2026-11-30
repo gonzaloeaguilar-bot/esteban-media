@@ -125,7 +125,7 @@ describe("services config", () => {
     expect(REAL_ESTATE_MEDIA.photography.map((t) => t.amount)).toEqual([
       199, 249, 299, 399, 499, null,
     ]);
-    expect(REAL_ESTATE_MEDIA.addOns.map((a) => a.amount)).toEqual([99, 149, 200]);
+    expect(REAL_ESTATE_MEDIA.addOns.map((a) => a.amount)).toEqual([99, 149, 200, 199, 349]); // +listing reel and walkthrough, derived 2026-11-29 (lib/pricing.ts DERIVED_PRICES)
     expect(REAL_ESTATE_MEDIA.fees.map((f) => f.amount)).toEqual([75, 100]);
   });
 

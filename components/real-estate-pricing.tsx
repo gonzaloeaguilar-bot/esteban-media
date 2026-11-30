@@ -63,9 +63,11 @@ export function realEstateDirectAnswer(locale: Locale): string {
   };
   const drone = addOn("drone-photography");
   const video = addOn("premium-listing-video");
+  const reel = addOn("listing-reel");
+  const walkthrough = addOn("listing-walkthrough");
   return locale === "es"
-    ? `La fotografía de una propiedad cuesta entre ${low} y ${high}, según el tamaño de la casa: ${low} hasta 1,500 pies cuadrados y ${high} entre 6,001 y 8,000. El dron son ${drone} aparte y el video premium ${video} por minuto. Las casas de más de 8,000 pies cuadrados se cotizan aparte.`
-    : `Listing photography costs between ${low} and ${high} depending on the size of the home: ${low} up to 1,500 square feet and ${high} from 6,001 to 8,000. Drone photography is ${drone} on top, and premium listing video is ${video} per minute. Homes above 8,000 square feet are quoted individually.`;
+    ? `La fotografía de una propiedad cuesta entre ${low} y ${high}, según el tamaño de la casa: ${low} hasta 1,500 pies cuadrados y ${high} entre 6,001 y 8,000. El dron son ${drone} aparte y el video premium ${video} por minuto. Un reel vertical de la propiedad cuesta ${reel} y un video recorrido con versión vertical, ${walkthrough}. Las casas de más de 8,000 pies cuadrados se cotizan aparte.`
+    : `Listing photography costs between ${low} and ${high} depending on the size of the home: ${low} up to 1,500 square feet and ${high} from 6,001 to 8,000. Drone photography is ${drone} on top, and premium listing video is ${video} per minute. A vertical listing reel is ${reel}, and a listing walkthrough video with a vertical cut is ${walkthrough}. Homes above 8,000 square feet are quoted individually.`;
 }
 
 function Row({ label, value, note }: { label: string; value: string; note?: string }) {

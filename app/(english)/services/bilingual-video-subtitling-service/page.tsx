@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
+import { SUBTITLING_PRICES, usd } from "@/lib/pricing";
 import { PORTED_SERVICE_FAQS } from "@/lib/service-depth-content";
 import {
   ServiceAnswerFirst,
@@ -130,7 +131,7 @@ export default function BilingualVideoSubtitlingServicePage() {
 
       <ServiceAnswerFirst
         service="bilingual video subtitling"
-        answerOverride="Esteban Moreno Media is a one-person service run by Esteban Moreno in Fort Lauderdale. For bilingual subtitling, you send the video and Esteban translates between English and Spanish himself, checking every line against the audio rather than machine-generating it. Delivery is burned-in captions, an SRT file, or both, with lines kept inside each platform's safe zones. Short videos up to 60 seconds are delivered in 24 to 48 hours; longer recordings are quoted per minute of audio. Spanish is his first language and he is fluent in English, so both versions read naturally and every line is checked before delivery. Every project gets a written quote before work starts."
+        answerOverride={`Esteban Moreno Media is a one-person service run by Esteban Moreno in Fort Lauderdale. For bilingual subtitling, you send the video and Esteban translates between English and Spanish himself, checking every line against the audio rather than machine-generating it. Delivery is burned-in captions, an SRT file, or both, with lines kept inside each platform's safe zones. Short videos up to 60 seconds are delivered in 24 to 48 hours. Pricing is ${usd(SUBTITLING_PRICES.perShortVideo)} per short video up to ${SUBTITLING_PRICES.maxShortSeconds} seconds, or ${usd(SUBTITLING_PRICES.longFormPerMinute)} per minute of audio for longer recordings, with a ${usd(SUBTITLING_PRICES.longFormMinimum)} minimum. Spanish is his first language and he is fluent in English, so both versions read naturally and every line is checked before delivery. Every project gets a written quote before work starts.`}
       />
 
       <ServiceDeepDive

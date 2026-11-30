@@ -4,7 +4,7 @@ import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { buyerQuestion } from "@/lib/buyer-question-answers";
 import { FITCE_BOOKING } from "@/lib/verified-bookings";
-import { FILMING_RATES, RAW_FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
+import { DERIVED_PRICES, FILMING_RATES, RAW_FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 import { PORTED_SERVICE_FAQS } from "@/lib/service-depth-content";
 import {
   ServiceAnswerFirst,
@@ -124,6 +124,7 @@ export default function TradeShowBoothVideographerFortLauderdalePage() {
                 <li><strong>Full day</strong> (up to {FILMING_RATES.fullDayHours} hours): {usd(RAW_FILMING_RATES.fullDay)}</li>
                 <li><strong>Raw 4K camera files</strong> by Google Drive or Dropbox link, handoff time agreed in writing</li>
                 <li><strong>Edited clips or a recap</strong>, optional: from {usd(SHORT_FORM.perVideoFrom)} per video</li>
+                <li><strong>Event day package</strong>: full day of filming, a 1–2 minute recap, {DERIVED_PRICES.eventDayClips} interview clips and the raw files, {usd(DERIVED_PRICES.eventDay)}</li>
               </ul>
               <p className="mt-4 text-sm leading-6 text-[#252a2d]">
                 Done before: <strong>FITCE</strong>, the Florida International Trade and Cultural Expo, at {FITCE_BOOKING.venue.en} on {FITCE_BOOKING.date.en}, {FITCE_BOOKING.hoursOnLocation} hours on location. For finished event footage you can watch, see the <Link href="/portfolio/diana-jack" className="underline decoration-[#e85d3e] underline-offset-4">Diana &amp; Jack</Link> wedding film.

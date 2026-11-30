@@ -16,7 +16,7 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
-import { PACKAGE_PRICES, usd } from "@/lib/pricing";
+import { COMMERCIAL_VIDEO_TIERS, DERIVED_PRICES, PACKAGE_PRICES, usd } from "@/lib/pricing";
 
 export const metadata = buildPageMetadata({
   title: "Amazon Product Video Miami",
@@ -98,7 +98,7 @@ export default function AmazonProductVideoMiamiPage() {
                 Amazon Product Commercial Video.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                Crisp white cyclorama studio production, technical feature callouts, unboxing flows, and Amazon compliance-checked videos engineered to convert browsing shoppers.
+                Esteban Moreno Media makes product videos for Amazon and e-commerce brands in Miami: technical feature callouts, unboxing flows and Amazon compliance-checked edits. Product videos are {usd(DERIVED_PRICES.productVideoPerProduct)} per product, minimum {DERIVED_PRICES.productVideoMinimum} products from one half-day shoot at your location; founder-led product demos ({COMMERCIAL_VIDEO_TIERS.basic.duration}) start from {usd(COMMERCIAL_VIDEO_TIERS.basic.from)}.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link

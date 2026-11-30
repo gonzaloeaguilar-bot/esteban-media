@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Film, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
+import { PRICING_BANDS, usd } from "@/lib/pricing";
 import { PORTED_SERVICE_FAQS } from "@/lib/service-depth-content";
 import {
   ServiceAnswerFirst,
@@ -97,7 +98,7 @@ export default function Page() {
                 YouTube Long-Form Video Editing Services.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                Long-form YouTube video editing: narrative pacing, retention graph optimization, chapter markers, motion graphics, and sound design.
+                Esteban Moreno Media, based in Fort Lauderdale, edits long-form YouTube videos: narrative pacing, chapter markers, motion graphics and sound design, from {usd(PRICING_BANDS.youtube.baseMin)} to {usd(PRICING_BANDS.youtube.baseMax)} per edit, quoted in writing before work starts.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
