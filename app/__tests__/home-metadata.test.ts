@@ -63,16 +63,16 @@ describe("localized home metadata", () => {
 
     const englishHomeSource = source("app/(english)/page.tsx");
     expect(englishHomeSource).toContain(
-      'absolute:\n      "Video Editor in Fort Lauderdale | Esteban Moreno Media"',
+      'absolute:\n      "Video Editor in Fort Lauderdale · Editor de video en español | Esteban Moreno Media"',
     );
     expect(englishHomeSource).toContain(
       "Video Editor in Fort Lauderdale",
     );
     expect(englishHomeSource).toContain(
-      "Spanish-first; fluent English available.",
+      "Bilingual: editor de video en español e inglés.",
     );
     expect(
-      englishHomeSource.match(/Spanish-first; fluent English available\./g),
+      englishHomeSource.match(/Bilingual: editor de video en español e inglés\./g),
     ).toHaveLength(3);
     expect(englishHomeSource).toContain("openGraph:");
     expect(englishHomeSource).toContain("twitter:");
@@ -92,12 +92,12 @@ describe("localized home metadata", () => {
     expect(og.type).toBe("website");
     expect(og.siteName).toBe(site.name);
     expect(og.locale).toBe("en_US");
-    expect(og.title).toBe("Video Editor in Fort Lauderdale | Esteban Moreno Media");
-    expect(og.description).toContain("Spanish-first; fluent English available.");
+    expect(og.title).toBe("Video Editor in Fort Lauderdale · Editor de video en español | Esteban Moreno Media");
+    expect(og.description).toContain("Bilingual: editor de video en español e inglés.");
     expect(twitter.card).toBe("summary_large_image");
     expect(twitter.images).toEqual([socialImage.url]);
-    expect(twitter.title).toBe("Video Editor in Fort Lauderdale | Esteban Moreno Media");
-    expect(twitter.description).toContain("fluent English available.");
+    expect(twitter.title).toBe("Video Editor in Fort Lauderdale · Editor de video en español | Esteban Moreno Media");
+    expect(twitter.description).toContain("editor de video en español e inglés.");
   });
 
   it("verifies brand entity presence and optimal character bounds for CTR", () => {
