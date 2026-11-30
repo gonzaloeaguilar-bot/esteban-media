@@ -104,7 +104,7 @@ export default function DentalVideoMarketingPage() {
                 Dental Video Marketing & Social Content in South Florida.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                Build patient trust with high-quality educational videos, treatment explanations, and short-form social Reels for dental clinics and cosmetic dentists in Miami and Broward.
+                Esteban Moreno Media films and edits marketing videos for dental clinics and cosmetic dentists in Miami and Broward: educational videos, treatment explanations and short-form social Reels. Published proof: Healthy Smile Miami, a Miami dental clinic Esteban filmed on location and edited, on assignment with the agency 300 Bees.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link

@@ -98,9 +98,13 @@ export default function MedicalPracticeVideoMarketingPage() {
               </h1>
               {/* Answer first: what this is, and what to do next. */}
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                Esteban edits the footage a chiropractic, physical therapy,
-                functional medicine or walk-in clinic films in its own rooms, and
-                takes on selective on-location days in South Florida. Send the
+                Esteban Moreno Media, based in Fort Lauderdale, makes marketing
+                video for medical practices in Miami and Broward. Esteban edits
+                the footage a chiropractic, physical therapy, functional medicine
+                or walk-in clinic films in its own rooms, and takes on selective
+                on-location days in South Florida. Published clinic proof:
+                Healthy Smile Miami, a Miami dental clinic he filmed and edited
+                on assignment with the agency 300 Bees. Send the
                 clips you already have, say which ones have patient
                 authorisation, and you get a usable next step rather than a long
                 back-and-forth.

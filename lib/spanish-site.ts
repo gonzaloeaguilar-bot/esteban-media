@@ -1,4 +1,5 @@
 import { priceSentence } from "@/lib/packages";
+import { FITCE_BOOKING } from "@/lib/verified-bookings";
 import { buyerQuestion } from "@/lib/buyer-question-answers";
 import {
   ES_CREATOR_START_SECTION,
@@ -2956,7 +2957,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     eyebrow: "Eventos Corporativos Fort Lauderdale",
     h1: "Videografía y edición para conferencias y eventos en Fort Lauderdale.",
     lead:
-      "Cobertura profesional en video para convenciones, reuniones empresariales y conferencias en Fort Lauderdale y el Condado de Broward.",
+      `Esteban Moreno Media graba y edita video de convenciones, reuniones empresariales y conferencias en Fort Lauderdale y el Condado de Broward. En ${FITCE_BOOKING.monthYear.es} grabó FITCE, la Florida International Trade and Cultural Expo, en el Centro de Convenciones del Condado de Broward: ocho horas en el lugar, con los archivos originales en 4K entregados por Google Drive.`,
     keyword: "video de eventos corporativos en Fort Lauderdale",
     location: "Fort Lauderdale / Broward",
     availability: "confirmed",
@@ -6670,7 +6671,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     eyebrow: "Consultorios / Quiropráctica / Fisioterapia",
     h1: "Video para consultorios médicos en Miami y Broward.",
     lead:
-      "Esteban edita el material que el propio consultorio graba en sus salas, y considera jornadas en locación de forma selectiva. Envía los clips que ya tienes, indica cuáles cuentan con autorización firmada del paciente y recibes un siguiente paso concreto. La atención es principalmente en español y también hay comunicación en inglés fluido. Como referencia, Esteban grabó, registró el sonido y editó en locación un video para una clínica dental de Miami: [caso Healthy Smile](/es/casos-de-estudio/healthy-smile).",
+      "Esteban Moreno Media, con base en Fort Lauderdale, hace video de marketing para consultorios médicos en Miami y Broward. Esteban edita el material que el propio consultorio graba en sus salas, y considera jornadas en locación de forma selectiva. Prueba publicada: Healthy Smile Miami, una clínica dental de Miami que grabó en el lugar y editó por encargo de la agencia 300 Bees. Envía los clips que ya tienes, indica cuáles cuentan con autorización firmada del paciente y recibes un siguiente paso concreto. La atención es principalmente en español y también hay comunicación en inglés fluido. Como referencia, Esteban grabó, registró el sonido y editó en locación un video para una clínica dental de Miami: [caso Healthy Smile](/es/casos-de-estudio/healthy-smile).",
     // Prune follow-up 2026-11-26: survivor of a zero-signal cluster (config/cohort-consolidation.json#prune20261126Followup).
     answerQuestion: "¿Qué consultorios y clínicas atiende Esteban y cuánto cuesta?",
     answerFirst: `Esteban Moreno Media edita video para consultorios y clínicas de salud en Miami-Dade y Broward: medicina general y concierge, quiropráctica y fisioterapia, clínicas estéticas, cirugía plástica, restauración capilar y spas de bienestar. Un video editado con el material del consultorio parte desde ${esStarterFrom} (paquete Arranque) y la grabación en locación se cotiza ${survivorFilmingText("es")}. Un paciente reconocible solo aparece con su autorización escrita, que conserva el consultorio.`,
