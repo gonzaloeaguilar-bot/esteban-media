@@ -82,10 +82,10 @@ describe("/llms.txt for AI crawlers", () => {
   });
 
   it("does not fabricate packages, prices, turnaround, or guaranteed results", () => {
-    // Drone flying stays framed narrowly; AI-assisted visual pages are now live.
-    expect(llms).toContain(
-      "Commercial drone flying is not published as a standalone promise",
-    );
+    // Drone is a partner-flown service since the owner's 2026-11-30 decision:
+    // the pilot partner flies, Esteban never does, and no drone price is quoted.
+    expect(llms).toContain("drone footage is flown by an FAA Part 107 licensed pilot partner");
+    expect(llms).toContain("Esteban does not fly the drone");
     expect(llms).toContain("Core questions these guides answer in both languages");
     expect(llms).toContain("guaranteed views/rankings.");
     // Prices ARE published since 2026-09-27 (Esteban's own packages). The

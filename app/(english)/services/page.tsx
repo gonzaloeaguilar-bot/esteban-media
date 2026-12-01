@@ -225,6 +225,12 @@ export default function ServicesPage() {
                     "Local business video, Reels, website clips, and production planning around Broward projects.",
                 },
                 {
+                  href: "/services/drone-videography-fort-lauderdale",
+                  title: "Add drone aerials in Fort Lauderdale",
+                  detail:
+                    "Aerials flown by an FAA Part 107 licensed pilot partner, planned, combined with ground footage and edited by Esteban.",
+                },
+                {
                   href: "/services/reels-editor-fort-lauderdale",
                   title: "Edit Fort Lauderdale Reels",
                   detail:
@@ -270,6 +276,7 @@ export default function ServicesPage() {
                 <Link
                   key={path.href}
                   href={path.href}
+                  data-cta={`services_fast_path_${path.href.split("/").pop()}`}
                   className="group rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-5 hover:border-[#e85d3e]"
                 >
                   <h3 className="font-serif text-2xl">{path.title}</h3>

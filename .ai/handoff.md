@@ -1,3 +1,10 @@
+## 2026-11-30 — Drone videography inbound links + wording cleanup (branch feat/drone-ftl-links)
+
+- Follows PR #890 (merged 7fc223b3; both URLs live 200, analytics gate PASS, IndexNow 200). Links to the pair from: EN/ES drone editing pages, /services fast path, /es/servicios, real-estate hub EN+ES plans note, yacht hospitality FTL, corporate event FTL.
+- `lib/llms-base.txt` drone line (line 136, separate hunk from PR #888) now states the partner-pilot fact; `lib/__tests__/llms-txt.test.ts` updated.
+- Owner rule applied to older copy: DRONE_NEAR_ME, the EN drone editing hero and the Banacol case study (EN+ES) no longer say Esteban flew/shot/captured the aerials; Banacol now says he delivered the aerial footage and that South Florida flights are flown by the partner pilot. `overnight-round-5` role phrase moved from "aerial capture only" to "aerial footage only". Guard: `app/__tests__/drone-ftl-links.test.ts` (with a negative control).
+- text-parity baseline refreshed for 3 changed ES routes only (761 vs 772 on main).
+
 ## 2026-11-30 — Drone videography Fort Lauderdale pair (branch feat/drone-videography-ftl)
 
 - New: `/services/drone-videography-fort-lauderdale` + `/es/videografia-con-dron-fort-lauderdale` (component `components/drone-videography-page.tsx`, copy `lib/drone-videography-content.ts`). Demand: 2026-11-29 search-term map; owner confirmed drone as a partner service 2026-11-30. GSC 2026-08-31..11-28 query contains "dron": 0 rows.
