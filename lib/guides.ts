@@ -1972,7 +1972,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "Should you hire a freelance videographer or a production company?",
           paragraphs: [
             `Hire a freelance videographer when one person can film what you need and you want to talk directly with whoever holds the camera; hire a production company when the shoot needs a crew, several cameras or someone running sound, lights and talent at the same time. Esteban Moreno Media is the freelance option: Esteban films ${filmingPriceText("en")}, and edits the footage himself, so the person who filmed is the person who cuts.`,
-            `The trade-off is size. A freelancer suits interviews, a business's space, a product in use or a small event; a production company suits a commercial with actors, a multi-room conference or a set that needs a director and a producer. Ask both for the same written quote: hours on location, number of people, finished files and rounds of changes. Local Presence, the monthly plan with planning, filming at your business and the edit, starts from ${packageGuidePrice("presencia-local")} a month.`,
+            `The trade-off is size. A freelancer suits interviews, a business's space, a product in use or a small event; a production company suits a commercial with actors, a multi-room conference or a set that needs a director and a producer. Ask both for the same written quote: hours on location, number of people, finished files and rounds of changes. Local Presence, the monthly plan with planning, filming at your business and the edit, starts from ${packageGuidePrice("presencia-local")} per month.`,
           ],
         },
         {
@@ -2440,7 +2440,7 @@ const guidePairs: readonly GuidePair[] = [
       description:
         "Learn what a Miami corporate video quote needs to cover, from filming and editing to deliverables and review terms, before you compare budgets.",
       eyebrow: "Video Pricing Guide",
-      answer: `Corporate video production in Miami does not have one all-in price: the quote depends on the filming scope, number of finished videos, and post-production work. Esteban's Local Presence offer starts from ${packageGuidePrice("presencia-local")} a month, but that is a filming starting price—not a complete corporate-video price: editing, deliverables, review terms, and usage need a project-specific written quote.`,
+      answer: `Corporate video production in Miami does not have one all-in price: the quote depends on the filming scope, number of finished videos, and post-production work. Esteban's Local Presence offer starts from ${packageGuidePrice("presencia-local")} per month, but that is a filming starting price—not a complete corporate-video price: editing, deliverables, review terms, and usage need a project-specific written quote.`,
       proof: {
         href: "/portfolio/healthy-smile",
         title: "Healthy Smile Miami",
@@ -2453,7 +2453,7 @@ const guidePairs: readonly GuidePair[] = [
           // on this guide; the answer now opens the page as its own H2.
           heading: "How much does video production cost in Miami?",
           paragraphs: [
-            `Video production in Miami with Esteban Moreno Media starts from ${packageGuidePrice("presencia-local")} a month on the Local Presence package, with planning, filming and the edit for one business. Shorter shoots are billed by time: filming is ${filmingPriceText("en")}. Editing is priced per video, from ${usd(SHORT_FORM.perVideoFrom)} for a short social video on the Starter package, and a corporate or explainer edit falls in the calculator's corporate band, ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)}.`,
+            `Video production in Miami with Esteban Moreno Media starts from ${packageGuidePrice("presencia-local")} per month on the Local Presence package, with planning, filming and the edit for one business. Shorter shoots are billed by time: filming is ${filmingPriceText("en")}. Editing is priced per video, from ${usd(SHORT_FORM.perVideoFrom)} for a short social video on the Starter package, and a corporate or explainer edit falls in the calculator's corporate band, ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)}.`,
             `Those bands were checked against a published market range of ${usd(PRICING_BANDS.corporate.marketMin)}–${usd(PRICING_BANDS.corporate.marketMax)} for a medium or explainer project, and they are deliberately not full-crew production-company rates, which assume a director, a producer and several operators. Every project gets a written quote that separates filming time, the number of finished videos and the rounds of changes, so two quotes can be compared line by line rather than by total.`,
           ],
         },
@@ -4712,7 +4712,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "How much does a customer testimonial video cost in Miami?",
           paragraphs: [
-            `If the interview is already recorded, the editing is priced on the calculator's corporate band: ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)} per project, an editing-led freelancer range with a 10% introductory discount, checked against a published market of ${usd(PRICING_BANDS.corporate.marketMin)}–${usd(PRICING_BANDS.corporate.marketMax)}. If it still has to be filmed, filming on location is ${filmingPriceText("en")}, or the [Local Presence](/pricing/local-presence) package starts from ${packageGuidePrice("presencia-local")} a month, covering pre-production, capture and editing.`,
+            `If the interview is already recorded, the editing is priced on the calculator's corporate band: ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)} per project, an editing-led freelancer range with a 10% introductory discount, checked against a published market of ${usd(PRICING_BANDS.corporate.marketMin)}–${usd(PRICING_BANDS.corporate.marketMax)}. If it still has to be filmed, filming on location is ${filmingPriceText("en")}, or the [Local Presence](/pricing/local-presence) package starts from ${packageGuidePrice("presencia-local")} per month, covering pre-production, capture and editing.`,
             "These are budgeting starting points, not a quote. The price moves with how many customers are interviewed, how many short cut-downs are needed for social, and whether captions or a second language are part of the delivery. Full-crew Miami production companies quote on a different model, with a larger crew on set, so their ranges are not directly comparable.",
           ],
         },
@@ -4950,7 +4950,7 @@ const guidePairs: readonly GuidePair[] = [
       title: "How much does a restaurant video cost in Miami?",
       description: "Compare Esteban's restaurant editing starting prices, indicative filming ranges, and monthly options before requesting a Miami restaurant video quote.",
       eyebrow: "Restaurant video costs",
-      answer: `Esteban Moreno Media's Starter editing package starts from ${packageGuidePrice("arranque")} per video; restaurant filming can be scoped through Local Presence from ${packageGuidePrice("presencia-local")} a month. Existing footage, filming needs, finished versions, and publishing frequency change the quote.`,
+      answer: `Esteban Moreno Media's Starter editing package starts from ${packageGuidePrice("arranque")} per video; restaurant filming can be scoped through Local Presence from ${packageGuidePrice("presencia-local")} per month. Existing footage, filming needs, finished versions, and publishing frequency change the quote.`,
       proof: {
         href: "/portfolio/bar-door-monkey",
         title: "Bar Door Monkey Miami",
@@ -4967,7 +4967,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "How does filming at the restaurant change the budget?",
           paragraphs: [
-            `Filming at the restaurant, without editing, is ${filmingPriceText("en")}. The [Local Presence package](/pricing/local-presence) separately starts from ${packageGuidePrice("presencia-local")} a month. The capture add-on and package describe different scopes; neither should be treated as an all-inclusive restaurant campaign or combined without reviewing what is included. The indicative capture range uses the same editing-led freelancer basis and introductory discount.`,
+            `Filming at the restaurant, without editing, is ${filmingPriceText("en")}. The [Local Presence package](/pricing/local-presence) separately starts from ${packageGuidePrice("presencia-local")} per month. The capture add-on and package describe different scopes; neither should be treated as an all-inclusive restaurant campaign or combined without reviewing what is included. The indicative capture range uses the same editing-led freelancer basis and introductory discount.`,
             "Explain whether the camera needs to cover food preparation, plated dishes, staff speaking, or the dining room. Share the location, access arrangements, proposed filming window, and any restrictions during service. Those details help separate time spent filming from editing afterward. Review the [restaurant promo video service](/services/restaurant-promo-video-editing-miami), then ask for a written breakdown of capture, editing, final versions, and any additional expenses before agreeing to the shoot.",
           ],
         },
@@ -4988,7 +4988,7 @@ const guidePairs: readonly GuidePair[] = [
       ],
       faqs: [
         { question: "What is Esteban's starting price for an editing project?", answer: `Starter begins from ${packageGuidePrice("arranque")} per video. Posting every week, it is ${shortFormWeeklyText("en")}. The quote identifies which scope applies.` },
-        { question: "Is restaurant filming included in the editing price?", answer: `Do not assume it is included. Filming is ${filmingPriceText("en")}, while Local Presence starts from ${packageGuidePrice("presencia-local")} a month.` },
+        { question: "Is restaurant filming included in the editing price?", answer: `Do not assume it is included. Filming is ${filmingPriceText("en")}, while Local Presence starts from ${packageGuidePrice("presencia-local")} per month.` },
         { question: "Is there a monthly option?", answer: `Growth starts from ${packageGuidePrice("crecimiento")} per month. Confirm the content scope and whether filming is required before comparing it with a standalone edit.` },
         { question: "Can I see a restaurant example?", answer: "See the [Bar Door Monkey project](/portfolio/bar-door-monkey), a Miami restaurant promo with videography and editing for Instagram. Its published credits do not establish your project's price." },
       ],
@@ -5201,7 +5201,7 @@ export const guidesIndexCopy = {
       {
         question: "What do the cost guides say a video edit costs?",
         paragraphs: [
-          `The cost guides quote the prices Esteban Moreno Media publishes. One edited short video starts at ${usd(SHORT_FORM.perVideoFrom)}. Weekly editing is ${shortFormWeeklyText("en")}, with a ${ARRANQUE_WEEKLY_TERMS.minimumWeeks}-week minimum, and each weekly video comes back in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours. A monthly social media plan, with the content calendar and the editing, starts at ${PACKAGE_PRICES.crecimiento.kind === "from" ? usd(PACKAGE_PRICES.crecimiento.amount) : ""} a month. Filming at your business starts at ${PACKAGE_PRICES["presencia-local"].kind === "from" ? usd(PACKAGE_PRICES["presencia-local"].amount) : ""} a month. The guides also show market ranges from other sources, such as ${usd(SHORT_FORM.marketMin)} to ${usd(SHORT_FORM.marketMax)} per short-form video, so you can compare before you ask anyone for a quote. Every project still gets a written quote before work starts. All prices are on [the pricing page](/pricing).`,
+          `The cost guides quote the prices Esteban Moreno Media publishes. One edited short video starts at ${usd(SHORT_FORM.perVideoFrom)}. Weekly editing is ${shortFormWeeklyText("en")}, with a ${ARRANQUE_WEEKLY_TERMS.minimumWeeks}-week minimum, and each weekly video comes back in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours. A monthly social media plan, with the content calendar and the editing, starts at ${PACKAGE_PRICES.crecimiento.kind === "from" ? usd(PACKAGE_PRICES.crecimiento.amount) : ""} a month. Filming at your business starts at ${PACKAGE_PRICES["presencia-local"].kind === "from" ? usd(PACKAGE_PRICES["presencia-local"].amount) : ""} per month. The guides also show market ranges from other sources, such as ${usd(SHORT_FORM.marketMin)} to ${usd(SHORT_FORM.marketMax)} per short-form video, so you can compare before you ask anyone for a quote. Every project still gets a written quote before work starts. All prices are on [the pricing page](/pricing).`,
         ],
       },
     ],
