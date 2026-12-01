@@ -28,6 +28,20 @@ describe("drone videography inbound links", () => {
     expect(read("app/(english)/services/yacht-hospitality-video-fort-lauderdale/page.tsx")).toContain(en);
     expect(read("app/(english)/services/corporate-event-videographer-fort-lauderdale/page.tsx")).toContain(en);
   });
+
+  it("every new inbound link carries a data-cta", () => {
+    expect(read("app/(english)/services/page.tsx")).toContain("data-cta={`services_fast_path_${path.href.split(\"/\").pop()}`}");
+    for (const [file, cta] of [
+      ["app/(english)/services/drone-video-editing-service-miami/page.tsx", "drone_editing_to_drone_ftl"],
+      ["app/(spanish)/es/edicion-de-video-con-dron-miami/page.tsx", "drone_editing_to_drone_ftl_es"],
+      ["app/(spanish)/es/servicios/page.tsx", "servicios_drone_ftl"],
+      ["components/real-estate-hub-page.tsx", "real_estate_hub_drone_ftl"],
+      ["app/(english)/services/yacht-hospitality-video-fort-lauderdale/page.tsx", "yacht_hospitality_drone_ftl"],
+      ["app/(english)/services/corporate-event-videographer-fort-lauderdale/page.tsx", "corporate_event_ftl_drone"],
+    ] as const) {
+      expect(read(file), file).toContain(`data-cta="${cta}"`);
+    }
+  });
 });
 
 describe("no copy implies Esteban flies the drone (owner rule 2026-11-30)", () => {

@@ -403,7 +403,7 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
         {
           heading: "How is aerial work handled in South Florida today?",
           paragraphs: [
-            "This project was filmed in Colombia in 2021. In the United States, commercial drone flights require an FAA Part 107 remote pilot, so in South Florida drone footage is flown by an FAA Part 107 licensed pilot partner, while Esteban Moreno Media plans the shots, directs and edits. Aerial footage you already have, from a pilot, an agency or a previous shoot, can also be cut into a finished video.",
+            "This project was filmed in Colombia in 2021. In the United States, commercial drone flights require an FAA Part 107 remote pilot, so in South Florida drone footage is flown by an FAA Part 107 licensed pilot partner. Aerial footage you already have, from a pilot, an agency or a previous shoot, can also be cut into a finished video.",
             "When a South Florida project also needs new aerial capture, that flight is done by a separately verified FAA Part 107 pilot who is responsible for the flight and its permissions, and the shoot is quoted per project. The experience from Banacol is still useful at the edit: knowing what an aerial shot over water can and cannot show helps decide where it belongs in the story.",
           ],
         },
@@ -486,7 +486,7 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
         {
           heading: "¿Cómo se maneja hoy el trabajo aéreo en el sur de Florida?",
           paragraphs: [
-            "Este proyecto se grabó en Colombia en 2021. En Estados Unidos, los vuelos comerciales de dron requieren un piloto remoto con certificación FAA Part 107, así que en el sur de Florida el material de dron es volado por un piloto aliado con licencia FAA Part 107, mientras Esteban Moreno Media planifica las tomas, dirige y edita. El material aéreo que ya tienes, de un piloto, una agencia o una grabación anterior, también se puede convertir en un video terminado.",
+            "Este proyecto se grabó en Colombia en 2021. En Estados Unidos, los vuelos comerciales de dron requieren un piloto remoto con certificación FAA Part 107, así que en el sur de Florida el material de dron es volado por un piloto aliado con licencia FAA Part 107. El material aéreo que ya tienes, de un piloto, una agencia o una grabación anterior, también se puede convertir en un video terminado.",
             "Cuando un proyecto en el sur de Florida también necesita tomas aéreas nuevas, el vuelo lo hace un piloto con certificación FAA Part 107 verificado por separado, responsable del vuelo y de sus permisos, y esa grabación se cotiza por proyecto. La experiencia de Banacol sigue sirviendo en la edición: saber qué puede y qué no puede mostrar una toma aérea sobre el agua ayuda a decidir dónde va en la historia.",
           ],
         },
