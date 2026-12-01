@@ -60,7 +60,7 @@ export const NIGHTLIFE_DEEP_DIVE: DeepDive = {
     {
       heading: "What does it cost to have the night filmed, not just edited?",
       paragraphs: [
-        `[Local Presence](/pricing/local-presence) starts from ${localPresenceEn} a month: pre-production, on-location capture, editing after the shoot, and deliverables in the formats you need. It covers Fort Lauderdale and Broward, and selected projects in Miami-Dade, so a Miami Beach or Wynwood date is confirmed case by case.`,
+        `[Local Presence](/pricing/local-presence) starts from ${localPresenceEn} per month: pre-production, on-location capture, editing after the shoot, and deliverables in the formats you need. It covers Fort Lauderdale and Broward, and selected projects in Miami-Dade, so a Miami Beach or Wynwood date is confirmed case by case.`,
         `Filming only, without editing, is ${filmingPriceText("en")}. Do not add the two together; they are different ways of scoping the same need. Tell Esteban the venue, the hours, whether the room is dark or lit, and which moments matter: the DJ, the crowd, the bar, the bottle service, the arrival. A venue with house rules on filming guests should say so before the date is set.`,
       ],
     },
@@ -96,7 +96,7 @@ export const HOTEL_DEEP_DIVE: DeepDive = {
     {
       heading: "What does a filmed day at a hotel or resort cost?",
       paragraphs: [
-        `[Local Presence](/pricing/local-presence) starts from ${localPresenceEn} a month: pre-production, capture on location, editing after the shoot, and deliverables in the formats you need. It covers Fort Lauderdale and Broward and selected projects in Miami-Dade, so a Miami Beach or Brickell property is confirmed case by case. Filming only, without editing, is ${filmingPriceText("en")}.`,
+        `[Local Presence](/pricing/local-presence) starts from ${localPresenceEn} per month: pre-production, capture on location, editing after the shoot, and deliverables in the formats you need. It covers Fort Lauderdale and Broward and selected projects in Miami-Dade, so a Miami Beach or Brickell property is confirmed case by case. Filming only, without editing, is ${filmingPriceText("en")}.`,
         "A hotel day goes further when the property plans it around light and occupancy. Rooms photograph best when they are made up and empty; the pool and terrace change completely between mid-morning and late afternoon; restaurant service is easiest to film at a quiet hour with a staged table. Send the list of spaces in priority order and the hours each one is available.",
       ],
     },

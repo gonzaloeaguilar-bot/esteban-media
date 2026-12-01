@@ -94,14 +94,14 @@ export const guideComparisonPairs: readonly GuidePair[] = [
           heading: "When is a local editor the better choice?",
           paragraphs: [
             `When you film your own content and want one person who knows your business to edit it every week. Esteban Moreno Media edits Reels, TikToks and Shorts from ${once} per video, or ${usd(oneWeekly.pricePerWeek)} a week for ${oneWeekly.videosPerWeek} video and ${usd(twoWeekly.pricePerWeek)} a week for ${twoWeekly.videosPerWeek}, with a ${T.minimumWeeks}-week minimum and the price shown before you pay. Weekly videos are delivered ${T.deliveryHoursMin}–${T.deliveryHoursMax} hours after the footage arrives.`,
-            `Esteban works from South Florida, so if you need filming he can come to you: the [Local Presence package](/pricing/local-presence) starts from ${local} a month. His working language is Spanish, with fluent English, which helps Spanish-speaking owners and bilingual audiences. See [Reels editing in Miami](/services/reels-editor-miami), work out a monthly total with the [Reels cost calculator](/reels-editing-cost-calculator), or compare with a [freelancer vs a post-production agency](/guides/freelance-video-editor-vs-post-agency).`,
+            `Esteban works from South Florida, so if you need filming he can come to you: the [Local Presence package](/pricing/local-presence) starts from ${local} per month. His working language is Spanish, with fluent English, which helps Spanish-speaking owners and bilingual audiences. See [Reels editing in Miami](/services/reels-editor-miami), work out a monthly total with the [Reels cost calculator](/reels-editing-cost-calculator), or compare with a [freelancer vs a post-production agency](/guides/freelance-video-editor-vs-post-agency).`,
           ],
         },
       ],
       faqs: [
         { question: "Is Fiverr cheaper than a local editor?", answer: `The gig price can be lower, but Fiverr adds a 5.5% service fee, plus $3.50 on orders under $200. Esteban's single Reel edit is from ${once}, with no platform fee.` },
         { question: "How much do Miami agencies charge?", answer: "Clutch's pricing guide says most video production agencies charge $100 to $149 an hour, and projects on Clutch typically cost under $10,000. Ask for a written scope." },
-        { question: "Can a local editor film too?", answer: `Yes. Esteban films on location through the Local Presence package, from ${local} a month, and edits footage you shoot yourself from ${once} per video.` },
+        { question: "Can a local editor film too?", answer: `Yes. Esteban films on location through the Local Presence package, from ${local} per month, and edits footage you shoot yourself from ${once} per video.` },
         { question: "Can I work with the editor in Spanish?", answer: "Yes. Esteban's main working language is Spanish, with fluent English, so notes, voice messages and changes can be in Spanish." },
       ],
     },

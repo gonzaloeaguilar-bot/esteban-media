@@ -47,7 +47,7 @@ export const AUTOMOTIVE_DEEP_DIVE: DeepDive = {
       heading: "How much does car dealership video cost in Miami?",
       paragraphs: [
         `Esteban publishes his ranges instead of hiding them. Editing a short vertical video is priced the same way on the calculator, ${shortEn}, and a longer walkaround edited for YouTube sits in the ${youtube} band. If the dealership already records its own inventory clips, the [Starter package](/pricing/starter) starts from ${starter} per video: you send the footage and get it back formatted for Reels, TikTok, YouTube or web, with one revision round.`,
-        `Filming at the lot is scoped separately. [Local Presence](/pricing/local-presence) starts from ${local} a month and covers pre-production, filming at your business and the editing afterwards, across Fort Lauderdale, Broward and selected Miami-Dade projects. Every figure is an indicative starting point: the [budget calculator](/calculator) shows the range for your mix, and a written quote confirms it.`,
+        `Filming at the lot is scoped separately. [Local Presence](/pricing/local-presence) starts from ${local} per month and covers pre-production, filming at your business and the editing afterwards, across Fort Lauderdale, Broward and selected Miami-Dade projects. Every figure is an indicative starting point: the [budget calculator](/calculator) shows the range for your mix, and a written quote confirms it.`,
       ],
     },
     {
@@ -76,7 +76,7 @@ export const DENTAL_DEEP_DIVE: DeepDive = {
       heading: "How much does dental video marketing cost in Miami?",
       paragraphs: [
         `For a clinic that films on its own phones, the [Starter package](/pricing/starter) starts from ${starter} per video: you send the footage and receive it edited and formatted for Reels, TikTok, YouTube or web, with one revision round. If you post every week, short-form editing is ${weeklyEn}; a longer treatment explainer for YouTube or the clinic website sits in the calculator's ${youtube} band.`,
-        `When the practice wants Esteban to film on site, [Local Presence](/pricing/local-presence) starts from ${local} a month and covers pre-production, filming at the clinic and the editing afterwards. A clinic that wants a steady monthly rhythm can look at [Growth](/pricing/growth), from ${growth} a month with a content plan, a publishing calendar, editing and a monthly report. These are published starting points; the quote states the actual scope.`,
+        `When the practice wants Esteban to film on site, [Local Presence](/pricing/local-presence) starts from ${local} per month and covers pre-production, filming at the clinic and the editing afterwards. A clinic that wants a steady monthly rhythm can look at [Growth](/pricing/growth), from ${growth} a month with a content plan, a publishing calendar, editing and a monthly report. These are published starting points; the quote states the actual scope.`,
       ],
     },
     {
@@ -105,7 +105,7 @@ export const MED_SPA_DEEP_DIVE: DeepDive = {
       heading: "How much does med spa video marketing cost in South Florida?",
       paragraphs: [
         `Most med spas start with footage they already film between appointments. Editing it is the cheapest route: the [Starter package](/pricing/starter) starts from ${starter} per video and returns your clips formatted for Reels, TikTok, YouTube or web, with one revision round, or ${weeklyEn} if you post every week.`,
-        `A spa that wants a planned month rather than one-off edits can compare [Growth](/pricing/growth), from ${growth} a month with a content plan, a publishing calendar, editing and a monthly report. Filming in the treatment rooms is scoped on its own: [Local Presence](/pricing/local-presence) starts from ${local} a month, with pre-production, filming at your business and editing, and filming only, without editing, is ${filmingPriceShortText("en")}. Use the [budget calculator](/calculator) for your mix; the written quote is what confirms it.`,
+        `A spa that wants a planned month rather than one-off edits can compare [Growth](/pricing/growth), from ${growth} a month with a content plan, a publishing calendar, editing and a monthly report. Filming in the treatment rooms is scoped on its own: [Local Presence](/pricing/local-presence) starts from ${local} per month, with pre-production, filming at your business and editing, and filming only, without editing, is ${filmingPriceShortText("en")}. Use the [budget calculator](/calculator) for your mix; the written quote is what confirms it.`,
       ],
     },
     {
@@ -134,7 +134,7 @@ export const YACHT_CHARTER_DEEP_DIVE: DeepDive = {
       heading: "How much does yacht charter video cost in Miami?",
       paragraphs: [
         `It depends mostly on whether someone has already filmed the boat. If the charter company or broker has footage — cruising, cabins, guests boarding — the edit is priced on its own: short-form runs ${shortEn} on the calculator, and the YouTube band is ${youtube} for a longer walkthrough. The [Starter package](/pricing/starter) starts from ${starter} per video for remote editing of footage you send, formatted for Reels, TikTok, YouTube or web, with one revision round.`,
-        `Filming is separate: on location, without editing, it is ${filmingPriceShortText("en")}, and [Local Presence](/pricing/local-presence) starts from ${local} a month with pre-production, filming and editing, across Fort Lauderdale, Broward and selected Miami-Dade projects. Aerial shots are edited from files you supply. The written quote confirms the scope.`,
+        `Filming is separate: on location, without editing, it is ${filmingPriceShortText("en")}, and [Local Presence](/pricing/local-presence) starts from ${local} per month with pre-production, filming and editing, across Fort Lauderdale, Broward and selected Miami-Dade projects. Aerial shots are edited from files you supply. The written quote confirms the scope.`,
       ],
     },
     {

@@ -41,7 +41,7 @@ export const EVENT_INTERVIEW_DEEP_DIVE: DeepDive = {
     {
       heading: "How much does an event attendee interview videographer cost in Miami?",
       paragraphs: [
-        `Coverage is quoted from two parts: filming on location, ${filmingPriceText("en")}, and the editing that turns the interviews into recap Reels. Social recap editing sits in the corporate editing band of ${corporateBand} per finished piece, and [Local Presence](/pricing/local-presence), the monthly plan with filming at your business, starts from ${localPresenceFrom} a month.`,
+        `Coverage is quoted from two parts: filming on location, ${filmingPriceText("en")}, and the editing that turns the interviews into recap Reels. Social recap editing sits in the corporate editing band of ${corporateBand} per finished piece, and [Local Presence](/pricing/local-presence), the monthly plan with filming at your business, starts from ${localPresenceFrom} per month.`,
         `Raw capture only, with files handed to your marketing team, is billed as filming only, without editing. Capture-only filming is ${filmingPriceText("en")}. These are different ways to scope the same event, so they are not added together. Send the venue, the run of show and the interviews you need before the date; a starting price cannot confirm coverage for your specific event.`,
       ],
     },

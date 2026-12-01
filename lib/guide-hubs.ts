@@ -318,14 +318,14 @@ export const guideHubPairs: readonly GuidePair[] = [
           heading: "What changes the price of a short-form edit?",
           paragraphs: [
             "Four things move the quote. Length and footage: a 90-second video cut from an hour of raw clips is more work than a 20-second one from five minutes. Versions: a different opening for TikTok and Reels, a bilingual caption set, or a horizontal export are separate pieces of work. Revisions: more rounds than the one included take more time. And graphics: animated text, product callouts or a branded template add editing time.",
-            `Filming is a separate cost. If there is no usable footage, the [Local Presence package](/pricing/local-presence) starts from ${local} a month. Use the [budget calculator](/calculator) for an estimate, then send a sample of your footage through [contact](/contact). Esteban replies with a written quote before any work begins.`,
+            `Filming is a separate cost. If there is no usable footage, the [Local Presence package](/pricing/local-presence) starts from ${local} per month. Use the [budget calculator](/calculator) for an estimate, then send a sample of your footage through [contact](/contact). Esteban replies with a written quote before any work begins.`,
           ],
         },
       ],
       faqs: [
         { question: "How much does it cost to edit one Reel?", answer: `Esteban's Starter is from ${once} per video, with one revision round, from footage you supply.` },
         { question: "What does the weekly plan cost?", answer: `${shortFormWeeklyText("en")}, paid weekly with a ${T.minimumWeeks}-week minimum, then cancel before any following week.` },
-        { question: "Is filming included?", answer: `No. Editing prices assume you supply the footage. Filming can be scoped through Local Presence, from ${local} a month.` },
+        { question: "Is filming included?", answer: `No. Editing prices assume you supply the footage. Filming can be scoped through Local Presence, from ${local} per month.` },
         { question: "What do other editors charge?", answer: `Published market rates for a short-form edit run ${market} per video. Compare revisions, length and versions, not only the price.` },
       ],
     },
