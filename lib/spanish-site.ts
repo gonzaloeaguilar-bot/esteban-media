@@ -2331,8 +2331,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     description: `Editor de videos cortos en Miami-Dade para Reels, TikTok y Shorts con tus propios clips. Atención en español y subtítulos legibles, desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     eyebrow: "Video Corto / Reels",
     updated: "2026-10-08",
-    sectionsDisclosure: "Videos cortos para influencers y negocios: costo, grabar con el celular y contacto",
-    sectionsDestinations: "Formato y zonas seguras, edición remota, influencers que empiezan, grabar con el celular, precios en Miami y cómo contactar a Esteban",
+    sectionsDisclosure: "Videos cortos, YouTube y anuncios UGC: costo, grabar con el celular y contacto",
+    sectionsDestinations: "Formato y zonas seguras, edición remota, YouTube largo, anuncios UGC, estudio vs freelance, grabar con el celular, precios en Miami y cómo contactar a Esteban",
     h1: "Edición de Reels, TikToks y YouTube Shorts.",
     lead:
       "Editamos videos verticales en formato 9:16 con cortes dinámicos, subtítulos legibles y ritmos que mantienen la retención de audiencia.",
@@ -2373,7 +2373,35 @@ export const spanishNichePages: SpanishNichePage[] = [
         heading: "¿Cómo funciona la edición remota con el material que ya tienes?",
         paragraphs: [
           "Muchas empresas y creadores en el sur de la Florida ya tienen grabaciones hechas con el teléfono o con cámaras propias en sus locales, eventos o días de trabajo. Con la edición remota, esos archivos se organizan, se limpian y se convierten en piezas ágiles listas para publicar en redes sociales, sin necesidad de programar rodajes costosos.",
-          "El proceso comienza reuniendo los archivos originales en una carpeta compartida en la nube con notas breves sobre el objetivo de cada clip. La edición recorta silencios, unifica color y sonido, y prepara versiones verticales adaptadas. Si necesitas atención enfocada en Miami-Dade, consulta con un [editor de Reels en Miami](/es/editor-de-reels-miami) o contrata a un [editor de reels Miami](/es/editor-de-reels-miami) para revisar el alcance de tus publicaciones.",
+          "El proceso comienza reuniendo los archivos originales en una carpeta compartida en la nube con notas breves sobre el objetivo de cada clip. La edición recorta silencios, unifica color y sonido, y prepara versiones verticales adaptadas. Si lo que publicas son sobre todo Reels de Instagram, mira también la página de [editor de Reels en Miami](/es/editor-de-reels-miami).",
+        ],
+      },
+      {
+        heading: "¿También editas videos largos de YouTube, no solo Shorts?",
+        paragraphs: [
+          "Sí. Además de Reels, TikToks y YouTube Shorts, Esteban Moreno Media edita videos largos para canales de YouTube en Miami: entrevistas, tutoriales, vlogs y episodios de podcast grabados en horizontal. La edición quita silencios y repeticiones, ordena la historia por capítulos, limpia el sonido y deja las marcas de tiempo listas para pegar en la descripción del video.",
+          `La edición de un video de YouTube va de ${usd(PRICING_BANDS.youtube.baseMin)} a ${usd(PRICING_BANDS.youtube.baseMax)}, según la duración del material y cuántos gráficos lleva, y la cotización llega por escrito antes de empezar. Un mismo episodio largo también puede convertirse en varios Shorts verticales, así el canal y las redes salen de una sola grabación. Si buscas un [editor de YouTube en Miami](/es/servicio-de-edicion-de-video-para-youtube-miami) solo para formato largo, esa página explica el proceso completo.`,
+        ],
+      },
+      {
+        heading: "¿Editas anuncios UGC para marcas de Miami?",
+        paragraphs: [
+          "Sí. Los anuncios UGC son videos que graban creadores o clientes con el celular y que la marca usa como publicidad en Meta y TikTok. La edición toma esos clips, prueba varios ganchos para los primeros segundos, une el cuerpo con la demostración del producto y cierra con una llamada a la acción, siempre con subtítulos dentro de la zona segura de cada app.",
+          `Una tanda de cinco variaciones de anuncio UGC tiene un precio publicado de ${usd(EXPANSION_SERVICES.ugcAdPack5)}, y un video suelto parte desde ${usd(SHORT_FORM.perVideoFrom)} con el paquete Arranque. Nadie puede prometer ventas: el trabajo es entregar versiones claras para que tu equipo decida cuál pautar. Para tiendas en línea, mira el [editor de videos UGC para e-commerce](/es/editor-de-video-ugc-para-ecommerce) o la [edición de variaciones de anuncios UGC](/es/edicion-de-variaciones-de-anuncios-ugc).`,
+        ],
+      },
+      {
+        heading: "¿Necesito estar en Miami para trabajar contigo?",
+        paragraphs: [
+          "No. Esteban Moreno Media tiene su base en Fort Lauderdale y edita para creadores y negocios de Miami-Dade y Broward. Para clientes de Miami la entrega es a distancia: compartes los clips en una carpeta de Drive o Dropbox, recibes el video para revisarlo en el celular y pides los cambios por WhatsApp o por correo. No tienes que manejar hasta ninguna oficina ni coordinar una reunión para empezar.",
+          `Si publicas cada semana, cada video del plan semanal se entrega en ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin}–${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} horas después de recibir el material completo. Cuando el proyecto necesita que alguien grabe en tu negocio, la grabación se cotiza aparte y se coordina en Miami-Dade o Broward. Si tu negocio está en Broward, también puedes ver la página de [editor de videos cortos en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale).`,
+        ],
+      },
+      {
+        heading: "¿Es lo mismo contratar a un editor freelance que a un pequeño estudio?",
+        paragraphs: [
+          "No del todo. Un editor freelance suele trabajar solo: si se enferma o se llena de proyectos, tu calendario de publicación se detiene con él. Esteban Moreno Media es un pequeño estudio enfocado en IA, dirigido por Esteban Moreno desde Fort Lauderdale, con un camarógrafo de segunda cámara habitual y una red de colaboradores para los proyectos que piden más manos. Esteban tiene más de 8 años de experiencia en video.",
+          "Antes de escribir puedes ver trabajo publicado, como los dos videos cortos de [Gains From Geebs](/es/portafolio/gains-from-geebs-shorts), de 31 y 36 segundos, editados en vertical para redes. Si todavía estás comparando opciones, la guía [editor de video freelance vs agencia de posproducción](/es/guias/editor-de-video-freelance-vs-agencia-de-postproduccion) explica qué preguntarle a cada uno sobre plazos, cambios y precio antes de contratar.",
         ],
       },
       ...SHORT_FORM_SECTIONS_ES,
@@ -2456,7 +2484,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         heading: "¿Cuánto cuesta contratar un editor de video en Miami?",
         paragraphs: [
-          `Las tarifas base indicativas de edición se estructuran por tipo de proyecto como referencia de un profesional independiente enfocado en edición, con el descuento introductorio aplicado. Los videos cortos de redes se cotizan como el paquete Arranque, ${esShortForm}; para videos de YouTube, de ${usd(PRICING_BANDS.youtube.baseMin)} a ${usd(PRICING_BANDS.youtube.baseMax)}; y para piezas corporativas o comerciales, de ${usd(PRICING_BANDS.corporate.baseMin)} a ${usd(PRICING_BANDS.corporate.baseMax)} por proyecto.`,
+          `Las tarifas base indicativas de edición se estructuran por tipo de proyecto como referencia de Esteban Moreno Media, un pequeño estudio enfocado en IA, con el descuento introductorio aplicado. Los videos cortos de redes se cotizan como el paquete Arranque, ${esShortForm}; para videos de YouTube, de ${usd(PRICING_BANDS.youtube.baseMin)} a ${usd(PRICING_BANDS.youtube.baseMax)}; y para piezas corporativas o comerciales, de ${usd(PRICING_BANDS.corporate.baseMin)} a ${usd(PRICING_BANDS.corporate.baseMax)} por proyecto.`,
           "Estos valores son rangos de referencia para editar el material que ya tienes. El presupuesto final llega en una cotización por escrito según cuánto material hay, la dificultad del trabajo y los tiempos de entrega. Puedes consultar todos los planes y paquetes mensuales en nuestra sección de [precios](/es/precios), incluyendo el paquete [Arranque](/es/precios/arranque) y el plan [Crecimiento](/es/precios/crecimiento).",
         ],
       },
@@ -5981,9 +6009,8 @@ export const spanishNichePages: SpanishNichePage[] = [
   {
     slug: "servicio-de-edicion-de-video-para-youtube-miami",
     title: "Servicio de edición de video para YouTube en Miami",
-    metadataTitle: "Edición Video YouTube Miami",
-    description:
-      "Edición de contenido en formato largo para YouTube: ritmo fluido, gráficos explicativos, sonido limpio y miniaturas atractivas.",
+    metadataTitle: `Editor de YouTube en Miami | ${usd(PRICING_BANDS.youtube.baseMin)}`,
+    description: `Editor de YouTube en Miami para videos largos: entrevistas, tutoriales y podcasts con capítulos y sonido limpio. Desde ${usd(PRICING_BANDS.youtube.baseMin)} por video, en español.`,
     eyebrow: "YouTube / Creadores y Marcas",
     h1: "Edición de video profesional para canales de YouTube.",
     lead:
