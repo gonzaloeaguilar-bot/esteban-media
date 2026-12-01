@@ -163,8 +163,8 @@ const REELS_FREELANCE_ES: OwnerFactSection = {
   id: "reels-freelance-o-agencia",
   heading: "¿Editor de Reels freelance o agencia?",
   paragraphs: [
-    `Un editor de Reels freelance conviene cuando quieres hablar directo con quien edita y pagar por video; una agencia conviene cuando la campaña necesita varios especialistas a la vez. Esteban Moreno Media es un pequeño estudio con IA donde Esteban edita personalmente: la persona que lee tus notas es la misma que hace el cambio, y el precio es por video, desde ${perVideo} con el paquete Arranque, o ${shortFormWeeklyText("es")} si publicas cada semana.`,
-    `La ventaja de un freelance es el trato directo y un precio que queda fijo antes de editar; el límite es la capacidad, porque una sola persona tiene un calendario finito. Antes de decidir, pregunta a cada opción cuántas rondas de cambios incluye, quién guarda los archivos y qué pasa si el editor no está disponible. La guía [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) compara las tres opciones con precios y fuentes.`,
+    `Un editor de Reels freelance conviene cuando quieres hablar directo con quien edita y pagar por video; una agencia conviene cuando la campaña necesita varios especialistas a la vez. Esteban Moreno Media es un pequeño estudio enfocado en IA donde Esteban edita personalmente: la persona que lee tus notas es la misma que hace el cambio, y el precio es por video, desde ${perVideo} con el paquete Arranque, o ${shortFormWeeklyText("es")} si publicas cada semana.`,
+    `La ventaja de un freelance es el trato directo y un precio que queda fijo antes de editar; el límite es la capacidad, porque un freelance tiene un calendario finito. Antes de decidir, pregunta a cada opción cuántas rondas de cambios incluye, quién guarda los archivos y qué pasa si el editor no está disponible. La guía [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) compara las tres opciones con precios y fuentes.`,
   ],
 };
 
