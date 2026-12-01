@@ -171,6 +171,11 @@ export default function SpanishServicesPage() {
             ))}
           </nav>
 
+          <p className="mt-5 text-sm leading-6 text-[#252a2d]" data-section="drone-ftl-hub-link">
+            ¿Necesitas tomas aéreas? El material de dron es volado por un piloto aliado con licencia FAA Part 107 y Esteban lo planifica, lo combina con tomas de tierra y lo edita:{" "}
+            <Link href="/es/videografia-con-dron-fort-lauderdale" data-cta="servicios_drone_ftl" className="font-medium text-[#9f3c27] underline underline-offset-4">videografía con dron en Fort Lauderdale</Link>.
+          </p>
+
           <details id="sistemas-para-negocios" className="mt-8 rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-5">
             <summary className="cursor-pointer font-serif text-2xl">¿Qué otros sistemas puede crear Esteban?</summary>
             <p className="mt-2 text-sm leading-6 text-[#252a2d]">Sitios web, atención de consultas, presencia local, medición y automatización.</p>
