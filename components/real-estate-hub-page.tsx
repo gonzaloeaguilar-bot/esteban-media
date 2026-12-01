@@ -487,18 +487,7 @@ export function RealEstateHubPage({ locale }: { locale: Locale }) {
             ))}
           </div>
           <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
-            <p className="max-w-2xl text-xs leading-relaxed text-[#c9c0b8]">
-              {c.plansNote}{" "}
-              <Link
-                href={locale === "es" ? "/es/videografia-con-dron-fort-lauderdale" : "/services/drone-videography-fort-lauderdale"}
-                data-cta="real_estate_hub_drone_ftl"
-                className="underline underline-offset-4 hover:text-white"
-              >
-                {locale === "es"
-                  ? "El dron es volado por un piloto aliado con licencia FAA Part 107."
-                  : "Drone footage is flown by an FAA Part 107 licensed pilot partner."}
-              </Link>
-            </p>
+            <p className="max-w-2xl text-xs leading-relaxed text-[#c9c0b8]">{c.plansNote}</p>
             <Link
               href={c.pricingHref}
               className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-[#f0b384] underline underline-offset-4 hover:text-white"

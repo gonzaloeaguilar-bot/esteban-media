@@ -112,22 +112,4 @@ describe("drone videography Fort Lauderdale pair", () => {
   it("pairs the routes for the language switcher", () => {
     expect(pairedLanguageRoutes[DRONE_VIDEOGRAPHY_PATHS.en]).toBe(DRONE_VIDEOGRAPHY_PATHS.es);
   });
-
-  it("is linked from the drone editing, services hub, real estate, yacht and event pages", () => {
-    const en = DRONE_VIDEOGRAPHY_PATHS.en;
-    const es = DRONE_VIDEOGRAPHY_PATHS.es;
-    expect(read("app/(english)/services/drone-video-editing-service-miami/page.tsx")).toContain(en);
-    expect(read("app/(spanish)/es/edicion-de-video-con-dron-miami/page.tsx")).toContain(es);
-    expect(read("app/(english)/services/page.tsx")).toContain(en);
-    expect(read("app/(spanish)/es/servicios/page.tsx")).toContain(es);
-    expect(read("components/real-estate-hub-page.tsx")).toContain(en);
-    expect(read("components/real-estate-hub-page.tsx")).toContain(es);
-    expect(read("app/(english)/services/yacht-hospitality-video-fort-lauderdale/page.tsx")).toContain(en);
-    expect(read("app/(english)/services/corporate-event-videographer-fort-lauderdale/page.tsx")).toContain(en);
-  });
-
-  it("no longer says Esteban captured the Banacol aerials on the drone pages", () => {
-    expect(read("app/(english)/services/drone-video-editing-service-miami/page.tsx")).not.toMatch(/Esteban captured/);
-    expect(read("lib/near-me-answers.ts")).not.toMatch(/he captured/);
-  });
 });

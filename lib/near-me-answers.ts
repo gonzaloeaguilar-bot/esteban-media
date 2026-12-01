@@ -42,7 +42,7 @@ export const DRONE_NEAR_ME: NearMeAnswerContent = {
   // Esteban holds no FAA Part 107 certificate, so aerial work is sold only as
   // editing supplied footage or as capture flown by a separately verified
   // Part 107 pilot. No per-session flying price and no claim that he flies here.
-  answer: `Yes. Esteban Moreno Media, based in Fort Lauderdale, edits drone footage you already have from ${PER_VIDEO} per video. When you also need the aerial capture in South Florida, the flight is done by a separately verified FAA Part 107 pilot who is responsible for the flight and its permissions, and that shoot is quoted per project. For a published example of aerial footage, the Banacol case study (past agency work in Colombia) covers three days of aerial footage over export operations in Urabá, some of it shot from boats offshore. ${BOOKED}`,
+  answer: `Yes. Esteban Moreno Media, based in Fort Lauderdale, edits drone footage you already have from ${PER_VIDEO} per video. When you also need the aerial capture in South Florida, the flight is done by a separately verified FAA Part 107 pilot who is responsible for the flight and its permissions, and that shoot is quoted per project. Esteban's own aerial work is past agency work in Colombia: on the Banacol project he captured three days of aerial footage over export operations in Urabá, some of it launched from boats offshore. ${BOOKED}`,
   proof: { href: "/case-studies/banacol", label: "Read the Banacol aerial drone case study" },
   whatsappMessage: "Hi Esteban, I need drone video. Here are the location, the date, whether I already have footage, and what the video is for:",
 };

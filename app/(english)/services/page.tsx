@@ -225,12 +225,6 @@ export default function ServicesPage() {
                     "Local business video, Reels, website clips, and production planning around Broward projects.",
                 },
                 {
-                  href: "/services/drone-videography-fort-lauderdale",
-                  title: "Add drone aerials in Fort Lauderdale",
-                  detail:
-                    "Aerials flown by an FAA Part 107 licensed pilot partner, planned, combined with ground footage and edited by Esteban.",
-                },
-                {
                   href: "/services/reels-editor-fort-lauderdale",
                   title: "Edit Fort Lauderdale Reels",
                   detail:

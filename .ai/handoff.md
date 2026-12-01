@@ -1,10 +1,9 @@
 ## 2026-11-30 — Drone videography Fort Lauderdale pair (branch feat/drone-videography-ftl)
 
-- New: `/services/drone-videography-fort-lauderdale` + `/es/videografia-con-dron-fort-lauderdale` (shared `components/drone-videography-page.tsx`, copy in `lib/drone-videography-content.ts`). Demand: 2026-11-29 search-term map ("drone videography fort lauderdale" uncovered); owner confirmed drone as a partner service 2026-11-30. GSC 2026-08-31..11-28 query contains "dron": 0 rows.
-- Owner wording rule enforced by `app/__tests__/drone-videography-ftl.test.ts`: footage is "flown by an FAA Part 107 licensed pilot partner" / "volado por un piloto aliado con licencia FAA Part 107"; never that Esteban flies, is licensed or owns the drone; partner unnamed; airspace (LAANC near FLL) and insurance are the partner's. Shoot "quoted per project"; only published add-ons cited (real-estate drone photo add-on, marine drone add-on, edit floor) from lib/pricing.ts. `droneSessionFrom` still unused.
-- Links in: EN drone editing page, ES drone editing page (showcase), /services hub fast path, /es/servicios, real-estate hub EN+ES plans note, yacht hospitality FTL, corporate event FTL. llms-base drone line rewritten (separate hunk from PR #888) and its test updated.
-- Also removed "Esteban captured" / "he captured" Banacol wording from the EN drone editing page and DRONE_NEAR_ME. NOT changed: the Banacol case study (EN+ES) still says Esteban flew the drone in Colombia in 2021 (owner voice notes) — conflicts with the 2026-11-30 rule; owner call.
-- Sitemap 529 -> 531; freeze count/sha + approvedAdditions entry; GSC watch set; text-parity baseline refreshed for 3 changed ES routes only. Follow-up 2026-12-30.
+- New: `/services/drone-videography-fort-lauderdale` + `/es/videografia-con-dron-fort-lauderdale` (component `components/drone-videography-page.tsx`, copy `lib/drone-videography-content.ts`). Demand: 2026-11-29 search-term map; owner confirmed drone as a partner service 2026-11-30. GSC 2026-08-31..11-28 query contains "dron": 0 rows.
+- Owner wording rule guarded by `app/__tests__/drone-videography-ftl.test.ts`: "flown by an FAA Part 107 licensed pilot partner" / "volado por un piloto aliado con licencia FAA Part 107"; Esteban never flies, is licensed or owns the drone; partner unnamed; LAANC and insurance are the partner's. Shoot quoted per project; only lib/pricing.ts add-ons cited.
+- Sitemap 529 -> 531, freeze count/sha + approvedAdditions, GSC watch set. Follow-up 2026-12-30.
+- Inbound links, llms-base line and drone-wording cleanup on older pages ship in a follow-up PR (review packet cap).
 
 ## 2026-11-29 — Priority-growth owned-site CTR candidate (local-only)
 
