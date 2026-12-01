@@ -1,18 +1,18 @@
 {
-  "$comment": "Snapshot of Esteban Moreno's public Google Business Profile (Google Maps). The counts, the reviewer names and the review text are facts read at the source; the reviews below are VERBATIM reproductions governed by the provenance rules in lib/client-reviews.ts. Refresh with `pnpm reviews:sync`, which keeps this file unchanged whenever the Places API is unavailable (429/403) rather than writing a worse snapshot. The Places API returns a rotating sample of ~5 reviews per call, so `reviews` is every review whose full text has been read at the source so far (6 of the 19), not the whole profile.",
-  "readAt": "2026-11-03",
+  "$comment": "Snapshot of Esteban Moreno's public Google Business Profile (Google Maps). The counts, the reviewer names and the review text are facts read at the source; the reviews below are VERBATIM reproductions governed by the provenance rules in lib/client-reviews.ts. Refresh with `pnpm reviews:sync`, which keeps this file unchanged whenever the Places API is unavailable (429/403) rather than writing a worse snapshot. The Places API returns a rotating sample of ~5 reviews per call, so `reviews` is every review whose full text has been read at the source so far (6 of the 21), not the whole profile.",
+  "readAt": "2026-12-01",
   "sourceCommand": "python3 ~/.claude/durable/esteban-review-watch.py --json",
   "profile": {
     "rating": 5,
-    "reviewCount": 19,
+    "reviewCount": 21,
     "reviewsSampled": 5
   },
   "sampledAuthors": [
-    "Dawid Scierka",
+    "Walter Ugaz",
+    "Chris Zagales",
     "Caro Suarez",
-    "Die Coro",
-    "andres otero",
-    "Alejandro Navarro"
+    "Alejandro Navarro",
+    "Dawid Scierka"
   ],
   "reviews": [
     {
@@ -27,7 +27,7 @@
       "rating": 5,
       "quote": "Esteban Moreno Media made my birthday shoot at Vizcaya unforgettable and fun with my friends. He knew exactly where and when to shoot for the best light, found gorgeous spots away from the crowds for both my friends and I, and directed me so naturally that I actually relaxed in front of the camera. Beautiful editing, fast turnaround, and photos I'll keep forever. Highly recommend for anything in Miami.",
       "publishedAt": "2026-08-24",
-      "readAt": "2026-09-30"
+      "readAt": "2026-12-01"
     },
     {
       "author": "Fort Lauderdale Auto Sales",
@@ -42,7 +42,7 @@
       "rating": 5,
       "quote": "Needed some last minute video editing and shooting for some of my social posts and Esteban came through! Very professional, highly recommended!!",
       "publishedAt": "2026-08-15",
-      "readAt": "2026-09-30"
+      "readAt": "2026-12-01"
     },
     {
       "author": "Die Coro",
