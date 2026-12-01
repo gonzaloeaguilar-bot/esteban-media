@@ -10173,6 +10173,11 @@ const PRIVATE_PARTY_ES = "/es/videografo-para-fiestas-privadas-sur-de-florida";
 languageAlternatesRaw[PRIVATE_PARTY_EN] = { "en-US": PRIVATE_PARTY_EN, "es-US": PRIVATE_PARTY_ES, "x-default": PRIVATE_PARTY_EN };
 languageAlternatesRaw[PRIVATE_PARTY_ES] = { "en-US": PRIVATE_PARTY_EN, "es-US": PRIVATE_PARTY_ES, "x-default": PRIVATE_PARTY_EN };
 
+const DRONE_FTL_EN = "/services/drone-videography-fort-lauderdale";
+const DRONE_FTL_ES = "/es/videografia-con-dron-fort-lauderdale";
+languageAlternatesRaw[DRONE_FTL_EN] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
+languageAlternatesRaw[DRONE_FTL_ES] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
+
 export const languageAlternates: Record<string, Record<string, string>> =
   Object.fromEntries(
     Object.entries(languageAlternatesRaw).filter(

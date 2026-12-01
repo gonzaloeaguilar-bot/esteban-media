@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 529,
-  "approvedSitemapUrlSetSha256": "8246630025f97311155e05c84a7c43a03fde77d6922427f0015aa41c5fd326a7",
+  "approvedSitemapUrlCount": 531,
+  "approvedSitemapUrlSetSha256": "fc682835d461a27fda8d1a4a01934129b4b8f67fce1e78667063fba5302a6bce",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -929,6 +929,19 @@
       "followUpDate": "2026-12-21",
       "followUp": "Check GSC impressions, indexation, and qualified real-estate inquiries across /real-estate and /es/bienes-raices.",
       "note": "Two URLs (1 bilingual pair) within default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-11-30",
+      "url": [
+        "/services/drone-videography-fort-lauderdale",
+        "/es/videografia-con-dron-fort-lauderdale"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-11-30, relaying Esteban: drone is now a service, flown by an FAA Part 107 licensed pilot partner)",
+      "kind": "new service pair (owner-confirmed partner-flown drone videography)",
+      "demandEvidence": "2026-11-29 search-term map: 'drone videography fort lauderdale' uncovered, no page targeting it. GSC 2026-08-31..11-28, query contains 'dron': 0 rows (stated, not dressed up); the only drone URL with impressions was /guides/drone-video-editing-guidelines-florida (2 impressions, position 4). Existing drone pages sell editing of supplied footage only. No drone-shoot price: quoted per project; the two published drone add-ons are read from lib/pricing.ts.",
+      "followUpDate": "2026-12-30",
+      "followUp": "GSC query+page and URL Inspection for both URLs; re-run the search-term map for 'drone videography fort lauderdale' and 'videografía con dron fort lauderdale'. Zero impressions on 2026-12-30: keep (owner service) and add links from more marine and real-estate pages rather than adding URLs.",
+      "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
     }
   ],
   "pruneExecuted20261126": {

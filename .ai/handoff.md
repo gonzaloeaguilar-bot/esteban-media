@@ -1,3 +1,10 @@
+## 2026-11-30 — Drone videography Fort Lauderdale pair (branch feat/drone-videography-ftl)
+
+- New: `/services/drone-videography-fort-lauderdale` + `/es/videografia-con-dron-fort-lauderdale` (component `components/drone-videography-page.tsx`, copy `lib/drone-videography-content.ts`). Demand: 2026-11-29 search-term map; owner confirmed drone as a partner service 2026-11-30. GSC 2026-08-31..11-28 query contains "dron": 0 rows.
+- Owner wording rule guarded by `app/__tests__/drone-videography-ftl.test.ts`: "flown by an FAA Part 107 licensed pilot partner" / "volado por un piloto aliado con licencia FAA Part 107"; Esteban never flies, is licensed or owns the drone; partner unnamed; LAANC and insurance are the partner's. Shoot quoted per project; only lib/pricing.ts add-ons cited.
+- Sitemap 529 -> 531, freeze count/sha + approvedAdditions, GSC watch set. Follow-up 2026-12-30.
+- Inbound links, llms-base line and drone-wording cleanup on older pages ship in a follow-up PR (review packet cap).
+
 ## 2026-11-29 — Priority-growth owned-site CTR candidate (local-only)
 
 - Work ID: `priority-growth:2026-11-29:esteban`; immutable brief SHA-256 `b7e70625ff061a181cad006fd13a43f46829557db8b00f2eeaf8d8b71f33db8d`.

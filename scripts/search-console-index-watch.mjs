@@ -61,6 +61,9 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/guias/necesito-video-redes-o-pagina-web-para-mi-negocio",
   "https://estebanmorenomedia.com/guides/what-to-send-a-videographer-before-asking-for-a-quote",
   "https://estebanmorenomedia.com/es/guias/que-enviar-a-un-videografo-antes-de-pedir-cotizacion",
+  // Owner-confirmed partner-flown drone videography pair (2026-11-30); recheck 2026-12-30.
+  "https://estebanmorenomedia.com/services/drone-videography-fort-lauderdale",
+  "https://estebanmorenomedia.com/es/videografia-con-dron-fort-lauderdale",
   // Owner-requested bilingual private-celebration answer (2026-10-28).
   "https://estebanmorenomedia.com/services/private-party-videographer-south-florida",
   "https://estebanmorenomedia.com/es/videografo-para-fiestas-privadas-sur-de-florida",
