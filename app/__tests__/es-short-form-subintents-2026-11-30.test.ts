@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import SpanishShortFormPage from "../(spanish)/es/editor-de-video-corto-para-redes-miami/page";
 import { buildSpanishNicheMetadata } from "@/components/spanish-niche-page";
 import { getSpanishNichePage } from "@/lib/spanish-site";
-import { EXPANSION_SERVICES, PRICING_BANDS, usd } from "@/lib/pricing";
+import { ARRANQUE_WEEKLY_TERMS, EXPANSION_SERVICES, PRICING_BANDS, SHORT_FORM, usd } from "@/lib/pricing";
 
 /**
  * GSC 2026-11-02..11-28: Spanish short-video, YouTube and UGC queries in Miami
@@ -41,17 +41,60 @@ describe("Spanish short-form hub sub-intents (2026-11-30)", () => {
     expect(text).toContain(`](${href})`);
   });
 
-  it("carries real prices from lib/pricing.ts", () => {
-    const all = JSON.stringify(page?.sections);
-    expect(all).toContain(`${usd(PRICING_BANDS.youtube.baseMin)} a ${usd(PRICING_BANDS.youtube.baseMax)}`);
-    expect(all).toContain(usd(EXPANSION_SERVICES.ugcAdPack5));
+  const newText = SUBINTENTS.map(([heading]) =>
+    page?.sections?.find((s) => s.heading === heading)?.paragraphs.join(" ") ?? "",
+  ).join(" ");
+
+  it("uses only prices that exist in lib/pricing.ts", () => {
+    expect(newText).toContain(`${usd(PRICING_BANDS.youtube.baseMin)} a ${usd(PRICING_BANDS.youtube.baseMax)}`);
+    expect(newText).toContain(usd(EXPANSION_SERVICES.ugcAdPack5));
+    const allowed = new Set([
+      usd(PRICING_BANDS.youtube.baseMin),
+      usd(PRICING_BANDS.youtube.baseMax),
+      usd(EXPANSION_SERVICES.ugcAdPack5),
+      usd(SHORT_FORM.perVideoFrom),
+    ]);
+    const amounts = newText.match(/\$\d(?:[\d,]*\d)?/g) ?? [];
+    expect(amounts.length).toBeGreaterThan(0);
+    for (const amount of amounts) expect(allowed.has(amount)).toBe(true);
+    expect(newText).toContain(
+      `${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin}–${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} horas`,
+    );
   });
 
-  it("states the studio positioning and never calls Esteban a freelancer or one person", () => {
+  it("states the studio positioning and never describes Esteban as freelance, solo or one person", () => {
+    expect(newText).toContain("pequeño estudio enfocado en IA");
+    expect(newText).toContain("más de 8 años");
+    expect(newText).not.toMatch(/\b10 años|más de 10/);
     const all = JSON.stringify(page);
-    expect(all).toContain("pequeño estudio enfocado en IA");
-    expect(all).toContain("más de 8 años");
-    expect(all).not.toMatch(/una sola persona|profesional independiente|soy freelance|editor freelance en Miami/i);
+    expect(all).not.toMatch(
+      /una sola persona|un solo editor|profesional independiente|Esteban (es|trabaja como) (un )?(editor )?freelance|Esteban trabaja solo|one-person|solo editor/i,
+    );
+    // The only "freelance" mention is the comparison with a freelancer.
+    for (const m of newText.matchAll(/[^.]*freelance[^.]*\./gi)) {
+      expect(m[0]).toMatch(/Un editor freelance suele|¿Es lo mismo|editor de video freelance vs agencia/);
+    }
+  });
+
+  it("publishes no street address and names no second camera operator", () => {
+    expect(newText).not.toMatch(/\d{2,5}\s+(N|S|E|W|NE|NW|SE|SW)?\.?\s*\w+\s+(St|Street|Ave|Avenue|Blvd|Boulevard|Rd|Road|Dr|Drive|Ct|Court|Way|Ln|Lane|Calle|Avenida)\b/i);
+    expect(newText).not.toMatch(/\bFL\s+3\d{4}\b|\b33\d{3}\b/);
+    // The second camera is described by role only: nothing capitalised follows it.
+    expect(newText).toContain("un camarógrafo de segunda cámara habitual y una red de colaboradores");
+    expect(newText).not.toMatch(/segunda cámara[^.]*\b(llamad[oa]|se llama)\b/i);
+    expect(newText).not.toMatch(/Gonzalo/);
+  });
+
+  it("does not compete with the Fort Lauderdale owner page", () => {
+    // Owner of "editor de videos cortos fort lauderdale" stays /es/editor-de-reels-fort-lauderdale
+    // (one-owner-page-per-query.test.ts): no new heading or metadata names the city,
+    // and the only Fort Lauderdale mentions are the base and the link to the owner.
+    for (const [heading] of SUBINTENTS) expect(heading).not.toContain("Fort Lauderdale");
+    expect(page?.description).not.toContain("Fort Lauderdale");
+    expect(page?.metadataTitle).not.toContain("Fort Lauderdale");
+    expect(newText).toContain("[editor de videos cortos en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale)");
+    const owner = getSpanishNichePage("editor-de-reels-fort-lauderdale");
+    expect(owner?.h1).toContain("videos cortos en Fort Lauderdale");
   });
 
   it("server-renders the new sections in the HTML", () => {
