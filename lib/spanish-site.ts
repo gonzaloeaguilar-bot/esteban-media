@@ -2891,7 +2891,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         heading: "¿Cuánto cuesta grabar en el gimnasio o el estudio?",
         paragraphs: [
-          `La grabación en sitio va por [Presencia Local](/es/precios/presencia-local), desde ${esLocalFrom} por día de producción. Incluye preproducción, captura en locación, edición posterior y entregables según formato, en Fort Lauderdale, Broward y proyectos seleccionados en Miami-Dade. Existe además la grabación sola, sin edición, que va ${filmingPriceText("es")}. No se suman: son dos maneras distintas de cotizar la misma necesidad.`,
+          `La grabación en sitio va por [Presencia Local](/es/precios/presencia-local), desde ${esLocalFrom} al mes. Incluye preproducción, captura en locación, edición posterior y entregables según formato, en Fort Lauderdale, Broward y proyectos seleccionados en Miami-Dade. Existe además la grabación sola, sin edición, que va ${filmingPriceText("es")}. No se suman: son dos maneras distintas de cotizar la misma necesidad.`,
           "Una grabación en un gimnasio es más fácil de cotizar cuando el horario está decidido de antemano: qué clase, a qué hora, qué entrenadores y si habrá miembros en cuadro. Las horas tranquilas hacen la grabación más rápida y eliminan casi todas las dudas de permiso. Envía ese horario con la solicitud.",
         ],
       },
@@ -5069,7 +5069,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         heading: "¿Cuánto cuesta grabar en el spa?",
         paragraphs: [
-          `La grabación en sitio va por [Presencia Local](/es/precios/presencia-local), desde ${esLocalFrom} por día de producción: preproducción, captura en locación, edición posterior y entregables según formato, en Fort Lauderdale, Broward y proyectos seleccionados en Miami-Dade. La grabación sola, sin edición, va ${filmingPriceText("es")}. Son dos formas de cotizar el trabajo, no cantidades que se suman.`,
+          `La grabación en sitio va por [Presencia Local](/es/precios/presencia-local), desde ${esLocalFrom} al mes: preproducción, captura en locación, edición posterior y entregables según formato, en Fort Lauderdale, Broward y proyectos seleccionados en Miami-Dade. La grabación sola, sin edición, va ${filmingPriceText("es")}. Son dos formas de cotizar el trabajo, no cantidades que se suman.`,
           "Casi todos los spas son más fáciles de grabar antes de abrir o en un bloque tranquilo entre reservas, con las salas listas y nadie esperando. Envía las horas disponibles, las salas que quieres mostrar y si alguien del equipo hablará a cámara, para que la propuesta diga qué se graba y qué queda fuera.",
         ],
       },
@@ -7053,7 +7053,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         heading: "¿Cuánto cuesta grabar dentro del salón?",
         paragraphs: [
-          `Cuando el local quiere que alguien venga a grabar, [Presencia Local](/es/precios/presencia-local) empieza desde ${esLocalFrom} por día de producción e incluye preproducción, captura en locación, edición posterior y entregables según formato, en Fort Lauderdale, Broward y proyectos seleccionados en Miami-Dade. La grabación sola, sin edición, va ${filmingPriceText("es")}; son alternativas, no una suma.`,
+          `Cuando el local quiere que alguien venga a grabar, [Presencia Local](/es/precios/presencia-local) empieza desde ${esLocalFrom} al mes e incluye preproducción, captura en locación, edición posterior y entregables según formato, en Fort Lauderdale, Broward y proyectos seleccionados en Miami-Dade. La grabación sola, sin edición, va ${filmingPriceText("es")}; son alternativas, no una suma.`,
           "Una grabación en el salón avanza más rápido cuando se agenda junto con las citas y no en contra de ellas. Elige un bloque en que un estilista o barbero tenga un cliente dispuesto, una silla con luz constante y unos minutos libres para decir algo útil a cámara.",
         ],
       },

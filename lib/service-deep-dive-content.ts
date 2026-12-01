@@ -191,7 +191,7 @@ export const CORPORATE_EVENT_DEEP_DIVE: DeepDive = {
         {
           heading: "How should you budget for filming at the venue?",
           paragraphs: [
-            `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per production day. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
+            `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} a month. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
             "Send the venue, schedule, access arrangements, and the parts of the event that must be recorded. Explain whether speeches, audience reactions, interviews, or venue details are priorities. If activities overlap, flag that before coverage is agreed. Ask the quote to identify filming, sound requirements, editing, final versions, and any separately priced needs. An event date and a package starting price alone cannot establish the coverage or availability for your specific booking.",
           ],
         },
@@ -241,7 +241,7 @@ export const CORPORATE_EVENT_FTL_DEEP_DIVE: DeepDive = {
     {
       heading: "How should you budget for filming at the venue?",
       paragraphs: [
-        `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per production day. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
+        `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} a month. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
         "Send the venue, schedule, access arrangements, and the parts of the event that must be recorded. Explain whether speeches, audience reactions, interviews, or venue details are priorities. If activities overlap, flag that before coverage is agreed. Ask the quote to identify filming, sound requirements, editing, final versions, and any separately priced needs. An event date and a package starting price alone cannot establish the coverage or availability for your specific booking.",
       ],
     },
@@ -291,7 +291,7 @@ export const NETWORKING_EVENT_DEEP_DIVE: DeepDive = {
     {
       heading: "How should you budget for filming at the venue?",
       paragraphs: [
-        `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per production day. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
+        `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} a month. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
         "Send the venue, schedule, access arrangements, and the parts of the event that must be recorded. Explain whether speeches, audience reactions, interviews, or venue details are priorities. If activities overlap, flag that before coverage is agreed. Ask the quote to identify filming, sound requirements, editing, final versions, and any separately priced needs. An event date and a package starting price alone cannot establish the coverage or availability for your specific booking.",
       ],
     },
@@ -344,7 +344,7 @@ export const GYM_DEEP_DIVE: DeepDive = {
     {
       heading: "What does it cost to film at the gym or studio?",
       paragraphs: [
-        `On-site work runs through [Local Presence](/pricing/local-presence), from ${localPresenceFrom} per production day. It covers pre-production, on-location capture, post-capture editing and deliverables in the formats you need, for Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}. Do not add the two together; they are different ways of scoping the same need.`,
+        `On-site work runs through [Local Presence](/pricing/local-presence), from ${localPresenceFrom} a month. It covers pre-production, on-location capture, post-capture editing and deliverables in the formats you need, for Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}. Do not add the two together; they are different ways of scoping the same need.`,
         "A gym shoot is easier to price when the schedule is fixed in advance: which class, which hour, which trainers, and whether members will be in frame. Quiet hours make filming faster and remove most permission questions. Send that schedule with the request, and the proposal can say exactly what will be filmed and what will be delivered.",
       ],
     },
@@ -387,7 +387,7 @@ export const SALON_COST_DEEP_DIVE: DeepDive = {
     {
       heading: "What does filming inside the salon cost?",
       paragraphs: [
-        `When the shop wants someone to come and film, [Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per production day and includes pre-production, on-location capture, post-capture editing and deliverables in the formats you need, in Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}; the two are alternatives, not a sum.`,
+        `When the shop wants someone to come and film, [Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} a month and includes pre-production, on-location capture, post-capture editing and deliverables in the formats you need, in Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}; the two are alternatives, not a sum.`,
         "A salon shoot goes faster when it is booked around the appointment book rather than against it. Pick a block when a stylist or barber has a willing client, a chair near consistent light, and a few minutes free for one useful line to camera. Send that plan with the request so the proposal can state what will be filmed and delivered.",
       ],
     },
@@ -416,7 +416,7 @@ export const SPA_DEEP_DIVE: DeepDive = {
     {
       heading: "What does filming at the spa cost?",
       paragraphs: [
-        `On-site filming runs through [Local Presence](/pricing/local-presence), from ${localPresenceFrom} per production day: pre-production, on-location capture, post-capture editing and deliverables in the formats you need, for Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}. They are two ways to scope the work, not amounts to add together.`,
+        `On-site filming runs through [Local Presence](/pricing/local-presence), from ${localPresenceFrom} a month: pre-production, on-location capture, post-capture editing and deliverables in the formats you need, for Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}. They are two ways to scope the work, not amounts to add together.`,
         "Most spas are easiest to film before opening or in a quiet block between bookings, when rooms are set and nobody is waiting. Send the hours available, the rooms to show, and whether any staff member will speak to camera. The proposal can then state what will be filmed, what will be delivered, and what stays out of frame.",
       ],
     },
