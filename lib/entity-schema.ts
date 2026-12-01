@@ -28,8 +28,11 @@ export const personEntityJsonLd = {
   "@id": entityIds.person,
   name: site.founder.fullName,
   alternateName: site.founder.name,
+  // Experience vs founding date (owner, 2026-11-30): 8+ years of filming and
+  // editing; the studio name dates from 2025 (see foundingDate on #business).
+  // Never "10 years". The visible /about copy says the same.
   description:
-    "Spanish-first video editor and content creator based in Fort Lauderdale, with fluent English communication available.",
+    "Spanish-first video editor and content creator based in Fort Lauderdale, with fluent English communication available. He has filmed and edited video for 8+ years and has worked under the Esteban Moreno Media studio name since 2025.",
   // Round 2 (2026-10-14): autocomplete for "esteban moreno" lists other people
   // with the name; this line and the visible "Who is Esteban Moreno?" section on
   // /about say which one this is.
@@ -40,7 +43,9 @@ export const personEntityJsonLd = {
   image: absoluteUrl("/about/esteban-on-location.jpg"),
   // The Google Business Profile is the business listing, not the person; it
   // stays on the #business sameAs only (SEO/GEO audit 2026-10-10, fix 7).
-  sameAs: [site.instagram, site.linkedin],
+  // Upwork, Contra and Fiverr are marketplace profiles in Esteban's own name,
+  // so they identify him, not the business (verified 200, 2026-11-30).
+  sameAs: [site.instagram, site.linkedin, site.upwork, site.contra, site.fiverr],
   jobTitle: "Video editor and content creator",
   worksFor: {
     "@id": entityIds.business,
@@ -138,6 +143,12 @@ export const localBusinessEntityJsonLd = {
     site.twine,
     site.facebook,
     site.linkedinCompany,
+    site.sortlist,
+    site.manta,
+    site.bbb,
+    site.eventective,
+    site.chamberOfCommerce,
+    site.productionHelp,
   ],
   knowsLanguage: ["en", "es"],
   availableLanguage: ["Spanish", "English"],
@@ -151,6 +162,9 @@ export const localBusinessEntityJsonLd = {
   founder: {
     "@id": entityIds.person,
   },
+  // The studio NAME dates from 2025; Esteban's own experience (8+ years) is on
+  // the Person. Directories that read "founded 2025" as "new" get both facts.
+  foundingDate: "2025",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Creative production services",

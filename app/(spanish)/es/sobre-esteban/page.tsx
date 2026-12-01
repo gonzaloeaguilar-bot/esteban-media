@@ -8,6 +8,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
+import { AboutStudioProof } from "@/components/about-studio-proof";
 import { AboutWhoIs } from "@/components/about-who-is";
 import { OnSetMedia } from "@/components/on-set-media";
 import { Container } from "@/components/ui/container";
@@ -161,6 +162,7 @@ export default function SpanishAboutPage() {
         </Container>
       </section>
       <AboutWhoIs locale="es" path="/es/sobre-esteban" />
+      <AboutStudioProof locale="es" />
       {/* Los enlaces de directorio que antes abrían esta página, conservados
           para el grafo de enlaces internos, en la zona de cierre. */}
       <section className="border-t border-[#ddd4c8] py-10">

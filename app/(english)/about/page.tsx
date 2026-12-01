@@ -7,6 +7,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
+import { AboutStudioProof } from "@/components/about-studio-proof";
 import { AboutWhoIs } from "@/components/about-who-is";
 import { ClientReviews } from "@/components/client-reviews";
 import { OnSetMedia } from "@/components/on-set-media";
@@ -137,6 +138,7 @@ export default function AboutPage() {
       </section>
       <ClientReviews locale="en" />
       <AboutWhoIs locale="en" path="/about" />
+      <AboutStudioProof locale="en" />
       {/* The directory and Spanish-hub links that used to open this page, kept
           for the internal-link graph and for readers who want them, in the
           footer area where they no longer push the person down the page. */}
