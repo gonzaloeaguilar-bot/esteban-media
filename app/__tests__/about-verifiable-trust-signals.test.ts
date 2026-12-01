@@ -58,9 +58,11 @@ describe("About pages carry verifiable trust signals", () => {
       expect(localBusinessEntityJsonLd.sameAs).toContain(url);
       expect(personEntityJsonLd.sameAs).not.toContain(url);
     }
+    // Owner, 2026-12-01: the marketplace profiles in Esteban's name also
+    // corroborate the business, so they sit on both entities.
     for (const url of [site.upwork, site.contra, site.fiverr]) {
       expect(personEntityJsonLd.sameAs).toContain(url);
-      expect(localBusinessEntityJsonLd.sameAs).not.toContain(url);
+      expect(localBusinessEntityJsonLd.sameAs).toContain(url);
     }
   });
 });
