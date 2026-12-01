@@ -153,6 +153,17 @@ export default function CorporateEventVideographerFortLauderdalePage() {
                 <p className="mt-3 max-w-2xl text-sm leading-6 text-[#252a2d]">
                   Email or call to reserve event video coverage dates in Broward County.
                 </p>
+                <p className="mt-2 max-w-2xl text-sm leading-6 text-[#252a2d]">
+                  Outdoor venue? Aerial establishing shots are flown by an FAA Part 107 licensed pilot partner where the venue and airspace allow:{" "}
+                  <Link
+                    href="/services/drone-videography-fort-lauderdale"
+                    data-cta="corporate_event_ftl_drone"
+                    className="font-medium text-[#9f3c27] underline underline-offset-4"
+                  >
+                    drone videography in Fort Lauderdale
+                  </Link>
+                  .
+                </p>
               </div>
               <div className="flex flex-wrap gap-3">
                 <a

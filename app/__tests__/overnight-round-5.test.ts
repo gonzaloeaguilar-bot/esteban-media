@@ -40,8 +40,8 @@ describe("case-study answers (loop row 68)", () => {
 
   it("the drone case keeps the aerial-only role boundary", () => {
     const banacol = caseStudyPairs.find((p) => p.id === "banacol")!;
-    expect(banacol.en.answer.text).toMatch(/aerial capture only/);
-    expect(banacol.es.answer.text).toMatch(/solo la captura aérea/);
+    expect(banacol.en.answer.text).toMatch(/aerial footage only/);
+    expect(banacol.es.answer.text).toMatch(/solo las tomas aéreas/);
     expect(`${banacol.en.answer.text} ${banacol.es.answer.text}`).not.toMatch(/FAA|Part 107|licen[cs]/i);
   });
 

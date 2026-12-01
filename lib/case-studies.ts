@@ -338,11 +338,11 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
       metadataTitle: "Banacol Case Study | Aerial Footage in Urabá, Colombia",
       client: "Banacol (Agro-industrial Exporter)",
       summary:
-        "Esteban shot the aerial footage for a corporate video that the Medellín agency Jungelbox produced for Banacol, a Colombian banana and plantain exporter, over three days in Urabá in 2021, flying many shots from a boat at sea.",
+        "Esteban delivered the aerial footage for a corporate video that the Medellín agency Jungelbox produced for Banacol, a Colombian banana and plantain exporter, over three days in Urabá in 2021, with many shots taken from a boat at sea.",
       metaDescription:
-        "Past agency work in Colombia: three days of aerial footage for Banacol, a banana and plantain exporter in Urabá, many shots flown from a boat at sea.",
+        "Past agency work in Colombia: three days of aerial footage for Banacol, a banana and plantain exporter in Urabá, many shots taken from a boat at sea.",
       eyebrow: "Past Agency Work in Colombia",
-      role: "Aerial capture for the Jungelbox agency (Medellín)",
+      role: "Aerial footage for the Jungelbox agency (Medellín)",
       year: 2021,
       location: "Urabá, Antioquia, Colombia",
       deliverables: "Aerial shots of the export facilities and shipments at sea, delivered to the agency for its edit",
@@ -350,7 +350,7 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
       answer: {
         question: "What did Esteban do on the Banacol project?",
         text:
-          "Esteban was hired by Jungelbox, a creative agency in Medellín, to shoot every aerial shot of a corporate video for Banacol, a Colombian exporter of bananas and plantains. In 2021 the agency took him to Urabá, Antioquia, on the Caribbean coast, for three days visiting the facilities where banana and plantain shipments are prepared for export to the United States. Many of the shots were of the shipments at sea, and he often had to fly the drone from a boat, which is what made the job demanding. His part was aerial capture only: the agency produced and edited the video, and the public cut on his YouTube channel runs 1 minute 48 seconds. It is shown here as past agency work in Colombia, with the role stated exactly as he described it, and no client result is claimed.",
+          "Esteban was hired by Jungelbox, a creative agency in Medellín, to deliver every aerial shot of a corporate video for Banacol, a Colombian exporter of bananas and plantains. In 2021 the agency took him to Urabá, Antioquia, on the Caribbean coast, for three days visiting the facilities where banana and plantain shipments are prepared for export to the United States. Many of the shots were of the shipments at sea, and many had to be taken from a boat, which is what made the job demanding. His part was aerial footage only: the agency produced and edited the video, and the public cut on his YouTube channel runs 1 minute 48 seconds. It is shown here as past agency work in Colombia, with the role stated exactly as he described it, and no client result is claimed.",
       },
       mediaUrl: "https://www.youtube.com/watch?v=DgeKWR8s80M",
       posterUrl: "/portfolio/banacol.jpg",
@@ -370,8 +370,8 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
       keyFacts: [
         { label: "When and where", value: "2021, three days on location in Urabá, Antioquia, Colombia" },
         { label: "Subject", value: "Facilities where banana and plantain shipments are prepared for export to the United States" },
-        { label: "Hardest part", value: "Many shots of shipments at sea, flown from a boat" },
-        { label: "Role", value: "Aerial capture only; the agency produced and edited the video" },
+        { label: "Hardest part", value: "Many shots of shipments at sea, taken from a boat" },
+        { label: "Role", value: "Aerial footage only; the agency produced and edited the video" },
         { label: "Public cut", value: "1 minute 48 seconds, 16:9, on Esteban's YouTube channel" },
       ],
       scopingQuestions: [
@@ -390,20 +390,20 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
           ],
           callout: {
             title: "Role, stated as performed",
-            text: "Esteban shot the aerial footage. The agency produced the video and handled the edit; this page claims no part of the edit, script or sound for him.",
+            text: "Esteban delivered the aerial footage. The agency produced the video and handled the edit; this page claims no part of the edit, script or sound for him.",
           },
         },
         {
           heading: "What made the aerial work hard?",
           paragraphs: [
-            "Much of what Banacol wanted to show happens on the water: the shipments leave the coast and are loaded at sea. To film them, Esteban often had to launch and fly the drone from a boat rather than from solid ground, with the boat moving underneath him and the subject moving too.",
+            "Much of what Banacol wanted to show happens on the water: the shipments leave the coast and are loaded at sea. To film them, many of the aerial shots had to be taken from a boat rather than from solid ground, with the boat moving underneath and the subject moving too.",
             "That is the part of the job he singled out as demanding. The finished public cut, 1 minute 48 seconds long, combines his aerial shots with the agency's ground footage and edit, so a viewer can see how the aerial material sits inside a corporate story rather than standing alone.",
           ],
         },
         {
           heading: "How is aerial work handled in South Florida today?",
           paragraphs: [
-            "This project was flown in Colombia in 2021. In the United States, commercial drone flights require an FAA Part 107 remote pilot, so Esteban Moreno Media does not offer to fly them. What it offers is the edit: aerial footage you already have, from a pilot, an agency or a previous shoot, cut into a finished video.",
+            "This project was filmed in Colombia in 2021. In the United States, commercial drone flights require an FAA Part 107 remote pilot, so in South Florida drone footage is flown by an FAA Part 107 licensed pilot partner, while Esteban Moreno Media plans the shots, directs and edits. Aerial footage you already have, from a pilot, an agency or a previous shoot, can also be cut into a finished video.",
             "When a South Florida project also needs new aerial capture, that flight is done by a separately verified FAA Part 107 pilot who is responsible for the flight and its permissions, and the shoot is quoted per project. The experience from Banacol is still useful at the edit: knowing what an aerial shot over water can and cannot show helps decide where it belongs in the story.",
           ],
         },
@@ -421,7 +421,7 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
       metadataTitle: "Caso de Estudio Banacol | Tomas aéreas en Urabá",
       client: "Banacol (Exportadora Agroindustrial)",
       summary:
-        "Esteban hizo las tomas aéreas de un video corporativo que la agencia Jungelbox, de Medellín, produjo para Banacol, exportadora colombiana de banano y plátano, durante tres días en Urabá en 2021, volando muchas tomas desde una lancha en el mar.",
+        "Esteban entregó las tomas aéreas de un video corporativo que la agencia Jungelbox, de Medellín, produjo para Banacol, exportadora colombiana de banano y plátano, durante tres días en Urabá en 2021, con muchas tomas hechas desde una lancha en el mar.",
       metaDescription:
         "Trabajo previo para agencia en Colombia: tres días de tomas aéreas para Banacol, exportadora de banano y plátano en Urabá, muchas desde una lancha.",
       eyebrow: "Trabajo previo para agencia en Colombia",
@@ -433,7 +433,7 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
       answer: {
         question: "¿Qué hizo Esteban en el proyecto de Banacol?",
         text:
-          "Esteban fue contratado por Jungelbox, una agencia creativa de Medellín, para hacer todas las tomas aéreas de un video corporativo de Banacol, exportadora colombiana de banano y plátano. En 2021 la agencia lo llevó a Urabá, Antioquia, en la costa del Caribe, donde estuvieron tres días visitando las instalaciones en las que se preparan los embarques de banano y plátano para exportar a Estados Unidos. Muchas tomas eran de los embarques en el mar, y muchas veces tuvo que volar el dron desde una lancha, lo que hizo el trabajo exigente. Su rol fue solo la captura aérea: la agencia produjo y editó el video, y el corte público en su canal de YouTube dura 1 minuto 48 segundos. Se muestra aquí como trabajo previo para una agencia en Colombia, con el rol declarado tal como él lo describió, y sin afirmar resultados del cliente.",
+          "Esteban fue contratado por Jungelbox, una agencia creativa de Medellín, para entregar todas las tomas aéreas de un video corporativo de Banacol, exportadora colombiana de banano y plátano. En 2021 la agencia lo llevó a Urabá, Antioquia, en la costa del Caribe, donde estuvieron tres días visitando las instalaciones en las que se preparan los embarques de banano y plátano para exportar a Estados Unidos. Muchas tomas eran de los embarques en el mar, y muchas se hicieron desde una lancha, lo que hizo el trabajo exigente. Su rol fue solo las tomas aéreas: la agencia produjo y editó el video, y el corte público en su canal de YouTube dura 1 minuto 48 segundos. Se muestra aquí como trabajo previo para una agencia en Colombia, con el rol declarado tal como él lo describió, y sin afirmar resultados del cliente.",
       },
       mediaUrl: "https://www.youtube.com/watch?v=DgeKWR8s80M",
       posterUrl: "/portfolio/banacol.jpg",
@@ -453,8 +453,8 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
       keyFacts: [
         { label: "Cuándo y dónde", value: "2021, tres días en locación en Urabá, Antioquia, Colombia" },
         { label: "Tema", value: "Instalaciones donde se preparan los embarques de banano y plátano para exportar a Estados Unidos" },
-        { label: "Lo más difícil", value: "Muchas tomas de los embarques en el mar, voladas desde una lancha" },
-        { label: "Rol", value: "Solo captura aérea; la agencia produjo y editó el video" },
+        { label: "Lo más difícil", value: "Muchas tomas de los embarques en el mar, hechas desde una lancha" },
+        { label: "Rol", value: "Solo tomas aéreas; la agencia produjo y editó el video" },
         { label: "Corte público", value: "1 minuto 48 segundos, 16:9, en el canal de YouTube de Esteban" },
       ],
       scopingQuestions: [
@@ -473,20 +473,20 @@ export const caseStudyPairs: readonly CaseStudyPair[] = [
           ],
           callout: {
             title: "Rol, tal como se cumplió",
-            text: "Esteban hizo las tomas aéreas. La agencia produjo el video y se encargó de la edición; esta página no le atribuye ninguna parte de la edición, el guion ni el sonido.",
+            text: "Esteban entregó las tomas aéreas. La agencia produjo el video y se encargó de la edición; esta página no le atribuye ninguna parte de la edición, el guion ni el sonido.",
           },
         },
         {
           heading: "¿Qué hizo difícil el trabajo aéreo?",
           paragraphs: [
-            "Mucho de lo que Banacol quería mostrar ocurre en el agua: los embarques salen de la costa y se cargan en el mar. Para grabarlos, Esteban muchas veces tuvo que despegar y volar el dron desde una lancha en lugar de tierra firme, con la lancha moviéndose debajo y el sujeto moviéndose también.",
+            "Mucho de lo que Banacol quería mostrar ocurre en el agua: los embarques salen de la costa y se cargan en el mar. Para grabarlos, muchas tomas aéreas se hicieron desde una lancha en lugar de tierra firme, con la lancha moviéndose debajo y el sujeto moviéndose también.",
             "Esa es la parte del trabajo que él destacó como exigente. El corte público, de 1 minuto 48 segundos, combina sus tomas aéreas con el material en tierra y la edición de la agencia, así que se puede ver cómo el material aéreo vive dentro de una historia corporativa y no como piezas sueltas.",
           ],
         },
         {
           heading: "¿Cómo se maneja hoy el trabajo aéreo en el sur de Florida?",
           paragraphs: [
-            "Este proyecto se voló en Colombia en 2021. En Estados Unidos, los vuelos comerciales de dron requieren un piloto remoto con certificación FAA Part 107, así que Esteban Moreno Media no ofrece volarlos. Lo que ofrece es la edición: el material aéreo que ya tienes, de un piloto, una agencia o una grabación anterior, convertido en un video terminado.",
+            "Este proyecto se grabó en Colombia en 2021. En Estados Unidos, los vuelos comerciales de dron requieren un piloto remoto con certificación FAA Part 107, así que en el sur de Florida el material de dron es volado por un piloto aliado con licencia FAA Part 107, mientras Esteban Moreno Media planifica las tomas, dirige y edita. El material aéreo que ya tienes, de un piloto, una agencia o una grabación anterior, también se puede convertir en un video terminado.",
             "Cuando un proyecto en el sur de Florida también necesita tomas aéreas nuevas, el vuelo lo hace un piloto con certificación FAA Part 107 verificado por separado, responsable del vuelo y de sus permisos, y esa grabación se cotiza por proyecto. La experiencia de Banacol sigue sirviendo en la edición: saber qué puede y qué no puede mostrar una toma aérea sobre el agua ayuda a decidir dónde va en la historia.",
           ],
         },

@@ -142,6 +142,16 @@ export default function YachtHospitalityVideoFortLauderdalePage() {
                   Review Banacol Marine & Aerial Drone Proof
                   <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
                 </Link>
+                <p className="mt-3 text-sm leading-6 text-[#252a2d]">
+                  New aerials on the water are flown by an FAA Part 107 licensed pilot partner.{" "}
+                  <Link
+                    href="/services/drone-videography-fort-lauderdale"
+                    data-cta="yacht_hospitality_drone_ftl"
+                    className="font-medium text-[#9f3c27] underline underline-offset-4"
+                  >
+                    Drone videography in Fort Lauderdale
+                  </Link>
+                </p>
               </div>
             </div>
           </div>
