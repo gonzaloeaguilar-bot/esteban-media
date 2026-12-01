@@ -43,8 +43,9 @@ export const personEntityJsonLd = {
   image: absoluteUrl("/about/esteban-on-location.jpg"),
   // The Google Business Profile is the business listing, not the person; it
   // stays on the #business sameAs only (SEO/GEO audit 2026-10-10, fix 7).
-  // Upwork, Contra and Fiverr are marketplace profiles in Esteban's own name,
-  // so they identify him, not the business (verified 200, 2026-11-30).
+  // Upwork, Contra and Fiverr are marketplace profiles in Esteban's own name;
+  // the owner asked (2026-12-01) for them on the business too, so they appear
+  // in both sameAs lists.
   sameAs: [site.instagram, site.linkedin, site.upwork, site.contra, site.fiverr],
   jobTitle: "Video editor and content creator",
   worksFor: {
@@ -149,6 +150,9 @@ export const localBusinessEntityJsonLd = {
     site.eventective,
     site.chamberOfCommerce,
     site.productionHelp,
+    site.upwork,
+    site.contra,
+    site.fiverr,
   ],
   knowsLanguage: ["en", "es"],
   availableLanguage: ["Spanish", "English"],

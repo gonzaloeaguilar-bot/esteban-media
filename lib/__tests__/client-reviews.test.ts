@@ -21,6 +21,9 @@ describe("published client reviews", () => {
       "Alejandro Navarro",
       "Die Coro",
       "andres otero",
+      // Owner, 2026-12-01: add the two new reviews the sync captured verbatim.
+      "Walter Ugaz",
+      "Chris Zagales",
     ]);
   });
 
