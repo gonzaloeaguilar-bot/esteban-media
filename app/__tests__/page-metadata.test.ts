@@ -168,4 +168,22 @@ describe("complete page metadata", () => {
       "https://estebanmorenomedia.com/desk-recommendations",
     );
   });
+
+  it("verifies Miami brand video production metadata and snippet CTR criteria", async () => {
+    const { metadata } = await import(
+      "../(english)/services/brand-video-production-miami/page"
+    );
+
+    expect(metadata.title).toEqual({
+      absolute: "Brand Video Production Miami | Bilingual Studio",
+    });
+    expect(metadata.description).toBe(
+      "Brand story videos, founder interviews, and company overview films for Miami businesses. Bilingual EN/ES shoot and edit with web and social cutdowns.",
+    );
+    expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
+    expect(metadata.description?.length).toBeLessThanOrEqual(160);
+    expect(metadata.alternates?.canonical).toBe(
+      "/services/brand-video-production-miami",
+    );
+  });
 });

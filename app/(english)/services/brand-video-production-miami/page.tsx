@@ -16,9 +16,9 @@ import { PublishedProjectProof } from "@/components/published-project-proof";
 import { withNicheService } from "@/lib/niche-answers";
 
 export const metadata = buildPageMetadata({
-  title: "Brand Video Production Miami",
+  title: "Brand Video Production Miami | Bilingual Studio",
   description:
-    "Brand story videos, founder manifestos, and company overview video production for businesses in Miami.",
+    "Brand story videos, founder interviews, and company overview films for Miami businesses. Bilingual EN/ES shoot and edit with web and social cutdowns.",
   path: "/services/brand-video-production-miami",
   locale: "en",
 });
@@ -30,9 +30,9 @@ export default function BrandVideoProductionMiamiPage() {
       buildServiceFaqSchema(absoluteUrl("/services/brand-video-production-miami"), PORTED_SERVICE_FAQS["/services/brand-video-production-miami"]),
       ...buildServicePageNodes({
         path: "/services/brand-video-production-miami",
-        name: "Brand Video Production Miami",
+        name: "Brand Video Production Miami | Bilingual Studio",
         description:
-          "Brand story videos, founder manifestos, and company overview video production for businesses in Miami.",
+          "Brand story videos, founder interviews, and company overview films for Miami businesses. Bilingual EN/ES shoot and edit with web and social cutdowns.",
         crumb: "Brand Video Production",
       }),
       {
@@ -40,7 +40,7 @@ export default function BrandVideoProductionMiamiPage() {
         "@id": absoluteUrl("/services/brand-video-production-miami#service"),
         name: "Brand Video Production Miami",
         description:
-          "Brand manifesto videos, founder story video production, and commercial brand positioning videos in Miami.",
+          "Brand story videos, founder interviews, and company overview films for Miami businesses, with bilingual EN/ES production and editing.",
         provider: { "@id": absoluteUrl("/#business") },
         areaServed: "Miami / South Florida",
         serviceType: "Brand video production",
