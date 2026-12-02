@@ -364,7 +364,7 @@ const flibs: EventCopyBuilder = (event) => ({
 
 const artBasel: EventCopyBuilder = (event) => ({
   en: {
-    metaTitle: "Art Basel Miami Beach Content for Galleries & Pop-Ups",
+    metaTitle: "Art Basel Miami Beach Video Content",
     metaDescription:
       `Art Basel Miami Beach content for galleries, pop-ups, restaurants and venues: an Art Week calendar, your footage edited from ${FROM} per video, and recaps.`,
     breadcrumb: "Art Basel Miami Beach",
@@ -448,7 +448,7 @@ const artBasel: EventCopyBuilder = (event) => ({
     },
   },
   es: {
-    metaTitle: "Contenido de Art Basel Miami Beach para galerías y pop-ups",
+    metaTitle: "Video para Art Basel Miami Beach",
     metaDescription:
       `Contenido para Art Basel Miami Beach: calendario de Art Week, edición de tu material desde ${FROM} por video y resúmenes para galerías, pop-ups y restaurantes.`,
     breadcrumb: "Art Basel Miami Beach",
