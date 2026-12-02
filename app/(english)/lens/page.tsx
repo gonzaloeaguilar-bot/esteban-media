@@ -47,7 +47,7 @@ const stops = [
     eyebrow: "f/8 — opening",
     heading: "Who is in the frame, and do they trust the room?",
     lead:
-      "On location across Broward, Miami-Dade and Palm Beach. One person, one camera — a four-person crew makes an owner behave like someone being filmed.",
+      "On location across Broward, Miami-Dade and Palm Beach. We keep the crew small — Esteban, plus a second camera operator when the job calls for it — because a four-person crew makes an owner behave like someone being filmed.",
     detailSummary: "What a small crew actually buys you",
     detail:
       "A compact setup is not a budget compromise, it is a performance decision. The first ten minutes of any shoot are spent getting a business owner to stop performing, and every extra person in the room extends that. Working light also means the day can move: a second location, a different hour of light, a shot nobody planned because it presented itself. The trade is honest — no large lighting builds, no simultaneous multi-camera coverage of a live event without it being scoped and quoted as such.",

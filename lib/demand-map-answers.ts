@@ -104,7 +104,7 @@ const FREELANCE_RATES_EN: OwnerFactSection = {
   id: "freelance-editor-rates",
   heading: "What are freelance video editor rates?",
   paragraphs: [
-    `Freelance video editor rates usually come per video, per hour or per project, and the published market range for one edited short-form video is ${market("en")}. Esteban Moreno Media is a freelance editor based in Fort Lauderdale who prices per video: from ${perVideo} for a Reel, TikTok or Short on the Starter package, or ${shortFormWeeklyText("en")} on a weekly plan. Longer work is quoted by band: a YouTube edit is ${band("youtube")}, and a corporate or explainer edit is ${band("corporate")}.`,
+    `Freelance video editor rates usually come per video, per hour or per project, and the published market range for one edited short-form video is ${market("en")}. Esteban Moreno Media is a small, AI-first studio in Fort Lauderdale where Esteban edits personally, and it prices per video: from ${perVideo} for a Reel, TikTok or Short on the Starter package, or ${shortFormWeeklyText("en")} on a weekly plan. Longer work is quoted by band: a YouTube edit is ${band("youtube")}, and a corporate or explainer edit is ${band("corporate")}.`,
     `To compare two freelancers fairly, ask both the same questions: how many rounds of changes are included, who keeps the project files, and whether captions and extra sizes cost more. The [freelance video editor vs post-production agency guide](/guides/freelance-video-editor-vs-post-agency) compares freelance video editor rates with agency hourly billing, and when each one fits. Remote editing works the same from anywhere in the US.`,
   ],
 };
@@ -163,8 +163,8 @@ const REELS_FREELANCE_ES: OwnerFactSection = {
   id: "reels-freelance-o-agencia",
   heading: "¿Editor de Reels freelance o agencia?",
   paragraphs: [
-    `Un editor de Reels freelance conviene cuando quieres hablar directo con quien edita y pagar por video; una agencia conviene cuando la campaña necesita varios especialistas a la vez. Esteban Moreno Media es un editor freelance: la persona que lee tus notas es la misma que hace el cambio, y el precio es por video, desde ${perVideo} con el paquete Arranque, o ${shortFormWeeklyText("es")} si publicas cada semana.`,
-    `La ventaja de un freelance es el trato directo y un precio que queda fijo antes de editar; el límite es la capacidad, porque una sola persona tiene un calendario finito. Antes de decidir, pregunta a cada opción cuántas rondas de cambios incluye, quién guarda los archivos y qué pasa si el editor no está disponible. La guía [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) compara las tres opciones con precios y fuentes.`,
+    `Un editor de Reels freelance conviene cuando quieres hablar directo con quien edita y pagar por video; una agencia conviene cuando la campaña necesita varios especialistas a la vez. Esteban Moreno Media es un pequeño estudio enfocado en IA donde Esteban edita personalmente: la persona que lee tus notas es la misma que hace el cambio, y el precio es por video, desde ${perVideo} con el paquete Arranque, o ${shortFormWeeklyText("es")} si publicas cada semana.`,
+    `La ventaja de un freelance es el trato directo y un precio que queda fijo antes de editar; el límite es la capacidad, porque un freelance tiene un calendario finito. Antes de decidir, pregunta a cada opción cuántas rondas de cambios incluye, quién guarda los archivos y qué pasa si el editor no está disponible. La guía [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) compara las tres opciones con precios y fuentes.`,
   ],
 };
 
