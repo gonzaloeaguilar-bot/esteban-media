@@ -900,3 +900,19 @@ export function assistantsQuote(ids: AssistantId[]): { list: number; discountPer
   const discountPercent = ids.length >= AI_ASSISTANT_PLANS.stackingMinCount ? AI_ASSISTANT_PLANS.stackingPercent : 0;
   return { list, discountPercent, total: Math.round((list * (100 - discountPercent)) / 100) };
 }
+
+/**
+ * AI coaching: help for a person or a small team who wants to start using AI
+ * (set up their own assistant in Claude or ChatGPT, learn to prompt, build
+ * a routine). Priced only from the live working session already in the
+ * assistant quote (AI_ASSISTANT_PLANS): the client builds it, we guide, each
+ * session ends on time and is followed by a written recap and prompts. The
+ * starter is derived (minimum hours x hourly), never a separate number. A group
+ * or company training has no published price and is quoted per group.
+ */
+export const AI_COACHING = {
+  perHour: AI_ASSISTANT_PLANS.sessionPerHour,
+  minimumHours: AI_ASSISTANT_PLANS.sessionMinimumHours,
+  starterUsd: AI_ASSISTANT_PLANS.sessionPerHour * AI_ASSISTANT_PLANS.sessionMinimumHours,
+  groupQuoted: true,
+} as const;

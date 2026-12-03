@@ -1,7 +1,7 @@
 import { Container } from "@/components/ui/container";
 import { whatsappHref } from "@/lib/packages";
 import { site } from "@/lib/site";
-import { assistantRows, assistantsAnswer, assistantTermsLines } from "@/lib/assistants-copy";
+import { aiCoachingAnswer, aiCoachingLines, aiCoachingTerms, assistantRows, assistantsAnswer, assistantTermsLines } from "@/lib/assistants-copy";
 import type { RetainerLocale } from "@/lib/retainer-copy";
 
 /** AI assistants for a business. Prices come from lib/pricing.ts; server-rendered HTML. */
@@ -9,7 +9,10 @@ export function AssistantsSection({ locale, source }: { locale: RetainerLocale; 
   const es = locale === "es";
   const rows = assistantRows(locale);
   const terms = assistantTermsLines(locale);
+  const coaching = aiCoachingLines(locale);
+  const coachingTerms = aiCoachingTerms(locale);
   return (
+    <>
     <section className="bg-[#f6f1ea] py-10 text-[#101214] sm:py-14" data-section={`assistants_${source}`}>
       <Container size="xl">
         <div className="max-w-3xl">
@@ -46,5 +49,39 @@ export function AssistantsSection({ locale, source }: { locale: RetainerLocale; 
         </div>
       </Container>
     </section>
+    <section className="bg-[#f6f1ea] pb-10 text-[#101214] sm:pb-14" data-section={`ai_coaching_${source}`}>
+      <Container size="xl">
+        <div className="max-w-3xl">
+          <h2 className="font-serif text-3xl">{es ? "¿Cuánto cuesta aprender a usar IA con ayuda?" : "What does help getting started with AI cost?"}</h2>
+          <p className="mt-4 text-lg leading-relaxed">{aiCoachingAnswer(locale)}</p>
+          <ul className="mt-6 divide-y divide-[#ddd4c8]">
+            {coaching.map((c) => (
+              <li key={c.name} className="py-3">
+                <p className="font-medium">{c.name}</p>
+                <p className="mt-1 leading-relaxed text-[#40474d]">{c.what}</p>
+              </li>
+            ))}
+          </ul>
+          <details className="mt-6 py-2">
+            <summary className="cursor-pointer font-medium">{es ? "Condiciones" : "Terms"}</summary>
+            <ul className="mt-3 list-disc space-y-3 pl-5 leading-relaxed text-[#40474d]">
+              {coachingTerms.map((t) => (
+                <li key={t}>{t}</li>
+              ))}
+            </ul>
+          </details>
+          <a
+            className="mt-6 inline-flex min-h-11 items-center rounded-full bg-[var(--em-accent-ink)] px-5 py-3 text-white"
+            href={whatsappHref(site.phone.e164, es ? "Hola Esteban, quiero ayuda para empezar con IA." : "Hi Esteban, I'd like help getting started with AI.")}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-cta={`ai_coaching_${source}_whatsapp`}
+          >
+            {es ? "Reservar una sesión de IA" : "Book an AI session"}
+          </a>
+        </div>
+      </Container>
+    </section>
+    </>
   );
 }

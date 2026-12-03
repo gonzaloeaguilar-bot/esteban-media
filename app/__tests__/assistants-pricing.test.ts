@@ -42,3 +42,23 @@ describe("business assistants price table", () => {
     }
   });
 });
+
+import { AI_COACHING } from "@/lib/pricing";
+import { aiCoachingAnswer, aiCoachingLines, aiCoachingTerms } from "@/lib/assistants-copy";
+
+describe("AI coaching", () => {
+  it("is derived from the live session rate and never a separate number", () => {
+    expect(AI_COACHING.perHour).toBe(AI_ASSISTANT_PLANS.sessionPerHour);
+    expect(AI_COACHING.starterUsd).toBe(500);
+    expect(AI_COACHING.groupQuoted).toBe(true);
+  });
+
+  it("shows the starter and hourly prices in EN and ES and prices no group", () => {
+    for (const locale of ["en", "es"] as const) {
+      expect(aiCoachingAnswer(locale)).toContain("$500");
+      expect(aiCoachingAnswer(locale)).toContain("$250");
+      expect(aiCoachingLines(locale)).toHaveLength(3);
+      expect(aiCoachingTerms(locale).join(" ")).not.toMatch(/\$\d/);
+    }
+  });
+});

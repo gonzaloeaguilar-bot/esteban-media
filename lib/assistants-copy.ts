@@ -1,4 +1,4 @@
-import { AI_ASSISTANTS, AI_ASSISTANT_PLANS, usd, type AssistantId } from "@/lib/pricing";
+import { AI_ASSISTANTS, AI_ASSISTANT_PLANS, AI_COACHING, usd, type AssistantId } from "@/lib/pricing";
 import type { RetainerLocale } from "@/lib/retainer-copy";
 
 /** Words for the business assistants. Every figure is read from lib/pricing.ts. */
@@ -66,5 +66,42 @@ export function assistantTermsLines(locale: RetainerLocale): string[] {
         `Discount: ${p.stackingPercent}% off when you buy ${p.stackingMinCount} or more assistants in one order.`,
         `Live working sessions to guide you if you would rather build it yourself: ${usd(p.sessionPerHour)} an hour, ${p.sessionMinimumHours}-hour minimum.`,
         "Tool subscriptions and ad spend are paid by you directly, at cost, with no markup.",
+      ];
+}
+
+/** AI coaching: start with an assistant of your own. Figures come from AI_COACHING in lib/pricing.ts. */
+export function aiCoachingAnswer(locale: RetainerLocale): string {
+  const start = usd(AI_COACHING.starterUsd);
+  const hr = usd(AI_COACHING.perHour);
+  return locale === "es"
+    ? `Esteban Moreno Media te enseña a empezar con IA desde ${start}: dos horas de trabajo en vivo para configurar tu propio asistente, y después ${hr} por hora.`
+    : `Esteban Moreno Media teaches you to start with AI from ${start}: two live working hours to set up your own assistant, then ${hr} an hour.`;
+}
+
+export function aiCoachingLines(locale: RetainerLocale): { name: string; what: string }[] {
+  return locale === "es"
+    ? [
+        { name: "Tu primer asistente personal", what: "Configuramos contigo tu asistente en Claude o ChatGPT: tus instrucciones, tus documentos y las tareas que quieres quitarte de encima. Tú lo construyes, nosotros te guiamos." },
+        { name: "Aprender a pedirle a la IA", what: "Aprendes a escribir instrucciones claras y a revisar lo que la IA te devuelve, con ejemplos de tu propio trabajo." },
+        { name: "Una rutina que puedas repetir", what: "Terminamos con una rutina semanal sencilla y una lista de instrucciones listas para usar." },
+      ]
+    : [
+        { name: "Your first personal assistant", what: "We set up your assistant in Claude or ChatGPT with you: your instructions, your documents and the tasks you want off your plate. You build it, we guide you." },
+        { name: "Learning to ask AI well", what: "You learn to write clear instructions and to check what the AI gives back, using examples from your own work." },
+        { name: "A routine you can repeat", what: "We finish with a simple weekly routine and a list of ready-to-use prompts." },
+      ];
+}
+
+export function aiCoachingTerms(locale: RetainerLocale): string[] {
+  return locale === "es"
+    ? [
+        `Cada sesión termina a la hora acordada y recibes un resumen escrito con las instrucciones que usamos. El mínimo es de ${AI_COACHING.minimumHours} horas.`,
+        "Si quieres capacitar a un equipo o a un grupo, lo cotizamos según el grupo; no tiene un precio fijo.",
+        "Las suscripciones a Claude, ChatGPT u otras herramientas las pagas tú directamente, al costo.",
+      ]
+    : [
+        `Each session ends on time and you get a written recap with the prompts we used. The minimum is ${AI_COACHING.minimumHours} hours.`,
+        "Training a team or a group is quoted for the group; it has no fixed price.",
+        "Subscriptions to Claude, ChatGPT or other tools are paid by you directly, at cost.",
       ];
 }
