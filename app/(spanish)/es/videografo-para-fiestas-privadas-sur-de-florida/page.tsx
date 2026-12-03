@@ -7,9 +7,11 @@ import { PageUpdated } from "@/components/page-updated";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { whatsappHref } from "@/lib/packages";
+import { celebrationPriceText } from "@/lib/pricing";
 
 const path = "/es/videografo-para-fiestas-privadas-sur-de-florida";
 const faqs = [
+  { question: "¿Cuánto cuesta el video de una fiesta privada?", answer: celebrationPriceText("es") },
   { question: "¿Qué celebraciones privadas puede cubrir Esteban?", answer: "Cumpleaños, bautizos o primeras comuniones, graduaciones, baby showers, aniversarios, quinceañeras, bodas o cenas de ensayo, despedidas de soltero o soltera, fiestas navideñas, reuniones familiares, propuestas, citas, retiros, fiestas de compromiso, housewarmings y gender reveals pueden empezar con la misma información: fecha, lugar, invitados, momentos importantes y si necesitas grabación, edición de tu material o ambas cosas. La cotización escrita confirma el alcance antes de la fecha." },
   { question: "¿La grabación en el lugar está incluida?", answer: "No. La edición y la planificación pueden hacerse a distancia con los archivos originales que compartas. La grabación en el lugar se cotiza por separado según fecha, acceso, ubicación y entregables. Esteban trabaja desde Fort Lauderdale y cubre el sur de Florida hasta los Keys; el transporte para una ubicación lejana solo se incluye cuando está en la cotización." },
   { question: "¿Qué envío para pedir cotización?", answer: "Envía fecha, lugar o zona, horario aproximado, los momentos que quieres guardar y referencias. Si ya tienes material, comparte los archivos originales en vez de clips descargados de redes. Así se puede separar una edición de una solicitud de grabación y responder con un alcance escrito." },

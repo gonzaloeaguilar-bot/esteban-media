@@ -16,7 +16,7 @@
 
 import study from "@/data/studies/miami-restaurant-instagram-2026.json";
 import { priceSentence } from "@/lib/packages";
-import { filmingPriceText, shortFormPriceText, filmingPriceShortText } from "@/lib/pricing";
+import { conversionWebsitePriceText, filmingPriceText, filmingPriceShortText, leadCapturePriceText, localSeoPriceText, shortFormPriceText } from "@/lib/pricing";
 
 export type PageQuestion = {
   path: string;
@@ -128,6 +128,48 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
       "El trabajo de presencia local hace que un negocio sea fácil de encontrar y de evaluar donde la gente busca un servicio local: Google Business Profile y Google Maps, Apple Maps, Yelp y los marketplaces de su propia industria, como Zillow u Homes.com para bienes raíces. El nombre, el teléfono, el horario y los servicios deben leerse igual en cada uno y en el sitio web.",
       `En el sitio web incluye SEO técnico, la estructura de las páginas de servicio y los chequeos de indexación en Google Search Console, además de reportes de lo que realmente se observa en los resultados de búsqueda y en las respuestas de asistentes de IA. Lo que se puede cambiar depende de las políticas de cada plataforma y de quién es dueño de cada cuenta. No se garantiza ninguna posición en Google, Maps o un asistente de IA; el trabajo hace que el negocio sea más claro de evaluar y reporta lo que se movió. Se cotiza dentro del paquete Todo Incluido, ${allInEs}.`,
     ],
+  },
+  {
+    path: "/services/conversion-websites",
+    locale: "en",
+    id: "how-much-does-a-conversion-website-cost",
+    heading: "How much does a conversion website cost?",
+    paragraphs: [conversionWebsitePriceText("en"), "What moves the price: the number of pages, whether the copy and photos already exist or have to be written and produced, forms and integrations such as a calendar, a CRM or a chatbot, and whether the site runs in English and Spanish. You get one written quote before work starts, so the number you approve is the number you pay. Every figure here is a starting point from the published list; compare the other options on the [pricing page](/pricing)."],
+  },
+  {
+    path: "/es/sitios-web-de-conversion",
+    locale: "es",
+    id: "cuanto-cuesta-un-sitio-web-de-conversion",
+    heading: "¿Cuánto cuesta un sitio web de conversión?",
+    paragraphs: [conversionWebsitePriceText("es"), "Lo que mueve el precio: el número de páginas, si los textos y las fotos ya existen o hay que escribirlos y producirlos, los formularios e integraciones como un calendario, un CRM o un chatbot, y si el sitio funciona en español e inglés. Recibes una cotización por escrito antes de empezar, así que el número que apruebas es el que pagas. Todas las cifras son precios de partida de la lista publicada; compara las demás opciones en la [página de precios](/es/precios)."],
+  },
+  {
+    path: "/services/ai-lead-capture-automation",
+    locale: "en",
+    id: "how-much-does-ai-lead-capture-cost",
+    heading: "How much does AI lead capture and follow-up cost?",
+    paragraphs: [leadCapturePriceText("en"), "What moves the price: how many forms, channels and follow-up steps you need, whether your leads already live in a CRM, and how many people on your team answer them. A first version that routes every new lead to the right person usually costs less than a full follow-up system with texts, emails and reminders. You get one written quote before work starts. Every figure here is a starting point from the published list; compare the other options on the [pricing page](/pricing)."],
+  },
+  {
+    path: "/es/captura-y-automatizacion-de-clientes-con-ia",
+    locale: "es",
+    id: "cuanto-cuesta-la-captura-de-clientes-con-ia",
+    heading: "¿Cuánto cuesta la captura de clientes con IA y el seguimiento?",
+    paragraphs: [leadCapturePriceText("es"), "Lo que mueve el precio: cuántos formularios, canales y pasos de seguimiento necesitas, si tus contactos ya viven en un CRM y cuántas personas de tu equipo los atienden. Una primera versión que envía cada contacto nuevo a la persona correcta suele costar menos que un sistema completo de seguimiento con textos, correos y recordatorios. Recibes una cotización por escrito antes de empezar. Todas las cifras son precios de partida de la lista publicada; compara las demás opciones en la [página de precios](/es/precios)."],
+  },
+  {
+    path: "/services/local-presence-seo",
+    locale: "en",
+    id: "how-much-does-local-seo-cost",
+    heading: "How much does local presence and SEO work cost?",
+    paragraphs: [localSeoPriceText("en"), "What moves the price: how many Google Business Profiles and locations you have, how many service pages need work, whether reviews and listings are already set up, and how often you want reports. A single location with a clean profile costs less than several locations that need cleanup. You get one written quote before work starts. Every figure here is a starting point from the published list; compare the other options on the [pricing page](/pricing)."],
+  },
+  {
+    path: "/es/presencia-local-seo",
+    locale: "es",
+    id: "cuanto-cuesta-la-presencia-local-seo",
+    heading: "¿Cuánto cuesta el trabajo de presencia local y SEO?",
+    paragraphs: [localSeoPriceText("es"), "Lo que mueve el precio: cuántos perfiles de Google Business y ubicaciones tienes, cuántas páginas de servicio necesitan trabajo, si las reseñas y los listados ya están creados y cada cuánto quieres reportes. Una sola ubicación con un perfil ordenado cuesta menos que varias ubicaciones que necesitan limpieza. Recibes una cotización por escrito antes de empezar. Todas las cifras son precios de partida de la lista publicada; compara las demás opciones en la [página de precios](/es/precios)."],
   },
   {
     path: "/services/growth-funnel-audit",
