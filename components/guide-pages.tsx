@@ -689,6 +689,15 @@ export function GuideDetailPage({ guide }: { guide: Guide }) {
               <p className="mt-6 max-w-3xl text-lg leading-8 text-[#252a2d]">
                 <strong>{copy.answerLabel}</strong> {guide.priceIndex ? priceIndexAnswer(locale) : guide.answer}
               </p>
+              {guide.id === "caption-styles-reels-guide" && locale === "en" ? (
+                <p className="mt-4 max-w-3xl text-base leading-7 text-[#252a2d]">
+                  When caption choices are part of a wider content, website, and local-visibility plan, review the{" "}
+                  <Link href="/pricing/all-in" className="font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+                    All-In package
+                  </Link>
+                  .
+                </p>
+              ) : null}
               {guide.id === "caption-styles-reels-guide" ? (
                 <CaptionGuideNextStep locale={locale} />
               ) : (
