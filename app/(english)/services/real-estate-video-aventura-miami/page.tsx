@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/container";
 import { buildServicePageNodes } from "@/components/service-depth";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "Real Estate Video Aventura Miami",
@@ -141,6 +142,7 @@ export default function RealEstateVideoAventuraMiamiPage() {
           </div>
         </Container>
       </section>
+      <RetainerAddOns locale="en" focus="real-estate" source="real_estate_video_aventura_miami" />
     </main>
   );
 }

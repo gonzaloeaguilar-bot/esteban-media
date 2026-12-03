@@ -1,3 +1,4 @@
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 import Link from "next/link";
 import Image from "next/image";
 import { Container } from "@/components/ui/container";
@@ -107,5 +108,6 @@ export function PackageDetail({ id, locale }: { id: PackageId; locale: Locale })
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
     </Container>
+    <RetainerAddOns locale={locale} focus={id === "arranque" ? "youtube" : "social"} source={`package_${id}`} />
   </main>;
 }

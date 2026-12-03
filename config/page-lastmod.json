@@ -808,8 +808,8 @@
   "hash": "2f0c94ff1fd3c57b"
  },
  "/es/precios": {
-  "date": "2026-11-26",
-  "hash": "65226da9c5e04334"
+  "date": "2026-12-02",
+  "hash": "64596b044217a361"
  },
  "/es/precios/arranque": {
   "date": "2026-11-26",
@@ -820,8 +820,8 @@
   "hash": "552ea2f037eb0159"
  },
  "/es/precios/inmobiliaria": {
-  "date": "2026-11-26",
-  "hash": "4311639570544314"
+  "date": "2026-12-02",
+  "hash": "f7b331d990f53598"
  },
  "/es/precios/presencia-local": {
   "date": "2026-09-29",
@@ -1496,8 +1496,8 @@
   "hash": "6846745c85c7096e"
  },
  "/pricing": {
-  "date": "2026-11-26",
-  "hash": "51892130513f5205"
+  "date": "2026-12-02",
+  "hash": "78f4595ca4af4aef"
  },
  "/pricing/all-in": {
   "date": "2026-09-29",
@@ -1512,8 +1512,8 @@
   "hash": "42b1c80f3e2ea81a"
  },
  "/pricing/real-estate": {
-  "date": "2026-11-26",
-  "hash": "509d7e174ed56f91"
+  "date": "2026-12-02",
+  "hash": "ef22ce496c6eb941"
  },
  "/pricing/starter": {
   "date": "2026-11-26",
@@ -1664,16 +1664,16 @@
   "hash": "a11a0d0006baf6ba"
  },
  "/services/content-creator-video-editing-miami": {
-  "date": "2026-10-14",
-  "hash": "f425ba635fe07529"
+  "date": "2026-12-02",
+  "hash": "6b6acf174e1a1310"
  },
  "/services/content-day-videographer-miami": {
-  "date": "2026-11-29",
-  "hash": "6b543ab0d2014618"
+  "date": "2026-12-02",
+  "hash": "191d299f58ad6e5b"
  },
  "/services/content-repurposing-service-miami": {
-  "date": "2026-10-13",
-  "hash": "04f91ca3a81ca008"
+  "date": "2026-12-02",
+  "hash": "9249b826b28c39a0"
  },
  "/services/contractor-video-marketing-florida": {
   "date": "2026-11-25",
@@ -1764,8 +1764,8 @@
   "hash": "c403babaa423e35c"
  },
  "/services/executive-linkedin-video-series-miami": {
-  "date": "2026-10-19",
-  "hash": "47c33b8f9a9f72e9"
+  "date": "2026-12-02",
+  "hash": "2fad3fd5ffc49794"
  },
  "/services/executive-retreat-videographer-florida-keys": {
   "date": "2026-11-24",
@@ -1860,8 +1860,8 @@
   "hash": "b1adc0ce4134cea2"
  },
  "/services/monthly-video-repurposing-retainer": {
-  "date": "2026-10-19",
-  "hash": "9adcef09ccb586f5"
+  "date": "2026-12-02",
+  "hash": "9a265ebb069579dd"
  },
  "/services/mortgage-broker-video-marketing-miami": {
   "date": "2026-10-14",
@@ -1904,8 +1904,8 @@
   "hash": "0ad6823f6f8c41b1"
  },
  "/services/podcast-clipping-service-miami": {
-  "date": "2026-11-26",
-  "hash": "b5856548cc6b804b"
+  "date": "2026-12-02",
+  "hash": "605e663036e92036"
  },
  "/services/pre-construction-condo-video-marketing-miami": {
   "date": "2026-10-13",
@@ -1940,16 +1940,16 @@
   "hash": "833d1cbd0ad73ff1"
  },
  "/services/real-estate-drone-video-editing-miami": {
-  "date": "2026-10-13",
-  "hash": "762d39751aa02d2e"
+  "date": "2026-12-02",
+  "hash": "5a5f091c15b16e45"
  },
  "/services/real-estate-reels-video-editor-south-florida": {
   "date": "2026-11-29",
   "hash": "c381a025da7ebe22"
  },
  "/services/real-estate-video-coral-gables": {
-  "date": "2026-10-13",
-  "hash": "3505eee75d53026b"
+  "date": "2026-12-02",
+  "hash": "bcaf5049c8db71b6"
  },
  "/services/reels-editor-fort-lauderdale": {
   "date": "2026-11-30",
@@ -2116,11 +2116,11 @@
   "hash": "d08adfce098b1935"
  },
  "/services/youtube-long-form-video-editing": {
-  "date": "2026-11-29",
-  "hash": "d181acf2c5a61956"
+  "date": "2026-12-02",
+  "hash": "d81dc6887c3571e3"
  },
  "/services/youtube-video-editing-service-miami": {
-  "date": "2026-11-24",
-  "hash": "097d3857ba19466e"
+  "date": "2026-12-02",
+  "hash": "6c2750ac7746169d"
  }
 }

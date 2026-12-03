@@ -18,6 +18,7 @@ import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
 import { OwnerFactAnswers } from "@/components/owner-fact-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 const path = "/services/podcast-clipping-service-miami";
 
@@ -134,6 +135,7 @@ export default function Page() {
       <ServiceInquiryRail service={inquiry} sectionId="podclip-inquiry" />
       <ServiceRelated heading={depth.relatedHeading} services={depth.related} sectionId="podclip-related" />
       <NicheAnswers path="/services/podcast-clipping-service-miami" fact={String(metadata.description ?? "")} />
+      <RetainerAddOns locale="en" focus="social" source="podcast_clipping_service_miami" />
     </main>
   );
 }

@@ -16,6 +16,7 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "Executive LinkedIn Video Series Miami",
@@ -180,6 +181,7 @@ export default function Page() {
       />
       <EventSeasonLinks locale="en" path="/services/executive-linkedin-video-series-miami" />
       <NicheAnswers path="/services/executive-linkedin-video-series-miami" fact={String(metadata.description ?? "")} />
+      <RetainerAddOns locale="en" focus="social" source="executive_linkedin_video_series_miami" />
     </main>
   );
 }

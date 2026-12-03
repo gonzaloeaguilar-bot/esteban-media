@@ -17,6 +17,7 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "Content Day Videographer Miami",
@@ -181,6 +182,7 @@ export default function ContentDayVideographerMiamiPage() {
       />
       <EventSeasonLinks locale="en" path="/services/content-day-videographer-miami" />
       <NicheAnswers path="/services/content-day-videographer-miami" fact={String(metadata.description ?? "")} />
+      <RetainerAddOns locale="en" focus="social" source="content_day_videographer_miami" />
     </main>
   );
 }

@@ -19,6 +19,7 @@ import { absoluteUrl } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
 import { OwnerFactAnswers } from "@/components/owner-fact-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 const path = "/services/content-creator-video-editing-miami";
 
@@ -173,6 +174,7 @@ export default function ContentCreatorVideoEditingPage() {
         services={CREATOR_DEPTH.related}
       />
       <NicheAnswers path="/services/content-creator-video-editing-miami" fact={String(metadata.description ?? "")} />
+      <RetainerAddOns locale="en" focus="social" source="content_creator_video_editing_miami" />
     </main>
   );
 }
