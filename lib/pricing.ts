@@ -989,7 +989,7 @@ export const AI_ASSISTANT_PLANS = {
   /** Care plus requests as they come up. */
   careSupportPerMonth: 900,
   /** Live working sessions, to guide a client who builds it himself. */
-  sessionPerHour: 250,
+  sessionPerHour: 150,
   sessionMinimumHours: 2,
   /** Requested fixes are covered this many days after delivery. */
   warrantyDays: 30,
