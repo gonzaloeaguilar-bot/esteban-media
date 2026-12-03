@@ -14,6 +14,15 @@ export function PriorityLinks({ path, locale }: { path: string; locale: "en" | "
         <h2 id="priority-links-heading" className="font-serif text-2xl sm:text-3xl">
           {es ? "¿Qué más puedes ver?" : "Where to go next"}
         </h2>
+        {path === "/services/short-form-video-editor-miami" && locale === "en" ? (
+          <p className="mt-4 max-w-3xl text-base leading-7 text-[#252a2d]">
+            If short-form editing needs to work alongside a website and local visibility, the{" "}
+            <Link href="/pricing/all-in" className="font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+              All-In package
+            </Link>{" "}
+            explains that combined scope.
+          </p>
+        ) : null}
         <ul className="mt-6 grid gap-4 sm:grid-cols-2">
           {links.map((link) => (
             <li key={link.href}>
