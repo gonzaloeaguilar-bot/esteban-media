@@ -16,13 +16,15 @@ import { priceSentence, whatsappHref } from "@/lib/packages";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
+import { ClientReviews } from "@/components/client-reviews";
 import { withNicheService } from "@/lib/niche-answers";
+import { CELEBRATION_FILM_BUNDLES, SHORT_FORM, usd } from "@/lib/pricing";
 
 const path = "/services/quinceanera-video-miami";
 
 export const metadata = buildPageMetadata({
   title: "Quinceañera Video Miami",
-  description: "Highlight films and social edits for quinceañeras in Miami and Fort Lauderdale, edited from your footage, with on-location filming as a paid add-on.",
+  description: `Quinceañera highlight films and Instagram Reels in Miami, Hialeah and Fort Lauderdale. Remote editing from ${usd(SHORT_FORM.perVideoFrom)}/video; filming from ${usd(CELEBRATION_FILM_BUNDLES.halfDay)}.`,
   path,
   locale: "en",
 });
@@ -131,6 +133,7 @@ export default function Page() {
       <ServiceFaqs heading={depth.faqHeading} faqs={depth.faqs} sectionId="quinceanera-faq" />
       <ServiceInquiryRail service={inquiry} sectionId="quinceanera-inquiry" />
       <ServiceRelated heading={depth.relatedHeading} services={depth.related} sectionId="quinceanera-related" />
+      <ClientReviews locale="en" />
       <NicheAnswers path="/services/quinceanera-video-miami" fact={String(metadata.description ?? "")} />
     </main>
   );
