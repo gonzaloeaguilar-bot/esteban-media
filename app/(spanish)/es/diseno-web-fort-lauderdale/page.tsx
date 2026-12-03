@@ -7,6 +7,7 @@ import { WebsiteProjectIntake } from "@/components/website-project-intake";
 import { OwnerFactAnswers } from "@/components/owner-fact-answers";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
+import { AssistantsSection } from "@/components/assistants-section";
 
 export const metadata = buildPageMetadata({
   title: "Diseño Web Fort Lauderdale & Chatbots con IA",
@@ -473,6 +474,7 @@ export default function DisenoWebFortLauderdalePage() {
           </div>
         </Container>
       </section>
+      <AssistantsSection locale="es" source="diseno_web_ftl" />
     </main>
   );
 }

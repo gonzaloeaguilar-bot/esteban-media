@@ -839,3 +839,64 @@ export function retainerQuote(input: RetainerQuoteInput): RetainerQuote {
   }
   return { monthly, oneTime, months, total: monthly * months + oneTime, hoursPerMonth, hoursOnce };
 }
+
+/**
+ * Business assistants: the assistant price menu quoted 2026-09-28 (menu version
+ * 2026-09-29). Source notes live in the project vault, client-esteban-media
+ * page rajkumar-pricing-gaps-recovered-2026-12-02.
+ *
+ * One assistant packaged with the system it runs on; the price includes
+ * building that system. Tool subscriptions and ad spend are paid by the client
+ * directly, at cost. These are "from" prices copied from the menu list prices
+ * and shown on Esteban's pages on 2026-12-02 on the account manager's
+ * instruction.
+ *
+ * Deliberately NOT here, because Esteban already publishes a different number
+ * for the same job: the website ($6,900 in the menu; Esteban's landing page
+ * is LANDING_PAGE_PRICE) and the Instagram/Facebook reply bot ($2,400 in the
+ * menu; Esteban's chatbot is CHATBOT_PRICE). Also left out as off-brand for a
+ * media studio: operations tracker, weekly money report, CEO assistant,
+ * LinkedIn and social outreach.
+ */
+export type AssistantId =
+  | "seo-geo"
+  | "social-media"
+  | "sales-crm"
+  | "paid-ads"
+  | "email"
+  | "data"
+  | "product-research";
+
+export const AI_ASSISTANTS: Record<AssistantId, { id: AssistantId; usd: number; menuId: string }> = {
+  "seo-geo": { id: "seo-geo", usd: 1800, menuId: "seo-geo" },
+  "social-media": { id: "social-media", usd: 1800, menuId: "social-metricool" },
+  "sales-crm": { id: "sales-crm", usd: 2400, menuId: "crm" },
+  "paid-ads": { id: "paid-ads", usd: 2400, menuId: "paid-ads" },
+  email: { id: "email", usd: 1500, menuId: "email-assistant" },
+  data: { id: "data", usd: 3000, menuId: "data-layer" },
+  "product-research": { id: "product-research", usd: 2000, menuId: "product-research" },
+};
+
+export const AI_ASSISTANT_PLANS = {
+  /** Managed CRM on the client's domain, email and texting covered. */
+  crmPerMonth: 297,
+  /** Optional after delivery: monitoring, fixes and tool updates. */
+  carePerMonth: 450,
+  /** Care plus requests as they come up. */
+  careSupportPerMonth: 900,
+  /** Live working sessions, to guide a client who builds it himself. */
+  sessionPerHour: 250,
+  sessionMinimumHours: 2,
+  /** Requested fixes are covered this many days after delivery. */
+  warrantyDays: 30,
+  /** 10% off when this many assistants are bought in one order. */
+  stackingMinCount: 3,
+  stackingPercent: 10,
+} as const;
+
+/** Total for a set of assistants with the 3-or-more discount applied to the one-time prices only. */
+export function assistantsQuote(ids: AssistantId[]): { list: number; discountPercent: number; total: number } {
+  const list = ids.reduce((sum, id) => sum + AI_ASSISTANTS[id].usd, 0);
+  const discountPercent = ids.length >= AI_ASSISTANT_PLANS.stackingMinCount ? AI_ASSISTANT_PLANS.stackingPercent : 0;
+  return { list, discountPercent, total: Math.round((list * (100 - discountPercent)) / 100) };
+}

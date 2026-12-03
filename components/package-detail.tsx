@@ -13,6 +13,7 @@ import { site } from "@/lib/site";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { PricingTrail } from "@/components/pricing-trail";
 import { PageUpdated } from "@/components/page-updated";
+import { AssistantsSection } from "@/components/assistants-section";
 
 export function packageMetadata(id: PackageId, locale: Locale) {
   const pkg = packagesFor(locale).find((item) => item.id === id)!;
@@ -108,6 +109,7 @@ export function PackageDetail({ id, locale }: { id: PackageId; locale: Locale })
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
     </Container>
+    {id === "todo-incluido" ? <AssistantsSection locale={locale} source="package_todo_incluido" /> : null}
     <RetainerAddOns locale={locale} focus={id === "arranque" ? "youtube" : "social"} source={`package_${id}`} />
   </main>;
 }

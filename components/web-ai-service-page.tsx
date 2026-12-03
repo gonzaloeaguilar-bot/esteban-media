@@ -15,6 +15,7 @@ import { CHATBOT_PRICE, LANDING_PAGE_PRICE, chatbotPriceText, landingPagePriceTe
 import { absoluteUrl, site } from "@/lib/site";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { getWebAiPage, type WebAiPageId, type WebAiLocale, type WebAiServicePage } from "@/lib/web-ai-services";
+import { AssistantsSection } from "@/components/assistants-section";
 
 /**
  * Chatbot and landing-page service pages (EN + ES). Content and fact rules live
@@ -248,6 +249,7 @@ export function WebAiServicePageView({
 
       <ServiceInquiryRail service={page.inquiry} sectionId={`${prefix}-inquiry`} locale={locale} relationship="digital" accentedSpanish trackInterest />
       <ServiceRelated heading={page.relatedHeading} services={page.related} sectionId={`${prefix}-related`} />
+      <AssistantsSection locale={locale} source={`web_ai_${id}`} />
     </main>
   );
 }

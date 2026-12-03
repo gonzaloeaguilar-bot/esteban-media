@@ -7,6 +7,7 @@ import { WebsiteProjectIntake } from "@/components/website-project-intake";
 import { OwnerFactAnswers } from "@/components/owner-fact-answers";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
+import { AssistantsSection } from "@/components/assistants-section";
 
 export const metadata = buildPageMetadata({
   title: "Website Design Fort Lauderdale & Custom AI Chatbots",
@@ -484,6 +485,7 @@ export default function WebsiteDesignFortLauderdalePage() {
           </div>
         </Container>
       </section>
+      <AssistantsSection locale="en" source="website_design_ftl" />
     </main>
   );
 }

@@ -28,6 +28,7 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { AssistantsSection } from "@/components/assistants-section";
 
 export const metadata = buildPageMetadata({
   title: "AI Chatbots & Lead Automation Fort Lauderdale",
@@ -292,6 +293,7 @@ export default function AiChatbotsLeadAutomationFortLauderdalePage() {
       </section>
       <EventSeasonLinks locale="en" path="/services/ai-chatbots-lead-automation-fort-lauderdale" />
       <NicheAnswers path="/services/ai-chatbots-lead-automation-fort-lauderdale" fact={String(metadata.description ?? "")} />
+      <AssistantsSection locale="en" source="ai_chatbots_ftl" />
     </main>
   );
 }
