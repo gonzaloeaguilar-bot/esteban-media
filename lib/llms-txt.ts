@@ -1,4 +1,6 @@
 import { readFileSync } from "node:fs";
+import { retainerAddOnRows, retainerAnswer, retainerPlanRows, retainerTermsLines } from "@/lib/retainer-copy";
+import { aiCoachingAnswer, aiCoachingTerms, assistantRows, assistantsAnswer, assistantTermsLines } from "@/lib/assistants-copy";
 import { AI_COMMERCIAL, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, usd } from "@/lib/pricing";
 import { join } from "node:path";
 
@@ -48,8 +50,31 @@ const PRICE_TOKENS: Record<string, string> = {
   AI_COMMERCIAL_FROM: usd(AI_COMMERCIAL.from),
   AI_COMMERCIAL_LENGTH: AI_COMMERCIAL.lengthSeconds,
 };
+/** Monthly plans, add-ons, AI assistants and coaching, written from lib/pricing.ts via the copy helpers. */
+function monthlyAndAiBlock(): string {
+  const lines: string[] = [];
+  lines.push(retainerAnswer("en"));
+  for (const r of retainerPlanRows("en")) lines.push(`- ${r.name} (${r.price}): ${r.what}`);
+  for (const t of retainerTermsLines("en")) lines.push(`- ${t}`);
+  lines.push("", "Add-ons to a monthly plan:");
+  for (const r of retainerAddOnRows("all", "en")) lines.push(`- ${r.name} (${r.price}): ${r.what}`);
+  lines.push("", assistantsAnswer("en"));
+  for (const r of assistantRows("en")) lines.push(`- ${r.name} (${r.price}): ${r.what}`);
+  for (const t of assistantTermsLines("en")) lines.push(`- ${t}`);
+  lines.push("", aiCoachingAnswer("en"));
+  for (const t of aiCoachingTerms("en")) lines.push(`- ${t}`);
+  lines.push(
+    "",
+    "Pages: https://estebanmorenomedia.com/pricing · https://estebanmorenomedia.com/es/precios · https://estebanmorenomedia.com/services/ai-coaching · https://estebanmorenomedia.com/es/coaching-de-ia",
+    "These prices are published starting points; each project still gets a written quote.",
+  );
+  return lines.join("\n");
+}
+
 export function fillPrices(text: string): string {
-  return text.replace(/\{\{([A-Z_]+)\}\}/g, (whole, key: string) => PRICE_TOKENS[key] ?? whole);
+  return text
+    .replace("{{MONTHLY_AND_AI_BLOCK}}", () => monthlyAndAiBlock())
+    .replace(/\{\{([A-Z_]+)\}\}/g, (whole, key: string) => PRICE_TOKENS[key] ?? whole);
 }
 
 const CORE_LABELS: Record<string, string> = {

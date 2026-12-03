@@ -231,6 +231,10 @@
   "date": "2026-10-16",
   "hash": "1c5a8e15c4dff4e4"
  },
+ "/es/coaching-de-ia": {
+  "date": "2026-12-02",
+  "hash": "42c6460f32df831f"
+ },
  "/es/cobertura-de-video-art-basel-miami-art-week": {
   "date": "2026-11-26",
   "hash": "b9d3e11de4468690"
@@ -248,8 +252,8 @@
   "hash": "ffd2bda33a8839ae"
  },
  "/es/diseno-web-fort-lauderdale": {
-  "date": "2026-11-29",
-  "hash": "9730d0747f8c3974"
+  "date": "2026-12-02",
+  "hash": "740e3d7ad1dcc1b8"
  },
  "/es/drone-real-estate-miami": {
   "date": "2026-08-14",
@@ -809,7 +813,7 @@
  },
  "/es/precios": {
   "date": "2026-12-02",
-  "hash": "64596b044217a361"
+  "hash": "9ad2f16c22bcb574"
  },
  "/es/precios/arranque": {
   "date": "2026-11-26",
@@ -1497,7 +1501,7 @@
  },
  "/pricing": {
   "date": "2026-12-02",
-  "hash": "78f4595ca4af4aef"
+  "hash": "f34f96f78836ae37"
  },
  "/pricing/all-in": {
   "date": "2026-09-29",
@@ -1552,8 +1556,12 @@
   "hash": "6e4a03396970e035"
  },
  "/services/ai-chatbots-lead-automation-fort-lauderdale": {
-  "date": "2026-11-11",
-  "hash": "229dfa861a2ea14f"
+  "date": "2026-12-02",
+  "hash": "2191597673d8aa73"
+ },
+ "/services/ai-coaching": {
+  "date": "2026-12-02",
+  "hash": "9f79328f1c0f8bcc"
  },
  "/services/ai-commercial-video-reels-miami": {
   "date": "2026-11-26",
@@ -1608,8 +1616,8 @@
   "hash": "32220d7a6855fa59"
  },
  "/services/bilingual-web-design-video-south-florida": {
-  "date": "2026-11-11",
-  "hash": "31a741fdd5593a3a"
+  "date": "2026-12-02",
+  "hash": "079958b1951844ce"
  },
  "/services/boat-listing-video-fort-lauderdale": {
   "date": "2026-11-26",
@@ -2068,8 +2076,8 @@
   "hash": "24c7f07e4c6af7ee"
  },
  "/services/website-design-fort-lauderdale": {
-  "date": "2026-11-29",
-  "hash": "2eb683ddbb842edf"
+  "date": "2026-12-02",
+  "hash": "7f4ef850186637b0"
  },
  "/services/wedding-packages": {
   "date": "2026-11-24",

@@ -98,6 +98,8 @@ export const sitemapRoutes = [
   { path: "/es/chatbot-con-ia-para-negocios", priority: 0.8 },
   { path: "/services/landing-page-design", priority: 0.85 },
   { path: "/es/landing-page-para-negocios", priority: 0.8 },
+  { path: "/services/ai-coaching", priority: 0.85 },
+  { path: "/es/coaching-de-ia", priority: 0.8 },
   { path: "/services/ai-product-photography-miami", priority: 0.85 },
   { path: "/services/product-photography-miami", priority: 0.85 },
   { path: "/services/dental-video-marketing-south-florida", priority: 0.85 },

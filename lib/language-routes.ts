@@ -22,6 +22,7 @@ export const pairedLanguageRoutes: Record<string, string> = {
   "/services/website-design-fort-lauderdale": "/es/diseno-web-fort-lauderdale",
   "/services/ai-chatbot-for-small-business": "/es/chatbot-con-ia-para-negocios",
   "/services/landing-page-design": "/es/landing-page-para-negocios",
+  "/services/ai-coaching": "/es/coaching-de-ia",
   "/services/corporate-event-videographer-fort-lauderdale":
     "/es/videografo-para-eventos-corporativos-fort-lauderdale",
   "/services/networking-event-videographer-miami":
