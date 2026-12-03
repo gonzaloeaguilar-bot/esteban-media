@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import sitemap from "@/app/sitemap";
 import { isConsolidatedPath } from "@/lib/consolidation";
 import { buildLlmsTxt } from "@/lib/llms-txt";
-import { AI_ASSISTANTS, AI_ASSISTANT_PLANS, AI_COACHING, AI_COMMERCIAL, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, RETAINER_ADD_ONS, SOCIAL_RETAINERS, usd } from "@/lib/pricing";
+import { CARE_AND_PRODUCTION_PLANS, DICTATED_PRICES_2026_12_03, EXPRESS_RULES, REVISION_ROUNDS, WEDDING_PACKAGES, YOUTUBE_LENGTH_LADDER, AI_ASSISTANTS, AI_ASSISTANT_PLANS, AI_COACHING, AI_COMMERCIAL, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, RETAINER_ADD_ONS, SOCIAL_RETAINERS, usd } from "@/lib/pricing";
 
 // /llms.txt is served by app/llms.txt/route.ts: the hand-written facts in
 // lib/llms-base.txt plus a page index generated from the sitemap sources.
@@ -107,6 +107,17 @@ describe("/llms.txt for AI crawlers", () => {
         // Monthly plans, add-ons, assistants and coaching: all from lib/pricing.ts.
         usd(SOCIAL_RETAINERS.youFilm.usd),
         usd(SOCIAL_RETAINERS.weFilm.usd),
+        usd(WEDDING_PACKAGES.halfDayFrom),
+        usd(WEDDING_PACKAGES.fullDayFrom),
+        usd(CARE_AND_PRODUCTION_PLANS.aiChatbotCare.amount),
+        usd(DICTATED_PRICES_2026_12_03.portraitFrom),
+        usd(DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.perPhotoFrom),
+        usd(DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.perPhotoFrom * DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.minimumPhotos),
+        usd(DICTATED_PRICES_2026_12_03.conversionWebsiteFrom),
+        usd(DICTATED_PRICES_2026_12_03.localSeoFromPerMonth),
+        usd(REVISION_ROUNDS.shortVideo),
+        usd(REVISION_ROUNDS.filmOrProject),
+        ...YOUTUBE_LENGTH_LADDER.map((r) => usd(r.usd)),
         ...Object.values(RETAINER_ADD_ONS).filter((a) => a.usd > 0).map((a) => usd(a.usd)),
         ...Object.values(AI_ASSISTANTS).map((a) => usd(a.usd)),
         usd(AI_ASSISTANT_PLANS.crmPerMonth),

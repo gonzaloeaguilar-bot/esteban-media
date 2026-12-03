@@ -26,10 +26,10 @@ describe("pricing module bands", () => {
   const pricingSource = source("lib/pricing.ts");
 
   const BANDS: Array<[keyof typeof PRICING_BANDS, number, number]> = [
-    ["youtube", 450, 850],
+    ["youtube", 250, 850],
     ["corporate", 725, 1450],
-    ["realestate", 575, 1075],
-    ["ecommerce", 400, 775],
+    ["realestate", 350, 750],
+    ["ecommerce", 250, 500],
   ];
 
   it("uses exactly the documented bands", () => {

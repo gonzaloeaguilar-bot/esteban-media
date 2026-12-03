@@ -14,7 +14,7 @@
 // run no JavaScript still read it).
 
 import { priceSentence } from "@/lib/packages";
-import { CHATBOT_PRICE, COMMERCIAL_VIDEO_TIERS, CREW_RECORDING_RATES, LANDING_PAGE_PRICE, SHORT_FORM, TURNKEY_PRODUCTION_BUNDLES, YACHT_PRODUCTION, filmingPriceText, landingPagePriceText, usd } from "@/lib/pricing";
+import { CARE_AND_PRODUCTION_PLANS, CHATBOT_PRICE, COMMERCIAL_VIDEO_TIERS, CREW_RECORDING_RATES, LANDING_PAGE_PRICE, SHORT_FORM, TURNKEY_PRODUCTION_BUNDLES, YACHT_PRODUCTION, filmingPriceText, landingPagePriceText, usd } from "@/lib/pricing";
 import { DEMAND_MAP_ANSWERS } from "@/lib/demand-map-answers";
 
 export type OwnerFactSection = {
@@ -129,7 +129,7 @@ const WEB_EN: readonly OwnerFactSection[] = [
     paragraphs: [
       "Start from the problem you want solved. If people cannot find a clear offer or a way to ask, a [conversion website](/services/conversion-websites) is the base: custom mobile-first pages and focused landing pages built around one offer and a measurable inquiry path. If inquiries arrive but nobody answers fast enough, [AI lead capture and automation](/services/ai-lead-capture-automation) adds chatbots, ManyChat DM flows, email, SMS and handoff rules so a qualified inquiry reaches the right next step.",
       "If customers search for you and find nothing, [local presence and SEO](/services/local-presence-seo) connects Google Business Profile, Maps and technical SEO. When you are not sure where leads are lost, the [growth funnel audit](/services/growth-funnel-audit) looks at acquisition paths, analytics and handoffs first. You can explain the project in Spanish or English.",
-      `If you only need one piece: an [AI chatbot for small business](/services/ai-chatbot-for-small-business) answers questions on your site or in Instagram DMs, from ${usd(CHATBOT_PRICE.from)} plus a monthly fee; a [landing page](/services/landing-page-design) gives one ad one page and one action, from ${usd(LANDING_PAGE_PRICE.from)}.`,
+      `If you only need one piece: an [AI chatbot for small business](/services/ai-chatbot-for-small-business) answers questions on your site or in Instagram DMs, from ${usd(CHATBOT_PRICE.from)} plus a ${usd(CARE_AND_PRODUCTION_PLANS.aiChatbotCare.amount)}-a-month care plan; a [landing page](/services/landing-page-design) gives one ad one page and one action, from ${usd(LANDING_PAGE_PRICE.from)}.`,
     ],
   },
   {

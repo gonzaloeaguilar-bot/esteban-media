@@ -14,7 +14,7 @@
  * - Landing pages have an owner price (LANDING_PAGE_PRICE in lib/pricing.ts,
  *   owner fact 2026-10-14), rendered through the {landingPrice} / {landingFrom}
 *   placeholders. Chatbots have an owner price too (CHATBOT_PRICE: from $2,000
- *   setup plus a monthly fee whose amount was NOT given), via {chatbotPrice} /
+ *   setup plus the $750 care plan), via {chatbotPrice} /
  *   {chatbotFrom}. Full websites have NO published price: they say
  *   "custom quote". No timeline exists. Never type a number here.
  * - Outside facts carry their source in the sentence (Meta's 24-hour window,
@@ -27,7 +27,7 @@
 
 import type { DeepDiveSection, RelatedService, ServiceInquiry } from "@/components/service-depth";
 import { priceSentence } from "@/lib/packages";
-import { AI_ASSISTANTS, AI_COACHING, CHATBOT_PRICE, LANDING_PAGE_PRICE, chatbotPriceText, landingPagePriceText, usd } from "@/lib/pricing";
+import { AI_ASSISTANTS, AI_COACHING, CARE_AND_PRODUCTION_PLANS, CHATBOT_PRICE, LANDING_PAGE_PRICE, chatbotPriceText, landingPagePriceText, usd } from "@/lib/pricing";
 import { aiCoachingAnswer } from "@/lib/assistants-copy";
 
 export type WebAiLocale = "en" | "es";
@@ -93,7 +93,7 @@ const chatbotEn: WebAiServicePage = {
   crumb: "AI Chatbot for Small Business",
   metaTitle: "AI Chatbot for Fort Lauderdale Small Businesses",
   metaDescription:
-    "AI chatbots for Fort Lauderdale small businesses on your website and Instagram DMs: answer questions, qualify leads, hand them to you. From {chatbotFrom} setup plus a monthly fee.",
+    "AI chatbots for Fort Lauderdale small businesses on your website and Instagram DMs: answer questions, qualify leads, hand them to you. From {chatbotFrom} setup plus a {chatbotCareUsd}-a-month care plan.",
   eyebrow: "Website chat / Instagram DM / English and Spanish",
   h1: "AI chatbot for Fort Lauderdale small businesses.",
   answer:
@@ -126,7 +126,7 @@ const chatbotEn: WebAiServicePage = {
       question: "How much does an AI chatbot for a small business cost?",
       paragraphs: [
         "{chatbotPrice} Where a project lands above that starting price depends on four things you can see in advance: how many channels it runs on (your website, Instagram DMs, or both), how many languages it answers in, how many different questions and paths it has to handle, and where the finished inquiry has to go (an email, a text message, a booking link or the tool your team already uses).",
-        "Esteban reviews the channels and accounts you already use first, then agrees with you what to connect and who will answer each inquiry. The written quote after that review sets the build price and the monthly fee. If you also need a website, content and your Google Business Profile handled together, the All-In package covers the conversion website, the AI chatbot and lead capture, the local profile and the content in one quote.",
+        "Esteban reviews the channels and accounts you already use first, then agrees with you what to connect and who will answer each inquiry. The written quote after that review sets the build price; the monthly care plan is {chatbotCareUsd}. If you also need a website, content and your Google Business Profile handled together, the All-In package covers the conversion website, the AI chatbot and lead capture, the local profile and the content in one quote.",
       ],
       links: [{ href: "/pricing/all-in", label: "See what the All-In package includes" }],
     },
@@ -213,7 +213,7 @@ const chatbotEn: WebAiServicePage = {
   service: {
     name: "AI Chatbot for Small Business",
     description:
-      "Custom AI chatbots for Fort Lauderdale small businesses on websites and Instagram DMs that answer common questions, qualify inquiries and hand them to a person, in English and Spanish. From {chatbotFrom} to set up, plus a monthly fee.",
+      "Custom AI chatbots for Fort Lauderdale small businesses on websites and Instagram DMs that answer common questions, qualify inquiries and hand them to a person, in English and Spanish. From {chatbotFrom} to set up, plus a {chatbotCareUsd}-a-month care plan.",
     serviceType: "AI chatbot development",
   },
 };
@@ -228,7 +228,7 @@ const chatbotEs: WebAiServicePage = {
   crumb: "Chatbot con IA para negocios",
   metaTitle: "Chatbot con IA para negocios en Miami",
   metaDescription:
-    "Chatbots con IA para negocios en Miami en tu web y en los DM de Instagram: responden, califican la consulta y la pasan a una persona. Desde {chatbotFrom} más una cuota mensual.",
+    "Chatbots con IA para negocios en Miami en tu web y en los DM de Instagram: responden, califican la consulta y la pasan a una persona. Desde {chatbotFrom} más un plan de cuidado de {chatbotCareUsd} al mes.",
   eyebrow: "Chat en tu web / DM de Instagram / Español e inglés",
   h1: "Chatbot con IA para negocios en Miami.",
   answer:
@@ -261,7 +261,7 @@ const chatbotEs: WebAiServicePage = {
       question: "¿Cuánto cuesta un chatbot con IA para un negocio?",
       paragraphs: [
         "{chatbotPrice} Cuánto más arriba de ese precio inicial queda un proyecto depende de cuatro cosas que puedes ver desde antes: en cuántos canales funciona (tu sitio web, los DM de Instagram o ambos), en cuántos idiomas responde, cuántas preguntas y caminos distintos tiene que manejar, y a dónde tiene que llegar la consulta terminada (un correo, un mensaje de texto, un enlace para agendar o la herramienta que tu equipo ya usa).",
-        "Primero Esteban revisa los canales y cuentas que ya usas, y luego acuerdan qué se conecta y quién responde cada consulta. La cotización por escrito después de esa revisión fija el precio de la construcción y la cuota mensual. Si además necesitas el sitio web, el contenido y tu perfil de Google Business en un solo proveedor, el paquete Todo Incluido reúne el sitio web de conversión, el chatbot y captura de clientes con IA, el perfil local y el contenido en una sola cotización.",
+        "Primero Esteban revisa los canales y cuentas que ya usas, y luego acuerdan qué se conecta y quién responde cada consulta. La cotización por escrito después de esa revisión fija el precio de la construcción; el plan de cuidado mensual es de {chatbotCareUsd}. Si además necesitas el sitio web, el contenido y tu perfil de Google Business en un solo proveedor, el paquete Todo Incluido reúne el sitio web de conversión, el chatbot y captura de clientes con IA, el perfil local y el contenido en una sola cotización.",
       ],
       links: [{ href: "/es/precios/todo-incluido", label: "Ver qué incluye el paquete Todo Incluido" }],
     },
@@ -348,7 +348,7 @@ const chatbotEs: WebAiServicePage = {
   service: {
     name: "Chatbot con IA para negocios",
     description:
-      "Chatbots con IA a medida para negocios en Miami en sitios web y DM de Instagram que responden preguntas frecuentes, califican consultas y las pasan a una persona, en español e inglés. Desde {chatbotFrom} de configuración, más una cuota mensual.",
+      "Chatbots con IA a medida para negocios en Miami en sitios web y DM de Instagram que responden preguntas frecuentes, califican consultas y las pasan a una persona, en español e inglés. Desde {chatbotFrom} de configuración, más un plan de cuidado de {chatbotCareUsd} al mes.",
     serviceType: "Desarrollo de chatbots con IA",
   },
 };
@@ -903,6 +903,7 @@ export function fillPrices(text: string, locale: WebAiLocale): string {
     .replaceAll("{landingFrom}", usd(LANDING_PAGE_PRICE.from))
     .replaceAll("{chatbotPrice}", chatbotPriceText(locale))
     .replaceAll("{chatbotFrom}", usd(CHATBOT_PRICE.from))
+    .replaceAll("{chatbotCareUsd}", usd(CARE_AND_PRODUCTION_PLANS.aiChatbotCare.amount))
     .replaceAll("{coachingPrice}", aiCoachingAnswer(locale))
     .replaceAll("{coachingStarter}", usd(AI_COACHING.starterUsd))
     .replaceAll("{coachingHour}", usd(AI_COACHING.perHour))

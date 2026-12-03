@@ -11,6 +11,16 @@
 // wrong model for editing-led work. Do not "correct" upward to it.
 //
 // Output stays an indicative range; the UI requires a scoped quote.
+//
+// 2026-12-03 consolidation (account manager, from the full price catalog;
+// vault client-esteban-media/wiki/esteban-price-catalog-2026-12-03): three
+// bands were moved so no band contradicts a published product price.
+//   - youtube starts at the 2-5 minute rung of YOUTUBE_LENGTH_LADDER ($250);
+//     the old $450 floor sat above the long-video add-on.
+//   - realestate starts above the walkthrough ($349) and tops out at a
+//     multi-cut paid-ad package; the old $575-1,075 sat above a filmed and
+//     edited listing reel ($199).
+//   - ecommerce starts at the UGC pack unit price ($1,250 / 5 = $250).
 
 // Short-form social is NOT a band any more: it is priced like Starter (see
 // SHORT_FORM below), because a $350-675 "single video" band contradicted the
@@ -53,7 +63,7 @@ export const FILMING_RATES = {
 export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
   youtube: {
     id: "youtube",
-    baseMin: 450,
+    baseMin: 250,
     baseMax: 850,
     marketMin: 300,
     marketMax: 1500,
@@ -69,16 +79,16 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
   },
   realestate: {
     id: "realestate",
-    baseMin: 575,
-    baseMax: 1075,
+    baseMin: 350,
+    baseMax: 750,
     marketMin: 250,
     marketMax: 1200,
     source: "market $250-1,200 short ad creative",
   },
   ecommerce: {
     id: "ecommerce",
-    baseMin: 400,
-    baseMax: 775,
+    baseMin: 250,
+    baseMax: 500,
     marketMin: 250,
     marketMax: 1200,
     source: "market $250-1,200 short ad creative",
@@ -94,6 +104,17 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
     source: "owner filming rates 2026-11-26: $500 half day to $900 full day (market $300-1,000 half-day)",
   },
 };
+
+/**
+ * YouTube / long-form edit by finished length (account manager, 2026-12-03,
+ * from the 2026-12-01 brief). One ladder, so "from $250" and the $850 top of the
+ * band describe the same price list. Longer than 15 minutes is quoted.
+ */
+export const YOUTUBE_LENGTH_LADDER = [
+  { minMinutes: 2, maxMinutes: 5, usd: 250 },
+  { minMinutes: 5, maxMinutes: 10, usd: 450 },
+  { minMinutes: 10, maxMinutes: 15, usd: 650 },
+] as const;
 
 export type VolumeMultiplier = { multMin: number; multMax: number };
 
@@ -394,6 +415,87 @@ export function priceTermsText(locale: "en" | "es"): string {
   return PRICE_TERMS[locale];
 }
 
+/**
+ * Rules that were defined in code but never printed (2026-12-03 catalog
+ * finding 11 and 12): rush, extra change rounds and the single-video versus
+ * weekly turnaround. One sentence, EN or ES, so no page quotes a rule the site
+ * never states. Reads EXPRESS_RULES, REVISION_ROUNDS, TURNAROUND and
+ * ARRANQUE_WEEKLY_TERMS, so the words follow the numbers.
+ */
+export function priceRulesText(locale: "en" | "es"): string {
+  const rush = Math.round((EXPRESS_RULES.rush24to48hMultiplier - 1) * 100);
+  const same = Math.round((EXPRESS_RULES.sameDayMultiplier - 1) * 100);
+  const short = usd(REVISION_ROUNDS.shortVideo);
+  const film = usd(REVISION_ROUNDS.filmOrProject);
+  const days = TURNAROUND.arranque.minimumDays;
+  const lo = ARRANQUE_WEEKLY_TERMS.deliveryHoursMin;
+  const hi = ARRANQUE_WEEKLY_TERMS.deliveryHoursMax;
+  return locale === "es"
+    ? `Entrega urgente: +${rush}% en 24 a 48 horas o +${same}% el mismo día. Una ronda de cambios adicional cuesta ${short} por video corto o ${film} por película o proyecto. Un video suelto toma al menos ${days} días; los planes semanales se entregan en ${lo} a ${hi} horas.`
+    : `Rush delivery adds ${rush}% for 24 to 48 hours or ${same}% for same day. A round of changes beyond the one included costs ${short} per short video or ${film} per film or project. A one-time video takes at least ${days} days; weekly plans are delivered in ${lo} to ${hi} hours.`;
+}
+
+/**
+ * Prices set by the account manager on 2026-12-03 for services that had no
+ * published number, from the full catalog review (vault client-esteban-media/
+ * wiki/esteban-price-catalog-2026-12-03). Esteban has not confirmed them; they
+ * follow his standing instruction to price a little under South Florida
+ * agencies. Edit here only: every page, llms.txt line and the catalog PDF read
+ * these. All four are "from" prices and every project still gets a quote.
+ *   - portraitFrom: one person, one session; Miami headshot studios list
+ *     roughly $150-$500 for an individual session.
+ *   - aiPhotoEnhancement: per finished photo, with a minimum order.
+ *   - conversionWebsiteFrom: a custom multi-page site; a single landing page
+ *     is LANDING_PAGE_PRICE ($1,500) and larger builds are quoted from $7,000.
+ *   - localSeoFromPerMonth: Google Business Profile, citations and local
+ *     pages, on the same 3-month start as the social retainers.
+ */
+export const DICTATED_PRICES_2026_12_03 = {
+  portraitFrom: 250,
+  aiPhotoEnhancement: { perPhotoFrom: 15, minimumPhotos: 10 },
+  conversionWebsiteFrom: 3500,
+  localSeoFromPerMonth: 600,
+} as const;
+
+/** Private celebration price answer (private-party pages, EN and ES). */
+export function celebrationPriceText(locale: "en" | "es"): string {
+  const half = usd(CELEBRATION_FILM_BUNDLES.halfDay);
+  const full = usd(CELEBRATION_FILM_BUNDLES.fullDay);
+  const two = usd(CELEBRATION_FILM_BUNDLES.twoPersonFullDay);
+  return locale === "es"
+    ? `Una celebración privada se cotiza como una película terminada, no por hora: el medio día parte desde ${half}, el día completo desde ${full} y el día completo con dos personas de equipo desde ${two}. Incluye la consulta, la cobertura y una película resumen editada; el traslado y cualquier entregable adicional se confirman por escrito antes de reservar.`
+    : `A private celebration is quoted as a finished film, not by the hour: a half day starts from ${half}, a full day from ${full}, and a full day with a two-person crew from ${two}. That covers the consultation, the coverage and an edited highlight film; travel and any additional deliverables are confirmed in writing before booking.`;
+}
+
+/** Answer-first price lines for the three growth-system pages that showed no price. */
+export function conversionWebsitePriceText(locale: "en" | "es"): string {
+  const from = usd(DICTATED_PRICES_2026_12_03.conversionWebsiteFrom);
+  const landing = usd(LANDING_PAGE_PRICE.from);
+  const upper = usd(LANDING_PAGE_PRICE.typicalUpper);
+  return locale === "es"
+    ? `Un sitio web de conversión de varias páginas empieza desde ${from}. Una sola landing page empieza en ${landing}; los proyectos más grandes con integraciones suelen costar ${upper} o más. El precio final sigue el número de páginas, quién escribe los textos y qué herramientas hay que conectar, y llega por escrito antes de empezar.`
+    : `A multi-page conversion website starts from ${from}. A single landing page starts at ${landing}; larger projects with integrations usually run ${upper} or more. The final price follows the number of pages, who writes the copy and which tools need to connect, and it arrives in writing before work starts.`;
+}
+
+export function localSeoPriceText(locale: "en" | "es"): string {
+  const from = usd(DICTATED_PRICES_2026_12_03.localSeoFromPerMonth);
+  const months = RETAINER_TERMS.startMonths;
+  return locale === "es"
+    ? `El trabajo de presencia local y SEO empieza desde ${from} al mes, con un inicio de ${months} meses y luego mes a mes. El precio final sigue cuántos perfiles, páginas y ubicaciones hay que trabajar, y llega por escrito antes de empezar.`
+    : `Local presence and SEO work starts from ${from} a month, with a ${months}-month start and then month to month. The final price follows how many profiles, pages and locations need work, and it arrives in writing before work starts.`;
+}
+
+export function leadCapturePriceText(locale: "en" | "es"): string {
+  const crm = usd(AI_ASSISTANT_PLANS.crmPerMonth);
+  const basic = usd(RETAINER_ADD_ONS["follow-up-boss-basic"].usd);
+  const full = usd(RETAINER_ADD_ONS["follow-up-boss-full"].usd);
+  const bot = usd(CHATBOT_PRICE.from);
+  const care = usd(CARE_AND_PRODUCTION_PLANS.aiChatbotCare.amount);
+  return locale === "es"
+    ? `La captura de clientes y el seguimiento automatizado empiezan desde ${basic} una sola vez para enviar tus contactos a Follow Up Boss (${full} con planes de seguimiento completos), o ${crm} al mes por un CRM administrado. Un chatbot con IA empieza en ${bot} de configuración más un plan de cuidado de ${care} al mes. El precio final llega por escrito antes de empezar.`
+    : `Lead capture and follow-up automation starts from ${basic} one time to route your leads into Follow Up Boss (${full} with full follow-up plans), or ${crm} a month for a managed CRM. An AI chatbot starts at ${bot} to set up plus a ${care}-a-month care plan. The final price arrives in writing before work starts.`;
+}
+
 export const CREW_RECORDING_RATES = {
   // Solo filming = FILMING_RATES (owner decision 2026-11-26). No hourly rate:
   // half day up to 4 hours, full day up to 8 hours, then a per-extra-hour rate.
@@ -541,22 +643,24 @@ export function landingPagePriceText(locale: "en" | "es"): string {
 /**
  * AI chatbots. Owner fact 2026-10-14 (relayed by the project operator; vault
  * client-esteban-media/wiki/esteban-owner-facts-2026-10-14): from $2,000 to set
- * up, plus a monthly fee. The monthly amount was NOT given: never print a
- * number for it, only "plus a monthly fee".
+ * up, plus a monthly fee. The monthly amount is the AI Chatbot Care Plan the
+ * owner approved on 2026-10-29 ($750 a month, CARE_AND_PRODUCTION_PLANS), so
+ * every chatbot price line names it instead of an unexplained "monthly fee".
  */
 export const CHATBOT_PRICE = {
   from: 2000,
   currency: "USD",
   monthlyFee: true,
-  source: "owner fact 2026-10-14 (relayed by the project operator): AI chatbots from $2,000 setup plus a monthly fee (amount not given)",
+  source: "owner fact 2026-10-14 (relayed by the project operator): AI chatbots from $2,000 setup; the monthly amount is the $750 AI Chatbot Care Plan the owner approved 2026-10-29 (CARE_AND_PRODUCTION_PLANS.aiChatbotCare)",
 } as const;
 
 /** The one answer-first price line for chatbots, EN or ES. */
 export function chatbotPriceText(locale: "en" | "es"): string {
   const from = usd(CHATBOT_PRICE.from);
+  const care = usd(CARE_AND_PRODUCTION_PLANS.aiChatbotCare.amount);
   return locale === "es"
-    ? `Un chatbot con IA empieza en ${from} de configuración, más una cuota mensual.`
-    : `An AI chatbot starts at ${from} to set up, plus a monthly fee.`;
+    ? `Un chatbot con IA empieza en ${from} de configuración, más un plan de cuidado de ${care} al mes.`
+    : `An AI chatbot starts at ${from} to set up, plus a ${care}-a-month care plan.`;
 }
 
 // ---------------------------------------------------------------------------
@@ -775,7 +879,7 @@ export const RETAINER_ADD_ONS: Record<RetainerAddOnId, RetainerAddOn> = {
   "follow-up-boss-full": { id: "follow-up-boss-full", usd: 750, billing: "once", hours: 11, status: "confirmed", note: "Basic plus up to 4 follow-up plans, leads by topic and county, phone alerts, 12 ready emails and texts" },
   "seller-email-weekly": { id: "seller-email-weekly", usd: 200, billing: "month", hours: 3, status: "confirmed", note: "One weekly email to the seller list" },
   "market-update-twice-monthly": { id: "market-update-twice-monthly", usd: 200, billing: "month", hours: 3, status: "confirmed", note: "Two market updates a month; client sends or approves the numbers" },
-  "long-youtube-video": { id: "long-youtube-video", usd: 250, billing: "each", hours: 4, status: "confirmed", note: "From; priced by length, 2-5 min. Longer is quoted. Overlaps the published long edit band, so the quote never goes under it" },
+  "long-youtube-video": { id: "long-youtube-video", usd: 250, billing: "each", hours: 4, status: "confirmed", note: "From; priced by finished length on YOUTUBE_LENGTH_LADDER ($250 for 2-5 min, $450 for 5-10, $650 for 10-15). Longer is quoted. Same ladder as the YouTube band, so the two never disagree" },
   // Replaces "comments and messages not included" on the real estate plans.
   "inbox-management": { id: "inbox-management", usd: 400, billing: "month", hours: 8, status: "confirmed", note: "Comments and messages on every platform, Monday to Friday, answered within 1 business day; leads sent to the client" },
   "extra-revision-round": { id: "extra-revision-round", usd: 50, billing: "each", hours: 1, status: "confirmed", note: "One round of changes per video and post is included; client sends all changes in one list" },

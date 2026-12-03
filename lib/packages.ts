@@ -18,6 +18,7 @@ import {
   AI_COMMERCIAL,
   COMMERCIAL_VIDEO_TIERS,
   PRICE_TERMS,
+  priceRulesText,
 } from "@/lib/pricing";
 
 export type Locale = "en" | "es";
@@ -228,7 +229,7 @@ const COPY: Record<Locale, Copy> = {
         { title: "Confirmo contigo el alcance", body: "Formato, volumen, entregables, ubicación si aplica y plazos." },
         { title: "Recibes tu cotización", body: "Específica para tu proyecto." },
       ],
-      note: `${PRICE_TERMS.es} No son tarifas fijas.`,
+      note: `${PRICE_TERMS.es} ${priceRulesText("es")} No son tarifas fijas.`,
     },
     closing: {
       title: "¿Listo para empezar?",
@@ -282,7 +283,7 @@ const COPY: Record<Locale, Copy> = {
         { title: "I confirm the scope with you", body: "Format, volume, deliverables, location if needed, and timing." },
         { title: "You get your quote", body: "Specific to your project." },
       ],
-      note: `${PRICE_TERMS.en} They are not fixed rates.`,
+      note: `${PRICE_TERMS.en} ${priceRulesText("en")} They are not fixed rates.`,
     },
     closing: {
       title: "Ready to start?",
