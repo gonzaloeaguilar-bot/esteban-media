@@ -990,6 +990,8 @@ export const AI_ASSISTANT_PLANS = {
   careSupportPerMonth: 900,
   /** Live working sessions, to guide a client who builds it himself. */
   sessionPerHour: 250,
+  /** Introductory first session, one flat price (owner decision 2026-12-03). */
+  sessionFirstUsd: 150,
   sessionMinimumHours: 2,
   /** Requested fixes are covered this many days after delivery. */
   warrantyDays: 30,
@@ -1017,6 +1019,6 @@ export function assistantsQuote(ids: AssistantId[]): { list: number; discountPer
 export const AI_COACHING = {
   perHour: AI_ASSISTANT_PLANS.sessionPerHour,
   minimumHours: AI_ASSISTANT_PLANS.sessionMinimumHours,
-  starterUsd: AI_ASSISTANT_PLANS.sessionPerHour * AI_ASSISTANT_PLANS.sessionMinimumHours,
+  starterUsd: AI_ASSISTANT_PLANS.sessionFirstUsd,
   groupQuoted: true,
 } as const;
