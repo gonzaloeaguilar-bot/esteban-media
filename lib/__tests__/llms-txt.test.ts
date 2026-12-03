@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import sitemap from "@/app/sitemap";
 import { isConsolidatedPath } from "@/lib/consolidation";
 import { buildLlmsTxt } from "@/lib/llms-txt";
-import { CARE_AND_PRODUCTION_PLANS, DICTATED_PRICES_2026_12_03, EXPRESS_RULES, REVISION_ROUNDS, WEDDING_PACKAGES, YOUTUBE_LENGTH_LADDER, AI_ASSISTANTS, AI_ASSISTANT_PLANS, AI_COACHING, AI_COMMERCIAL, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, RETAINER_ADD_ONS, SOCIAL_RETAINERS, usd } from "@/lib/pricing";
+import { CARE_AND_PRODUCTION_PLANS, DICTATED_PRICES_2026_12_03, EXPRESS_RULES, REVISION_ROUNDS, WEDDING_PACKAGES, YOUTUBE_LENGTH_LADDER, AI_ASSISTANTS, AI_ASSISTANT_PLANS, AI_COACHING, AI_COMMERCIAL, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, RETAINER_ADD_ONS, SOCIAL_RETAINERS, YACHT_PRODUCTION, TURNKEY_PRODUCTION_BUNDLES, ON_SITE_ADD_ONS, usd } from "@/lib/pricing";
 
 // /llms.txt is served by app/llms.txt/route.ts: the hand-written facts in
 // lib/llms-base.txt plus a page index generated from the sitemap sources.
@@ -125,6 +125,9 @@ describe("/llms.txt for AI crawlers", () => {
         usd(AI_ASSISTANT_PLANS.careSupportPerMonth),
         usd(AI_ASSISTANT_PLANS.sessionPerHour),
         usd(AI_COACHING.starterUsd),
+        usd(YACHT_PRODUCTION.fullDaySolo),
+        usd(TURNKEY_PRODUCTION_BUNDLES.multiCamFullDay),
+        usd(ON_SITE_ADD_ONS.rapidSsdDelivery),
       ],
     );
     for (const m of llms.match(/\$\d[\d,]*/g) ?? []) expect(allowed.has(m), m).toBe(true);
