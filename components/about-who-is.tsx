@@ -65,7 +65,8 @@ export function AboutWhoIs({ locale, path }: { locale: "en" | "es"; path: string
               </p>
               <p>
                 Other public figures share the name Esteban Moreno. This page is about the video editor in
-                Fort Lauderdale.
+                Fort Lauderdale. Businesses that need content, a website, and local visibility together can review
+                the <Link href="/pricing/all-in" className={a}>All-In package</Link>.
               </p>
             </>
           )}
