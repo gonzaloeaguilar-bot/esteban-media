@@ -691,3 +691,228 @@ export const WEDDING_PACKAGES = {
   contentCreationFrom: 2500,
   depositPercent: 50,
 } as const;
+
+/**
+ * Social media retainers and their add-ons (the "Rajkumar" use case,
+ * 2026-12-01; vault client-esteban-media/wiki/rajkumar-pricing-gaps-recovered-2026-12-02).
+ *
+ * Before this table every one of these prices was typed into one email draft
+ * and lived nowhere else, so each proposal re-derived them by hand. Set in the
+ * 2026-12-01 session; published on the pricing and service pages on 2026-12-02
+ * on the account manager's instruction (Esteban had not replied yet), so they
+ * are "confirmed" for display. If Esteban changes a number, edit it here only:
+ * the pages, the test and the quotes all read this table. "extra-platform" has
+ * no price and is never shown.
+ *
+ * `hours` is OUR internal effort estimate. It is the costing basis, never a
+ * published number (the 12-01 brief: "do not put hours in the email").
+ * `impliedRate` = usd / hours; the test floors it so a proposal can never be
+ * priced under what the work costs us.
+ *
+ * Overlap rule: a retainer may never quote under the published package it
+ * overlaps. The "we film" retainer starts exactly where Local Presence starts
+ * (derived below, so the two cannot drift) and the "you film" retainer sits at
+ * or above Growth.
+ */
+export type RetainerStatus = "proposed" | "confirmed";
+
+export const RETAINER_RATE_FLOOR_PER_HOUR = 40;
+
+const LOCAL_PRESENCE = PACKAGE_PRICES["presencia-local"];
+const GROWTH = PACKAGE_PRICES.crecimiento;
+
+export const SOCIAL_RETAINERS = {
+  /** Client records on a phone (1-2 h a month); we write, edit, publish. */
+  youFilm: {
+    usd: 1000,
+    unit: "month",
+    hours: 22,
+    postsPerMonth: "12-13",
+    platforms: 7,
+    overlapsFloor: GROWTH.kind === "from" ? GROWTH.amount : 0,
+    status: "confirmed" as RetainerStatus,
+  },
+  /** We film one session a month (up to 4 h, up to 2 locations). */
+  weFilm: {
+    usd: LOCAL_PRESENCE.kind === "from" ? LOCAL_PRESENCE.amount : 0,
+    unit: "month",
+    from: true,
+    hours: 29,
+    postsPerMonth: "12-13",
+    platforms: 7,
+    filmingSessionHours: 4,
+    overlapsFloor: LOCAL_PRESENCE.kind === "from" ? LOCAL_PRESENCE.amount : 0,
+    status: "confirmed" as RetainerStatus,
+  },
+} as const;
+
+export type RetainerAddOnId =
+  | "ad-management"
+  | "follow-up-boss-basic"
+  | "follow-up-boss-full"
+  | "seller-email-weekly"
+  | "market-update-twice-monthly"
+  | "long-youtube-video"
+  | "inbox-management"
+  | "extra-revision-round"
+  | "extra-platform";
+
+export type RetainerAddOn = {
+  id: RetainerAddOnId;
+  usd: number;
+  /** "once" is billed one time at setup; the rest bill every month. */
+  billing: "once" | "month" | "each";
+  hours: number;
+  status: RetainerStatus;
+  /** What it adds beyond the retainer, or what it replaces. */
+  note: string;
+};
+
+export const RETAINER_ADD_ONS: Record<RetainerAddOnId, RetainerAddOn> = {
+  // The ad budget itself is paid by the client straight to Meta.
+  "ad-management": { id: "ad-management", usd: 150, billing: "month", hours: 3, status: "confirmed", note: "Facebook and Instagram ads; ad budget paid to Meta, not us" },
+  "follow-up-boss-basic": { id: "follow-up-boss-basic", usd: 400, billing: "once", hours: 5, status: "confirmed", note: "Leads from forms and ads into Follow Up Boss, tagged by platform, tracking links, one follow-up plan; client pays the Follow Up Boss subscription" },
+  "follow-up-boss-full": { id: "follow-up-boss-full", usd: 750, billing: "once", hours: 11, status: "confirmed", note: "Basic plus up to 4 follow-up plans, leads by topic and county, phone alerts, 12 ready emails and texts" },
+  "seller-email-weekly": { id: "seller-email-weekly", usd: 200, billing: "month", hours: 3, status: "confirmed", note: "One weekly email to the seller list" },
+  "market-update-twice-monthly": { id: "market-update-twice-monthly", usd: 200, billing: "month", hours: 3, status: "confirmed", note: "Two market updates a month; client sends or approves the numbers" },
+  "long-youtube-video": { id: "long-youtube-video", usd: 250, billing: "each", hours: 4, status: "confirmed", note: "From; priced by length, 2-5 min. Longer is quoted. Overlaps the published long edit band, so the quote never goes under it" },
+  // Replaces "comments and messages not included" on the real estate plans.
+  "inbox-management": { id: "inbox-management", usd: 400, billing: "month", hours: 8, status: "confirmed", note: "Comments and messages on every platform, Monday to Friday, answered within 1 business day; leads sent to the client" },
+  "extra-revision-round": { id: "extra-revision-round", usd: 50, billing: "each", hours: 1, status: "confirmed", note: "One round of changes per video and post is included; client sends all changes in one list" },
+  // Competitor reference: LYFE charges $150 per extra platform. Not set by us
+  // until a client needs more than the 7 included, so it stays unpriced.
+  "extra-platform": { id: "extra-platform", usd: 0, billing: "month", hours: 0, status: "confirmed", note: "Not priced: the retainers include 7 platforms. Quote per request" },
+};
+
+/** Terms for retainers, aligned with REAL_ESTATE_PLAN_TERMS (3-month start, 30 days' notice). */
+export const RETAINER_TERMS = {
+  depositPercentOfFirstMonth: 50,
+  startMonths: REAL_ESTATE_PLAN_TERMS.minimumMonths,
+  cancelNoticeDays: REAL_ESTATE_PLAN_TERMS.cancelNoticeDays,
+  includedRevisionRounds: 1,
+  kickoffCallMinutes: 30,
+  monthlyCallMinutes: 20,
+  discoveryCallMinutes: 20,
+  discoveryCallUsd: 0,
+  replyWithinBusinessDays: 1,
+  reportEveryDays: 30,
+} as const;
+
+export type RetainerQuoteInput = {
+  plan: keyof typeof SOCIAL_RETAINERS;
+  /** Each add-on with how many units: months for "month", count for "each", ignored for "once". */
+  addOns?: { id: RetainerAddOnId; qty?: number }[];
+  months?: number;
+};
+
+export type RetainerQuote = {
+  /** Recurring USD per month, counting "each" add-ons at the qty given per month. */
+  monthly: number;
+  /** One-time USD, billed once at setup. */
+  oneTime: number;
+  months: number;
+  /** monthly x months + oneTime. */
+  total: number;
+  /** Internal only: our estimated hours per month and one-time hours. */
+  hoursPerMonth: number;
+  hoursOnce: number;
+};
+
+/** Price a retainer plus add-ons. `qty` for an "each" add-on is units per month. */
+export function retainerQuote(input: RetainerQuoteInput): RetainerQuote {
+  const plan = SOCIAL_RETAINERS[input.plan];
+  const months = input.months ?? RETAINER_TERMS.startMonths;
+  let monthly: number = plan.usd;
+  let oneTime = 0;
+  let hoursPerMonth: number = plan.hours;
+  let hoursOnce = 0;
+  for (const line of input.addOns ?? []) {
+    const a = RETAINER_ADD_ONS[line.id];
+    const qty = line.qty ?? 1;
+    if (a.billing === "once") {
+      oneTime += a.usd;
+      hoursOnce += a.hours;
+    } else {
+      monthly += a.usd * qty;
+      hoursPerMonth += a.hours * qty;
+    }
+  }
+  return { monthly, oneTime, months, total: monthly * months + oneTime, hoursPerMonth, hoursOnce };
+}
+
+/**
+ * Business assistants: the assistant price menu quoted 2026-09-28 (menu version
+ * 2026-09-29). Source notes live in the project vault, client-esteban-media
+ * page rajkumar-pricing-gaps-recovered-2026-12-02.
+ *
+ * One assistant packaged with the system it runs on; the price includes
+ * building that system. Tool subscriptions and ad spend are paid by the client
+ * directly, at cost. These are "from" prices copied from the menu list prices
+ * and shown on Esteban's pages on 2026-12-02 on the account manager's
+ * instruction.
+ *
+ * Deliberately NOT here, because Esteban already publishes a different number
+ * for the same job: the website ($6,900 in the menu; Esteban's landing page
+ * is LANDING_PAGE_PRICE) and the Instagram/Facebook reply bot ($2,400 in the
+ * menu; Esteban's chatbot is CHATBOT_PRICE). Also left out as off-brand for a
+ * media studio: operations tracker, weekly money report, CEO assistant,
+ * LinkedIn and social outreach.
+ */
+export type AssistantId =
+  | "seo-geo"
+  | "social-media"
+  | "sales-crm"
+  | "paid-ads"
+  | "email"
+  | "data"
+  | "product-research";
+
+export const AI_ASSISTANTS: Record<AssistantId, { id: AssistantId; usd: number; menuId: string }> = {
+  "seo-geo": { id: "seo-geo", usd: 1800, menuId: "seo-geo" },
+  "social-media": { id: "social-media", usd: 1800, menuId: "social-metricool" },
+  "sales-crm": { id: "sales-crm", usd: 2400, menuId: "crm" },
+  "paid-ads": { id: "paid-ads", usd: 2400, menuId: "paid-ads" },
+  email: { id: "email", usd: 1500, menuId: "email-assistant" },
+  data: { id: "data", usd: 3000, menuId: "data-layer" },
+  "product-research": { id: "product-research", usd: 2000, menuId: "product-research" },
+};
+
+export const AI_ASSISTANT_PLANS = {
+  /** Managed CRM on the client's domain, email and texting covered. */
+  crmPerMonth: 297,
+  /** Optional after delivery: monitoring, fixes and tool updates. */
+  carePerMonth: 450,
+  /** Care plus requests as they come up. */
+  careSupportPerMonth: 900,
+  /** Live working sessions, to guide a client who builds it himself. */
+  sessionPerHour: 250,
+  sessionMinimumHours: 2,
+  /** Requested fixes are covered this many days after delivery. */
+  warrantyDays: 30,
+  /** 10% off when this many assistants are bought in one order. */
+  stackingMinCount: 3,
+  stackingPercent: 10,
+} as const;
+
+/** Total for a set of assistants with the 3-or-more discount applied to the one-time prices only. */
+export function assistantsQuote(ids: AssistantId[]): { list: number; discountPercent: number; total: number } {
+  const list = ids.reduce((sum, id) => sum + AI_ASSISTANTS[id].usd, 0);
+  const discountPercent = ids.length >= AI_ASSISTANT_PLANS.stackingMinCount ? AI_ASSISTANT_PLANS.stackingPercent : 0;
+  return { list, discountPercent, total: Math.round((list * (100 - discountPercent)) / 100) };
+}
+
+/**
+ * AI coaching: help for a person or a small team who wants to start using AI
+ * (set up their own assistant in Claude or ChatGPT, learn to prompt, build
+ * a routine). Priced only from the live working session already in the
+ * assistant quote (AI_ASSISTANT_PLANS): the client builds it, we guide, each
+ * session ends on time and is followed by a written recap and prompts. The
+ * starter is derived (minimum hours x hourly), never a separate number. A group
+ * or company training has no published price and is quoted per group.
+ */
+export const AI_COACHING = {
+  perHour: AI_ASSISTANT_PLANS.sessionPerHour,
+  minimumHours: AI_ASSISTANT_PLANS.sessionMinimumHours,
+  starterUsd: AI_ASSISTANT_PLANS.sessionPerHour * AI_ASSISTANT_PLANS.sessionMinimumHours,
+  groupQuoted: true,
+} as const;

@@ -9307,6 +9307,7 @@ const webAiServiceHreflang = Object.fromEntries(
     [
       ["/services/ai-chatbot-for-small-business", "/es/chatbot-con-ia-para-negocios"],
       ["/services/landing-page-design", "/es/landing-page-para-negocios"],
+      ["/services/ai-coaching", "/es/coaching-de-ia"],
     ] as const
   ).flatMap(([en, es]) =>
     [en, es].map((path) => [path, { "en-US": en, "es-US": es, "x-default": en }] as const),

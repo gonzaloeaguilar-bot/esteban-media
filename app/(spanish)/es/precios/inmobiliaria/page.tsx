@@ -1,3 +1,4 @@
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 import { RealEstatePricing } from "@/components/real-estate-pricing";
 import { entityIds } from "@/lib/entity-schema";
 import { realEstateJsonLd } from "@/lib/real-estate-schema";
@@ -19,6 +20,7 @@ export default function Page() {
   return (
     <>
       <RealEstatePricing locale="es" />
+      <RetainerAddOns locale="es" focus="real-estate" source="real_estate_pricing" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
     </>
   );

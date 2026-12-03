@@ -96,7 +96,7 @@ describe("prune follow-up 2026-11-26", () => {
   it("drops the merged pages from the sitemap and keeps survivors and held pages in it", () => {
     const paths = sitemapPaths();
     // 557 after #851 (case studies), minus the 24 follow-up merges.
-    expect(paths.size).toBe(531); // 533 after this prune; 4 offer pages merged 2026-11-29; +2 drone videography pair 2026-11-30
+    expect(paths.size).toBe(533); // +2 AI coaching pair 2026-12-02; 533 after this prune; 4 offer pages merged 2026-11-29; +2 drone videography pair 2026-11-30
     for (const [from, to] of Object.entries(FOLLOWUP)) {
       expect(paths.has(from), from).toBe(false);
       expect(paths.has(to), to).toBe(true);

@@ -231,6 +231,10 @@
   "date": "2026-10-16",
   "hash": "1c5a8e15c4dff4e4"
  },
+ "/es/coaching-de-ia": {
+  "date": "2026-12-02",
+  "hash": "42c6460f32df831f"
+ },
  "/es/cobertura-de-video-art-basel-miami-art-week": {
   "date": "2026-11-26",
   "hash": "b9d3e11de4468690"
@@ -248,8 +252,8 @@
   "hash": "ffd2bda33a8839ae"
  },
  "/es/diseno-web-fort-lauderdale": {
-  "date": "2026-11-29",
-  "hash": "9730d0747f8c3974"
+  "date": "2026-12-02",
+  "hash": "740e3d7ad1dcc1b8"
  },
  "/es/drone-real-estate-miami": {
   "date": "2026-08-14",
@@ -808,8 +812,8 @@
   "hash": "2f0c94ff1fd3c57b"
  },
  "/es/precios": {
-  "date": "2026-11-26",
-  "hash": "65226da9c5e04334"
+  "date": "2026-12-02",
+  "hash": "9ad2f16c22bcb574"
  },
  "/es/precios/arranque": {
   "date": "2026-11-26",
@@ -820,8 +824,8 @@
   "hash": "552ea2f037eb0159"
  },
  "/es/precios/inmobiliaria": {
-  "date": "2026-11-26",
-  "hash": "4311639570544314"
+  "date": "2026-12-02",
+  "hash": "f7b331d990f53598"
  },
  "/es/precios/presencia-local": {
   "date": "2026-09-29",
@@ -1496,8 +1500,8 @@
   "hash": "6846745c85c7096e"
  },
  "/pricing": {
-  "date": "2026-11-26",
-  "hash": "51892130513f5205"
+  "date": "2026-12-02",
+  "hash": "f34f96f78836ae37"
  },
  "/pricing/all-in": {
   "date": "2026-09-29",
@@ -1512,8 +1516,8 @@
   "hash": "42b1c80f3e2ea81a"
  },
  "/pricing/real-estate": {
-  "date": "2026-11-26",
-  "hash": "509d7e174ed56f91"
+  "date": "2026-12-02",
+  "hash": "ef22ce496c6eb941"
  },
  "/pricing/starter": {
   "date": "2026-11-26",
@@ -1552,8 +1556,12 @@
   "hash": "6e4a03396970e035"
  },
  "/services/ai-chatbots-lead-automation-fort-lauderdale": {
-  "date": "2026-11-11",
-  "hash": "229dfa861a2ea14f"
+  "date": "2026-12-02",
+  "hash": "2191597673d8aa73"
+ },
+ "/services/ai-coaching": {
+  "date": "2026-12-02",
+  "hash": "9f79328f1c0f8bcc"
  },
  "/services/ai-commercial-video-reels-miami": {
   "date": "2026-11-26",
@@ -1608,8 +1616,8 @@
   "hash": "32220d7a6855fa59"
  },
  "/services/bilingual-web-design-video-south-florida": {
-  "date": "2026-11-11",
-  "hash": "31a741fdd5593a3a"
+  "date": "2026-12-02",
+  "hash": "079958b1951844ce"
  },
  "/services/boat-listing-video-fort-lauderdale": {
   "date": "2026-11-26",
@@ -1664,16 +1672,16 @@
   "hash": "a11a0d0006baf6ba"
  },
  "/services/content-creator-video-editing-miami": {
-  "date": "2026-10-14",
-  "hash": "f425ba635fe07529"
+  "date": "2026-12-02",
+  "hash": "6b6acf174e1a1310"
  },
  "/services/content-day-videographer-miami": {
-  "date": "2026-11-29",
-  "hash": "6b543ab0d2014618"
+  "date": "2026-12-02",
+  "hash": "191d299f58ad6e5b"
  },
  "/services/content-repurposing-service-miami": {
-  "date": "2026-10-13",
-  "hash": "04f91ca3a81ca008"
+  "date": "2026-12-02",
+  "hash": "9249b826b28c39a0"
  },
  "/services/contractor-video-marketing-florida": {
   "date": "2026-11-25",
@@ -1764,8 +1772,8 @@
   "hash": "c403babaa423e35c"
  },
  "/services/executive-linkedin-video-series-miami": {
-  "date": "2026-10-19",
-  "hash": "47c33b8f9a9f72e9"
+  "date": "2026-12-02",
+  "hash": "2fad3fd5ffc49794"
  },
  "/services/executive-retreat-videographer-florida-keys": {
   "date": "2026-11-24",
@@ -1860,8 +1868,8 @@
   "hash": "b1adc0ce4134cea2"
  },
  "/services/monthly-video-repurposing-retainer": {
-  "date": "2026-10-19",
-  "hash": "9adcef09ccb586f5"
+  "date": "2026-12-02",
+  "hash": "9a265ebb069579dd"
  },
  "/services/mortgage-broker-video-marketing-miami": {
   "date": "2026-10-14",
@@ -1904,8 +1912,8 @@
   "hash": "0ad6823f6f8c41b1"
  },
  "/services/podcast-clipping-service-miami": {
-  "date": "2026-11-26",
-  "hash": "b5856548cc6b804b"
+  "date": "2026-12-02",
+  "hash": "605e663036e92036"
  },
  "/services/pre-construction-condo-video-marketing-miami": {
   "date": "2026-10-13",
@@ -1940,16 +1948,16 @@
   "hash": "833d1cbd0ad73ff1"
  },
  "/services/real-estate-drone-video-editing-miami": {
-  "date": "2026-10-13",
-  "hash": "762d39751aa02d2e"
+  "date": "2026-12-02",
+  "hash": "5a5f091c15b16e45"
  },
  "/services/real-estate-reels-video-editor-south-florida": {
   "date": "2026-11-29",
   "hash": "c381a025da7ebe22"
  },
  "/services/real-estate-video-coral-gables": {
-  "date": "2026-10-13",
-  "hash": "3505eee75d53026b"
+  "date": "2026-12-02",
+  "hash": "bcaf5049c8db71b6"
  },
  "/services/reels-editor-fort-lauderdale": {
   "date": "2026-11-30",
@@ -2068,8 +2076,8 @@
   "hash": "24c7f07e4c6af7ee"
  },
  "/services/website-design-fort-lauderdale": {
-  "date": "2026-11-29",
-  "hash": "2eb683ddbb842edf"
+  "date": "2026-12-02",
+  "hash": "7f4ef850186637b0"
  },
  "/services/wedding-packages": {
   "date": "2026-11-24",
@@ -2116,11 +2124,11 @@
   "hash": "d08adfce098b1935"
  },
  "/services/youtube-long-form-video-editing": {
-  "date": "2026-11-29",
-  "hash": "d181acf2c5a61956"
+  "date": "2026-12-02",
+  "hash": "d81dc6887c3571e3"
  },
  "/services/youtube-video-editing-service-miami": {
-  "date": "2026-11-24",
-  "hash": "097d3857ba19466e"
+  "date": "2026-12-02",
+  "hash": "6c2750ac7746169d"
  }
 }

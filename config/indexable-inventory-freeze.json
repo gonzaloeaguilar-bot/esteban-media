@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 531,
-  "approvedSitemapUrlSetSha256": "fc682835d461a27fda8d1a4a01934129b4b8f67fce1e78667063fba5302a6bce",
+  "approvedSitemapUrlCount": 533,
+  "approvedSitemapUrlSetSha256": "8da6c05df595c859750a2a27d7a2313421e1e69f4501f21413dec6d264dc0582",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -914,6 +914,19 @@
       "note": "FORTY URLs = twenty bilingual pairs across Waves 7 and 8. Recorded as one owner-ordered expansion batch.",
       "followUpDate": "2026-11-19",
       "followUp": "Check GSC impressions, indexed status, and CTA clicks for all 40 URLs at 14 and 30 days."
+    },
+    {
+      "on": "2026-12-02",
+      "url": [
+        "/services/ai-coaching",
+        "/es/coaching-de-ia"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-02: 'if people also want help starting with AI ... or train for AI coaching'; 'Yes, build both')",
+      "kind": "new service pair (live AI coaching: set up your own assistant in Claude or ChatGPT)",
+      "demandEvidence": "Owner-ordered new service line, not a Search Console find. GSC live API, 90 days, query dimension, filtered for 'ai coach', 'learn ai', 'chatgpt', 'claude', 'ai train', 'prompt', 'ai assistant', 'inteligencia artificial', 'clases de ia': 0 rows (stated, not dressed up). The existing assistants and coaching price block on /pricing and /es/precios had no page to link to. The only price is the live working session already quoted ($250 an hour, 2-hour minimum); group training is quoted, no number.",
+      "followUpDate": "2027-01-02",
+      "followUp": "GSC query+page and URL Inspection for both URLs; GA4 contact_click and cta_click on ai_coaching_* with landing_page on the pair. Zero impressions on 2027-01-02: keep (owner service) and strengthen links from the pricing and chatbot pages rather than adding URLs.",
+      "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
     }
   ],
   "approvedAdditions": [
