@@ -1,3 +1,4 @@
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 import { filmingPriceText } from "@/lib/pricing";
 import Link from "next/link";
 
@@ -127,6 +128,7 @@ export default function PricingPage() {
 
       <PackagesSection locale="en" />
       <PricingAnswer locale="en" />
+      <RetainerAddOns locale="en" focus="all" source="pricing_hub" />
       <ClientReviews locale="en" compact />
       <ContactCta locale="en" />
       <ClosingCredits locale="en" />

@@ -43,6 +43,8 @@ import { DefinitionAnswer } from "@/components/definition-answer";
 import { PageUpdated } from "@/components/page-updated";
 import { PriorityLinks } from "@/components/priority-links";
 import { SectorQuotePath } from "@/components/sector-quote-path";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
+import { SPANISH_RETAINER_PAGES } from "@/lib/retainer-copy";
 
 
 type NicheLinkContext = {
@@ -2014,6 +2016,7 @@ export function SpanishNichePage({
       <SeasonalAnswer path={`/es/${page.slug}`} />
       <NicheAnswers path={`/es/${page.slug}`} fact={page.description} omitCost={liftNicheCost} />
       <PriorityLinks path={`/es/${page.slug}`} locale="es" />
+      {SPANISH_RETAINER_PAGES[slug] ? <RetainerAddOns locale="es" focus={SPANISH_RETAINER_PAGES[slug]} source={slug.replace(/-/g, "_")} /> : null}
     </main>
   );
 }

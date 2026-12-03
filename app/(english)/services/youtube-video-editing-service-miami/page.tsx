@@ -14,6 +14,7 @@ import { YOUTUBE_EDITING_DEPTH } from "@/lib/service-depth-content";
 import { PRICING_BANDS, usd } from "@/lib/pricing";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "YouTube Video Editing Service Miami",
@@ -167,6 +168,7 @@ export default function YoutubeVideoEditingServiceMiamiPage() {
         }}
       />
       <ServiceRelated heading={YOUTUBE_EDITING_DEPTH.relatedHeading} services={YOUTUBE_EDITING_DEPTH.related} />
+      <RetainerAddOns locale="en" focus="youtube" source="youtube_video_editing_service_miami" />
     </main>
   );
 }

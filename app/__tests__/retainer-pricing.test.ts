@@ -9,6 +9,7 @@ import {
   SOCIAL_RETAINERS,
   retainerQuote,
 } from "@/lib/pricing";
+import { retainerAddOnRows, retainerAnswer, retainerPlanRows, retainerTermsLines } from "@/lib/retainer-copy";
 
 /**
  * The social retainer table (Rajkumar use case, 2026-12-01). Every price in a
@@ -43,11 +44,24 @@ describe("social retainers and add-ons", () => {
     }
   });
 
-  it("nothing is public until the owner confirms it", () => {
-    const all = [...Object.values(SOCIAL_RETAINERS), ...Object.values(RETAINER_ADD_ONS)];
-    expect(all.every((x) => x.status === "proposed" || x.status === "confirmed")).toBe(true);
-    // Guard: flipping to confirmed is a deliberate edit that also updates this list.
-    expect(all.filter((x) => x.status === "confirmed")).toHaveLength(0);
+  it("every priced line is confirmed for display and the unpriced one is never shown", () => {
+    const priced = Object.values(RETAINER_ADD_ONS).filter((a) => a.usd > 0);
+    expect(priced.every((a) => a.status === "confirmed")).toBe(true);
+    expect(Object.values(SOCIAL_RETAINERS).every((p) => p.status === "confirmed")).toBe(true);
+    for (const focus of ["all", "social", "real-estate", "youtube"] as const) {
+      expect(retainerAddOnRows(focus, "en").some((r) => r.id === ("extra-platform" as string))).toBe(false);
+    }
+  });
+
+  it("the shown price text matches pricing.ts in EN and ES, with no hours", () => {
+    for (const locale of ["en", "es"] as const) {
+      const text = [retainerAnswer(locale), ...retainerPlanRows(locale).map((r) => r.price + r.what), ...retainerAddOnRows("all", locale).map((r) => r.price + r.what), ...retainerTermsLines(locale)].join(" ");
+      expect(text).toContain("$1,000");
+      expect(text).toContain("$1,600");
+      expect(text).toContain("$750");
+      expect(text).toContain("$400");
+      expect(text).not.toMatch(/\d+ (hours|horas) of (our )?work/i);
+    }
   });
 
   it("terms agree with the published real estate terms", () => {

@@ -16,6 +16,7 @@ import {
   usd,
 } from "@/lib/pricing";
 import { site, siteUrl } from "@/lib/site";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 type Locale = "en" | "es";
 
@@ -549,6 +550,7 @@ export function RealEstateHubPage({ locale }: { locale: Locale }) {
           </div>
         </Container>
       </section>
+      <RetainerAddOns locale={locale} focus="real-estate" source="real_estate_hub" />
     </main>
   );
 }
