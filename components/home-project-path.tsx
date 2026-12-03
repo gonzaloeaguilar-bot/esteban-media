@@ -699,6 +699,7 @@ export function HomeProjectPath({ locale }: { locale: AudienceLocale }) {
         </div>
         <div className="mt-5 border-t border-[#ddd4c8] pt-5">
           <p className="text-sm leading-6 text-[#4d5358]">{locale === "es" ? "¿Tu proyecto no encaja en una de estas rutas? Cuéntame qué quieres crear y te preparo una cotización." : "Does your project not fit one of these routes? Tell me what you want to make and I will prepare a quote."}</p>
+          {locale === "en" ? <p className="mt-3 text-sm leading-6 text-[#4d5358]">If content, a website, and local visibility need to work together, the <Link href="/pricing/all-in" className="underline underline-offset-4">All-In package</Link> explains that combined starting point.</p> : null}
           <a href={whatsappHref(site.phone.e164, c.singleWhatsapp)} target="_blank" rel="noopener noreferrer" data-cta="home_path_general_quote" className="mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-[#6a625a] underline underline-offset-4">{quoteCtaLabel(locale)}<ArrowRight className="size-4" /></a>
         </div>
       </div>
