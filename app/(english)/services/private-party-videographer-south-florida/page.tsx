@@ -8,9 +8,14 @@ import { PageUpdated } from "@/components/page-updated";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { whatsappHref } from "@/lib/packages";
+import { celebrationPriceText } from "@/lib/pricing";
 
 const path = "/services/private-party-videographer-south-florida";
 const faqs = [
+  {
+    question: "How much does a private party video cost?",
+    answer: celebrationPriceText("en"),
+  },
   {
     question: "What private celebrations can Esteban help document?",
     answer:

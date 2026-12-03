@@ -2,6 +2,7 @@ import {
   RETAINER_ADD_ONS,
   RETAINER_TERMS,
   SOCIAL_RETAINERS,
+  YOUTUBE_LENGTH_LADDER,
   usd,
   type RetainerAddOnId,
 } from "@/lib/pricing";
@@ -36,8 +37,8 @@ const ADD_ON_COPY: Record<Exclude<RetainerAddOnId, "extra-platform">, Record<Ret
     es: { name: "Actualización del mercado, dos al mes", what: "Dos actualizaciones del mercado al mes, diseñadas y publicadas. Tú envías o apruebas las cifras." },
   },
   "long-youtube-video": {
-    en: { name: "Long YouTube video", what: "A 2 to 5 minute video, edited and published. Longer videos are quoted by length." },
-    es: { name: "Video largo de YouTube", what: "Un video de 2 a 5 minutos, editado y publicado. Los videos más largos se cotizan según la duración." },
+    en: { name: "Long YouTube video", what: `Edited and published, priced by finished length: ${youtubeLadderText("en")}. Longer videos are quoted.` },
+    es: { name: "Video largo de YouTube", what: `Editado y publicado, con precio según la duración final: ${youtubeLadderText("es")}. Los videos más largos se cotizan.` },
   },
   "inbox-management": {
     en: { name: "Full inbox management", what: "Comments and messages answered on every platform, Monday to Friday, within 1 business day. Leads are sent to you." },
@@ -48,6 +49,15 @@ const ADD_ON_COPY: Record<Exclude<RetainerAddOnId, "extra-platform">, Record<Ret
     es: { name: "Ronda extra de cambios", what: "Una ronda de cambios en cada video y publicación está incluida. Envía todos tus cambios juntos en una lista." },
   },
 };
+
+/** "2 to 5 minutes $250, 5 to 10 minutes $450, 10 to 15 minutes $650" from YOUTUBE_LENGTH_LADDER. */
+export function youtubeLadderText(locale: "en" | "es"): string {
+  return YOUTUBE_LENGTH_LADDER.map((r) =>
+    locale === "es"
+      ? `${r.minMinutes} a ${r.maxMinutes} minutos ${usd(r.usd)}`
+      : `${r.minMinutes} to ${r.maxMinutes} minutes ${usd(r.usd)}`,
+  ).join("; ");
+}
 
 const FOCUS_IDS: Record<RetainerFocus, Exclude<RetainerAddOnId, "extra-platform">[]> = {
   all: ["ad-management", "follow-up-boss-basic", "follow-up-boss-full", "seller-email-weekly", "market-update-twice-monthly", "long-youtube-video", "inbox-management", "extra-revision-round"],
@@ -82,11 +92,11 @@ export function retainerPlanRows(locale: RetainerLocale) {
   const t = RETAINER_TERMS;
   return locale === "es"
     ? [
-        { name: "Tú grabas", price: `${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes`, what: "Grabas 1 a 2 horas al mes con tu teléfono. Nosotros escribimos, editamos y publicamos." },
+        { name: "Tú grabas", price: `${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes`, what: "Grabas 1 a 2 horas al mes con tu teléfono. Nosotros escribimos, editamos y publicamos. La diferencia con Crecimiento: Crecimiento te da el plan, el calendario y los videos editados para que tú publiques; este plan además publica, escribe los textos y responde por ti." },
         { name: "Nosotros grabamos", price: `desde ${usd(SOCIAL_RETAINERS.weFilm.usd)} al mes`, what: `Una sesión de grabación al mes, de hasta ${SOCIAL_RETAINERS.weFilm.filmingSessionHours} horas y hasta 2 lugares en Broward o Miami-Dade.` },
       ]
     : [
-        { name: "You film", price: `${usd(SOCIAL_RETAINERS.youFilm.usd)} a month`, what: "You record 1 to 2 hours a month on your phone. We write, edit and publish." },
+        { name: "You film", price: `${usd(SOCIAL_RETAINERS.youFilm.usd)} a month`, what: "You record 1 to 2 hours a month on your phone. We write, edit and publish. The difference from Growth: Growth gives you the plan, the calendar and edited videos for you to post; this plan also posts, writes the captions and replies for you." },
         { name: "We film", price: `from ${usd(SOCIAL_RETAINERS.weFilm.usd)} a month`, what: `One filming session a month, up to ${SOCIAL_RETAINERS.weFilm.filmingSessionHours} hours and up to 2 locations in Broward or Miami-Dade.` },
       ];
 }

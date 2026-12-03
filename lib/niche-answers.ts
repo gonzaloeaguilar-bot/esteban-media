@@ -28,6 +28,8 @@
 import { isMergedPath } from "@/lib/consolidation";
 import { priceSentence, whatsappHref } from "@/lib/packages";
 import {
+  DICTATED_PRICES_2026_12_03,
+  WEDDING_PACKAGES,
   ARRANQUE_WEEKLY_FROM,
   ARRANQUE_WEEKLY_TERMS as T,
   PRICING_BANDS,
@@ -59,6 +61,9 @@ export type PriceModel =
   | "ecommerce" // calculator band "ecommerce"
   | "photo" // AI-assisted images: no owner price; quote, with published market context
   | "photoSession" // a real product shoot: owner floor PRODUCT_PHOTO_SESSION
+  | "portrait" // headshots: DICTATED_PRICES_2026_12_03.portraitFrom
+  | "aiEnhance" // AI photo enhancement: DICTATED_PRICES_2026_12_03.aiPhotoEnhancement
+  | "wedding" // WEDDING_PACKAGES
   | "quote"; // no owner price and no market context on the site
 
 export type NicheEntry = {
@@ -91,7 +96,7 @@ type Row = [path: string, subject: string, place: string, model: PriceModel, cos
 const EN_ROWS: Row[] = [
   ["/services/ai-food-photography-restaurants", "AI food photography for a restaurant", "Miami", "photo"],
   ["/services/ai-product-photography-miami", "AI product photography", "Miami", "photo"],
-  ["/services/ai-real-estate-photo-enhancement", "AI real estate photo enhancement", "Miami", "quote"],
+  ["/services/ai-real-estate-photo-enhancement", "AI real estate photo enhancement", "Miami", "aiEnhance"],
   ["/services/architecture-design-video-miami", "architecture and interior design video", "Miami", "corporate"],
   ["/services/auto-detailing-tint-wrap-video-marketing-miami", "a video for a detailing, tint or wrap shop", "Miami", "social"],
   ["/services/automotive-video-marketing-miami", "automotive video marketing", "Miami", "social", false],
@@ -101,6 +106,7 @@ const EN_ROWS: Row[] = [
   ["/services/content-creator-video-editing-miami", "video editing as a content creator", "Miami", "social", false],
   ["/services/content-repurposing-service-miami", "turning long videos into social clips", "Miami", "social"],
   ["/services/contractor-video-marketing-south-florida", "video marketing for a contractor", "South Florida", "social"],
+  ["/services/contractor-video-marketing-florida", "video marketing for a contractor", "South Florida", "social"],
   ["/services/corporate-event-videographer-miami", "corporate event video", "Miami", "corporate", false],
   ["/services/corporate-training-video-editing-miami", "corporate training video editing", "Miami", "corporate"],
   ["/services/corporate-video-editing-weston-fl", "corporate video editing", "Weston", "corporate"],
@@ -114,7 +120,7 @@ const EN_ROWS: Row[] = [
   ["/services/drone-video-editing-service-miami", "drone video editing", "Miami", "longform"],
   ["/services/fitness-gym-video-marketing-miami", "gym and fitness video marketing", "Miami", "social", false],
   ["/services/food-and-places-creator-video-editing-miami", "editing for a food and places account", "Miami", "social", false],
-  ["/services/headshot-photographer-miami", "professional headshots", "Miami", "quote"],
+  ["/services/headshot-photographer-miami", "professional headshots", "Miami", "portrait"],
   ["/services/hire-remote-video-editor", "remote video editing", "South Florida", "social", false],
   ["/services/hotel-hospitality-video-production-miami", "hotel and hospitality video", "Miami", "social", false],
   ["/services/immigration-attorney-video-marketing-miami", "video marketing for an immigration law firm", "Miami", "social"],
@@ -135,7 +141,7 @@ const EN_ROWS: Row[] = [
   ["/services/quinceanera-video-miami", "a quinceañera video", "Miami", "local"],
   // Weddings: the page carries its own "quoted individually" answer (owner,
   // 2026-10-14); no wedding price exists, so this module must not add one.
-  ["/services/wedding-videographer-fort-lauderdale", "a wedding video", "Fort Lauderdale", "quote", false],
+  ["/services/wedding-videographer-fort-lauderdale", "a wedding video", "Fort Lauderdale", "wedding"],
   ["/services/videographer-miami", "a videographer", "Miami", "local", false],
   ["/services/real-estate-drone-video-editing-miami", "real estate drone video editing", "Miami", "realestate"],
   ["/services/real-estate-reels-video-editor-south-florida", "real estate Reels editing", "South Florida", "realestate", false],
@@ -175,7 +181,8 @@ const ES_ROWS: Row[] = [
   ["/es/marketing-de-video-para-abogados-de-inmigracion-miami", "el video para una firma de abogados de inmigración", "Miami", "social"],
   ["/es/edicion-de-clips-de-predicas-para-iglesias-miami", "los clips de prédicas para una iglesia", "Miami", "social", false],
   ["/es/video-para-quinceaneras-miami", "el video de unos quince años", "Miami", "local"],
-  ["/es/videografo-de-bodas-fort-lauderdale", "el video de una boda", "Fort Lauderdale", "quote", false],
+  ["/es/videografo-de-bodas-fort-lauderdale", "el video de una boda", "Fort Lauderdale", "wedding"],
+  ["/es/video-marketing-para-contratistas-florida", "el video marketing para un contratista", "South Florida", "social"],
   ["/es/editor-de-video-para-marca-personal-miami", "la edición de videos de marca personal", "Miami", "social", false],
   ["/es/edicion-de-clips-de-podcast-miami", "los clips de un podcast", "Miami", "social", false],
   ["/es/video-para-academias-de-baile-y-musica-miami", "el video para una academia de baile o música", "Miami", "social"],
@@ -191,10 +198,10 @@ const ES_ROWS: Row[] = [
   ["/es/marketing-de-video-para-abogados-miami", "el marketing de video para abogados", "Miami", "social"],
   ["/es/marketing-de-video-para-clinicas-esteticas-miami", "el marketing de video para una clínica estética", "Miami", "social", false],
   ["/es/reutilizacion-de-contenido-para-redes-miami", "convertir videos largos en clips para redes", "Miami", "social"],
-  ["/es/fotos-con-ia-para-bienes-raices-miami", "las fotos con IA para bienes raíces", "Miami", "quote"],
+  ["/es/fotos-con-ia-para-bienes-raices-miami", "las fotos con IA para bienes raíces", "Miami", "aiEnhance"],
   ["/es/fotografia-de-comida-con-ia-restaurantes", "la fotografía de comida con IA para un restaurante", "Miami", "photo"],
   ["/es/marketing-de-video-para-contratistas-miami", "el marketing de video para contratistas", "Miami", "social"],
-  ["/es/fotografo-de-retratos-y-headshots-miami", "los retratos y headshots profesionales", "Miami", "quote"],
+  ["/es/fotografo-de-retratos-y-headshots-miami", "los retratos y headshots profesionales", "Miami", "portrait"],
   ["/es/editor-de-video-miami", "un editor de video", "Miami", "social", false],
   ["/es/produccion-de-video-palm-beach-county", "la producción de video", "Palm Beach", "local"],
   ["/es/produccion-de-video-doral-miami", "la producción de video", "Doral", "local"],
@@ -423,6 +430,47 @@ function costParagraphs(e: NicheEntry): string[] {
         : [
             `There is no fixed published price for ${e.subject}: Esteban quotes each project by the number of images, how they will be used and whether a session is needed. For context, published 2026 South Florida rates run ${usd(m.perImageMin)} to ${usd(m.perImageMax)} per white-background catalog image, and a half-day in Miami runs ${usd(m.halfDayMin)} to ${usd(m.halfDayMax)} plus production costs. Those are market rates, not Esteban's price.`,
             `For a fast quote, say how many products there are, how many images you need of each, on what background or setting, and where they will be used: an online store, a website, social media or ads. ${quoteClose}`,
+          ];
+    }
+    case "portrait": {
+      const from = usd(DICTATED_PRICES_2026_12_03.portraitFrom);
+      return es
+        ? [
+            `Los ${e.subject} de Esteban parten desde ${from} por persona. Es un precio inicial: el presupuesto final depende de cuántas personas son, cuántos looks o fondos necesitas, el lugar de la sesión y el retoque. La cotización llega por escrito antes de empezar, sin compromiso.`,
+            `Para cotizar rápido, di cuántas personas son, para qué se van a usar (LinkedIn, tu web, un equipo, un perfil de agente) y en qué fecha los necesitas. ${quoteClose}`,
+          ]
+        : [
+            `Professional headshots with Esteban start from ${from} per person. That is a starting price: the final quote depends on how many people are photographed, how many looks or backgrounds you need, the location and the retouching. The written quote arrives before any work starts, with no obligation.`,
+            `For a fast quote, say how many people there are, where the photos will be used (LinkedIn, your website, a team page, an agent profile), whether you want one look or several, and by what date you need them. ${quoteClose}`,
+          ];
+    }
+    case "aiEnhance": {
+      const per = usd(DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.perPhotoFrom);
+      const min = DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.minimumPhotos;
+      const minUsd = usd(DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.perPhotoFrom * min);
+      return es
+        ? [
+            `La mejora con IA de fotos de bienes raíces parte desde ${per} por foto, con un pedido mínimo de ${min} fotos (${minUsd}). Es un precio inicial: el presupuesto final depende de cuántas fotos son y de cuánto trabajo necesita cada una. Si todavía no tienes las fotos, la sesión de fotografía por tamaño de la propiedad está en la [página de bienes raíces](/es/bienes-raices).`,
+            `Para cotizar rápido, manda cuántas fotos son, el tipo de propiedad y para qué se van a usar: el listado, redes o anuncios. ${quoteClose}`,
+          ]
+        : [
+            `AI real estate photo enhancement starts from ${per} per photo, with a ${min}-photo minimum order (${minUsd}). That is a starting price: the final quote depends on how many photos there are and how much work each one needs. If you do not have the photos yet, the photo session by property size is on the [real estate page](/real-estate).`,
+            `For a fast quote, send how many photos there are, the type of property and where they will be used: the listing, social media or ads. ${quoteClose}`,
+          ];
+    }
+    case "wedding": {
+      const half = usd(WEDDING_PACKAGES.halfDayFrom);
+      const full = usd(WEDDING_PACKAGES.fullDayFrom);
+      const content = usd(WEDDING_PACKAGES.contentCreationFrom);
+      const dep = WEDDING_PACKAGES.depositPercent;
+      return es
+        ? [
+            `Los paquetes de video de boda de Esteban parten desde ${half} el de Medio Día y desde ${full} el de Día Completo; el paquete de Creación de Contenido parte desde ${content}. Una reserva del ${dep}% asegura la fecha y el precio final se cotiza por boda según horas de cobertura, lugares, equipo y entregables. Los paquetes están en la [página de paquetes de boda](/es/paquetes-de-boda).`,
+            `Para cotizar, di la fecha, los lugares, cuántas horas de cobertura quieres y si necesitas contenido para redes. ${quoteClose}`,
+          ]
+        : [
+            `Esteban's wedding video packages start from ${half} for Half Day and from ${full} for Full Day; the Content Creation package starts from ${content}. A ${dep}% deposit holds the date, and the final price is quoted per wedding by hours of coverage, venues, crew and deliverables. The packages are on the [wedding packages page](/services/wedding-packages).`,
+            `To get a quote, share the date, the venues, how many hours of coverage you want, whether there is a ceremony and a reception in different places, and whether you need content for social media as well. ${quoteClose}`,
           ];
     }
     case "quote":
