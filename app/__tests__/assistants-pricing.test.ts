@@ -38,7 +38,7 @@ describe("business assistants price table", () => {
       }
       expect(assistantsAnswer(locale)).toContain("$1,500");
       const terms = assistantTermsLines(locale).join(" ");
-      for (const n of ["$297", "$450", "$900", "$150"]) expect(terms).toContain(n);
+      for (const n of ["$297", "$450", "$900", "$250"]) expect(terms).toContain(n);
     }
   });
 });
@@ -49,14 +49,14 @@ import { aiCoachingAnswer, aiCoachingLines, aiCoachingTerms } from "@/lib/assist
 describe("AI coaching", () => {
   it("is derived from the live session rate and never a separate number", () => {
     expect(AI_COACHING.perHour).toBe(AI_ASSISTANT_PLANS.sessionPerHour);
-    expect(AI_COACHING.starterUsd).toBe(300);
+    expect(AI_COACHING.starterUsd).toBe(150);
     expect(AI_COACHING.groupQuoted).toBe(true);
   });
 
   it("shows the starter and hourly prices in EN and ES and prices no group", () => {
     for (const locale of ["en", "es"] as const) {
-      expect(aiCoachingAnswer(locale)).toContain("$300");
       expect(aiCoachingAnswer(locale)).toContain("$150");
+      expect(aiCoachingAnswer(locale)).toContain("$250");
       expect(aiCoachingLines(locale)).toHaveLength(3);
       expect(aiCoachingTerms(locale).join(" ")).not.toMatch(/\$\d/);
     }
