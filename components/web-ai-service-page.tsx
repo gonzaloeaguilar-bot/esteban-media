@@ -16,6 +16,8 @@ import { absoluteUrl, site } from "@/lib/site";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { getWebAiPage, type WebAiPageId, type WebAiLocale, type WebAiServicePage } from "@/lib/web-ai-services";
 import { AssistantsSection } from "@/components/assistants-section";
+import { AI_COACHING } from "@/lib/pricing";
+import { aiCoachingAnswer } from "@/lib/assistants-copy";
 
 /**
  * Chatbot and landing-page service pages (EN + ES). Content and fact rules live
@@ -63,9 +65,17 @@ export function WebAiServicePageView({
   const page = getWebAiPage(id, locale);
   const es = locale === "es";
   const homeHref = es ? "/es" : "/";
-  const review = googleReviews.find((r) => r.portfolioId === "flas-concierge");
+  const coaching = id === "ai-coaching";
+  const review = coaching ? undefined : googleReviews.find((r) => r.portfolioId === "flas-concierge");
   const prefix = `webai-${id}`;
   const intakeId = `${prefix}-intake`;
+
+  const offerPrice = coaching
+    ? { from: AI_COACHING.starterUsd, currency: "USD" }
+    : id === "landing"
+      ? LANDING_PAGE_PRICE
+      : CHATBOT_PRICE;
+  const offerText = coaching ? aiCoachingAnswer(locale) : id === "landing" ? landingPagePriceText(locale) : chatbotPriceText(locale);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -87,13 +97,13 @@ export function WebAiServicePageView({
         // Offer carries only the setup minimum and says so in its description.
         offers: {
           "@type": "Offer",
-          priceCurrency: (id === "landing" ? LANDING_PAGE_PRICE : CHATBOT_PRICE).currency,
+          priceCurrency: offerPrice.currency,
           priceSpecification: {
             "@type": "PriceSpecification",
-            minPrice: (id === "landing" ? LANDING_PAGE_PRICE : CHATBOT_PRICE).from,
-            priceCurrency: (id === "landing" ? LANDING_PAGE_PRICE : CHATBOT_PRICE).currency,
+            minPrice: offerPrice.from,
+            priceCurrency: offerPrice.currency,
           },
-          description: id === "landing" ? landingPagePriceText(locale) : chatbotPriceText(locale),
+          description: offerText,
         },
       },
       buildServiceFaqSchema(absoluteUrl(page.path), sectionFaqs(page)),
@@ -156,7 +166,7 @@ export function WebAiServicePageView({
                 {page.primaryCta}
               </a>
               <Link
-                href={`#${prefix}-projects`}
+                href={coaching ? `#${page.sections[1].id}` : `#${prefix}-projects`}
                 data-cta={`${prefix}_hero_projects`}
                 className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#101214] px-6 text-sm font-medium hover:bg-[#101214] hover:text-[#f6f1ea]"
               >
@@ -196,6 +206,7 @@ export function WebAiServicePageView({
         </Container>
       </section>
 
+      {page.projects.length > 0 ? (
       <section id={`${prefix}-projects`} className="border-b border-[#ddd4c8] bg-[#fbf6ef] py-12 sm:py-16" data-section={`${prefix}-projects`} aria-labelledby={`${prefix}-projects-heading`}>
         <Container size="xl">
           <h2 id={`${prefix}-projects-heading`} className="font-serif text-4xl leading-tight">{page.projectsHeading}</h2>
@@ -236,9 +247,11 @@ export function WebAiServicePageView({
           ) : null}
         </Container>
       </section>
+      ) : null}
 
       <ServiceDeepDive id={page.deepDive.id} title={page.deepDive.title} destinations={page.deepDive.destinations} sections={page.deepDive.sections} />
 
+      {coaching ? null : (
       <section id={intakeId} className="border-b border-[#ddd4c8] py-12 sm:py-16" data-section={intakeId} aria-labelledby={`${intakeId}-heading`}>
         <Container size="default">
           <h2 id={`${intakeId}-heading`} className="font-serif text-4xl leading-tight">{page.intakeHeading}</h2>
@@ -246,10 +259,11 @@ export function WebAiServicePageView({
           <WebsiteProjectIntake locale={locale} source={id === "chatbot" ? "chatbot-intake" : "landing-page-intake"} />
         </Container>
       </section>
+      )}
 
       <ServiceInquiryRail service={page.inquiry} sectionId={`${prefix}-inquiry`} locale={locale} relationship="digital" accentedSpanish trackInterest />
       <ServiceRelated heading={page.relatedHeading} services={page.related} sectionId={`${prefix}-related`} />
-      <AssistantsSection locale={locale} source={`web_ai_${id}`} />
+      {coaching ? null : <AssistantsSection locale={locale} source={`web_ai_${id}`} />}
     </main>
   );
 }

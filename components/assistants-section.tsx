@@ -62,6 +62,7 @@ export function AssistantsSection({ locale, source }: { locale: RetainerLocale; 
               </li>
             ))}
           </ul>
+          <a href={es ? "/es/coaching-de-ia" : "/services/ai-coaching"} className="mt-4 inline-flex min-h-11 items-center text-sm font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4" data-cta={`ai_coaching_${source}_page`}>{es ? "Cómo funcionan las sesiones" : "How the sessions work"}</a>
           <details className="mt-6 py-2">
             <summary className="cursor-pointer font-medium">{es ? "Condiciones" : "Terms"}</summary>
             <ul className="mt-3 list-disc space-y-3 pl-5 leading-relaxed text-[#40474d]">
