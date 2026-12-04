@@ -231,6 +231,12 @@ export default function ServicesPage() {
                     "Aerials flown by an FAA Part 107 licensed pilot partner, planned, combined with ground footage and edited by Esteban.",
                 },
                 {
+                  href: "/services/monthly-video-partner-south-florida",
+                  title: "Hire an ongoing video partner for your company",
+                  detail:
+                    "One team that films, edits and delivers every month under a written agreement set in your quote.",
+                },
+                {
                   href: "/services/reels-editor-fort-lauderdale",
                   title: "Short-form video editor in Fort Lauderdale",
                   detail:

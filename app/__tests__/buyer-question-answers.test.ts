@@ -25,6 +25,7 @@ const IDS: BuyerQuestionId[] = [
   "doral-spanish-videographer",
   "yacht-video-fort-lauderdale",
   "ecommerce-product-video-miami",
+  "monthly-video-partner",
 ];
 const ALL_LOCALES = ["en", "es"] as const;
 // Yacht and ecommerce have an English owner page only; the rest are bilingual.

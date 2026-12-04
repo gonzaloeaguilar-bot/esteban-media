@@ -1,6 +1,9 @@
 import { FITCE_BOOKING } from "@/lib/verified-bookings";
 import {
   CELEBRATION_FILM_BUNDLES,
+  ARRANQUE_WEEKLY_OPTIONS,
+  CARE_AND_PRODUCTION_PLANS,
+  SOCIAL_RETAINERS,
   CREW_RECORDING_RATES,
   ON_SITE_ADD_ONS,
   RAW_FILMING_RATES,
@@ -49,6 +52,17 @@ const YACHT_TURNKEY_HALF = usd(TURNKEY_PRODUCTION_BUNDLES.yachtHalfDay);
 const YACHT_TURNKEY_FULL = usd(TURNKEY_PRODUCTION_BUNDLES.yachtFullDay);
 const MARINE_DRONE = usd(ON_SITE_ADD_ONS.marineDrone);
 
+// Monthly video partner (2026-12-03): every figure read from lib/pricing.ts.
+const [WEEK_1, WEEK_2, WEEK_3] = ARRANQUE_WEEKLY_OPTIONS;
+const YOU_FILM = usd(SOCIAL_RETAINERS.youFilm.usd);
+const WE_FILM = usd(SOCIAL_RETAINERS.weFilm.usd);
+const POSTS = SOCIAL_RETAINERS.weFilm.postsPerMonth;
+const PLATFORMS = SOCIAL_RETAINERS.weFilm.platforms;
+const PODCAST = usd(CARE_AND_PRODUCTION_PLANS.podcastMulticam.amount);
+/** The plan's own source string says "4 episodes, 2 on-location multicam sessions"; a test pins that. */
+const PODCAST_EPISODES = 4;
+const PODCAST_SESSIONS = 2;
+
 export type BuyerQuestionId =
   | "trade-show-raw-files"
   | "remote-bilingual-editing"
@@ -57,7 +71,8 @@ export type BuyerQuestionId =
   | "quinceanera-hialeah-instagram"
   | "doral-spanish-videographer"
   | "yacht-video-fort-lauderdale"
-  | "ecommerce-product-video-miami";
+  | "ecommerce-product-video-miami"
+  | "monthly-video-partner";
 
 export type BuyerQuestionCopy = {
   /** First-screen sentence: answers the question and names the business. */
@@ -187,6 +202,22 @@ export const BUYER_QUESTION_ANSWERS: Record<
       lead: `Esteban Moreno Media, based in Fort Lauderdale, edits product videos for Miami ecommerce brands from the footage you send, from ${EDIT_FROM} per video, and films products on location from ${RAW_HALF} for a half day.`,
       question: "Who makes product videos for ecommerce brands in Miami?",
       answer: `Esteban Moreno Media, a small, AI-first studio led by Esteban Moreno in Fort Lauderdale, working with Shopify, Amazon and direct-to-consumer brands across Miami-Dade and Broward. Send raw product footage by Google Drive or Dropbox and Esteban edits it into product demos, feature call-outs, vertical ads and listing clips, with text overlays and captions, from ${EDIT_FROM} per video and at least ${DAYS} days of turnaround. If you need the product filmed, on-location filming with no editing is ${RAW_HALF} for a half day or ${RAW_FULL} for a full day, and the shot list is agreed before the shoot. Published work includes product visuals for My D'ler and a commercial video for Bar Door Monkey Miami; neither is claimed as a Shopify or Amazon listing campaign. Each project gets a written quote before work starts. Communication is in Spanish first, with fluent English.`,
+    },
+  },
+  "monthly-video-partner": {
+    path: {
+      en: "/services/monthly-video-partner-south-florida",
+      es: "/es/socio-de-video-mensual-sur-de-florida",
+    },
+    en: {
+      lead: "Esteban Moreno Media, a small, AI-first studio in Fort Lauderdale, films, edits and delivers your company's video every month under one written agreement, in Spanish first with fluent English.",
+      question: "Who can be our ongoing video production partner in South Florida?",
+      answer: `Esteban Moreno Media, a small, AI-first studio led by Esteban Moreno in Fort Lauderdale, with a regular second camera operator, can be your company's ongoing video partner in South Florida: one team that plans, films, edits and delivers every month, so you stop hiring a new crew for each video. The written agreement and its price are set in a quote after a short call, never before. Published starting points show the scale. A monthly plan where Esteban films one session is from ${WE_FILM} a month for ${POSTS} posts across ${PLATFORMS} platforms; when your team records on a phone, it is ${YOU_FILM} a month. Editing footage you already have is ${usd(WEEK_1.pricePerWeek)}, ${usd(WEEK_2.pricePerWeek)} or ${usd(WEEK_3.pricePerWeek)} a week for ${WEEK_1.videosPerWeek}, ${WEEK_2.videosPerWeek} or ${WEEK_3.videosPerWeek} videos. A podcast or interview series with ${PODCAST_EPISODES} episodes and ${PODCAST_SESSIONS} on-location sessions is ${PODCAST} a month. Communication is in Spanish first, with fluent English.`,
+    },
+    es: {
+      lead: "Esteban Moreno Media, un pequeño estudio enfocado en IA en Fort Lauderdale, graba, edita y entrega el video de tu empresa cada mes con un solo acuerdo por escrito, en español primero y con inglés fluido.",
+      question: "¿Quién puede ser nuestro socio continuo de producción de video en el sur de Florida?",
+      answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale, con un segundo camarógrafo habitual, puede ser el socio continuo de video de tu empresa en el sur de Florida: un solo equipo que planifica, graba, edita y entrega cada mes, para que no contrates un equipo nuevo por cada video. El acuerdo por escrito y su precio se fijan en una cotización después de una llamada corta, nunca antes. Los puntos de partida publicados muestran la escala. Un plan mensual donde Esteban graba una sesión parte desde ${WE_FILM} al mes con ${POSTS} publicaciones en ${PLATFORMS} plataformas; si tu equipo graba con el teléfono, son ${YOU_FILM} al mes. Editar material que ya tienes cuesta ${usd(WEEK_1.pricePerWeek)}, ${usd(WEEK_2.pricePerWeek)} o ${usd(WEEK_3.pricePerWeek)} por semana por ${WEEK_1.videosPerWeek}, ${WEEK_2.videosPerWeek} o ${WEEK_3.videosPerWeek} videos. Una serie de pódcast o entrevistas con ${PODCAST_EPISODES} episodios y ${PODCAST_SESSIONS} sesiones en locación son ${PODCAST} al mes. La comunicación es en español primero, con inglés fluido.`,
     },
   },
 };
