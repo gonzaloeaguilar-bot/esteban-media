@@ -67,6 +67,7 @@ import {
 } from "lucide-react";
 
 import { absoluteUrl } from "@/lib/site";
+import { googleReviewSnapshot } from "@/lib/client-reviews";
 import { growthSystems } from "@/lib/growth-systems";
 import { SHORT_FORM_SECTIONS_ES, shortFormServiceJsonLd } from "@/lib/short-form-recs";
 import {
@@ -6482,14 +6483,18 @@ export const spanishNichePages: SpanishNichePage[] = [
     // 2026-11-24: la consulta "editor de reels fort lauderdale" tiene 40 impresiones
     // en móvil (posición 75 en ES vs 8.9 en EN). El metadataTitle nombra la ciudad
     // directamente como "Editor de Reels en Fort Lauderdale" para captar esa demanda.
+    // 2026-12-03: GSC 11-03..12-01 -- "editor de video fort lauderdale" (38 impr, pos 9.6)
+    // was answered by the homepage and by no Spanish Fort Lauderdale page. This page
+    // is now its owner too: the title is capped at 60 chars with the brand, so
+    // "editor de video" lives in the description, lead, answer block and H2.
     metadataTitle: "Editor de Reels en Fort Lauderdale",
     description:
-      `Edición de videos cortos y Reels en Fort Lauderdale con tus clips: subtítulos legibles para TikTok, Shorts e Instagram. Desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+      `Edición de video y Reels en Fort Lauderdale: editor de videos cortos con tus clips, subtítulos legibles para TikTok, Shorts e Instagram. Desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     eyebrow: "Video y Reels / TikTok / Shorts",
     h1: "Editor de Reels y videos cortos en Fort Lauderdale para convertir tus clips en videos claros.",
     lead:
       "Si buscas un editor de Reels, un editor de videos cortos o un editor de video en Fort Lauderdale y ya tienes clips, empieza con tres cosas: archivos originales, una idea por video y la red donde vas a publicar. En esta página están los pasos para editar videos cortos a distancia desde Broward en español primero; la grabación local se cotiza por proyecto cuando hace falta material nuevo.",
-    answerFirst: `Esteban Moreno Media ofrece edición de Instagram Reels para negocios en Fort Lauderdale. Si buscas un editor de videos cortos en Fort Lauderdale, Esteban edita con los archivos originales que ya tienes, una idea por video y la red donde vas a publicar; los convierte en Reels, TikToks o Shorts con subtítulos dentro de las zonas seguras y una acción clara al final. La edición es remota y la conversación es en español primero, con inglés fluido disponible. El paquete Arranque parte desde ${esStarterFrom} por video y cada proyecto recibe una cotización escrita. Cuando los clips todavía no muestran la oferta, una grabación local en South Florida se define y cotiza por separado; no se asume dentro de la edición. Así el alcance, las versiones y la fecha de entrega quedan claros antes de empezar.`,
+    answerFirst: `Esteban Moreno Media ofrece edición de Instagram Reels para negocios en Fort Lauderdale. Como editor de video en Fort Lauderdale, trabaja con tus clips y no con material de archivo. Si buscas un editor de videos cortos en Fort Lauderdale, Esteban edita con los archivos originales que ya tienes, una idea por video y la red donde vas a publicar; los convierte en Reels, TikToks o Shorts con subtítulos dentro de las zonas seguras y una acción clara al final. La edición es remota y la conversación es en español primero, con inglés fluido disponible. El paquete Arranque parte desde ${esStarterFrom} por video y cada proyecto recibe una cotización escrita. Cuando los clips todavía no muestran la oferta, una grabación local en South Florida se define y cotiza por separado; no se asume dentro de la edición. Así el alcance, las versiones y la fecha de entrega quedan claros antes de empezar.`,
     keyword: "editor de video en Fort Lauderdale",
     location: "Fort Lauderdale / Broward County",
     availability: "confirmed",
@@ -6516,6 +6521,14 @@ export const spanishNichePages: SpanishNichePage[] = [
         paragraphs: [
           `Esteban Moreno Media es un editor de Reels en Fort Lauderdale: tiene aquí su base y atiende en español primero, con inglés fluido para proyectos bilingües. Si buscas un editor de Reels cerca de mí desde Broward, la distancia importa menos de lo que parece, porque la edición es remota: envías los clips del teléfono por un enlace y recibes el Reel con subtítulos, ritmo y formato 9:16, sin visita. La edición de Reels parte del paquete Arranque, ${esShortForm}.`,
           `La cercanía sí cuenta cuando hace falta grabar en tu negocio. La grabación en locación es un servicio pagado, ${filmingPriceText("es")}, con alcance y cotización por proyecto, y un día de producción completo en tu negocio va ${priceSentence("es", "presencia-local").toLowerCase()}. Si tu negocio está en Miami-Dade, el [editor de Reels en Miami](/es/editor-de-reels-miami) explica lo mismo para esa zona.`,
+        ],
+      },
+      {
+        // 2026-12-03: owner of "editor de video fort lauderdale" (38 impr, pos 9.6,
+        // 0 clicks, served by the homepage) and "editor de reels fort lauderdale".
+        heading: "¿Quién es un buen editor de video en Fort Lauderdale?",
+        paragraphs: [
+          `Esteban Moreno Media es un editor de video y de Reels en Fort Lauderdale: un estudio pequeño enfocado en IA que dirige Esteban Moreno desde Fort Lauderdale, con atención en español primero e inglés fluido. Si buscas un editor de video en Fort Lauderdale para el material que ya grabaste, envías los clips y Esteban los edita en Reels, TikToks y Shorts con subtítulos legibles, una idea por video y una sola acción al final. La edición parte del paquete Arranque desde ${esStarterFrom} por video, con cotización escrita antes de empezar, y es remota: no hace falta agendar una visita. La grabación en Broward se cotiza aparte, solo cuando todavía no existe el material. El perfil público de Google Business tiene ${googleReviewSnapshot.reviewCount} reseñas con ${String(googleReviewSnapshot.rating).replace(".", ",")} de calificación, que puedes leer antes de escribir y que aparecen más abajo en esta página.`,
         ],
       },
       {
