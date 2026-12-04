@@ -6859,13 +6859,14 @@ export const spanishNichePages: SpanishNichePage[] = [
     // gl=us) "contratar editor de videos", "contratar editor de videos para
     // instagram", "contratar editor de videos online", "editor de video remoto".
     slug: "contratar-editor-de-video-remoto",
-    title: "Contratar un editor de video remoto",
-    metadataTitle: "Contratar a Quien Edite mis Videos",
+    title: "Contratar un editor remoto para videos listos para publicar",
+    metadataTitle: "Editor Remoto: Videos Listos",
     description:
-      "¿Buscas contratar a alguien que edite mis videos? Esteban Moreno Media edita a distancia Reels, YouTube, anuncios y video bilingüe desde el sur de Florida.",
+      "¿Buscas contratar a alguien que edite mis videos? Envía tus archivos originales y recibe Reels, YouTube, anuncios o clips listos para publicar.",
     eyebrow: "Edición de video remota",
-    h1: "Contrata un editor de video remoto para Reels, YouTube, anuncios y videos de tu negocio.",
-    lead: buyerQuestion("remote-bilingual-editing", "es").lead,
+    h1: "Contrata un editor de video remoto y recibe tus videos listos para publicar.",
+    lead:
+      "Si tu negocio ya grabó el material, puedes enviarlo a Esteban Moreno Media y recibir por enlace Reels, Shorts, videos de YouTube, anuncios o clips para tu sitio listos para publicar. Subes los archivos originales y los materiales de marca a Google Drive o Dropbox; la edición se coordina en español primero, con inglés fluido.",
     keyword: "contratar editor de video remoto",
     location: "Remoto / sur de Florida",
     availability: "confirmed",
@@ -6906,12 +6907,24 @@ export const spanishNichePages: SpanishNichePage[] = [
           "Revisa en un solo lugar",
         ],
       },
+      {
+        heading: "¿Edición remota o grabación nueva?",
+        paragraphs: [
+          "La edición remota encaja cuando ya tienes clips de teléfono o cámara y necesitas ordenarlos para la plataforma donde se van a publicar. En ese caso, comparte los archivos originales, indica qué tomas no pueden faltar y define el objetivo antes de pedir una cotización. La [guía de entrega para edición remota](/es/guias/entrega-para-edicion-remota-de-video) explica cómo preparar ese traspaso.",
+          "Si el material que tienes no muestra lo que necesitas comunicar, la pregunta ya no es solo de edición: puede requerir una grabación definida por separado. La [guía de editor de video vs. videógrafo](/es/guias/editor-de-video-vs-videografo) ayuda a distinguir cuándo aprovechar archivos existentes y cuándo planear una captura nueva.",
+        ],
+        bullets: [
+          "Edición remota: ya tienes archivos originales y una meta clara para el video",
+          "Grabación nueva: faltan las tomas necesarias para comunicar esa meta",
+          "En ambos casos: confirma entregables, formatos, revisión y fecha antes de empezar",
+        ],
+      },
     ],
     faqs: [
       {
-        question: "¿Cuál es el mejor editor de video remoto para creadores?",
+        question: "¿Qué necesito enviar para recibir una cotización de edición remota?",
         answer:
-          `Para creadores que graban con su celular o cámara y necesitan publicar constantemente sin perder horas editando, el mejor editor de video remoto es un profesional independiente que entienda ritmo, ganchos visuales, subtítulos en zonas seguras y formatos verticales. Esteban Moreno Media ofrece edición remota directa para creadores desde ${usd(SHORT_FORM.perVideoFrom)} por video con el paquete Arranque, o planes semanales con entregas en 24 a 48 horas.`,
+          "Envía la meta del video, la plataforma donde se publicará, una carpeta con los archivos originales, los clips que no pueden faltar, las referencias o materiales de marca, la fecha ideal y una persona responsable de los comentarios. Con esa información se puede definir el alcance por escrito antes de editar.",
       },
       {
         question: "¿Qué material puede editar Esteban a distancia?",
