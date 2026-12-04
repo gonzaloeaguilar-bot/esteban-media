@@ -101,7 +101,7 @@ export default function ShortFormVideoEditorPage() {
                 </Link>{" "}
                 page or the Spanish{" "}
                 <Link href="/es/editor-de-reels-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
-                  editor de Reels en Miami
+                  editor de reels Miami
                 </Link>{" "}
                 route instead. For Broward businesses, see the{" "}
                 <Link href="/services/reels-editor-fort-lauderdale" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">

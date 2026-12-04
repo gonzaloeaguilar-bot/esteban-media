@@ -195,13 +195,13 @@ describe("bilingual practical guides", () => {
 
     expect(guide).toMatchObject({
       slug: "best-caption-styles-for-instagram-reels",
-      metadataTitle: "Style Captions for Readable Reels",
+      metadataTitle: "Style Captions for Reel Readability",
       metaDescription:
-        "Style Instagram Reel captions with high-contrast type in the central safe area. Use full sentences for spoken clips; use emphasis words when visuals lead.",
+        "Style Instagram Reel captions for better readability: bold sans-serif, two short lines, high contrast, in the safe area. Sample included.",
     });
     expect(buildGuideMetadata(guide!).description).toBe(guide!.metaDescription);
-    expect(guide!.answer).toContain("high-contrast subtitles");
-    expect(guide!.answer).toContain("full-sentence captions");
+    expect(guide!.answer).toContain("style captions for better readability on Instagram Reels");
+    expect(guide!.answer).toContain("full sentences");
   });
 
   it("hands event buyers from the Miami cost guide to the existing corporate-event service", () => {
@@ -368,7 +368,7 @@ describe("bilingual practical guides", () => {
     expect(esGuide).toBeDefined();
     if (!enGuide || !esGuide) return;
 
-    expect(enGuide.sections).toHaveLength(3);
+    expect(enGuide.sections).toHaveLength(4);
     // Round 6 (2026-10-14): the Spanish guide gained "¿Cómo hacer subtítulos
     // para Reels?" and two FAQs (automatic subtitles, fonts) from autocomplete.
     expect(esGuide.sections).toHaveLength(4);

@@ -2328,7 +2328,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     slug: "editor-de-video-corto-para-redes-miami",
     title: "Editor de video corto para redes en Miami",
     metadataTitle: `Editor de Videos Cortos Miami | ${usd(SHORT_FORM.perVideoFrom)}`,
-    description: `Editor de videos cortos en Miami-Dade para Reels, TikTok y Shorts con tus propios clips. Atención en español y subtítulos legibles, desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+    description: `Editor de videos cortos en Miami: envías tus clips y recibes Reels, TikToks y Shorts con subtítulos legibles, en español. Edición remota desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     eyebrow: "Video Corto / Reels",
     updated: "2026-10-08",
     sectionsDisclosure: "Videos cortos, YouTube y anuncios UGC: costo, grabar con el celular y contacto",
@@ -6584,13 +6584,13 @@ export const spanishNichePages: SpanishNichePage[] = [
   {
     slug: "editor-de-reels-miami",
     title: "Editor de Reels en Miami",
-    metadataTitle: "Editor de Reels Miami: clips claros",
+    metadataTitle: `Editor de Reels Miami | desde ${usd(SHORT_FORM.perVideoFrom)}`,
     description:
-      "Edición de Reels, TikTok y Shorts para negocios de Miami-Dade que necesitan piezas claras, subtituladas y listas para publicar.",
+      `Edición de Reels en Miami, en español: envías tus clips y recibes Reels subtitulados, listos para publicar. Edición remota para Miami-Dade desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     eyebrow: "Miami / video corto",
-    h1: "Editor de Reels en Miami para convertir tus clips en videos claros.",
+    h1: "Editor de Reels Miami: tus clips, editados y subtitulados.",
     lead:
-      "Un editor de Reels en Miami convierte tus clips originales en videos cortos, claros y subtitulados para publicar o dar una respuesta rápida en redes. Esteban edita material existente de forma remota; si necesitas grabación en Miami-Dade, ese alcance se revisa proyecto por proyecto.",
+      `Esteban Moreno Media es un editor de Reels en Miami que trabaja en español: envías tus clips originales y recibes Reels subtitulados, en formato vertical 9:16, desde ${usd(SHORT_FORM.perVideoFrom)} por video. La edición es remota; si necesitas grabación en Miami-Dade, ese alcance se revisa proyecto por proyecto.`,
     keyword: "editor de reels Miami",
     location: "Miami-Dade / Remote",
     availability: "confirmed",
@@ -6610,6 +6610,12 @@ export const spanishNichePages: SpanishNichePage[] = [
     projectFit:
       "Esta página complementa [Reels para negocios en Miami](/es/reels-para-negocios-miami) y la ruta en inglés [Reels Editor Miami](/services/reels-editor-miami).",
     sections: [
+      {
+        heading: "¿Dónde encuentro un editor de Reels en Miami que trabaje en español?",
+        paragraphs: [
+          `Esteban Moreno Media edita Reels para negocios de Miami-Dade en español, con inglés fluido para proyectos bilingües. El proceso es simple: compartes los clips originales en una carpeta, escribes una línea sobre la oferta de cada video y la plataforma donde se publicará, y recibes un Reel vertical con cortes limpios, subtítulos dentro de la zona segura y un cierre con una sola acción, como escribir por WhatsApp o reservar. El paquete Arranque cuesta desde ${usd(SHORT_FORM.perVideoFrom)} por video; si publicas cada semana, el plan es ${esWeekly}. Antes de editar recibes una cotización por escrito con la ronda de cambios incluida. Si tu proyecto incluye TikTok, Shorts o YouTube, la página de [editor de videos cortos en Miami](/es/editor-de-video-corto-para-redes-miami) compara las opciones.`,
+        ],
+      },
       {
         heading: "¿Qué diferencia un Reel de Miami de un video genérico?",
         paragraphs: [
