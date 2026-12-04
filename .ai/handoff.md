@@ -4,6 +4,12 @@
 - Added one server-rendered decision section, `¿Edición remota o grabación nueva?`, so the reader can choose between using supplied footage and arranging a separately scoped shoot. It links to the existing delivery and editor-vs-videographer guides. The FAQ now asks for the practical quote handoff instead of making an unsupported “best editor” claim. Existing structured data renders it as `FAQPage`.
 - Evidence: `pnpm lastmod:update` updated only `/es/contratar-editor-de-video-remoto` to 2026-12-04; `npm run typecheck --silent`, `npm test`, `pnpm rail-adoption:check`, and `pnpm build` passed. A production-build server raw-HTML read returned the title, H1, opening answer, decision heading, FAQ, both guide links, and `FAQPage`. Local candidate only: not committed, pushed, merged, deployed, or outcome-measured.
 - Next: `cto-qa-lead` independently reviews this exact diff. After an authorized release, verify the canonical production raw HTML and compare the same GSC page/query row after an adequate observation window; clicks and inquiries are unmeasured.
+## 2026-12-03 — Monthly video partner pair (branch feat/b2b-agreements-page)
+
+- New: `/services/monthly-video-partner-south-florida` + `/es/socio-de-video-mensual-sur-de-florida` (component `components/monthly-video-partner-page.tsx`, copy `lib/monthly-video-partner-content.ts`, answer-first block in `lib/buyer-question-answers.ts` id `monthly-video-partner`). Audience: company-level buyer signing a recurring agreement. No company price and no contract terms are published: "set in a written quote".
+- Every number is read from `lib/pricing.ts` / `lib/verified-bookings.ts`; guarded by `app/__tests__/monthly-video-partner.test.ts`.
+- Sitemap 533 -> 535, freeze count/sha + approvedAdditions, GSC watch set. Follow-up 2027-01-04: check the two neighbour pages (repurposing retainer, white-label) did not lose impressions.
+- Inbound links: /services fast-path card and /es/servicios line only. More sibling links can follow in a second PR (review packet cap).
 
 ## 2026-11-30 — Drone videography inbound links + wording cleanup (branch feat/drone-ftl-links)
 

@@ -10221,6 +10221,11 @@ const DRONE_FTL_ES = "/es/videografia-con-dron-fort-lauderdale";
 languageAlternatesRaw[DRONE_FTL_EN] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
 languageAlternatesRaw[DRONE_FTL_ES] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
 
+const PARTNER_EN = "/services/monthly-video-partner-south-florida";
+const PARTNER_ES = "/es/socio-de-video-mensual-sur-de-florida";
+languageAlternatesRaw[PARTNER_EN] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, "x-default": PARTNER_EN };
+languageAlternatesRaw[PARTNER_ES] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, "x-default": PARTNER_EN };
+
 export const languageAlternates: Record<string, Record<string, string>> =
   Object.fromEntries(
     Object.entries(languageAlternatesRaw).filter(

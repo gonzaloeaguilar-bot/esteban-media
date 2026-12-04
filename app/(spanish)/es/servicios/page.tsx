@@ -187,6 +187,12 @@ export default function SpanishServicesPage() {
             <Link href="/es/videografia-con-dron-fort-lauderdale" data-cta="servicios_drone_ftl" className="font-medium text-[#9f3c27] underline underline-offset-4">videografía con dron en Fort Lauderdale</Link>.
           </p>
 
+          <p className="mt-3 text-sm leading-6 text-[#252a2d]" data-section="monthly-partner-hub-link">
+            ¿Tu empresa publica video cada mes?{" "}
+            <Link href="/es/socio-de-video-mensual-sur-de-florida" data-cta="servicios_monthly_partner" className="font-medium text-[#9f3c27] underline underline-offset-4">Un socio de video mensual para empresas</Link>{" "}
+            graba, edita y entrega con un acuerdo por escrito que se fija en tu cotización.
+          </p>
+
           <details id="sistemas-para-negocios" className="mt-8 rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-5">
             <summary className="cursor-pointer font-serif text-2xl">¿Qué otros sistemas puede crear Esteban?</summary>
             <p className="mt-2 text-sm leading-6 text-[#252a2d]">Sitios web, atención de consultas, presencia local, medición y automatización.</p>
