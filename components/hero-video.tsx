@@ -15,7 +15,7 @@ type HeroVideoProps = {
 
 // The H1, verbatim. The display split below is typographic only: the heading
 // still reads, and is indexed as, this one sentence.
-const H1_EN = "Esteban Moreno Media · Video editing, AI-assisted content, and social production.";
+const H1_EN = "Esteban Moreno Media · Video production, editing, and social content in Fort Lauderdale.";
 const H1_ES = "Esteban Moreno Media · Video, IA y redes.";
 
 function answerLine(locale: "en" | "es"): string {

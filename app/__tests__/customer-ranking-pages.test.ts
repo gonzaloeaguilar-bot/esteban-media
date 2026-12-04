@@ -13,13 +13,13 @@ describe("customer-facing ranking pages", () => {
     const spanishHome = source("app/(spanish)/es/page.tsx");
 
     expect(hero).toContain(
-      "Video editing, AI-assisted content, and social production.",
+      "Video production, editing, and social content in Fort Lauderdale.",
     );
     expect(hero).toContain(
       "Video editing and content production for businesses, agents, and creators who want their work to look as good as it really is.",
     );
-    // The H1 already says "Video editing, AI-assisted content, and social
-    // production"; the caption under it says that only once. Its optional
+    // The H1 already says "Video production, editing, and social
+    // content in Fort Lauderdale"; the caption under it says that only once. Its optional
     // process is a three-step scan, not a duplicated prose block.
     expect(hero).toContain("Tell me what you need");
     expect(hero).toContain("Choose your starting point");
