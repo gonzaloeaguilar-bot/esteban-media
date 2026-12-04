@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { retainerAddOnRows, retainerAnswer, retainerPlanRows, retainerTermsLines } from "@/lib/retainer-copy";
 import { aiCoachingAnswer, aiCoachingTerms, assistantRows, assistantsAnswer, assistantTermsLines } from "@/lib/assistants-copy";
-import { AI_COMMERCIAL, DICTATED_PRICES_2026_12_03, conversionWebsitePriceText, leadCapturePriceText, localSeoPriceText, priceRulesText, WEDDING_PACKAGES, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, usd } from "@/lib/pricing";
+import { AI_COMMERCIAL, DICTATED_PRICES_2026_12_03, conversionWebsitePriceText, leadCapturePriceText, localSeoPriceText, priceRulesText, turnkeyAndExtrasText, WEDDING_PACKAGES, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, usd } from "@/lib/pricing";
 import { join } from "node:path";
 
 import sitemap from "@/app/sitemap";
@@ -74,6 +74,7 @@ function monthlyAndAiBlock(): string {
     `- ${localSeoPriceText("en")}`,
     `- ${leadCapturePriceText("en")}`,
     `- ${priceRulesText("en")}`,
+    `- ${turnkeyAndExtrasText("en")}`,
   );
   lines.push(
     "",

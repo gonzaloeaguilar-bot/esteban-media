@@ -627,11 +627,11 @@ const coachingEn: WebAiServicePage = {
   crumb: "AI Coaching",
   metaTitle: "AI Coaching: Get Started With Your Own AI Assistant",
   metaDescription:
-    "Live one-on-one help to start with AI: set up your own assistant in Claude or ChatGPT and learn to use it. From {coachingStarter} for two hours, then {coachingHour} an hour.",
+    "Live one-on-one help to start with AI: set up your own assistant in Claude or ChatGPT and learn to use it. From {coachingStarter} for the first session, then {coachingHour} an hour.",
   eyebrow: "One-on-one / Claude or ChatGPT / English and Spanish",
   h1: "AI coaching: start with an assistant of your own.",
   answer:
-    "Esteban Moreno Media coaches people and small businesses who want to start using AI. In live working sessions we set up your own assistant in Claude or ChatGPT with you, teach you to ask it clearly and check what it gives back, and leave you with a routine you can repeat. It starts at {coachingStarter} for two live working hours, then {coachingHour} an hour.",
+    "Esteban Moreno Media coaches people and small businesses who want to start using AI. In live working sessions we set up your own assistant in Claude or ChatGPT with you, teach you to ask it clearly and check what it gives back, and leave you with a routine you can repeat. It starts at {coachingStarter} for a first live working session, then {coachingHour} an hour.",
   heroNote:
     "Sessions run remotely, in English or Spanish. You build it, we guide you, and you keep everything you made.",
   primaryCta: "Book an AI session",
@@ -746,7 +746,7 @@ const coachingEn: WebAiServicePage = {
   service: {
     name: "AI Coaching",
     description:
-      "Live one-on-one coaching to start with AI: set up your own assistant in Claude or ChatGPT, learn to prompt it and build a repeatable routine, in English or Spanish. From {coachingStarter} for two hours, then {coachingHour} an hour.",
+      "Live one-on-one coaching to start with AI: set up your own assistant in Claude or ChatGPT, learn to prompt it and build a repeatable routine, in English or Spanish. From {coachingStarter} for the first session, then {coachingHour} an hour.",
     serviceType: "AI coaching and training",
   },
 };
@@ -761,11 +761,11 @@ const coachingEs: WebAiServicePage = {
   crumb: "Coaching de IA",
   metaTitle: "Coaching de IA: empieza con tu propio asistente",
   metaDescription:
-    "Ayuda en vivo, uno a uno, para empezar con IA: configura tu propio asistente en Claude o ChatGPT y aprende a usarlo. Desde {coachingStarter} por dos horas, luego {coachingHour} por hora.",
+    "Ayuda en vivo, uno a uno, para empezar con IA: configura tu propio asistente en Claude o ChatGPT y aprende a usarlo. Desde {coachingStarter} por la primera sesión, luego {coachingHour} por hora.",
   eyebrow: "Uno a uno / Claude o ChatGPT / Español e inglés",
   h1: "Coaching de IA: empieza con un asistente propio.",
   answer:
-    "Esteban Moreno Media acompaña a personas y negocios pequeños que quieren empezar a usar IA. En sesiones de trabajo en vivo configuramos contigo tu propio asistente en Claude o ChatGPT, te enseñamos a pedirle las cosas con claridad y a revisar lo que te devuelve, y te dejamos una rutina que puedes repetir. Empieza en {coachingStarter} por dos horas de trabajo en vivo, y después son {coachingHour} por hora.",
+    "Esteban Moreno Media acompaña a personas y negocios pequeños que quieren empezar a usar IA. En sesiones de trabajo en vivo configuramos contigo tu propio asistente en Claude o ChatGPT, te enseñamos a pedirle las cosas con claridad y a revisar lo que te devuelve, y te dejamos una rutina que puedes repetir. Empieza en {coachingStarter} por una primera sesión de trabajo en vivo, y después son {coachingHour} por hora.",
   heroNote:
     "Las sesiones son remotas, en español o en inglés. Tú lo construyes, nosotros te guiamos y todo lo que hagas es tuyo.",
   primaryCta: "Reservar una sesión de IA",
@@ -880,7 +880,7 @@ const coachingEs: WebAiServicePage = {
   service: {
     name: "Coaching de IA",
     description:
-      "Coaching en vivo, uno a uno, para empezar con IA: configura tu propio asistente en Claude o ChatGPT, aprende a pedirle las cosas y crea una rutina que puedas repetir, en español o inglés. Desde {coachingStarter} por dos horas, luego {coachingHour} por hora.",
+      "Coaching en vivo, uno a uno, para empezar con IA: configura tu propio asistente en Claude o ChatGPT, aprende a pedirle las cosas y crea una rutina que puedas repetir, en español o inglés. Desde {coachingStarter} por la primera sesión, luego {coachingHour} por hora.",
     serviceType: "Coaching y capacitación en IA",
   },
 };

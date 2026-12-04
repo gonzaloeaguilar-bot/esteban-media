@@ -436,6 +436,22 @@ export function priceRulesText(locale: "en" | "es"): string {
 }
 
 /**
+ * Finding 7 and the three catalog-only prices (2026-12-03). The catalog showed
+ * these numbers; no page said what they meant. Reads the figures above, so
+ * the words follow the numbers.
+ */
+export function turnkeyAndExtrasText(locale: "en" | "es"): string {
+  const single = PACKAGE_PRICES.arranque;
+  const edit = usd(single.kind === "from" ? single.amount : 0);
+  const ssd = usd(ON_SITE_ADD_ONS.rapidSsdDelivery);
+  const yacht = usd(YACHT_PRODUCTION.fullDaySolo);
+  const multi = usd(TURNKEY_PRODUCTION_BUNDLES.multiCamFullDay);
+  return locale === "es"
+    ? `Un video terminado, grabado y editado por nosotros, cuesta más que una edición desde ${edit} porque incluye la grabación, el equipo y la edición completa. Un día completo en yate con las tomas sin editar cuesta ${yacht}; un día completo con varias cámaras, grabado y terminado, ${multi}; y la entrega el mismo día en un disco de estado sólido, ${ssd} (sin costo si traes tu propio disco).`
+    : `A finished video, filmed and edited by us, costs more than an edit from ${edit} because it includes filming, crew and the full edit. A full yacht day with the footage left unedited is ${yacht}; a full multi-camera day, filmed and finished, is ${multi}; and same-day delivery on a solid-state drive is ${ssd} (free if you bring your own drive).`;
+}
+
+/**
  * Prices set by the account manager on 2026-12-03 for services that had no
  * published number, from the full catalog review (vault client-esteban-media/
  * wiki/esteban-price-catalog-2026-12-03). Esteban has not confirmed them; they
@@ -990,6 +1006,8 @@ export const AI_ASSISTANT_PLANS = {
   careSupportPerMonth: 900,
   /** Live working sessions, to guide a client who builds it himself. */
   sessionPerHour: 250,
+  /** Introductory first session, one flat price (owner decision 2026-12-03). */
+  sessionFirstUsd: 150,
   sessionMinimumHours: 2,
   /** Requested fixes are covered this many days after delivery. */
   warrantyDays: 30,
@@ -1017,6 +1035,6 @@ export function assistantsQuote(ids: AssistantId[]): { list: number; discountPer
 export const AI_COACHING = {
   perHour: AI_ASSISTANT_PLANS.sessionPerHour,
   minimumHours: AI_ASSISTANT_PLANS.sessionMinimumHours,
-  starterUsd: AI_ASSISTANT_PLANS.sessionPerHour * AI_ASSISTANT_PLANS.sessionMinimumHours,
+  starterUsd: AI_ASSISTANT_PLANS.sessionFirstUsd,
   groupQuoted: true,
 } as const;

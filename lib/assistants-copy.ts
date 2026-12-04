@@ -74,8 +74,8 @@ export function aiCoachingAnswer(locale: RetainerLocale): string {
   const start = usd(AI_COACHING.starterUsd);
   const hr = usd(AI_COACHING.perHour);
   return locale === "es"
-    ? `Esteban Moreno Media te enseña a empezar con IA desde ${start}: dos horas de trabajo en vivo para configurar tu propio asistente, y después ${hr} por hora.`
-    : `Esteban Moreno Media teaches you to start with AI from ${start}: two live working hours to set up your own assistant, then ${hr} an hour.`;
+    ? `Esteban Moreno Media te enseña a empezar con IA desde ${start} la primera sesión: trabajo en vivo para configurar tu propio asistente, y después ${hr} por hora.`
+    : `Esteban Moreno Media teaches you to start with AI from ${start} for the first session: live working time to set up your own assistant, then ${hr} an hour.`;
 }
 
 export function aiCoachingLines(locale: RetainerLocale): { name: string; what: string }[] {
@@ -95,12 +95,12 @@ export function aiCoachingLines(locale: RetainerLocale): { name: string; what: s
 export function aiCoachingTerms(locale: RetainerLocale): string[] {
   return locale === "es"
     ? [
-        `Cada sesión termina a la hora acordada y recibes un resumen escrito con las instrucciones que usamos. El mínimo es de ${AI_COACHING.minimumHours} horas.`,
+        `Cada sesión termina a la hora acordada y recibes un resumen escrito con las instrucciones que usamos. Después de la primera sesión, el mínimo es de ${AI_COACHING.minimumHours} horas.`,
         "Si quieres capacitar a un equipo o a un grupo, lo cotizamos según el grupo; no tiene un precio fijo.",
         "Las suscripciones a Claude, ChatGPT u otras herramientas las pagas tú directamente, al costo.",
       ]
     : [
-        `Each session ends on time and you get a written recap with the prompts we used. The minimum is ${AI_COACHING.minimumHours} hours.`,
+        `Each session ends on time and you get a written recap with the prompts we used. After the first session, the minimum is ${AI_COACHING.minimumHours} hours.`,
         "Training a team or a group is quoted for the group; it has no fixed price.",
         "Subscriptions to Claude, ChatGPT or other tools are paid by you directly, at cost.",
       ];
