@@ -12,6 +12,7 @@ import { isConsolidatedPath } from "@/lib/consolidation";
 import { eventLanguageAlternates } from "@/lib/events";
 import { packageRoutes } from "@/lib/package-routes";
 import type { LucideIcon } from "lucide-react";
+import { miamiEditorAnswer } from "@/lib/miami-editor-answers";
 import { AI_COMMERCIAL, aiCommercialPriceText, ARRANQUE_WEEKLY_OPTIONS, ARRANQUE_WEEKLY_TERMS, RAW_FILMING_RATES, CELEBRATION_FILM_BUNDLES, CREW_RECORDING_RATES, EXPANSION_SERVICES, FILMING_RATES, PACKAGE_PRICES, PRICING_BANDS, RESTAURANT_PROMO, SHORT_FORM, WEDDING_PACKAGES, filmingPriceText, priceTermsText, shortFormPriceText, shortFormWeeklyText, turnaroundFor, usd, DERIVED_PRICES } from "@/lib/pricing";
 import {
   Anchor,
@@ -2438,6 +2439,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     lead:
       "Esteban edita video de forma remota para negocios y marcas de Miami-Dade. Su idioma principal de trabajo es el español, con inglés fluido para proyectos bilingües. Puedes enviar material existente o consultar producción en locación de forma selectiva.",
     keyword: "editor de video Miami",
+    answerQuestion: miamiEditorAnswer("editor-de-video-miami").question,
+    answerFirst: miamiEditorAnswer("editor-de-video-miami").answer,
     location: "Miami-Dade / Remoto",
     availability: "confirmed",
     icon: Scissors,
@@ -2474,7 +2477,7 @@ export const spanishNichePages: SpanishNichePage[] = [
         heading: "¿Qué tipos de video edita Esteban para negocios de Miami?",
         paragraphs: [
           "La oferta de postproducción cubre los principales formatos que utilizan los negocios para promocionarse y vender. Para redes sociales verticales, editamos contenido corto como [editor de reels Miami](/es/editor-de-reels-miami), opciones en Broward como [editor de reels Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) y el servicio general de [editor de video corto para redes en Miami](/es/editor-de-video-corto-para-redes-miami).",
-          "Para canales horizontales y plataformas de contenido largo, ofrecemos edición de video para YouTube y creativos publicitarios tipo [editor de video UGC](/es/editor-de-video-ugc-para-ecommerce). Cada tipo de video se edita con el ritmo, formato y llamadas a la acción adecuados para su canal.",
+          "Para canales horizontales y plataformas de contenido largo, ofrecemos edición de video para YouTube (consulta al [editor de YouTube en Miami](/es/servicio-de-edicion-de-video-para-youtube-miami)) y creativos publicitarios tipo [editor de video UGC](/es/editor-de-video-ugc-para-ecommerce). Cada tipo de video se edita con el ritmo, formato y llamadas a la acción adecuados para su canal.",
         ],
       },
       {
@@ -6016,10 +6019,12 @@ export const spanishNichePages: SpanishNichePage[] = [
     metadataTitle: `Editor de YouTube en Miami | ${usd(PRICING_BANDS.youtube.baseMin)}`,
     description: `Editor de YouTube en Miami para videos largos: entrevistas, tutoriales y podcasts con capítulos y sonido limpio. Desde ${usd(PRICING_BANDS.youtube.baseMin)} por video, en español.`,
     eyebrow: "YouTube / Creadores y Marcas",
-    h1: "Edición de video profesional para canales de YouTube.",
+    h1: "Editor de YouTube en Miami: edición de video profesional para tu canal.",
     lead:
       "Si buscas un editor de YouTube en Miami, aumenta la retención de tus espectadores con cortes dinámicos, superposiciones gráficas y capítulos marcados.",
     keyword: "servicio de edición de video para YouTube en Miami",
+    answerQuestion: miamiEditorAnswer("editor-de-youtube-miami").question,
+    answerFirst: miamiEditorAnswer("editor-de-youtube-miami").answer,
     location: "Miami-Dade / Broward",
     availability: "confirmed",
     icon: Video,
@@ -6032,7 +6037,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       "¿Cuentas con gráficos de miniatura o deseas su diseño?",
     ],
     projectFit:
-      "Optimización de ritmo para maximizar el tiempo de visualización.",
+      "Optimización de ritmo para maximizar el tiempo de visualización. Si lo que necesitas son clips verticales, mira el [editor de Reels en Miami](/es/editor-de-reels-miami); para otros formatos, el [editor de video en Miami](/es/editor-de-video-miami) cubre Reels, anuncios y comerciales.",
     faqs: [
       {
         question: "¿Incluyen diseño de capítulos y pantalla final de YouTube?",
