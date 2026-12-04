@@ -1,3 +1,4 @@
+import { ClientReviews } from "@/components/client-reviews";
 import { PageQuestions } from "@/components/page-questions";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
@@ -90,6 +91,8 @@ export function GrowthSystemPage({
         </Container>
       </section>
       <PageQuestions path={path} />
+
+      <ClientReviews locale={locale} />
 
       <section className="border-b border-[#ddd4c8] py-14 sm:py-20">
         <Container size="xl">

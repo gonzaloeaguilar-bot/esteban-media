@@ -16,7 +16,11 @@
 
 import study from "@/data/studies/miami-restaurant-instagram-2026.json";
 import { priceSentence } from "@/lib/packages";
-import { filmingHourlyText, shortFormPriceText } from "@/lib/pricing";
+import {
+  filmingHourlyText,
+  landingPagePriceText,
+  shortFormPriceText,
+} from "@/lib/pricing";
 
 export type PageQuestion = {
   path: string;
@@ -78,6 +82,13 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
       "A conversion website is built around one action the visitor should take, such as calling, booking or sending a form, instead of around a company history. Every page names the offer, shows proof the visitor can check, and puts the next step where a phone user can reach it with a thumb. The site is then measured: Google Analytics 4 events record each call tap, form start and form submission, so changes are judged by what people did rather than by how the page looks.",
       `The work here covers custom desktop and mobile pages, the offer, call-to-action and form design (including address autocomplete), analytics and conversion-event setup, and photo or video direction when it supports the visitor's path. It is priced inside the All-In package, ${allInEn}. Launch timing depends on the confirmed scope, assets, access and review rounds, and conversion is measured and improved, not guaranteed.`,
     ],
+    details: {
+      summary: "Pricing, Spanish-first social video, and how Miami service firms pair both",
+      paragraphs: [
+        `Published starting points come directly from our rate card: ${landingPagePriceText("en")} For professionals and local businesses in Miami and Broward—such as attorneys, clinics, and service firms—who also need Spanish-first social media videos (Reels, TikTok, or YouTube Shorts) to drive traffic into the page, remote editing is ${shortFormPriceText("en")}, and on-location filming is ${filmingHourlyText("en")}.`,
+        "Esteban Moreno Media is based in Fort Lauderdale, works Spanish-first with intermediate English, and serves Broward and Miami-Dade (with Palm Beach County as an expansion area). You can start with a focused landing page, with short-form social video editing from clips you record yourself, or pair both so every social clip points to a clear, measurable inquiry path.",
+      ],
+    },
   },
   {
     path: "/es/sitios-web-de-conversion",
@@ -88,6 +99,13 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
       "Un sitio web de conversión se construye alrededor de una acción que el visitante debe tomar, como llamar, agendar o enviar un formulario, y no alrededor de la historia de la empresa. Cada página nombra la oferta, muestra una prueba que el visitante puede verificar y pone el siguiente paso donde se alcanza con el pulgar en el teléfono. Después el sitio se mide: los eventos de Google Analytics 4 registran cada toque en llamar, cada formulario empezado y cada formulario enviado, así que los cambios se juzgan por lo que hizo la gente.",
       `El trabajo incluye páginas personalizadas para escritorio y móvil, el diseño de la oferta, el botón de acción y el formulario (con autocompletado de dirección), la configuración de analítica y eventos de conversión, y dirección de foto o video. Se cotiza dentro del paquete Todo Incluido, ${allInEs}. El tiempo de lanzamiento depende del alcance, los materiales, los accesos y las rondas de revisión, y la conversión se mide y se mejora; no se garantiza.`,
     ],
+    details: {
+      summary: "Precios publicados y videos en español para redes sociales en Miami",
+      paragraphs: [
+        `Los precios publicados parten de nuestra tabla vigente: ${landingPagePriceText("es")} Para profesionales y negocios locales en Miami y Broward—como abogados, clínicas y firmas de servicios—que también necesitan videos en español para redes sociales (Reels, TikTok o YouTube Shorts) que lleven tráfico a su página, la edición remota de video corto parte ${shortFormPriceText("es")}, y la grabación en locación ${filmingHourlyText("es")}.`,
+        "Esteban Moreno Media trabaja desde Fort Lauderdale, en español como primer idioma (con inglés intermedio), atendiendo Broward y Miami-Dade (con Palm Beach County como área de expansión). Puedes empezar con una landing page enfocada, con edición de videos en español a partir de clips grabados con tu teléfono, o combinar ambos para que cada video en redes lleve a una consulta medible.",
+      ],
+    },
   },
   {
     path: "/services/ai-lead-capture-automation",
