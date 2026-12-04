@@ -1055,6 +1055,8 @@ const nicheWave8Pages: SpanishNichePage[] = [
     h1: "El video de la quinceañera: la película de la noche y los clips para redes.",
     lead:
       "Esteban Moreno Media edita el material del videógrafo, del fotógrafo o de los invitados en una película de momentos destacados y clips verticales que la familia aprueba. También puede grabar la fiesta en persona en Hialeah, Doral, Kendall y el resto de Miami-Dade, y en Broward.",
+    answerFirst: buyerQuestion("quinceanera-hialeah-instagram", "es").answer,
+    answerQuestion: buyerQuestion("quinceanera-hialeah-instagram", "es").question,
     keyword: "video para quinceañeras",
     location: "Miami-Dade / Broward",
     availability: "confirmed",
@@ -2593,7 +2595,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     h1: "Producción de video y contenido comercial en Doral.",
     lead:
       "Ofrecemos servicios de producción, videografía corporativa y edición remota para distribuidores, agencias de logística y marcas comerciales en Doral, dentro de nuestras [áreas de servicio de edición y producción de video](/es/areas).",
-    answerFirst: `La producción de video B2B en Doral cubre presentaciones comerciales, recorridos de instalaciones y videos de producto para distribuidores, logística y marcas. Esteban Moreno Media tiene base en Fort Lauderdale y atiende Doral y Miami-Dade como negocio de área de servicio, sin estudio abierto al público. La grabación se realiza en tu instalación de Doral cuando el proyecto necesita imágenes nuevas; los días completos de producción parten desde ${esLocalFrom}. Si ya existe material útil, la edición se hace a distancia desde Fort Lauderdale y parte desde ${esStarterFrom} por video con el paquete Arranque. Antes de grabar, se confirma por escrito la ubicación, el acceso, las versiones finales y cualquier traslado. La atención es en español primero, con inglés fluido disponible.`,
+    answerFirst: buyerQuestion("doral-spanish-videographer", "es").answer,
+    answerQuestion: buyerQuestion("doral-spanish-videographer", "es").question,
     keyword: "producción de video en Doral",
     location: "Doral / Miami-Dade",
     availability: "confirmed",
@@ -7561,6 +7564,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     h1: "Cobertura de video para Art Basel y Miami Art Week.",
     lead:
       "Cinematografía sobria y fiel al color para galerías de arte, activaciones de marcas de lujo, charlas de artistas y recepciones privadas en Miami.",
+    answerFirst: buyerQuestion("art-basel-brand-content", "es").answer,
+    answerQuestion: buyerQuestion("art-basel-brand-content", "es").question,
     keyword: "cobertura de video Art Basel Miami Art Week",
     location: "Miami Beach / Wynwood / Miami Design District",
     availability: "confirmed",

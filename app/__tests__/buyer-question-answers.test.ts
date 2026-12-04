@@ -18,8 +18,19 @@ const IDS: BuyerQuestionId[] = [
   "trade-show-raw-files",
   "remote-bilingual-editing",
   "orlando-executive-interview",
+  "art-basel-brand-content",
+  "quinceanera-hialeah-instagram",
+  "doral-spanish-videographer",
+  "yacht-video-fort-lauderdale",
+  "ecommerce-product-video-miami",
 ];
-const LOCALES = ["en", "es"] as const;
+const ALL_LOCALES = ["en", "es"] as const;
+// Yacht and ecommerce have an English owner page only; the rest are bilingual.
+const EN_ONLY: BuyerQuestionId[] = ["yacht-video-fort-lauderdale", "ecommerce-product-video-miami"];
+const LOCALES = ALL_LOCALES;
+function localesFor(id: BuyerQuestionId) {
+  return EN_ONLY.includes(id) ? (["en"] as const) : ALL_LOCALES;
+}
 
 function countWords(str: string): number {
   return str.trim().split(/\s+/).filter(Boolean).length;
@@ -28,7 +39,7 @@ function countWords(str: string): number {
 describe("buyer-question-answers", () => {
   it("contains 'Esteban Moreno Media' in lead and answer for each id and locale", () => {
     for (const id of IDS) {
-      for (const locale of LOCALES) {
+      for (const locale of localesFor(id)) {
         const copy = buyerQuestion(id, locale);
         expect(copy.lead).toContain("Esteban Moreno Media");
         expect(copy.answer).toContain("Esteban Moreno Media");
@@ -38,7 +49,7 @@ describe("buyer-question-answers", () => {
 
   it("has answer word count between 100 and 180 words for each id and locale", () => {
     for (const id of IDS) {
-      for (const locale of LOCALES) {
+      for (const locale of localesFor(id)) {
         const copy = buyerQuestion(id, locale);
         const words = countWords(copy.answer);
         expect(words).toBeGreaterThanOrEqual(100);
@@ -53,7 +64,7 @@ describe("buyer-question-answers", () => {
     const rawFull = usd(RAW_FILMING_RATES.fullDay);
     const extraHour = usd(CREW_RECORDING_RATES.solo.extraHour);
 
-    for (const locale of LOCALES) {
+    for (const locale of ALL_LOCALES) {
       const tradeShow = buyerQuestion("trade-show-raw-files", locale);
       expect(tradeShow.lead).toContain(rawHalf);
       expect(tradeShow.answer).toContain(rawHalf);
@@ -71,9 +82,31 @@ describe("buyer-question-answers", () => {
     }
   });
 
+  it("quotes the real filming, celebration and yacht prices on the new answers", () => {
+    const rawHalf = usd(RAW_FILMING_RATES.halfDay);
+    expect(buyerQuestion("art-basel-brand-content", "en").answer).toContain(rawHalf);
+    expect(buyerQuestion("doral-spanish-videographer", "es").answer).toContain(rawHalf);
+    expect(buyerQuestion("quinceanera-hialeah-instagram", "en").answer).toContain("$1,200");
+    const yacht = buyerQuestion("yacht-video-fort-lauderdale", "en");
+    for (const figure of ["$750", "$1,800", "$3,200", "$250"]) expect(yacht.answer).toContain(figure);
+    expect(buyerQuestion("ecommerce-product-video-miami", "en").answer).toContain(rawHalf);
+  });
+
+  it("never claims what the business does not have", () => {
+    for (const id of IDS) {
+      for (const locale of localesFor(id)) {
+        const c = buyerQuestion(id, locale);
+        const all = `${c.lead} ${c.question} ${c.answer}`;
+        expect(all).not.toMatch(/one-person|freelancer|studio in (doral|hialeah|miami)/i);
+        expect(all).not.toMatch(/\b[Ss]olo (operator|studio|filmmaker|photographer)/);
+        expect(all).not.toMatch(/Esteban (flies|flew|pilots)/i);
+      }
+    }
+  });
+
   it("contains no un-negated 'Orlando office' mentions", () => {
     for (const id of IDS) {
-      for (const locale of LOCALES) {
+      for (const locale of localesFor(id)) {
         const copy = buyerQuestion(id, locale);
         const combined = `${copy.lead} ${copy.question} ${copy.answer}`;
 
@@ -106,6 +139,11 @@ describe("buyer-question-answers", () => {
         file: "app/(spanish)/es/guias/edicion-remota-central-florida/page.tsx",
         id: "orlando-executive-interview",
       },
+      { file: "app/(english)/services/art-basel-miami-art-week-video/page.tsx", id: "art-basel-brand-content" },
+      { file: "app/(english)/services/quinceanera-video-miami/page.tsx", id: "quinceanera-hialeah-instagram" },
+      { file: "app/(english)/services/video-production-doral-miami/page.tsx", id: "doral-spanish-videographer" },
+      { file: "app/(english)/services/yacht-charter-video-production-fort-lauderdale/page.tsx", id: "yacht-video-fort-lauderdale" },
+      { file: "app/(english)/services/ecommerce-product-video-editor-miami/page.tsx", id: "ecommerce-product-video-miami" },
     ];
 
     for (const { file, id } of pageFiles) {
@@ -121,12 +159,15 @@ describe("buyer-question-answers", () => {
     expect(spanishSiteContent).toContain("buyerQuestion");
     expect(spanishSiteContent).toContain('"trade-show-raw-files"');
     expect(spanishSiteContent).toContain('"remote-bilingual-editing"');
+    for (const id of ["art-basel-brand-content", "quinceanera-hialeah-instagram", "doral-spanish-videographer"]) {
+      expect(spanishSiteContent).toContain(`"${id}"`);
+    }
   });
 
   it("states the owner turnaround floor and never a faster promise", () => {
     const days = String(turnaroundFor("arranque").minimumDays);
     for (const id of IDS) {
-      for (const locale of LOCALES) {
+      for (const locale of localesFor(id)) {
         const { answer } = buyerQuestion(id, locale);
         expect(answer).toContain(days);
         expect(answer).not.toMatch(/24\s*(to|a)\s*48/);
@@ -143,8 +184,8 @@ describe("buyer-question-answers", () => {
   it("states the bilingual fact: fluent English, Spanish-first", () => {
     for (const id of IDS) {
       expect(buyerQuestion(id, "en").answer).toContain("fluent English");
-      expect(buyerQuestion(id, "es").answer).toContain("inglés fluido");
-      for (const locale of LOCALES) {
+      if (!EN_ONLY.includes(id)) expect(buyerQuestion(id, "es").answer).toContain("inglés fluido");
+      for (const locale of localesFor(id)) {
         expect(buyerQuestion(id, locale).answer).not.toMatch(/intermediate English|inglés intermedio/i);
       }
     }

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Palette, Mail, Phone } from "lucide-react";
 
+import { buyerQuestion } from "@/lib/buyer-question-answers";
 import { Container } from "@/components/ui/container";
 import { PORTED_SERVICE_FAQS } from "@/lib/service-depth-content";
 import {
@@ -137,7 +138,11 @@ export default function Page() {
 
       <EventBookingAnswer id="art-basel" locale="en" />
 
-      <ServiceAnswerFirst service="art basel and miami art week video coverage" />
+      <ServiceAnswerFirst
+        service="art basel and miami art week video coverage"
+        questionOverride={buyerQuestion("art-basel-brand-content", "en").question}
+        answerOverride={buyerQuestion("art-basel-brand-content", "en").answer}
+      />
 
       <ServiceDeepDive
         id={ART_BASEL_MIAMI_ART_WEEK_DEEP_DIVE.id}

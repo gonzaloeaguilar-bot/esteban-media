@@ -8,8 +8,10 @@ import {
   Phone,
 } from "lucide-react";
 
+import { buyerQuestion } from "@/lib/buyer-question-answers";
 import { Container } from "@/components/ui/container";
 import {
+  ServiceAnswerFirst,
   ServiceCraft,
   ServiceFaqs,
   ServiceInquiryRail,
@@ -291,6 +293,12 @@ export default function YachtCharterVideoProductionFortLauderdalePage() {
           </div>
         </Container>
       </section>
+      <ServiceAnswerFirst
+        service="yacht and boat video in Fort Lauderdale"
+        sectionId="yacht-answer"
+        questionOverride={buyerQuestion("yacht-video-fort-lauderdale", "en").question}
+        answerOverride={buyerQuestion("yacht-video-fort-lauderdale", "en").answer}
+      />
       <EventSeasonLinks locale="en" path="/services/yacht-charter-video-production-fort-lauderdale" />
       <NicheAnswers path="/services/yacht-charter-video-production-fort-lauderdale" fact={String(metadata.description ?? "")} />
     </main>
