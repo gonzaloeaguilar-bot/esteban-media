@@ -148,6 +148,17 @@ export default function SpanishServicesPage() {
             </Link>{" "}
             explica cómo se separan la grabación y la edición.
           </p>
+          <p className="mt-3 max-w-2xl text-base leading-7 text-[#252a2d]" data-section="reels-ftl-owner-link">
+            ¿Ya tienes los clips? El{" "}
+            <Link
+              href="/es/editor-de-reels-fort-lauderdale"
+              data-cta="servicios_reels_ftl"
+              className="font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[#7f2f20]"
+            >
+              editor de video y de Reels en Fort Lauderdale
+            </Link>{" "}
+            los convierte en videos cortos con subtítulos, sin necesidad de una visita.
+          </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href="/es/contacto" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[var(--em-accent-ink)] px-6 text-sm font-medium text-white hover:bg-[var(--em-accent-ink-hover)]">Contar mi proyecto <ArrowRight className="size-4" aria-hidden="true" /></Link>
             <Link href="/es/precios" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#101214]/30 px-6 text-sm font-medium text-[#101214] hover:bg-[#101214] hover:text-white">Ver precios iniciales</Link>
