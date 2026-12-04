@@ -354,6 +354,9 @@ export default function SpanishServicesPage() {
                   <Link className="text-[#9f3c27] underline underline-offset-4" href="/es/editor-de-video-corto-para-redes-miami">
                     Editor de videos cortos en Miami
                   </Link>
+                  <Link className="text-[#9f3c27] underline underline-offset-4" href="/es/editor-de-reels-miami">
+                    Editor de Reels Miami
+                  </Link>
                   <Link className="text-[#9f3c27] underline underline-offset-4" href="/es/editor-de-video-ugc-para-ecommerce">
                     Editor de videos UGC en Miami
                   </Link>

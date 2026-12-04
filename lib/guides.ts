@@ -3470,18 +3470,18 @@ const guidePairs: readonly GuidePair[] = [
     en: {
       slug: "best-caption-styles-for-instagram-reels",
       // 2026-10-28: 124 impressions at position 8.6 in the 28-day brief, 0 clicks.
-      metadataTitle: "Style Captions for Readable Reels",
+      metadataTitle: "Style Captions for Reel Readability",
       title: "Best Instagram Reel caption styles for readable subtitles",
       // Round 7 (2026-10-14): top gainer in GSC this week (26 impressions at
       // 8.8, was 11; 0 clicks) with a description that answered nothing. Meta
       // only; the copy below is unchanged.
       metaDescription:
-        "Style Instagram Reel captions with high-contrast type in the central safe area. Use full sentences for spoken clips; use emphasis words when visuals lead.",
+        "Style Instagram Reel captions for better readability: bold sans-serif, two short lines, high contrast, in the safe area. Sample included.",
       description:
         "Explore word-by-word highlighted captions, safe zone margins, and typographic styles for maximum social video engagement.",
       eyebrow: "Subtitles / Social Reels",
       answer:
-        "For Instagram Reels, use high-contrast subtitles in the central safe area. Choose full-sentence captions for spoken explanations and short emphasis captions when the footage carries most of the message.",
+        "To style captions for better readability on Instagram Reels, use a heavy sans-serif in white with a dark outline or card, keep each caption to two short lines, and place it in the central safe area, clear of the buttons and account name. Use full sentences when someone is speaking and one or two emphasis words when the footage carries the message.",
       proof: {
         href: "/portfolio/bar-door-monkey",
         title: "Bar Door Monkey Miami",
@@ -3489,6 +3489,13 @@ const guidePairs: readonly GuidePair[] = [
           "Approved portfolio credits include published caption video formatting. Linked as a public sample; not published as evidence of identical deliverables in every engagement.",
       },
       sections: [
+        {
+          heading: "How do you style captions for better readability on Instagram Reels?",
+          paragraphs: [
+            "Use a heavy sans-serif in white, add a dark outline or a soft dark card behind the words, and keep each caption to two short lines of a few words. Put the block in the central safe area so the like and comment buttons, the account name and the caption bar never cover it. The result is a Reel a viewer can read on a bright phone, at arm's length, with the sound off.",
+            "A sample for a restaurant Reel: the spoken line is \"We open at five, and Thursday is half-price oysters.\" Show it as two lines, \"We open at five\" and then \"Thursday: half-price oysters\", and highlight only \"half-price\" when it is said. Each line appears with the words and leaves before the next one. Preview the finished cut on a phone before you publish, then compare it with the checklist below.",
+          ],
+        },
         {
           heading: "How do you keep captions inside the safe zone?",
           paragraphs: [
