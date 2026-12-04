@@ -101,7 +101,7 @@ const EN_ROWS: Row[] = [
   ["/services/auto-detailing-tint-wrap-video-marketing-miami", "a video for a detailing, tint or wrap shop", "Miami", "social"],
   ["/services/automotive-video-marketing-miami", "automotive video marketing", "Miami", "social", false],
   ["/services/boutique-hotel-video-editing-miami", "boutique hotel video editing", "Miami", "social"],
-  ["/services/brand-video-production-miami", "brand video production", "Miami", "corporate"],
+  ["/services/brand-video-production-miami", "brand video production", "Miami", "corporate", false],
   ["/services/church-sermon-clip-editing-miami", "sermon clip editing for a church", "Miami", "social", false],
   ["/services/content-creator-video-editing-miami", "video editing as a content creator", "Miami", "social", false],
   ["/services/content-repurposing-service-miami", "turning long videos into social clips", "Miami", "social"],
