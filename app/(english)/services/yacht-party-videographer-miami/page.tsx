@@ -16,11 +16,12 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { YACHT_PRODUCTION, usd } from "@/lib/pricing";
+import { LOSING_QUERY_ANSWERS } from "@/lib/losing-query-answers";
 
 export const metadata = buildPageMetadata({
-  title: "Yacht Party Videographer Miami",
-  description:
-    "Yacht party videographer in Miami: stabilized on-water celebrations, bachelorette cruises, sunset skyline dancing, and fast social teaser reels.",
+  title: "Miami Yacht Videography | Yacht Party Videographer",
+  description: `Miami yacht videography for charters and parties, from ${usd(YACHT_PRODUCTION.halfDaySolo)} a half day: stabilized on-water footage, sunset skyline shots and social recap reels.`,
   path: "/services/yacht-party-videographer-miami",
   locale: "en",
 });
@@ -128,7 +129,11 @@ export default function YachtPartyVideographerMiamiPage() {
         </Container>
       </section>
 
-      <ServiceAnswerFirst service="yacht party videographer in Miami" />
+      <ServiceAnswerFirst
+        service="yacht party videographer in Miami"
+        questionOverride={LOSING_QUERY_ANSWERS["yacht-videography-miami"].question}
+        answerOverride={LOSING_QUERY_ANSWERS["yacht-videography-miami"].answer}
+      />
 
       <ServiceDeepDive
         id={YACHT_PARTY_DEEP_DIVE.id}

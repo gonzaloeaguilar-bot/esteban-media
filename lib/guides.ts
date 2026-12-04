@@ -4676,7 +4676,7 @@ const guidePairs: readonly GuidePair[] = [
         "Effective 5-question interview framework to elicit authentic, story-driven customer video testimonials.",
       eyebrow: "Testimonials / Script Template",
       answer:
-        "Ask client about their situation before working with you, their hesitation, the turning point, and specific measurable results achieved.",
+        "A client testimonial video script is a list of questions, not lines to read. Ask the customer, in the order the story happened, about their situation before working with you, what made them hesitate, the moment they decided, what changed afterwards and who they would recommend you to, then ask them to repeat each question inside their answer so every clip stands alone. Below you will find a copy-and-paste opening to read aloud, twelve interview questions with follow-ups, a one-sentence permission line and a cut order for a one to two minute website version. Nothing in it is written for the customer: the words are theirs, and the edit builds the story from their answers.",
       proof: {
         href: "/portfolio/healthy-smile",
         title: "Healthy Smile Miami",
@@ -4707,6 +4707,41 @@ const guidePairs: readonly GuidePair[] = [
             "The decision (15 to 20 seconds): \"What made you decide, and what did you notice first?\"",
             "After (20 to 30 seconds): \"What is different now?\" Numbers only if the customer has them.",
             "The recommendation (about 10 seconds): \"Who would you tell to do the same, and what would you tell them?\"",
+          ],
+        },
+        {
+          heading: "What can I read to the customer before the camera rolls?",
+          paragraphs: [
+            "Copy this opening, fill in the brackets and read it aloud, so every customer hears the same ground rules and answers in a usable way:",
+            "\"Thanks for doing this, [name]. There are no wrong answers, and we can redo any answer as many times as you like. Please start every answer by repeating the question in your own words, for example, 'Before I hired [business], I...'. Speak to me, not to the camera. Take a breath before you answer. We will only publish this with your written permission, and you can watch the cut before it goes live. Ready? Tell me your name, your business, and what you do.\"",
+            "Close the same way each time: \"Is there anything we did not ask that you want people to know?\" That last answer is often the best clip, because the customer says it without a prompt.",
+          ],
+        },
+        {
+          heading: "Which testimonial interview questions can I copy as they are?",
+          paragraphs: [
+            "Ask these in order, one at a time, and pause two seconds after each answer so the editor has a clean cut. Follow-ups go in brackets; use one only if the first answer is short or vague. Skip a question the customer already answered, and never reword one to hint at the answer you want: a leading question produces a stiff answer, and the viewer hears it. If the customer gives a number, ask them to say what it was measured against. If they stumble, say nothing and let them restart; the pause is cut out later. Twelve questions fill about 15 to 20 minutes of recording.",
+          ],
+          bullets: [
+            "What does your business do, and who do you serve?",
+            "What was the problem you needed solved? [How long had it been going on?]",
+            "What had you already tried? [What did not work?]",
+            "How did you find [business]?",
+            "What almost stopped you from hiring us? [What worried you?]",
+            "What made you say yes?",
+            "What was the first thing you noticed after we started?",
+            "What is different in your day or your business now? [A number, a date, a before-and-after.]",
+            "What was it like to work with us? [Describe one moment.]",
+            "What would you say to someone who is unsure?",
+            "Who is this a good fit for, and who is it not?",
+            "Is there anything we did not ask that you want people to know?",
+          ],
+        },
+        {
+          heading: "What should a testimonial video permission line say?",
+          paragraphs: [
+            "Get consent in writing before filming and again before publishing. A plain sentence you can adapt: \"I, [full name], agree that [business] may record me and publish the video, my name, my job title and my words on its website, social media accounts and advertising. I understand I may ask to see the final cut before it is published.\" Add the platforms, the start date and an end date if the customer wants one, and have them sign and date it.",
+            "Keep the signed file with the footage. This is a working template, not legal advice: if a testimonial mentions health, money or results, have your own lawyer review it, and never write the customer's words for them or publish lines they did not say.",
           ],
         },
         {
