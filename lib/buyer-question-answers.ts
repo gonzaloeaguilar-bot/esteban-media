@@ -122,6 +122,9 @@ export const BUYER_QUESTION_ANSWERS: Record<
       answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale, Florida, con un segundo camarógrafo habitual. No tiene oficina en Orlando. La ruta estándar es remota: tu equipo graba la entrevista, sube los archivos originales a Google Drive o Dropbox, y Esteban elige las respuestas más claras, limpia el audio, agrega subtítulos en inglés, en español o en los dos, y entrega una versión completa más clips verticales cortos para LinkedIn. Los cortes cortos para redes parten desde ${EDIT_FROM} por video, la edición de la entrevista completa se cotiza por escrito antes de empezar y el plazo es de al menos ${DAYS} días. La grabación en locación es el servicio estándar de Esteban en Broward y Miami-Dade, ${RAW_HALF} por medio día (hasta 4 horas), ${RAW_FULL} por día completo (hasta 8 horas) y ${EXTRA_HOUR} por cada hora adicional. Una grabación en Orlando o en otra ciudad de Central Florida requiere confirmar disponibilidad y una cotización por escrito, con cualquier traslado incluido, antes de prometer una fecha. La atención es en español primero, con inglés fluido.`,
     },
   },
+  // Art Basel dates below: lib/events.ts getEvent("art-basel").nextEdition (organizer-confirmed on
+  // artbasel.com/miami-beach, read 2026-11-26); a test pins them. My D'ler and Bar Door Monkey
+  // Miami (ecommerce answer) are published items in lib/portfolio.ts; a test pins those too.
   "art-basel-brand-content": {
     path: {
       en: "/services/art-basel-miami-art-week-video",

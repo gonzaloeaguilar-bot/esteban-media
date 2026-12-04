@@ -6,6 +6,8 @@ import {
   BuyerQuestionId,
   buyerQuestion,
 } from "@/lib/buyer-question-answers";
+import { getEvent } from "@/lib/events";
+import { PORTFOLIO_ITEMS } from "@/lib/portfolio";
 import {
   CREW_RECORDING_RATES,
   RAW_FILMING_RATES,
@@ -90,6 +92,21 @@ describe("buyer-question-answers", () => {
     const yacht = buyerQuestion("yacht-video-fort-lauderdale", "en");
     for (const figure of ["$750", "$1,800", "$3,200", "$250"]) expect(yacht.answer).toContain(figure);
     expect(buyerQuestion("ecommerce-product-video-miami", "en").answer).toContain(rawHalf);
+  });
+
+  it("ties the Art Basel dates and the named client work to their sources in the repo", () => {
+    // Dates: lib/events.ts, read 2026-11-26 on artbasel.com/miami-beach (organizerConfirmed).
+    const edition = getEvent("art-basel").nextEdition!;
+    expect(edition.organizerConfirmed).toBe(true);
+    expect(edition.start).toBe("2026-12-04");
+    expect(edition.end).toBe("2026-12-06");
+    expect(buyerQuestion("art-basel-brand-content", "en").answer).toContain("December 4 to 6, 2026");
+    expect(buyerQuestion("art-basel-brand-content", "es").answer).toContain("4 al 6 de diciembre de 2026");
+    // Client work: both are published portfolio items (lib/portfolio.ts).
+    const ids = PORTFOLIO_ITEMS.map((item) => item.id as string);
+    expect(ids).toContain("my-dler");
+    expect(ids).toContain("bar-door-monkey");
+    expect(buyerQuestion("ecommerce-product-video-miami", "en").answer).toContain("My D'ler");
   });
 
   it("never claims what the business does not have", () => {
