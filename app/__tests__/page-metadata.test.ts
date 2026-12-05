@@ -186,4 +186,18 @@ describe("complete page metadata", () => {
       "/services/brand-video-production-miami",
     );
   });
+
+  it("verifies /services metadata includes city, published starting prices, and bilingual cue for CTR", async () => {
+    const { metadata } = await import("../(english)/services/page");
+
+    expect(metadata.title).toEqual({
+      absolute: "Video Editing & Production Fort Lauderdale | From $100",
+    });
+    expect(metadata.description).toBe(
+      "Short-form video editing from $100, on-location filming from $500, and websites in Fort Lauderdale & Miami. Bilingual EN/ES studio. See services.",
+    );
+    expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
+    expect(metadata.description?.length).toBeLessThanOrEqual(160);
+    expect(metadata.alternates?.canonical).toBe("/services");
+  });
 });
