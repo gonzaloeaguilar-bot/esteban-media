@@ -1,0 +1,616 @@
+{
+  "source": "Search Console Page indexing > Not found (404), last updated 2026-11-29",
+  "note": "link-key: a React key built as `${href}-${index}` leaked into the RSC payload and Googlebot crawled it as a URL. bad-internal-link: a markdown link in page copy pointed at a slug that never existed. The 3 /_next/static CSS URLs from old deployments stay 404 on purpose.",
+  "redirects": [
+    {
+      "from": "/services/networking-event-videographer-miami-754",
+      "to": "/services/networking-event-videographer-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/guides/prepare-footage-for-video-editing-79",
+      "to": "/guides/prepare-footage-for-video-editing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-1112",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/guides/local-editor-vs-fiverr-vs-agency-miami-399",
+      "to": "/guides/local-editor-vs-fiverr-vs-agency-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/reels-editor-fort-lauderdale-330",
+      "to": "/services/reels-editor-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/marketing-de-video-para-abogados-miami-188",
+      "to": "/es/marketing-de-video-para-abogados-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/reels-editor-miami-408",
+      "to": "/services/reels-editor-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-190",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/calculator-160",
+      "to": "/calculator",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/reels-para-negocios-miami-333",
+      "to": "/es/reels-para-negocios-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/guides/video-production-cost-fort-lauderdale-528",
+      "to": "/guides/video-production-cost-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/short-form-video-editor-miami-318",
+      "to": "/services/short-form-video-editor-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing/starter-229",
+      "to": "/pricing/starter",
+      "cause": "link-key"
+    },
+    {
+      "from": "/calculator-122",
+      "to": "/calculator",
+      "cause": "link-key"
+    },
+    {
+      "from": "/guides/write-a-useful-video-brief-333",
+      "to": "/guides/write-a-useful-video-brief",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing/local-presence-63",
+      "to": "/pricing/local-presence",
+      "cause": "link-key"
+    },
+    {
+      "from": "/assessment-242",
+      "to": "/assessment",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/edicion-de-video-promocional-para-restaurantes-miami-142",
+      "to": "/es/edicion-de-video-promocional-para-restaurantes-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/guides/vertical-horizontal-video-exports-and-safe-zones-681",
+      "to": "/guides/vertical-horizontal-video-exports-and-safe-zones",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/video-para-restaurantes-miami-323",
+      "to": "/es/video-para-restaurantes-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/guides/best-caption-styles-for-instagram-reels-801",
+      "to": "/guides/best-caption-styles-for-instagram-reels",
+      "cause": "link-key"
+    },
+    {
+      "from": "/guides/corporate-video-production-cost-miami-597",
+      "to": "/guides/corporate-video-production-cost-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing/growth-252",
+      "to": "/pricing/growth",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-1129",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/content-creator-video-editing-miami-399",
+      "to": "/services/content-creator-video-editing-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/guides/record-video-with-iphone-for-professional-editing-165",
+      "to": "/guides/record-video-with-iphone-for-professional-editing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-377",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-636",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing/starter-95",
+      "to": "/pricing/starter",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-253",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-991",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/guias/editor-de-video-freelance-vs-agencia-de-postproduccion-452",
+      "to": "/es/guias/editor-de-video-freelance-vs-agencia-de-postproduccion",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/videografo-de-cocteleria-para-bares-miami-920",
+      "to": "/es/edicion-de-video-promocional-para-restaurantes-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/portfolio/diana-jack-1060",
+      "to": "/portfolio/diana-jack",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-928",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/casos-de-estudio/homeowners-267",
+      "to": "/es/casos-de-estudio/homeowners",
+      "cause": "link-key"
+    },
+    {
+      "from": "/portfolio/bar-door-monkey-910",
+      "to": "/portfolio/bar-door-monkey",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-1005",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/calculadora-432",
+      "to": "/es/calculadora",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/quinceanera-videographer-miami-903",
+      "to": "/services/quinceanera-video-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-1043",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/guias/cuanto-cuesta-un-video-para-restaurante-miami-53",
+      "to": "/es/guias/cuanto-cuesta-un-video-para-restaurante-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/portafolio/homeowners-917",
+      "to": "/es/portafolio/homeowners",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/contacto-1023",
+      "to": "/es/contacto",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/wedding-videographer-miami-833",
+      "to": "/services/wedding-videographer-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/editor-de-reels-miami-276",
+      "to": "/es/editor-de-reels-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-1200",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/corporate-video-production-brickell-1077",
+      "to": "/services/corporate-video-production-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-933",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/video-para-preventa-de-condominios-miami-1025",
+      "to": "/es/editor-de-video-real-estate-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/portfolio/bar-door-monkey-1085",
+      "to": "/portfolio/bar-door-monkey",
+      "cause": "link-key"
+    },
+    {
+      "from": "/portfolio/diana-jack-915",
+      "to": "/portfolio/diana-jack",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/portafolio/diana-jack-938",
+      "to": "/es/portafolio/diana-jack",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/restaurant-promo-video-editing-miami-935",
+      "to": "/services/restaurant-promo-video-editing-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/exotic-car-rental-video-miami-1144",
+      "to": "/services/automotive-video-marketing-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/executive-interview-videographer-miami-939",
+      "to": "/services/executive-interview-videographer-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/guides/customer-testimonial-video-script-template-745",
+      "to": "/guides/customer-testimonial-video-script-template",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-1106",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/contacto-318",
+      "to": "/es/contacto",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/precios/presencia-local-0",
+      "to": "/es/precios/presencia-local",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/precios-928",
+      "to": "/es/precios",
+      "cause": "link-key"
+    },
+    {
+      "from": "/portfolio/homeowners-975",
+      "to": "/portfolio/homeowners",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/commercial-real-estate-video-miami-910",
+      "to": "/services/commercial-real-estate-video-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/corporate-gala-videographer-miami-865",
+      "to": "/services/corporate-gala-videographer-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/portafolio/homeowners-347",
+      "to": "/es/portafolio/homeowners",
+      "cause": "link-key"
+    },
+    {
+      "from": "/portfolio/diana-jack-882",
+      "to": "/portfolio/diana-jack",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/casos-de-estudio/homeowners-436",
+      "to": "/es/casos-de-estudio/homeowners",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/networking-event-videographer-miami-887",
+      "to": "/services/networking-event-videographer-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/marketing-de-video-para-superyates-fort-lauderdale-801",
+      "to": "/es/marketing-de-video-para-superyates-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-1046",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/portafolio/diana-jack-899",
+      "to": "/es/portafolio/diana-jack",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-1045",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/contacto-969",
+      "to": "/es/contacto",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-960",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/precios-1010",
+      "to": "/es/precios",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/precios-374",
+      "to": "/es/precios",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-990",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/commercial-real-estate-video-miami-845",
+      "to": "/services/commercial-real-estate-video-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/servicios/produccion-de-video-para-hoteles-miami-878",
+      "to": "/es/produccion-de-video-para-hoteles-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/portafolio/diana-jack-939",
+      "to": "/es/portafolio/diana-jack",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/portafolio/diana-jack-966",
+      "to": "/es/portafolio/diana-jack",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/servicios/video-de-arquitectura-y-diseno-miami",
+      "to": "/es/video-para-arquitectura-y-diseno-miami",
+      "cause": "bad-internal-link"
+    },
+    {
+      "from": "/services/business-video-production-miami",
+      "to": "/services/small-business-video-production-miami",
+      "cause": "bad-internal-link"
+    },
+    {
+      "from": "/services/wedding-videographer-fort-lauderdale-1114",
+      "to": "/services/wedding-videographer-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/rehearsal-dinner-videographer-miami-968",
+      "to": "/services/wedding-videographer-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/portafolio/bar-door-monkey-54",
+      "to": "/es/portafolio/bar-door-monkey",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/contacto-928",
+      "to": "/es/contacto",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/videografo-para-cena-de-ensayo-miami-937",
+      "to": "/es/videografo-de-bodas-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/servicios/video-de-arquitectura-y-diseno-miami-1040",
+      "to": "/es/video-para-arquitectura-y-diseno-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-344",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/servicios/produccion-de-video-para-hoteles-miami",
+      "to": "/es/produccion-de-video-para-hoteles-miami",
+      "cause": "bad-internal-link"
+    },
+    {
+      "from": "/services/rehearsal-dinner-videographer-miami-998",
+      "to": "/services/wedding-videographer-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/contacto-1067",
+      "to": "/es/contacto",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/precios-1020",
+      "to": "/es/precios",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/contacto-1092",
+      "to": "/es/contacto",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/edicion-de-videos-cortos-278",
+      "to": "/es/editor-de-video-corto-para-redes-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/guias/guion-de-video-testimonial-para-clientes-244",
+      "to": "/es/guias/plantilla-de-guion-para-video-testimonial",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/portafolio/homeowners-981",
+      "to": "/es/portafolio/homeowners",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/precios-1176",
+      "to": "/es/precios",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/video-para-restaurantes-miami-209",
+      "to": "/es/video-para-restaurantes-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/videografo-para-eventos-corporativos-fort-lauderdale-1091",
+      "to": "/es/videografo-para-eventos-corporativos-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/videografo-de-bodas-fort-lauderdale-1053",
+      "to": "/es/videografo-de-bodas-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/video-de-bienes-raices-coral-gables",
+      "to": "/es/video-inmobiliario-coral-gables",
+      "cause": "bad-internal-link"
+    },
+    {
+      "from": "/es/precios-1015",
+      "to": "/es/precios",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/videografo-para-cena-de-ensayo-miami-1059",
+      "to": "/es/videografo-de-bodas-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/calculadora-de-costo-de-edicion-de-reels-364",
+      "to": "/es/calculadora-de-costo-de-edicion-de-reels",
+      "cause": "link-key"
+    },
+    {
+      "from": "/services/business-video-production-miami-866",
+      "to": "/services/small-business-video-production-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/precios-1017",
+      "to": "/es/precios",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/contacto-1111",
+      "to": "/es/contacto",
+      "cause": "link-key"
+    },
+    {
+      "from": "/calculator-380",
+      "to": "/calculator",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/contacto-1068",
+      "to": "/es/contacto",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-1137",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/videografo-para-conferencias-fort-lauderdale-954",
+      "to": "/es/videografo-para-conferencias-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-1102",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/pricing-1072",
+      "to": "/pricing",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/videografo-de-bodas-miami-969",
+      "to": "/es/videografo-de-bodas-miami",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-1029",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/video-para-yates-y-hospitalidad-fort-lauderdale-229",
+      "to": "/es/video-para-yates-y-hospitalidad-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/video-para-venta-de-barcos-fort-lauderdale-891",
+      "to": "/es/video-para-venta-de-barcos-fort-lauderdale",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/contacto-1057",
+      "to": "/es/contacto",
+      "cause": "link-key"
+    },
+    {
+      "from": "/contact-317",
+      "to": "/contact",
+      "cause": "link-key"
+    },
+    {
+      "from": "/es/precios-1182",
+      "to": "/es/precios",
+      "cause": "link-key"
+    }
+  ]
+}

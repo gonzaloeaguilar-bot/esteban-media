@@ -67,6 +67,9 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/services/ai-coaching",
   "https://estebanmorenomedia.com/es/coaching-de-ia",
   "https://estebanmorenomedia.com/es/videografia-con-dron-fort-lauderdale",
+  // Company-level monthly video partner pair (2026-12-03); recheck 2027-01-04.
+  "https://estebanmorenomedia.com/services/monthly-video-partner-south-florida",
+  "https://estebanmorenomedia.com/es/socio-de-video-mensual-sur-de-florida",
   // Owner-requested bilingual private-celebration answer (2026-10-28).
   "https://estebanmorenomedia.com/services/private-party-videographer-south-florida",
   "https://estebanmorenomedia.com/es/videografo-para-fiestas-privadas-sur-de-florida",

@@ -3,6 +3,7 @@ import { ArrowRight, Video, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
 import {
+  ServiceAnswerFirst,
   ServiceCraft,
   ServiceFaqs,
   ServiceInquiryRail,
@@ -12,14 +13,15 @@ import {
 } from "@/components/service-depth";
 import { YOUTUBE_EDITING_DEPTH } from "@/lib/service-depth-content";
 import { PRICING_BANDS, usd } from "@/lib/pricing";
+import { miamiEditorAnswer } from "@/lib/miami-editor-answers";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
-  title: "YouTube Video Editing Service Miami",
+  title: `YouTube Editor Miami | Long-Form Editing from ${usd(PRICING_BANDS.youtube.baseMin)}`,
   description:
-    "YouTube video editing service in Miami: long-form video pacing, chaptering, explanatory graphic overlays, audio mastering, and thumbnail visuals.",
+    `YouTube editor in Miami for long-form episodes: pacing, chapters, graphics and clean sound, ${usd(PRICING_BANDS.youtube.baseMin)} to ${usd(PRICING_BANDS.youtube.baseMax)} per edit, quoted in writing. Remote, Spanish-first.`,
   path: "/services/youtube-video-editing-service-miami",
   locale: "en",
 });
@@ -83,13 +85,21 @@ export default function YoutubeVideoEditingServiceMiamiPage() {
                 Miami / YouTube & Long-Form Video
               </p>
               <h1 className="mt-4 max-w-4xl font-serif em-display">
-                YouTube Video Editing Service in Miami.
+                YouTube Editor in Miami: Long-Form Video Editing Service.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
                 If you need a YouTube editor in Miami, send raw long-form footage for a scoped YouTube edit with pacing, chapter markers, explanatory graphics, and audio post-production. Long-form YouTube video editing falls in the published range of ${usd(PRICING_BANDS.youtube.baseMin)} to ${usd(PRICING_BANDS.youtube.baseMax)} per edit, with every project quoted in writing before work begins. This page is for a full YouTube episode, not vertical social cuts.
               </p>
               <p className="mt-4 max-w-2xl text-sm leading-6 text-[#252a2d]">
-                For supplied footage that needs vertical versions for Reels, TikTok, or YouTube Shorts, use the{" "}
+                Need Instagram Reels instead? The{" "}
+                <Link href="/services/reels-editor-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+                  reel editor in Miami
+                </Link>{" "}
+                page covers that. In Spanish, see{" "}
+                <Link href="/es/servicio-de-edicion-de-video-para-youtube-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+                  editor de YouTube en Miami
+                </Link>
+                . For supplied footage that needs vertical versions for TikTok or YouTube Shorts, use the{" "}
                 <Link href="/services/short-form-video-editor-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
                   Miami short-form editing page
                 </Link>.
@@ -151,6 +161,11 @@ export default function YoutubeVideoEditingServiceMiamiPage() {
           </div>
         </Container>
       </section>
+      <ServiceAnswerFirst
+        service="YouTube video editing"
+        answerOverride={miamiEditorAnswer("youtube-editor-miami").answer}
+        questionOverride={miamiEditorAnswer("youtube-editor-miami").question}
+      />
       <ServiceCraft
         heading={YOUTUBE_EDITING_DEPTH.craftHeading}
         cards={YOUTUBE_EDITING_DEPTH.craft}
