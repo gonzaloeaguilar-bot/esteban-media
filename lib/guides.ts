@@ -3507,7 +3507,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "How do you choose a caption style for the viewing context?",
           paragraphs: [
             "Reels, Shorts, and TikTok clips are often watched without sound, but the right subtitle treatment depends on how much the viewer needs to understand. Talking-head clips usually need clean sentence captions so the viewer can follow a complete idea. Food, product, and event reels often work better with short emphasis words that support the visuals instead of repeating every frame.",
-            "For a business account, keep one recognizable type style for recurring content, then adjust weight, placement, and animation speed by format. A menu reel, founder tip, customer walkthrough, and service explanation can share a brand look without using the same caption rhythm.",
+            "For a business account, keep one recognizable type style for recurring content, then adjust weight, placement, and animation speed by format. A menu reel, founder tip, customer walkthrough, and service explanation can share a brand look without using the same caption rhythm. When that recurring work needs a publishing calendar alongside editing, the [Growth monthly social plan](/pricing/growth) explains the monthly setup.",
           ],
           bullets: [
             "Use full sentence captions when spoken information carries the message",
