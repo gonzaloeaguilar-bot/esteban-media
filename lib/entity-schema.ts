@@ -79,6 +79,9 @@ export const localBusinessEntityJsonLd = {
   "@type": ["LocalBusiness", "ProfessionalService"],
   "@id": entityIds.business,
   name: site.name,
+  // Searchers shorten the studio name ("esteban media", GSC 2026-11); name the
+  // short form so the query resolves to this entity, not a different company.
+  alternateName: ["Esteban Media"],
   url: absoluteUrl("/"),
   email: site.email,
   telephone: site.phone.e164,

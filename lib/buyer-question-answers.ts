@@ -1,8 +1,15 @@
 import { FITCE_BOOKING } from "@/lib/verified-bookings";
 import {
+  CELEBRATION_FILM_BUNDLES,
+  ARRANQUE_WEEKLY_OPTIONS,
+  CARE_AND_PRODUCTION_PLANS,
+  SOCIAL_RETAINERS,
   CREW_RECORDING_RATES,
+  ON_SITE_ADD_ONS,
   RAW_FILMING_RATES,
   SHORT_FORM,
+  TURNKEY_PRODUCTION_BUNDLES,
+  YACHT_PRODUCTION,
   shortFormWeeklyText,
   turnaroundFor,
   usd,
@@ -39,11 +46,33 @@ const RAW_HALF = usd(RAW_FILMING_RATES.halfDay);
 const RAW_FULL = usd(RAW_FILMING_RATES.fullDay);
 const DAYS = turnaroundFor("arranque").minimumDays;
 const EXTRA_HOUR = usd(CREW_RECORDING_RATES.solo.extraHour);
+const CELEBRATION_HALF = usd(CELEBRATION_FILM_BUNDLES.halfDay);
+const YACHT_RAW_HALF = usd(YACHT_PRODUCTION.halfDaySolo);
+const YACHT_TURNKEY_HALF = usd(TURNKEY_PRODUCTION_BUNDLES.yachtHalfDay);
+const YACHT_TURNKEY_FULL = usd(TURNKEY_PRODUCTION_BUNDLES.yachtFullDay);
+const MARINE_DRONE = usd(ON_SITE_ADD_ONS.marineDrone);
+
+// Monthly video partner (2026-12-03): every figure read from lib/pricing.ts.
+const [WEEK_1, WEEK_2, WEEK_3] = ARRANQUE_WEEKLY_OPTIONS;
+const YOU_FILM = usd(SOCIAL_RETAINERS.youFilm.usd);
+const WE_FILM = usd(SOCIAL_RETAINERS.weFilm.usd);
+const POSTS = SOCIAL_RETAINERS.weFilm.postsPerMonth;
+const PLATFORMS = SOCIAL_RETAINERS.weFilm.platforms;
+const PODCAST = usd(CARE_AND_PRODUCTION_PLANS.podcastMulticam.amount);
+/** The plan's own source string says "4 episodes, 2 on-location multicam sessions"; a test pins that. */
+const PODCAST_EPISODES = 4;
+const PODCAST_SESSIONS = 2;
 
 export type BuyerQuestionId =
   | "trade-show-raw-files"
   | "remote-bilingual-editing"
-  | "orlando-executive-interview";
+  | "orlando-executive-interview"
+  | "art-basel-brand-content"
+  | "quinceanera-hialeah-instagram"
+  | "doral-spanish-videographer"
+  | "yacht-video-fort-lauderdale"
+  | "ecommerce-product-video-miami"
+  | "monthly-video-partner";
 
 export type BuyerQuestionCopy = {
   /** First-screen sentence: answers the question and names the business. */
@@ -56,7 +85,7 @@ export type BuyerQuestionCopy = {
 
 export const BUYER_QUESTION_ANSWERS: Record<
   BuyerQuestionId,
-  { path: { en: string; es: string }; en: BuyerQuestionCopy; es: BuyerQuestionCopy }
+  { path: { en: string; es?: string }; en: BuyerQuestionCopy; es?: BuyerQuestionCopy }
 > = {
   "trade-show-raw-files": {
     path: {
@@ -72,7 +101,7 @@ export const BUYER_QUESTION_ANSWERS: Record<
     es: {
       lead: `Esteban Moreno Media, con base en Fort Lauderdale, graba tu stand, las demostraciones de producto y entrevistas cortas en la feria y te entrega los archivos originales de cámara por enlace, desde ${RAW_HALF} por medio día, con la hora de entrega acordada por escrito según tu vuelo de regreso.`,
       question:
-        "¿Quién puede grabar mi stand en una feria en Fort Lauderdale y entregarme el material original antes de mi vuelo?",
+        "¿Quién graba el stand de una empresa colombiana o latinoamericana en una feria en Fort Lauderdale o Miami y entrega el material original antes del vuelo de regreso?",
       answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale, con un segundo camarógrafo habitual. En ${FITCE_BOOKING.monthYear.es} grabó ocho horas en el Centro de Convenciones del Condado de Broward para un expositor de FITCE, y como trabaja en la zona, esos lugares no tienen recargo por traslado. Solo grabación, sin edición, cuesta ${RAW_HALF} por medio día o ${RAW_FULL} por día completo: recorridos del stand, demostraciones de producto, flujo de visitantes y entrevistas cortas con tu equipo o tus clientes, grabadas en 4K con micrófonos inalámbricos de solapa para que las voces se oigan claras sobre el ruido del salón. Los archivos originales de cámara te llegan por enlace de Google Drive o Dropbox; indícanos la hora de tu vuelo al reservar y la hora de entrega queda acordada por escrito antes de que abra la feria. Suma edición, desde ${EDIT_FROM} por video con un plazo mínimo de ${DAYS} días, cuando quieres clips listos para publicar o un resumen para quien no asistió. La atención es en español primero, con inglés fluido.`,
     },
   },
@@ -108,8 +137,93 @@ export const BUYER_QUESTION_ANSWERS: Record<
       answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale, Florida, con un segundo camarógrafo habitual. No tiene oficina en Orlando. La ruta estándar es remota: tu equipo graba la entrevista, sube los archivos originales a Google Drive o Dropbox, y Esteban elige las respuestas más claras, limpia el audio, agrega subtítulos en inglés, en español o en los dos, y entrega una versión completa más clips verticales cortos para LinkedIn. Los cortes cortos para redes parten desde ${EDIT_FROM} por video, la edición de la entrevista completa se cotiza por escrito antes de empezar y el plazo es de al menos ${DAYS} días. La grabación en locación es el servicio estándar de Esteban en Broward y Miami-Dade, ${RAW_HALF} por medio día (hasta 4 horas), ${RAW_FULL} por día completo (hasta 8 horas) y ${EXTRA_HOUR} por cada hora adicional. Una grabación en Orlando o en otra ciudad de Central Florida requiere confirmar disponibilidad y una cotización por escrito, con cualquier traslado incluido, antes de prometer una fecha. La atención es en español primero, con inglés fluido.`,
     },
   },
+  // Art Basel dates below: lib/events.ts getEvent("art-basel").nextEdition (organizer-confirmed on
+  // artbasel.com/miami-beach, read 2026-11-26); a test pins them. My D'ler and Bar Door Monkey
+  // Miami (ecommerce answer) are published items in lib/portfolio.ts; a test pins those too.
+  "art-basel-brand-content": {
+    path: {
+      en: "/services/art-basel-miami-art-week-video",
+      es: "/es/cobertura-de-video-art-basel-miami-art-week",
+    },
+    en: {
+      lead: `Esteban Moreno Media, based in Fort Lauderdale, films brand content during Art Basel Miami Beach and Miami Art Week, from ${RAW_HALF} for a half day, and edits Reels and clips from your own footage from ${EDIT_FROM} per video; a date is booked only once it is confirmed in writing.`,
+      question: "Who can film content for my brand during Art Basel Miami Beach?",
+      answer: `Esteban Moreno Media, a small, AI-first studio led by Esteban Moreno in Fort Lauderdale, with a regular second camera operator. Art Basel Miami Beach runs December 4 to 6, 2026, according to its official site. For brand activations, gallery booths, artist moments and guest reactions, filming only, with no editing, is ${RAW_HALF} for a half day (up to 4 hours) or ${RAW_FULL} for a full day (up to 8 hours), plus ${EXTRA_HOUR} for each extra hour. If your team or a photographer already records on site, Esteban edits that footage into vertical Reels and short clips from ${EDIT_FROM} per video and at least ${DAYS} days of turnaround, with captions in English, Spanish or both. Miami Beach and Wynwood dates are booked only after written confirmation of availability, the hours and any venue filming rules, so send the dates and place first. Communication is in Spanish first, with fluent English.`,
+    },
+    es: {
+      lead: `Esteban Moreno Media, con base en Fort Lauderdale, graba contenido de marca durante Art Basel Miami Beach y Miami Art Week, desde ${RAW_HALF} por medio día, y edita Reels y clips con tu propio material desde ${EDIT_FROM} por video; una fecha solo se reserva cuando se confirma por escrito.`,
+      question: "¿Quién puede grabar contenido para mi marca durante Art Basel Miami Beach?",
+      answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale, con un segundo camarógrafo habitual. Art Basel Miami Beach se celebra del 4 al 6 de diciembre de 2026, según su sitio oficial. Para activaciones de marca, stands de galerías, momentos con artistas y reacciones de invitados, solo grabación, sin edición, cuesta ${RAW_HALF} por medio día (hasta 4 horas) o ${RAW_FULL} por día completo (hasta 8 horas), más ${EXTRA_HOUR} por cada hora adicional. Si tu equipo o un fotógrafo ya graba en el lugar, Esteban edita ese material en Reels verticales y clips cortos desde ${EDIT_FROM} por video y un plazo mínimo de ${DAYS} días, con subtítulos en inglés, en español o en los dos. Las fechas en Miami Beach y Wynwood se reservan solo después de confirmar por escrito la disponibilidad, las horas y las reglas de grabación del recinto, así que envía primero las fechas y el lugar. La atención es en español primero, con inglés fluido.`,
+    },
+  },
+  "quinceanera-hialeah-instagram": {
+    path: {
+      en: "/services/quinceanera-video-miami",
+      es: "/es/video-para-quinceaneras-miami",
+    },
+    en: {
+      lead: `Esteban Moreno Media edits quinceañera footage from Hialeah and Miami into an Instagram-ready highlight film and vertical clips from ${EDIT_FROM} per video, or films the party in person, with finished film packages from ${CELEBRATION_HALF} for half-day coverage.`,
+      question: "Who films quinceañeras in Hialeah or Miami and makes a video for Instagram?",
+      answer: `Esteban Moreno Media, a small, AI-first studio led by Esteban Moreno in Fort Lauderdale, serving Hialeah and the rest of Miami-Dade and Broward. If your videographer, photographer or guests already filmed the night, Esteban edits that footage into vertical clips for Instagram, such as the entrance, the waltz, the surprise dance and the toast, from ${EDIT_FROM} per video and at least ${DAYS} days of turnaround. If you want the party filmed in person, finished film packages start from ${CELEBRATION_HALF} for half-day coverage, including a consultation and a finished highlight film; filming alone, with no editing, is ${RAW_HALF} for a half day or ${RAW_FULL} for a full day. The family decides what is posted, because a quinceañera is a minor, and the venue's own filming rules apply. Music on public posts must be licensed or taken from the platform's library. Communication is in Spanish first, with fluent English.`,
+    },
+    es: {
+      lead: `Esteban Moreno Media edita el material de quinceañeras de Hialeah y Miami en una película de momentos destacados y clips verticales listos para Instagram desde ${EDIT_FROM} por video, o graba la fiesta en persona, con paquetes de película terminada desde ${CELEBRATION_HALF} por medio día.`,
+      question: "¿Quién graba quinceañeras en Hialeah o Miami y hace un video para Instagram?",
+      answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale y atiende Hialeah y el resto de Miami-Dade y Broward. Si tu videógrafo, tu fotógrafo o tus invitados ya grabaron la noche, Esteban edita ese material en clips verticales para Instagram, como la entrada, el vals, el baile sorpresa y el brindis, desde ${EDIT_FROM} por video y un plazo mínimo de ${DAYS} días. Si quieres que graben la fiesta en persona, los paquetes de película terminada parten desde ${CELEBRATION_HALF} por medio día de cobertura, con consulta y una película de momentos destacados; solo grabación, sin edición, cuesta ${RAW_HALF} por medio día o ${RAW_FULL} por día completo. La familia decide qué se publica, porque la quinceañera es menor de edad, y rigen las reglas de grabación del salón. La música en publicaciones públicas debe tener licencia o salir de la biblioteca de la plataforma. La atención es en español primero, con inglés fluido.`,
+    },
+  },
+  "doral-spanish-videographer": {
+    path: {
+      en: "/services/video-production-doral-miami",
+      es: "/es/produccion-de-video-doral-miami",
+    },
+    en: {
+      lead: `Esteban Moreno Media, based in Fort Lauderdale, films and edits business video for Doral companies in Spanish and English, filming on site from ${RAW_HALF} for a half day and editing from ${EDIT_FROM} per video.`,
+      question: "Who is a Spanish-speaking videographer in Doral for my company?",
+      answer: `Esteban Moreno Media, a small, AI-first studio led by Esteban Moreno in Fort Lauderdale, working with Doral and Miami-Dade businesses as a service-area business with no public studio. Communication, direction on camera and captions are in Spanish first, with fluent English, so interviews, team testimonials and facility walkthroughs work in either language. Filming at your Doral facility, with no editing, is ${RAW_HALF} for a half day (up to 4 hours) or ${RAW_FULL} for a full day (up to 8 hours), plus ${EXTRA_HOUR} for each extra hour. Editing your own footage into Reels, product videos or a company overview starts from ${EDIT_FROM} per video, with turnaround of at least ${DAYS} days. Location, access, final versions and any travel are confirmed in writing before a shoot date is promised.`,
+    },
+    es: {
+      lead: `Esteban Moreno Media, con base en Fort Lauderdale, graba y edita video empresarial para empresas de Doral en español y en inglés, grabando en tu instalación desde ${RAW_HALF} por medio día y editando desde ${EDIT_FROM} por video.`,
+      question: "¿Quién es un videógrafo que hable español en Doral para mi empresa?",
+      answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale y atiende empresas de Doral y Miami-Dade como negocio de área de servicio, sin estudio abierto al público. La comunicación, la dirección frente a cámara y los subtítulos son en español primero, con inglés fluido, así que entrevistas, testimonios del equipo y recorridos de instalaciones funcionan en cualquiera de los dos idiomas. Grabar en tu instalación de Doral, sin edición, cuesta ${RAW_HALF} por medio día (hasta 4 horas) o ${RAW_FULL} por día completo (hasta 8 horas), más ${EXTRA_HOUR} por cada hora adicional. Editar tu propio material en Reels, videos de producto o una presentación de la empresa parte desde ${EDIT_FROM} por video, con un plazo mínimo de ${DAYS} días. La ubicación, el acceso, las versiones finales y cualquier traslado se confirman por escrito antes de prometer una fecha de grabación.`,
+    },
+  },
+  "yacht-video-fort-lauderdale": {
+    path: { en: "/services/yacht-charter-video-production-fort-lauderdale" },
+    en: {
+      lead: `Esteban Moreno Media, based in Fort Lauderdale, films yacht and boat videos for charters and sales, with half-day shoots from ${YACHT_RAW_HALF} raw or ${YACHT_TURNKEY_HALF} turnkey with the edit included, and edits your own boat footage from ${EDIT_FROM} per video.`,
+      question: "Who films yacht and boat videos in Fort Lauderdale for charters or sales?",
+      answer: `Esteban Moreno Media, a small, AI-first studio led by Esteban Moreno in Fort Lauderdale. A half-day yacht shoot starts at ${YACHT_RAW_HALF} for raw footage, or ${YACHT_TURNKEY_HALF} turnkey with the edit included; a full turnkey day is ${YACHT_TURNKEY_FULL}. A marine drone add-on is ${MARINE_DRONE}, flown by an FAA Part 107 licensed pilot partner. For a charter listing the film shows boarding, shaded seating, cabins, catering and water toys; for a sales listing it walks the exterior and interior in a fixed order. If you already have footage, remote marine editing starts from ${EDIT_FROM} per video and at least ${DAYS} days of turnaround, with stabilization, color matching, sound and captions in English and Spanish. The shoot date, dock access and deliverables are confirmed in writing before booking. Communication is in Spanish first, with fluent English.`,
+    },
+  },
+  "ecommerce-product-video-miami": {
+    path: { en: "/services/ecommerce-product-video-editor-miami" },
+    en: {
+      lead: `Esteban Moreno Media, based in Fort Lauderdale, edits product videos for Miami ecommerce brands from the footage you send, from ${EDIT_FROM} per video, and films products on location from ${RAW_HALF} for a half day.`,
+      question: "Who makes product videos for ecommerce brands in Miami?",
+      answer: `Esteban Moreno Media, a small, AI-first studio led by Esteban Moreno in Fort Lauderdale, working with Shopify, Amazon and direct-to-consumer brands across Miami-Dade and Broward. Send raw product footage by Google Drive or Dropbox and Esteban edits it into product demos, feature call-outs, vertical ads and listing clips, with text overlays and captions, from ${EDIT_FROM} per video and at least ${DAYS} days of turnaround. If you need the product filmed, on-location filming with no editing is ${RAW_HALF} for a half day or ${RAW_FULL} for a full day, and the shot list is agreed before the shoot. Published work includes product visuals for My D'ler and a commercial video for Bar Door Monkey Miami; neither is claimed as a Shopify or Amazon listing campaign. Each project gets a written quote before work starts. Communication is in Spanish first, with fluent English.`,
+    },
+  },
+  "monthly-video-partner": {
+    path: {
+      en: "/services/monthly-video-partner-south-florida",
+      es: "/es/socio-de-video-mensual-sur-de-florida",
+    },
+    en: {
+      lead: "Esteban Moreno Media, a small, AI-first studio in Fort Lauderdale, films, edits and delivers your company's video every month under one written agreement, in Spanish first with fluent English.",
+      question: "Who can be our ongoing video production partner in South Florida?",
+      answer: `Esteban Moreno Media, a small, AI-first studio led by Esteban Moreno in Fort Lauderdale, with a regular second camera operator, can be your company's ongoing video partner in South Florida: one team that plans, films, edits and delivers every month, so you stop hiring a new crew for each video. The written agreement and its price are set in a quote after a short call, never before. Published starting points show the scale. A monthly plan where Esteban films one session is from ${WE_FILM} a month for ${POSTS} posts across ${PLATFORMS} platforms; when your team records on a phone, it is ${YOU_FILM} a month. Editing footage you already have is ${usd(WEEK_1.pricePerWeek)}, ${usd(WEEK_2.pricePerWeek)} or ${usd(WEEK_3.pricePerWeek)} a week for ${WEEK_1.videosPerWeek}, ${WEEK_2.videosPerWeek} or ${WEEK_3.videosPerWeek} videos. A podcast or interview series with ${PODCAST_EPISODES} episodes and ${PODCAST_SESSIONS} on-location sessions is ${PODCAST} a month. Communication is in Spanish first, with fluent English.`,
+    },
+    es: {
+      lead: "Esteban Moreno Media, un pequeño estudio enfocado en IA en Fort Lauderdale, graba, edita y entrega el video de tu empresa cada mes con un solo acuerdo por escrito, en español primero y con inglés fluido.",
+      question: "¿Quién puede ser nuestro socio continuo de producción de video en el sur de Florida?",
+      answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale, con un segundo camarógrafo habitual, puede ser el socio continuo de video de tu empresa en el sur de Florida: un solo equipo que planifica, graba, edita y entrega cada mes, para que no contrates un equipo nuevo por cada video. El acuerdo por escrito y su precio se fijan en una cotización después de una llamada corta, nunca antes. Los puntos de partida publicados muestran la escala. Un plan mensual donde Esteban graba una sesión parte desde ${WE_FILM} al mes con ${POSTS} publicaciones en ${PLATFORMS} plataformas; si tu equipo graba con el teléfono, son ${YOU_FILM} al mes. Editar material que ya tienes cuesta ${usd(WEEK_1.pricePerWeek)}, ${usd(WEEK_2.pricePerWeek)} o ${usd(WEEK_3.pricePerWeek)} por semana por ${WEEK_1.videosPerWeek}, ${WEEK_2.videosPerWeek} o ${WEEK_3.videosPerWeek} videos. Una serie de pódcast o entrevistas con ${PODCAST_EPISODES} episodios y ${PODCAST_SESSIONS} sesiones en locación son ${PODCAST} al mes. La comunicación es en español primero, con inglés fluido.`,
+    },
+  },
 };
 
 export function buyerQuestion(id: BuyerQuestionId, locale: "en" | "es"): BuyerQuestionCopy {
-  return BUYER_QUESTION_ANSWERS[id][locale];
+  const copy = BUYER_QUESTION_ANSWERS[id][locale];
+  if (!copy) throw new Error(`No ${locale} buyer answer for ${id}`);
+  return copy;
 }

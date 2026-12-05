@@ -231,10 +231,16 @@ export default function ServicesPage() {
                     "Aerials flown by an FAA Part 107 licensed pilot partner, planned, combined with ground footage and edited by Esteban.",
                 },
                 {
-                  href: "/services/reels-editor-fort-lauderdale",
-                  title: "Edit Fort Lauderdale Reels",
+                  href: "/services/monthly-video-partner-south-florida",
+                  title: "Hire an ongoing video partner for your company",
                   detail:
-                    "Short-form editing for local business footage, captions, safe zones, and clear next steps.",
+                    "One team that films, edits and delivers every month under a written agreement set in your quote.",
+                },
+                {
+                  href: "/services/reels-editor-fort-lauderdale",
+                  title: "Short-form video editor in Fort Lauderdale",
+                  detail:
+                    "Reel editor for Fort Lauderdale business footage: captions, safe zones, and clear next steps. Also in Spanish: editor de Reels en Fort Lauderdale.",
                 },
                 {
                   href: "/services/reels-editor-miami",

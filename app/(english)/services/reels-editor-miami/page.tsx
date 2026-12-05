@@ -4,11 +4,15 @@ import { buildPageMetadata } from "@/lib/site-metadata";
 import { REELS_MIAMI_CONVERSATIONAL_EN } from "@/lib/conversational-answers";
 import { whatsappHref } from "@/lib/packages";
 import { site } from "@/lib/site";
+import { miamiEditorAnswer } from "@/lib/miami-editor-answers";
+import { SHORT_FORM, usd } from "@/lib/pricing";
+
+const OWNER_ANSWER = miamiEditorAnswer("reel-editor-miami");
 
 const content: GeoServicePageContent = {
   path: "/services/reels-editor-miami",
   eyebrow: "Miami reels editor",
-  title: "Reels editor in Miami for business clips, product videos, and social ads.",
+  title: "Reel editor in Miami for Instagram Reels, business clips, and social ads.",
   description:
     "The Miami page for Instagram Reels editing from supplied footage. For multi-platform Reels, TikTok, and YouTube Shorts versions, use the linked short-form editing hub.",
   locationLabel: "Miami / Remote",
@@ -27,6 +31,8 @@ const content: GeoServicePageContent = {
   serviceType: "Reels editing",
   areaServed: "Miami / Miami-Dade / Remote",
   answerService: "Reels editing in Miami",
+  answerQuestion: OWNER_ANSWER.question,
+  answerFirst: OWNER_ANSWER.answer,
   craftHeading: "What Miami Reels need to do quickly.",
   depthHeading: "Miami Reels editing questions, answered.",
   craft: [
@@ -97,6 +103,11 @@ const content: GeoServicePageContent = {
       href: "/services/short-form-video-editor-miami",
     },
     {
+      title: "YouTube Editor Miami",
+      detail: "Long-form YouTube episodes, with chapters and clean sound, quoted per edit.",
+      href: "/services/youtube-video-editing-service-miami",
+    },
+    {
       title: "Restaurant Promo Video",
       detail: "Food, dining, and hospitality clips built from stronger visual moments.",
       href: "/services/restaurant-promo-video-editing-miami",
@@ -164,9 +175,9 @@ const content: GeoServicePageContent = {
 };
 
 export const metadata = buildPageMetadata({
-  title: "Reels Editor Miami",
+  title: `Reels Editor Miami | Instagram Reel Editor from ${usd(SHORT_FORM.perVideoFrom)}`,
   description:
-    "Reel editor in Miami for Instagram Reels from your clips: product videos, restaurant clips, captions and social ad edits, plus TikTok and YouTube Shorts versions.",
+    `Reel editor in Miami: send your clips and get Instagram Reels back with captions and a clear hook, from ${usd(SHORT_FORM.perVideoFrom)} per video. Spanish-first, remote editing.`,
   path: content.path,
   locale: "en",
 });

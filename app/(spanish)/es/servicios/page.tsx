@@ -148,6 +148,17 @@ export default function SpanishServicesPage() {
             </Link>{" "}
             explica cómo se separan la grabación y la edición.
           </p>
+          <p className="mt-3 max-w-2xl text-base leading-7 text-[#252a2d]" data-section="reels-ftl-owner-link">
+            ¿Ya tienes los clips? El{" "}
+            <Link
+              href="/es/editor-de-reels-fort-lauderdale"
+              data-cta="servicios_reels_ftl"
+              className="font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[#7f2f20]"
+            >
+              editor de video y de Reels en Fort Lauderdale
+            </Link>{" "}
+            los convierte en videos cortos con subtítulos, sin necesidad de una visita.
+          </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href="/es/contacto" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[var(--em-accent-ink)] px-6 text-sm font-medium text-white hover:bg-[var(--em-accent-ink-hover)]">Contar mi proyecto <ArrowRight className="size-4" aria-hidden="true" /></Link>
             <Link href="/es/precios" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#101214]/30 px-6 text-sm font-medium text-[#101214] hover:bg-[#101214] hover:text-white">Ver precios iniciales</Link>
@@ -174,6 +185,12 @@ export default function SpanishServicesPage() {
           <p className="mt-5 text-sm leading-6 text-[#252a2d]" data-section="drone-ftl-hub-link">
             ¿Necesitas tomas aéreas? El material de dron es volado por un piloto aliado con licencia FAA Part 107 y Esteban lo planifica, lo combina con tomas de tierra y lo edita:{" "}
             <Link href="/es/videografia-con-dron-fort-lauderdale" data-cta="servicios_drone_ftl" className="font-medium text-[#9f3c27] underline underline-offset-4">videografía con dron en Fort Lauderdale</Link>.
+          </p>
+
+          <p className="mt-3 text-sm leading-6 text-[#252a2d]" data-section="monthly-partner-hub-link">
+            ¿Tu empresa publica video cada mes?{" "}
+            <Link href="/es/socio-de-video-mensual-sur-de-florida" data-cta="servicios_monthly_partner" className="font-medium text-[#9f3c27] underline underline-offset-4">Un socio de video mensual para empresas</Link>{" "}
+            graba, edita y entrega con un acuerdo por escrito que se fija en tu cotización.
           </p>
 
           <details id="sistemas-para-negocios" className="mt-8 rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-5">
@@ -353,6 +370,9 @@ export default function SpanishServicesPage() {
                   {/* DM-4 / DM-7 (2026-10-14): Spanish anchors for queries GSC sent to the EN hub. */}
                   <Link className="text-[#9f3c27] underline underline-offset-4" href="/es/editor-de-video-corto-para-redes-miami">
                     Editor de videos cortos en Miami
+                  </Link>
+                  <Link className="text-[#9f3c27] underline underline-offset-4" href="/es/editor-de-reels-miami">
+                    Editor de Reels Miami
                   </Link>
                   <Link className="text-[#9f3c27] underline underline-offset-4" href="/es/editor-de-video-ugc-para-ecommerce">
                     Editor de videos UGC en Miami

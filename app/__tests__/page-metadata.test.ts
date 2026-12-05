@@ -145,7 +145,7 @@ describe("complete page metadata", () => {
 
     expect(metadata.title).toBe("Editor de Videos Cortos Miami | $100");
     expect(metadata.description).toBe(
-      "Editor de videos cortos en Miami-Dade para Reels, TikTok y Shorts con tus propios clips. Atención en español y subtítulos legibles, desde $100 por video.",
+      "Editor de videos cortos en Miami: envías tus clips y recibes Reels, TikToks y Shorts con subtítulos legibles, en español. Edición remota desde $100 por video.",
     );
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);

@@ -131,7 +131,7 @@ export default function Page() {
 
       <ServiceAnswerFirst
         service="contractor video marketing"
-        answerOverride="Esteban Moreno Media provides jobsite video production and marketing for Florida HVAC, roofing, and specialty trade contractors. From compressor changeouts and duct installations to emergency storm repairs, filming captures real field craftsmanship, certified safety standards, and homeowner reviews across South and Central Florida. Production starts with existing jobsite footage or scheduled on-location filming, with written quotes and scope confirmed before work begins."
+        answerOverride="Esteban Moreno Media provides jobsite video production and marketing for Florida HVAC, roofing, and specialty trade contractors. From compressor changeouts and duct installations to emergency storm repairs, filming captures real field craftsmanship, jobsite safety rules, and homeowner reviews across South and Central Florida. Production starts with existing jobsite footage or scheduled on-location filming, with written quotes and scope confirmed before work begins."
       />
 
       <ClientReviews locale="en" compact />

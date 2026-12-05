@@ -6,7 +6,7 @@ import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
-import { PRODUCT_PHOTO_SESSION } from "@/lib/pricing";
+import { PRODUCT_PHOTO_MARKET, PRODUCT_PHOTO_SESSION } from "@/lib/pricing";
 
 const path = "/services/product-photography-miami";
 
@@ -129,6 +129,20 @@ export default function ProductPhotographyMiamiPage() {
               See the AI-assisted option <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </section>
+        </Container>
+      </section>
+
+      <section className="pb-12 sm:pb-16">
+        <Container size="xl">
+          <div className="rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-6 sm:p-8">
+            <h2 className="font-serif text-3xl">How much does a product photographer cost in Miami?</h2>
+            <p className="mt-4 max-w-3xl text-base leading-7 text-[#252a2d]">
+              Published 2026 market rates for simple white-background catalog images run ${PRODUCT_PHOTO_MARKET.perImageMin} to ${PRODUCT_PHOTO_MARKET.perImageMax} per image, and half-day sessions in Miami run ${PRODUCT_PHOTO_MARKET.halfDayMin} to ${PRODUCT_PHOTO_MARKET.halfDayMax} plus expenses. Those are market figures, not a quote. An Esteban Moreno Media product photography session starts from ${PRODUCT_PHOTO_SESSION.from}; the final price follows the number of products, angles, background, retouching, and where the images will be used. Send those four details and you get a scoped answer instead of a range.
+            </p>
+            <p className="mt-4 max-w-3xl text-base leading-7 text-[#252a2d]">
+              Selling video as well as stills? See <Link href="/services/ecommerce-product-video-editor-miami" className="underline underline-offset-4 hover:text-[#9f3c27]">ecommerce product video editing</Link> and <Link href="/services/amazon-product-video-production-miami" className="underline underline-offset-4 hover:text-[#9f3c27]">Amazon product video production</Link>.
+            </p>
+          </div>
         </Container>
       </section>
 

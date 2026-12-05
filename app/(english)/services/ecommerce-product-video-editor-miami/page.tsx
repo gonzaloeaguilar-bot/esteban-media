@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { ArrowRight, WandSparkles, Mail, Phone } from "lucide-react";
 
+import { buyerQuestion } from "@/lib/buyer-question-answers";
 import { Container } from "@/components/ui/container";
 import {
+  ServiceAnswerFirst,
   ServiceCraft,
   ServiceFaqs,
   ServiceInquiryRail,
@@ -111,6 +113,13 @@ export default function EcommerceProductVideoEditorMiamiPage() {
           </div>
         </Container>
       </section>
+
+      <ServiceAnswerFirst
+        service="ecommerce product video in Miami"
+        sectionId="ecommerce-answer"
+        questionOverride={buyerQuestion("ecommerce-product-video-miami", "en").question}
+        answerOverride={buyerQuestion("ecommerce-product-video-miami", "en").answer}
+      />
 
       <section className="pb-12 sm:pb-16">
         <Container size="xl">

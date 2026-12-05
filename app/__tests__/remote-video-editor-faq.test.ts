@@ -7,7 +7,7 @@ import { buildServiceFaqSchema } from "@/components/service-depth";
 import { absoluteUrl } from "@/lib/site";
 
 describe("remote video editor FAQ schema depth and exact query phrasings", () => {
-  it("declares FAQPage schema targeting remote video editor for small businesses in EN and creadores in ES", () => {
+  it("declares FAQPage schema targeting remote video editing for small businesses in EN and a practical handoff in ES", () => {
     // 1. English Remote Video Editor FAQ and Schema
     const enPageSource = readFileSync(
       join(process.cwd(), "app/(english)/services/hire-remote-video-editor/page.tsx"),
@@ -32,9 +32,8 @@ describe("remote video editor FAQ schema depth and exact query phrasings", () =>
     expect(esFaqNode).toBeDefined();
     const esQuestionNames = esFaqNode.mainEntity?.map((item) => item.name) || [];
 
-    // Exact query target: editor de video remoto para creadores
-    expect(esQuestionNames[0]).toContain("editor de video remoto para creadores");
-    expect(esFaqNode.mainEntity?.[0].acceptedAnswer.text).toContain("Esteban Moreno Media");
-    expect(esFaqNode.mainEntity?.[0].acceptedAnswer.text).toContain("Arranque");
+    expect(esQuestionNames[0]).toContain("cotización de edición remota");
+    expect(esFaqNode.mainEntity?.[0].acceptedAnswer.text).toContain("archivos originales");
+    expect(esFaqNode.mainEntity?.[0].acceptedAnswer.text).toContain("alcance por escrito");
   });
 });

@@ -20,7 +20,7 @@ const aboutDescription =
   "Meet Esteban Moreno, founder of Esteban Moreno Media in Fort Lauderdale. Spanish-first video editing, AI-assisted content, social planning, and scoped projects.";
 
 export const metadata = buildPageMetadata({
-  title: "Esteban Moreno | Founder & Video Editor",
+  title: "Esteban Moreno Media | About Founder Esteban Moreno",
   description: aboutDescription,
   path: "/about",
   locale: "en",

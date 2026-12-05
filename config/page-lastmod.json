@@ -1,11 +1,11 @@
 {
  "/": {
-  "date": "2026-11-30",
-  "hash": "cb8ccd61ffe3e1d9"
+  "date": "2026-12-03",
+  "hash": "e4914b76da951295"
  },
  "/about": {
-  "date": "2026-12-02",
-  "hash": "c28d2525e13b8db8"
+  "date": "2026-12-05",
+  "hash": "f22894c53398d73d"
  },
  "/areas": {
   "date": "2026-11-26",
@@ -136,8 +136,8 @@
   "hash": "e6c5b57bbec9f93c"
  },
  "/es/bienes-raices": {
-  "date": "2026-11-30",
-  "hash": "e77ae2cadff9b3ca"
+  "date": "2026-12-04",
+  "hash": "33e4513a6f6a0c39"
  },
  "/es/calculadora": {
   "date": "2026-10-11",
@@ -236,16 +236,16 @@
   "hash": "42c6460f32df831f"
  },
  "/es/cobertura-de-video-art-basel-miami-art-week": {
-  "date": "2026-11-26",
-  "hash": "b9d3e11de4468690"
+  "date": "2026-12-03",
+  "hash": "acdf0837660b96b8"
  },
  "/es/contacto": {
   "date": "2026-11-29",
   "hash": "729b85ac0bcc346a"
  },
  "/es/contratar-editor-de-video-remoto": {
-  "date": "2026-11-29",
-  "hash": "7806f4cd143e3e3a"
+  "date": "2026-12-04",
+  "hash": "9ab9531c66aa21f6"
  },
  "/es/cuanto-cobra-un-videografo-en-miami": {
   "date": "2026-11-26",
@@ -280,8 +280,8 @@
   "hash": "3879b33e53364e6f"
  },
  "/es/edicion-de-video-marca-blanca-para-agencias": {
-  "date": "2026-10-08",
-  "hash": "55d6da6f182f26ae"
+  "date": "2026-12-04",
+  "hash": "d75601134b180db4"
  },
  "/es/edicion-de-video-miami-beach": {
   "date": "2026-08-14",
@@ -320,20 +320,20 @@
   "hash": "b60100c2cd61037e"
  },
  "/es/editor-de-reels-fort-lauderdale": {
-  "date": "2026-11-29",
-  "hash": "11adf973ff42a061"
+  "date": "2026-12-04",
+  "hash": "bdbc781f93cc23d1"
  },
  "/es/editor-de-reels-miami": {
-  "date": "2026-11-29",
-  "hash": "eca60e98c5fb2407"
+  "date": "2026-12-03",
+  "hash": "e5f3d8dc9828492a"
  },
  "/es/editor-de-video-corto-para-redes-miami": {
-  "date": "2026-11-30",
-  "hash": "e4fa3d18a116b717"
+  "date": "2026-12-05",
+  "hash": "fc9284cadf0eb79e"
  },
  "/es/editor-de-video-miami": {
-  "date": "2026-11-30",
-  "hash": "1b76e9d1071ddc64"
+  "date": "2026-12-04",
+  "hash": "526ff0f44563666e"
  },
  "/es/editor-de-video-para-campanas-de-crowdfunding": {
   "date": "2026-11-04",
@@ -672,8 +672,8 @@
   "hash": "9dcf32f082299009"
  },
  "/es/marketing-de-video-para-consultorios-medicos-miami": {
-  "date": "2026-11-29",
-  "hash": "372d3e5bbdf3591f"
+  "date": "2026-12-04",
+  "hash": "b8a94bf990d7de28"
  },
  "/es/marketing-de-video-para-contratistas-miami": {
   "date": "2026-07-26",
@@ -760,8 +760,8 @@
   "hash": "671e94e399d29eb5"
  },
  "/es/portafolio/gains-from-geebs-shorts": {
-  "date": "2026-11-20",
-  "hash": "ba388728663ce38e"
+  "date": "2026-12-03",
+  "hash": "5c06a2f4bd6afec6"
  },
  "/es/portafolio/great-reviewer-iphone-18": {
   "date": "2026-10-24",
@@ -812,8 +812,8 @@
   "hash": "2f0c94ff1fd3c57b"
  },
  "/es/precios": {
-  "date": "2026-12-02",
-  "hash": "9ad2f16c22bcb574"
+  "date": "2026-12-04",
+  "hash": "2a25f4488b3a0742"
  },
  "/es/precios/arranque": {
   "date": "2026-11-26",
@@ -904,16 +904,16 @@
   "hash": "41b97e6bb66dbbf1"
  },
  "/es/servicio-de-edicion-de-video-para-youtube-miami": {
-  "date": "2026-11-30",
-  "hash": "eba6ba288b7ce262"
+  "date": "2026-12-04",
+  "hash": "3e0687bc892c6baf"
  },
  "/es/servicio-de-subtitulado-bilingue-de-video": {
   "date": "2026-11-29",
   "hash": "87bc87e7be6a3e1b"
  },
  "/es/servicios": {
-  "date": "2026-11-30",
-  "hash": "37224502fe1b7b5b"
+  "date": "2026-12-04",
+  "hash": "6e80964be0eb80c4"
  },
  "/es/sitios-web-de-conversion": {
   "date": "2026-12-03",
@@ -922,6 +922,10 @@
  "/es/sobre-esteban": {
   "date": "2026-11-30",
   "hash": "983b791b2fe76b60"
+ },
+ "/es/socio-de-video-mensual-sur-de-florida": {
+  "date": "2026-12-04",
+  "hash": "9a4e652ceb452238"
  },
  "/es/temporizador-de-guiones-de-video": {
   "date": "2026-10-14",
@@ -1032,8 +1036,8 @@
   "hash": "35edde9f53274310"
  },
  "/es/video-para-quinceaneras-miami": {
-  "date": "2026-11-29",
-  "hash": "d7c66ae807d0b142"
+  "date": "2026-12-03",
+  "hash": "4104cc65a10ca032"
  },
  "/es/video-para-relojes-de-lujo-miami": {
   "date": "2026-10-18",
@@ -1048,8 +1052,8 @@
   "hash": "2451bcf589487466"
  },
  "/es/video-para-venta-de-barcos-fort-lauderdale": {
-  "date": "2026-10-18",
-  "hash": "af82f0b8075e84b9"
+  "date": "2026-12-04",
+  "hash": "6eefca89244e3f08"
  },
  "/es/video-para-yates-y-hospitalidad-fort-lauderdale": {
   "date": "2026-11-30",
@@ -1116,8 +1120,8 @@
   "hash": "01725ba118260098"
  },
  "/es/videografo-para-ferias-comerciales-fort-lauderdale": {
-  "date": "2026-11-29",
-  "hash": "98b966919e0372ce"
+  "date": "2026-12-04",
+  "hash": "6156e2bf6c4357c9"
  },
  "/es/videografo-para-fiestas-privadas-sur-de-florida": {
   "date": "2026-12-03",
@@ -1204,8 +1208,8 @@
   "hash": "b67d4c4fff2c00fb"
  },
  "/guides/best-caption-styles-for-instagram-reels": {
-  "date": "2026-12-02",
-  "hash": "72980e6244bcd3ce"
+  "date": "2026-12-05",
+  "hash": "2a9e38409396f77c"
  },
  "/guides/bilingual-video-marketing-strategy-south-florida": {
   "date": "2026-10-07",
@@ -1224,8 +1228,8 @@
   "hash": "6e5de6e65d6ff696"
  },
  "/guides/customer-testimonial-video-script-template": {
-  "date": "2026-11-26",
-  "hash": "7679c1b4e73b31e5"
+  "date": "2026-12-03",
+  "hash": "a310e24db96fbf89"
  },
  "/guides/do-i-need-video-social-media-or-a-website-for-my-small-business": {
   "date": "2026-10-28",
@@ -1452,8 +1456,8 @@
   "hash": "718495efb8edbcd3"
  },
  "/portfolio/gains-from-geebs-shorts": {
-  "date": "2026-11-20",
-  "hash": "5bb32bb3a0ac389c"
+  "date": "2026-12-03",
+  "hash": "dde6169f92ae92eb"
  },
  "/portfolio/great-reviewer-iphone-18": {
   "date": "2026-10-24",
@@ -1500,8 +1504,8 @@
   "hash": "6846745c85c7096e"
  },
  "/pricing": {
-  "date": "2026-12-02",
-  "hash": "f34f96f78836ae37"
+  "date": "2026-12-04",
+  "hash": "8d346b393bedc3ba"
  },
  "/pricing/all-in": {
   "date": "2026-09-29",
@@ -1524,8 +1528,8 @@
   "hash": "fcdcd50c04e7e71e"
  },
  "/real-estate": {
-  "date": "2026-11-30",
-  "hash": "c1640e0d15af9a03"
+  "date": "2026-12-04",
+  "hash": "bfcad40f2e61ee64"
  },
  "/reels-editing-cost-calculator": {
   "date": "2026-10-14",
@@ -1548,8 +1552,8 @@
   "hash": "98995f0a945681c5"
  },
  "/services": {
-  "date": "2026-11-30",
-  "hash": "7d3fd8cc8f1f5270"
+  "date": "2026-12-04",
+  "hash": "86404f6987e0e0e2"
  },
  "/services/ai-chatbot-for-small-business": {
   "date": "2026-11-11",
@@ -1592,8 +1596,8 @@
   "hash": "f5883799c7cffc56"
  },
  "/services/art-basel-miami-art-week-video": {
-  "date": "2026-11-26",
-  "hash": "6f4c797b311b9ab1"
+  "date": "2026-12-03",
+  "hash": "5fbaaa6118b6a013"
  },
  "/services/automotive-video-marketing-miami": {
   "date": "2026-11-29",
@@ -1620,8 +1624,8 @@
   "hash": "079958b1951844ce"
  },
  "/services/boat-listing-video-fort-lauderdale": {
-  "date": "2026-11-26",
-  "hash": "d3f2cc3748e59e09"
+  "date": "2026-12-04",
+  "hash": "d74b4032bf0db7c5"
  },
  "/services/boat-show-exhibitor-video-fort-lauderdale": {
   "date": "2026-11-26",
@@ -1632,8 +1636,8 @@
   "hash": "a8d28064de1b4ab5"
  },
  "/services/brand-video-production-miami": {
-  "date": "2026-12-02",
-  "hash": "1e79c5f3e8268665"
+  "date": "2026-12-03",
+  "hash": "73060998e4762446"
  },
  "/services/brewery-craft-distillery-video-miami": {
   "date": "2026-11-26",
@@ -1684,8 +1688,8 @@
   "hash": "9249b826b28c39a0"
  },
  "/services/contractor-video-marketing-florida": {
-  "date": "2026-11-25",
-  "hash": "4365367196156801"
+  "date": "2026-12-03",
+  "hash": "459fac4d59f78f6f"
  },
  "/services/conversion-websites": {
   "date": "2026-12-03",
@@ -1804,8 +1808,8 @@
   "hash": "1c4f65f7111e50c9"
  },
  "/services/hire-remote-video-editor": {
-  "date": "2026-11-29",
-  "hash": "ae963f697859e430"
+  "date": "2026-12-04",
+  "hash": "f8e762f916c35d04"
  },
  "/services/hotel-hospitality-video-production-miami": {
   "date": "2026-11-26",
@@ -1864,12 +1868,16 @@
   "hash": "570143b20a436b8b"
  },
  "/services/medical-practice-video-marketing-miami": {
-  "date": "2026-11-29",
-  "hash": "b1adc0ce4134cea2"
+  "date": "2026-12-04",
+  "hash": "cf63277641db8111"
+ },
+ "/services/monthly-video-partner-south-florida": {
+  "date": "2026-12-04",
+  "hash": "2d8b8d6528ad4013"
  },
  "/services/monthly-video-repurposing-retainer": {
-  "date": "2026-12-02",
-  "hash": "9a265ebb069579dd"
+  "date": "2026-12-04",
+  "hash": "16e0042f376ecae7"
  },
  "/services/mortgage-broker-video-marketing-miami": {
   "date": "2026-10-14",
@@ -1936,16 +1944,16 @@
   "hash": "f17090085fddd609"
  },
  "/services/product-photography-miami": {
-  "date": "2026-10-24",
-  "hash": "2807058bdaf1e0db"
+  "date": "2026-12-03",
+  "hash": "73ed3dcff4b8d519"
  },
  "/services/product-unboxing-demo-video-south-florida": {
   "date": "2026-10-19",
   "hash": "6ce881cafa2b0c8e"
  },
  "/services/quinceanera-video-miami": {
-  "date": "2026-11-26",
-  "hash": "833d1cbd0ad73ff1"
+  "date": "2026-12-03",
+  "hash": "366eed1c3ec341d4"
  },
  "/services/real-estate-drone-video-editing-miami": {
   "date": "2026-12-02",
@@ -1960,12 +1968,12 @@
   "hash": "bcaf5049c8db71b6"
  },
  "/services/reels-editor-fort-lauderdale": {
-  "date": "2026-11-30",
-  "hash": "88927ab3bdbd036d"
+  "date": "2026-12-04",
+  "hash": "771848eaaea81804"
  },
  "/services/reels-editor-miami": {
-  "date": "2026-11-26",
-  "hash": "e9cce0791d6522cc"
+  "date": "2026-12-04",
+  "hash": "1fd725b88bdb6e02"
  },
  "/services/regenerative-medicine-stem-cell-video-miami": {
   "date": "2026-10-19",
@@ -1984,8 +1992,8 @@
   "hash": "7fe15c1e91652250"
  },
  "/services/short-form-video-editor-miami": {
-  "date": "2026-12-02",
-  "hash": "43d0f1366f0536c5"
+  "date": "2026-12-05",
+  "hash": "b6a7adc9964907ac"
  },
  "/services/small-business-video-hollywood-fl": {
   "date": "2026-10-14",
@@ -2024,8 +2032,8 @@
   "hash": "bb847ef7ed522123"
  },
  "/services/trade-show-booth-videographer-fort-lauderdale": {
-  "date": "2026-11-29",
-  "hash": "9039db101cda7754"
+  "date": "2026-12-04",
+  "hash": "27c3db5832633895"
  },
  "/services/ugc-video-editor-ecommerce": {
   "date": "2026-11-29",
@@ -2096,16 +2104,16 @@
   "hash": "56255c03491aae86"
  },
  "/services/white-label-video-editing-for-agencies": {
-  "date": "2026-11-29",
-  "hash": "0aee3dbe51298528"
+  "date": "2026-12-04",
+  "hash": "bfdd52d2097137c9"
  },
  "/services/yacht-charter-video-marketing-miami": {
   "date": "2026-10-20",
   "hash": "b3bcdab04b41d44f"
  },
  "/services/yacht-charter-video-production-fort-lauderdale": {
-  "date": "2026-11-11",
-  "hash": "bdc02f390a35c5fd"
+  "date": "2026-12-03",
+  "hash": "6314c44247176ac8"
  },
  "/services/yacht-event-videographer-miami": {
   "date": "2026-10-18",
@@ -2116,8 +2124,8 @@
   "hash": "a3505e7c66456be4"
  },
  "/services/yacht-party-videographer-miami": {
-  "date": "2026-11-26",
-  "hash": "b022c558799ec4f5"
+  "date": "2026-12-03",
+  "hash": "0a658e9dac036b0d"
  },
  "/services/yacht-refit-boatyard-video-fort-lauderdale": {
   "date": "2026-10-19",
@@ -2128,7 +2136,7 @@
   "hash": "d81dc6887c3571e3"
  },
  "/services/youtube-video-editing-service-miami": {
-  "date": "2026-12-02",
-  "hash": "6c2750ac7746169d"
+  "date": "2026-12-04",
+  "hash": "42e204d38a5b31a9"
  }
 }
