@@ -184,7 +184,7 @@ function renderFormattedText(text: string) {
     if (isExternal) {
       parts.push(
         <a
-          key={`${href}-${match.index}`}
+          key={`link-${match.index}`}
           href={href}
           target="_blank"
           rel="noopener noreferrer"
@@ -196,7 +196,7 @@ function renderFormattedText(text: string) {
     } else {
       parts.push(
         <Link
-          key={`${href}-${match.index}`}
+          key={`link-${match.index}`}
           href={href}
           className="font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]"
         >
