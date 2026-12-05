@@ -2337,9 +2337,9 @@ export const spanishNichePages: SpanishNichePage[] = [
     updated: "2026-10-08",
     sectionsDisclosure: "Videos cortos, YouTube y anuncios UGC: costo, grabar con el celular y contacto",
     sectionsDestinations: "Formato y zonas seguras, edición remota, YouTube largo, anuncios UGC, estudio vs freelance, grabar con el celular, precios en Miami y cómo contactar a Esteban",
-    h1: "Edición de Reels, TikToks y YouTube Shorts.",
+    h1: "Editor de videos cortos en Miami para Reels, TikToks y YouTube Shorts.",
     lead:
-      "Editamos videos verticales en formato 9:16 con cortes dinámicos, subtítulos legibles y ritmos que mantienen la retención de audiencia.",
+      `Si ya tienes clips, envíalos para convertirlos en Reels, TikToks o YouTube Shorts con subtítulos legibles y una meta clara. La edición remota en español empieza desde ${usd(SHORT_FORM.perVideoFrom)} por video; la grabación nueva se cotiza por separado cuando hace falta.`,
     keyword: "editor de video corto",
     location: "Miami-Dade / Broward / Remote",
     availability: "confirmed",
