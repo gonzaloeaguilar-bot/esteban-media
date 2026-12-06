@@ -168,6 +168,7 @@ export const sitemapRoutes = [
   { path: "/services/drone-videography-fort-lauderdale", priority: 0.85 },
   { path: "/es/videografia-con-dron-fort-lauderdale", priority: 0.8 },
   { path: "/services/monthly-video-partner-south-florida", priority: 0.85 },
+  { path: "/services/social-media-management-fort-lauderdale-miami", priority: 0.85 },
   { path: "/es/socio-de-video-mensual-sur-de-florida", priority: 0.8 },
   { path: "/services/sportfishing-videographer-miami", priority: 0.85 },
   { path: "/services/hair-restoration-video-miami", priority: 0.85 },

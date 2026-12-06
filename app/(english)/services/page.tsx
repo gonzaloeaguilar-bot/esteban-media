@@ -231,6 +231,12 @@ export default function ServicesPage() {
                     "Aerials flown by an FAA Part 107 licensed pilot partner, planned, combined with ground footage and edited by Esteban.",
                 },
                 {
+                  href: "/services/social-media-management-fort-lauderdale-miami",
+                  title: "Have your social media managed every month",
+                  detail:
+                    "Posts planned, written, edited and published on 7 platforms, whether you film on your phone or we film.",
+                },
+                {
                   href: "/services/monthly-video-partner-south-florida",
                   title: "Hire an ongoing video partner for your company",
                   detail:
