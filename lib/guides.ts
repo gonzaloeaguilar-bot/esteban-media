@@ -18,6 +18,7 @@ import {
   ARRANQUE_WEEKLY_TERMS,
   ARRANQUE_WEEKLY_FROM,
   SHORT_FORM,
+  SOCIAL_RETAINERS,
   filmingPriceText,
   turnaroundFor,
   TURNKEY_PRODUCTION_BUNDLES,
@@ -2717,213 +2718,213 @@ const guidePairs: readonly GuidePair[] = [
     id: "ai-vs-human-editor-guide",
     en: {
       slug: "ai-video-editing-vs-human-editor",
-      metadataTitle: "AI Video Editing vs Human Editor",
-      title: "AI video editing tools vs hiring a professional video editor",
+      metadataTitle: "Make Videos With AI or Hire an Editor",
+      title: "Should I use AI to make my own videos or hire someone? An honest answer for small businesses",
       description:
-        "Compare automated AI video tools with human video post-production for pacing, storytelling, audio mastering, and brand consistency.",
-      eyebrow: "Tool Comparison",
-      answer:
-        "Automated AI tools accelerate initial transcription, silence removal, and basic formatting, while professional human video editors provide narrative structure, rhythm, custom sound design, color grading, and brand positioning tailored to audience retention.",
+        "When AI tools like ChatGPT and CapCut are enough to make your own business videos, when hiring an editor pays off, and what each option costs in time and money.",
+      eyebrow: "Do it yourself or hire",
+      answer: `Use AI tools yourself when you post a few times a month, can film on your phone and have time each week to edit: ChatGPT for ideas and scripts plus an editing app with automatic captions is enough to start. Hire someone when the video has to sell (an ad, a listing, a launch), when you cannot keep posting week after week, or when the time you spend editing costs more than the edit. At Esteban Moreno Media, editing clips you already filmed starts at ${usd(SHORT_FORM.perVideoFrom)} a video, and full monthly social media management starts at ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month.`,
       proof: {
-        href: "/portfolio/my-dler",
-        title: "My D'ler",
+        href: "/portfolio",
+        title: "Published editing work",
         description:
-          "Approved portfolio credits include human video editing and brand post-production. Linked as a published example; nothing published confirms identical workflows across all projects.",
+          "Review published work before deciding whether to hire; nothing published confirms the scope or result of another project.",
       },
       sections: [
         {
-          heading: "Where do automated AI video tools save time in post-production?",
+          heading: "What can you do yourself with AI tools today?",
           paragraphs: [
-            "Automated video editing software has advanced significantly in handling repetitive, time-intensive utility tasks. Algorithms can ingest raw interview footage, transcribe speech to text, flag silent pauses, and generate timestamped subtitle files in minutes.",
-            "For content creators and businesses managing high volumes of raw footage, AI tools provide practical speed for preliminary rough assemblies. Automated transcript searching allows creators to locate specific spoken phrases across multiple takes without manually scrubbing through hours of footage.",
+            "A lot of the slow, mechanical part of a short video. A chat assistant such as ChatGPT can turn a rough idea into a few hooks and a short script, or list questions your customers ask that each deserve one video. Phone editing apps can add automatic captions, remove silences, reframe a horizontal clip to vertical and apply a template, often in minutes.",
+            "For a business owner who already films on the phone, that is enough to publish simple, useful clips: a quick tip, a product shown in use, an answer to one common question. Nothing about that requires an editor.",
           ],
           bullets: [
-            "Automated subtitle generation and timing synchronization across multi-platform exports",
-            "Silence and filler-word detection to create initial conversational rough assemblies",
-            "Keyword-based transcript searching across large volumes of raw recorded interviews",
-            "Automated aspect ratio reframing from widescreen master clips to vertical social snippets",
+            "Ideas, hooks and short scripts from a chat assistant",
+            "Automatic captions and silence removal in an editing app",
+            "Reframing a horizontal clip to 9:16 for Reels, TikTok and Shorts",
+            "Templates for a consistent look on simple posts",
           ],
         },
         {
-          heading: "Where do automated tools struggle with pacing, emotion and context?",
+          heading: "Where does doing it yourself usually break down?",
           paragraphs: [
-            "While AI tools can follow mechanical rules like deleting silence, they lack creative judgment. Effective video editing is built on rhythm, comedic timing, emotional tension, and intentional pauses that allow important points to resonate with viewers.",
-            "Algorithmic tools often insert generic stock B-roll based on literal keyword matches rather than contextual narrative meaning. In contrast, experienced human editors craft narrative momentum, shape character arcs, and design multi-layered sound environments that keep audiences engaged throughout the video.",
-            "Refining published creative work such as the [My D'ler portfolio project](/portfolio/my-dler) requires deliberate human judgment to balance brand identity, pacing, and visual style. For high-converting social video campaigns, exploring specialized [short-form video editing services](/services/short-form-video-editor-miami) and dedicated [TikTok ad video editor services in Miami](/services/tiktok-ad-video-editor-miami) ensures your creative assets match platform audience expectations.",
-          ],
-          bullets: [
-            "Nuanced comedic and dramatic pacing that algorithms cannot replicate",
-            "Contextual B-roll curation that reinforces narrative meaning rather than literal word matches",
-            "Multi-track audio cleanup, voice equalization, and broadcast loudness leveling (-14 to -16 LUFS)",
-            "Cohesive color grading and visual consistency aligned with brand guidelines",
+            "Mostly in time and judgment, not in the tools. Each video still needs someone to pick the best take, decide what the first two seconds show, cut what does not help, and check that captions do not cover the face, the food, the property or the product. Automatic tools follow rules; they do not know which part of your clip makes someone stop scrolling.",
+            "The second break is consistency. The first month of posting is easy; posting every week for six months while running the business is where most do-it-yourself plans stop. A third is look and trust: generic templates and AI-generated scenes can make a business look like everyone else, and platforms such as TikTok and Meta have rules for labelling realistic AI-generated content, so check their current rules before you post it.",
           ],
         },
         {
-          heading: "How do professional editors use AI in a hybrid workflow?",
+          heading: "Time, cost, quality and consistency: how do the options compare?",
           paragraphs: [
-            "The most effective approach is not choosing between human creativity and AI efficiency, but combining both. Professional editors use AI utilities as accelerator tools within established editing workstations (such as DaVinci Resolve Studio and Premiere Pro).",
-            "By offloading speech transcription, automated rotoscoping, voice isolation, and initial scene detection to AI assistants, editors gain more focused time to dedicate toward narrative pacing, bespoke sound design, custom motion graphics, and strategic storytelling. A similar balance applies to visual assets, where [AI product photography in Miami](/services/ai-product-photography-miami) combines computational enhancement with professional creative direction.",
+            "Doing it yourself with AI tools costs little money and a lot of your own time, every week. Hiring only the edit keeps your filming time but hands off the part that takes the most judgment. Hiring full management hands off almost everything, including writing and posting.",
+            `With Esteban Moreno Media the three published options are: an edit of clips you already filmed from ${usd(SHORT_FORM.perVideoFrom)} a video, or ${shortFormWeeklyText("en")}; the Growth package from ${packageGuidePrice("crecimiento")} a month for a plan, a calendar and edited videos you post yourself; and monthly social media management from ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month if you film for 1 to 2 hours a month on your phone, or from ${usd(SOCIAL_RETAINERS.weFilm.usd)} a month if Esteban films one session at your business. A per-video edit has a minimum turnaround of ${turnaroundFor("arranque").minimumDays} days.`,
           ],
           bullets: [
-            "AI-assisted vocal isolation and background noise reduction for clean audio tracks",
-            "Smart rotoscoping and depth masking for precise color adjustments and graphics layering",
-            "Transcript-based assembly cuts refined through manual editorial judgment",
-            "Automated closed captions paired with custom typography and brand styling",
+            "Do it yourself with AI: lowest cost in money, highest cost in your weekly time",
+            `Hire the edit only: from ${usd(SHORT_FORM.perVideoFrom)} a video; you film, an editor cuts`,
+            `Hire full management: from ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month; planned, edited, written and posted for you`,
           ],
         },
         {
-          heading: "How do you choose between AI software and a professional editor?",
+          heading: "When is doing it yourself enough?",
           paragraphs: [
-            "Selecting the appropriate editing approach depends on the business stakes, audience, and distribution goals of your video assets.",
-            "Low-stakes content—such as internal team updates, raw webinar replays, or simple personal vlog drafts—often benefits from the speed and low cost of automated AI apps. In these cases, functional clarity outweighs cinematic polish.",
-            "High-stakes commercial assets—including brand documentaries, client testimonial videos, paid advertising campaigns, and flagship service explainers—require professional post-production. To explore criteria for evaluating external partners, consult our guide on [how to choose a video editor in Miami](/guides/how-to-choose-a-video-editor-in-miami) or review the distinction between camera capture and post-production in [video editor vs videographer](/guides/video-editor-vs-videographer).",
+            "Doing it yourself is enough when the stakes of each video are low and you enjoy the work. That honestly covers a lot of small businesses at the start, and nobody should pay for editing they do not need.",
           ],
           bullets: [
-            "Internal updates and webinar recaps: automated AI apps deliver quick, budget-friendly baseline trims",
-            "Client testimonials and brand films: professional human editing ensures narrative cohesion and high viewer trust",
-            "Paid social ad campaigns: expert hook pacing and custom audio mastering directly affect conversion performance",
+            "You post a few times a month and can keep that pace",
+            "The videos inform rather than sell: tips, behind the scenes, quick answers",
+            "You already film on your phone and like editing",
+            "Your audience responds to you on camera more than to polish",
           ],
         },
         {
-          heading: "How should you prepare a footage brief for human or hybrid editing?",
+          heading: "When is it worth hiring someone?",
           paragraphs: [
-            "Whether you work with an automated editing tool or hire a dedicated post-production specialist, organizing your source footage and project brief upfront prevents costly revisions.",
-            "Ensure raw camera files and separate microphone audio are compiled in structured cloud folders. Outline target platforms, desired video length, aspect ratios, and reference links demonstrating the style and energy you want to achieve. If you are evaluating strategic video options for your business, complete our [video strategy assessment](/assessment) or connect directly through our [contact](/contact) page.",
+            "Hire when a video has a job that costs money if it fails, or when your time is worth more somewhere else in the business. A good middle step is to keep filming yourself and hand off only the edit; you can move to full management later, or never.",
           ],
           bullets: [
-            "Source video and audio files organized in uncompressed cloud storage folders",
-            "Reference video links illustrating desired pacing, typography, and graphic style",
-            "Clear platform specifications and required deliverable formats (9:16, 16:9, 1:1)",
-            "Designated project owner responsible for providing consolidated feedback rounds",
+            "The video is a paid ad, a listing video or a launch",
+            "You stopped posting because there was no time to edit",
+            "Your own edits get views but no messages, calls or visits",
+            "You need the same video in Spanish and English",
+          ],
+        },
+        {
+          heading: "Does a professional editor use AI too?",
+          paragraphs: [
+            "Yes, and that is part of why hiring costs less than it used to. Esteban Moreno Media is a small, AI-first studio: Esteban uses an AI assistant to sort takes, choose a hook and plan the cuts before he opens the editor, then makes the editing decisions himself. The [case study of that planning step](/case-studies/ai-edit-prep-reel) shows the method on one of his own Reels.",
+            "If you want to compare options further, read [local editor vs Fiverr vs an agency](/guides/local-editor-vs-fiverr-vs-agency-miami) and [video editor vs videographer](/guides/video-editor-vs-videographer). The [Reels editor page](/services/reels-editor-fort-lauderdale) compares hiring an editor with editing in CapCut, the [social media management page](/services/social-media-management-fort-lauderdale-miami) covers the monthly plans, and agents can start from the [real estate video page](/real-estate).",
           ],
         },
       ],
       faqs: [
         {
-          question: "Can AI tools completely replace a professional video editor?",
+          question: "Can ChatGPT make my business videos for me?",
           answer:
-            "Automated AI tools cannot replace human creative direction, comedic timing, emotional storytelling, or brand-specific nuance. They serve as efficiency utilities within an editor's workflow rather than autonomous replacements.",
+            "It can help you plan them: ideas, hooks, short scripts and caption text. The filming and the edit still happen in a camera and an editing app, by you or by someone you hire.",
         },
         {
-          question: "When is it suitable to use automated AI video editing apps?",
+          question: "Is AI video editing good enough for a small business?",
           answer:
-            "Automated apps work well for low-stakes internal recordings, rough webinar cuts, and quick prototype drafts where production polish and brand consistency are not primary requirements.",
+            "For simple, low-stakes posts, often yes. For ads, listings and launches, the choices an editor makes about the first seconds, the pacing and the captions usually matter more than the tool.",
         },
         {
-          question: "How do professional video editors use AI in their workflow?",
-          answer:
-            "Editors use AI for automated speech-to-text transcription, background noise isolation, rotoscoping masks, and scene detection, allowing more focused time on narrative pacing and sound design.",
+          question: "How much does it cost to hire someone instead?",
+          answer: `With Esteban Moreno Media, editing clips you already filmed starts at ${usd(SHORT_FORM.perVideoFrom)} a video, and full monthly social media management starts at ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month.`,
         },
         {
-          question: "What should I prepare before hiring an editor for existing footage?",
+          question: "Can I start on my own and hire later?",
           answer:
-            "Provide organized raw video files, audio tracks, brand guidelines, reference links for editing style, target platforms, and a summary of the core message you want viewers to retain.",
+            "Yes. Keep the original files of everything you film; an editor can work from those later, and posts you already made show which topics your audience responds to.",
+        },
+        {
+          question: "Do I have to label AI-generated videos?",
+          answer:
+            "Platforms such as TikTok and Meta have rules for labelling realistic AI-generated content. Check each platform's current rule before posting, and never use AI to show something about your product or property that is not true.",
         },
       ],
     },
     es: {
       slug: "edicion-de-video-con-ia-vs-editor-profesional",
-      metadataTitle: "Edición Video IA vs Editor Humano",
-      title: "Herramientas de edición con IA vs contratar un editor profesional",
+      metadataTitle: "¿Videos con IA tú mismo o contratar?",
+      title: "¿Hago mis propios videos con IA o contrato a alguien? Una respuesta honesta para negocios pequeños",
       description:
-        "Comparación entre software automatizado de IA y postproducción humana en narrativa, ritmo, masterización de audio y coherencia de marca.",
-      eyebrow: "Comparación de Herramientas",
-      answer:
-        "Las herramientas automatizadas de IA aceleran transcripciones, cortes de silencios y formatos iniciales, mientras que un editor profesional aporta estructura narrativa, ritmo visual, diseño de audio, colorimetría y posicionamiento de marca.",
+        "Cuándo bastan herramientas de IA como ChatGPT y CapCut para hacer los videos de tu negocio, cuándo conviene contratar un editor y cuánto cuesta cada opción en tiempo y dinero.",
+      eyebrow: "Hacerlo tú o contratar",
+      answer: `Usa herramientas de IA tú mismo cuando publicas pocas veces al mes, grabas con el teléfono y tienes tiempo cada semana para editar: ChatGPT para ideas y guiones más una app de edición con subtítulos automáticos alcanzan para empezar. Contrata a alguien cuando el video tiene que vender (un anuncio, una propiedad, un lanzamiento), cuando no logras publicar semana tras semana, o cuando el tiempo que pasas editando vale más que la edición. En Esteban Moreno Media, editar clips que ya grabaste parte desde ${usd(SHORT_FORM.perVideoFrom)} por video, y el manejo mensual completo de redes sociales parte desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes.`,
       proof: {
-        href: "/es/portafolio/my-dler",
-        title: "My D'ler",
+        href: "/es/portafolio",
+        title: "Trabajo de edición publicado",
         description:
-          "Los créditos aprobados del portafolio incluyen postproducción y edición de marca humana. Se enlaza como ejemplo publicado; nada publicado confirma flujos idénticos en todo caso.",
+          "Revisa trabajo publicado antes de decidir si contratas; nada publicado confirma el alcance ni el resultado de otro proyecto.",
       },
       sections: [
         {
-          heading: "¿Dónde ahorran tiempo las herramientas automatizadas de IA?",
+          heading: "¿Qué puedes hacer tú mismo hoy con herramientas de IA?",
           paragraphs: [
-            "El software de edición automatizada ha progresado notablemente en la resolución de tareas mecánicas y repetitivas. Los algoritmos actuales pueden procesar grabaciones en bruto, transcribir diálogos a texto, detectar pausas de silencio y generar subtítulos sincronizados en cuestión de minutos.",
-            "Para creadores de contenido y empresas con grandes volúmenes de material grabado, las herramientas de IA ofrecen velocidad práctica para ensamblajes preliminares. La búsqueda en transcripciones permite ubicar declaraciones específicas entre múltiples tomas sin revisar manualmente horas de grabación.",
+            "Mucho de la parte lenta y mecánica de un video corto. Un asistente como ChatGPT puede convertir una idea suelta en varios ganchos y un guion corto, o listar las preguntas que hacen tus clientes, cada una buena para un video. Las apps de edición del teléfono pueden poner subtítulos automáticos, quitar silencios, pasar un clip horizontal a vertical y aplicar una plantilla, muchas veces en minutos.",
+            "Para un dueño de negocio que ya graba con el teléfono, eso alcanza para publicar clips simples y útiles: un consejo rápido, un producto en uso, la respuesta a una pregunta común. Nada de eso exige un editor.",
           ],
           bullets: [
-            "Generación y sincronización automática de subtítulos para exportaciones en múltiples plataformas",
-            "Detección y corte automático de pausas silenciosas para armar cortes preliminares de diálogo",
-            "Búsqueda por palabras clave en transcripciones dentro de archivos extensos de entrevistas",
-            "Reencuadre automatizado de tomas horizontales a formatos verticales para redes sociales",
+            "Ideas, ganchos y guiones cortos con un asistente de chat",
+            "Subtítulos automáticos y corte de silencios en una app de edición",
+            "Pasar un clip horizontal a 9:16 para Reels, TikTok y Shorts",
+            "Plantillas para un estilo constante en publicaciones simples",
           ],
         },
         {
-          heading: "¿Dónde falla el software automatizado en narrativa, emoción y contexto?",
+          heading: "¿Dónde suele fallar hacerlo tú mismo?",
           paragraphs: [
-            "Aunque las herramientas de IA ejecutan reglas mecánicas como recortar silencios, carecen de criterio creativo. La edición de video efectiva se fundamenta en el ritmo, la intención dramática o cómica y las pausas deliberadas que permiten al espectador asimilar mensajes clave.",
-            "Los programas automatizados suelen insertar planos de apoyo (B-roll) genéricos basados en coincidencias literales de palabras sin entender el contexto del relato. En cambio, un editor profesional estructura la progresión narrativa, define el arco emocional y diseña una atmósfera sonora que mantiene la atención del público.",
-            "El desarrollo de proyectos creativos como el [portafolio de My D'ler](/es/portafolio/my-dler) requiere criterio humano para equilibrar identidad de marca, ritmo visual y estética. Para campañas de alto impacto en redes, consultar [servicios de editor de video corto para redes en Miami](/es/editor-de-video-corto-para-redes-miami) y [editor de video para anuncios de TikTok en Miami](/es/editor-de-video-corto-para-redes-miami) asegura que las piezas cumplan con las exigencias de cada plataforma.",
-          ],
-          bullets: [
-            "Ritmo narrativo y pausas con intención emocional que los algoritmos no pueden replicar",
-            "Selección de planos de apoyo contextualmente relevantes en lugar de inserciones literales incoherentes",
-            "Limpieza de audio multipista, ecualización de voces y balance de volumen según estándares web (-14 a -16 LUFS)",
-            "Corrección de color y etalonaje coherente con la identidad visual de la marca",
+            "Sobre todo en tiempo y criterio, no en las herramientas. Cada video necesita que alguien elija la mejor toma, decida qué muestran los dos primeros segundos, corte lo que no ayuda y revise que los subtítulos no tapen la cara, el plato, la propiedad o el producto. Las herramientas automáticas siguen reglas; no saben qué parte de tu clip hace que alguien deje de deslizar.",
+            "La segunda falla es la constancia. El primer mes publicando es fácil; publicar cada semana durante seis meses mientras manejas el negocio es donde se detiene la mayoría de los planes hechos por uno mismo. La tercera es la imagen y la confianza: las plantillas genéricas y las escenas hechas con IA pueden hacer que tu negocio se vea como todos, y plataformas como TikTok y Meta tienen reglas para etiquetar contenido realista generado con IA, así que revisa sus reglas actuales antes de publicarlo.",
           ],
         },
         {
-          heading: "¿Cómo integran la IA los editores profesionales en un flujo híbrido?",
+          heading: "Tiempo, costo, calidad y constancia: ¿cómo se comparan las opciones?",
           paragraphs: [
-            "El enfoque más eficaz no consiste en elegir entre creatividad humana o automatización de IA, sino en integrar ambas. Los editores profesionales utilizan herramientas de IA como aceleradores dentro de suites de postproducción consolidadas (como DaVinci Resolve Studio y Premiere Pro).",
-            "Al delegar la transcripción de diálogos, la rotoscopía automática, el aislamiento de voces y la detección de cambios de plano en asistentes de IA, el editor dispone de más tiempo para la narrativa, el diseño sonoro y los gráficos en movimiento. Un balance similar ocurre en fotografía comercial, donde la [fotografía de producto con IA en Miami](/es/fotografia-de-producto-con-ia-miami) combina asistencia computacional con dirección creativa humana.",
+            "Hacerlo tú con herramientas de IA cuesta poco dinero y mucho de tu tiempo, cada semana. Contratar solo la edición mantiene tu tiempo de grabación pero delega la parte que más criterio exige. Contratar el manejo completo delega casi todo, incluso escribir y publicar.",
+            `Con Esteban Moreno Media, las tres opciones publicadas son: editar clips que ya grabaste desde ${usd(SHORT_FORM.perVideoFrom)} por video, o ${shortFormWeeklyText("es")}; el paquete Crecimiento desde ${packageGuidePrice("crecimiento")} al mes con plan, calendario y videos editados que publicas tú; y el manejo mensual de redes sociales desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes si grabas 1 a 2 horas al mes con tu teléfono, o desde ${usd(SOCIAL_RETAINERS.weFilm.usd)} al mes si Esteban graba una sesión en tu negocio. La edición por video tiene un plazo mínimo de ${turnaroundFor("arranque").minimumDays} días.`,
           ],
           bullets: [
-            "Aislamiento de voz y reducción de ruido asistidos por IA para pistas de audio limpias",
-            "Rotoscopía inteligente y máscaras de profundidad para ajustes de color y capas gráficas precisas",
-            "Armado inicial basado en transcripciones refinado mediante criterio editorial humano",
-            "Subtítulos generados automáticamente con tipografía y diseño gráfico personalizados",
+            "Hacerlo tú con IA: el menor costo en dinero y el mayor costo en tu tiempo semanal",
+            `Contratar solo la edición: desde ${usd(SHORT_FORM.perVideoFrom)} por video; tú grabas, un editor corta`,
+            `Contratar el manejo completo: desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes; planeado, editado, escrito y publicado por ti`,
           ],
         },
         {
-          heading: "¿Cómo elegir entre software automatizado y un editor profesional?",
+          heading: "¿Cuándo basta con hacerlo tú mismo?",
           paragraphs: [
-            "La decisión sobre qué método utilizar depende de la visibilidad, los objetivos comerciales y la audiencia de cada video.",
-            "El contenido de bajo compromiso—como actualizaciones internas de equipo, grabaciones de seminarios web o borradores informales—aprovecha la rapidez y bajo costo de las aplicaciones de IA. En estos casos, la claridad funcional prima sobre el acabado cinemático.",
-            "Los videos comerciales de alta relevancia—como testimoniales de clientes, campañas publicitarias pagadas y videos de marca—requieren postproducción profesional. Para conocer criterios de selección de especialistas, revisa nuestra guía sobre [cómo elegir un editor de video en Miami](/es/guias/como-elegir-un-editor-de-video-en-miami) o consulta la diferencia entre grabación y postproducción en [editor de video vs videógrafo](/es/guias/editor-de-video-vs-videografo).",
+            "Hacerlo tú basta cuando lo que está en juego en cada video es poco y disfrutas el trabajo. Con honestidad, eso cubre a muchos negocios pequeños al principio, y nadie debería pagar una edición que no necesita.",
           ],
           bullets: [
-            "Actualizaciones internas y grabaciones de llamadas: las aplicaciones de IA ofrecen soluciones rápidas y económicas",
-            "Testimoniales de clientes y videos de marca: la edición profesional humana garantiza coherencia y credibilidad",
-            "Anuncios pagados en redes sociales: el montaje de ganchos iniciales y el diseño de sonido influyen directamente en la conversión",
+            "Publicas pocas veces al mes y puedes mantener ese ritmo",
+            "Los videos informan más que venden: consejos, detrás de cámaras, respuestas rápidas",
+            "Ya grabas con el teléfono y te gusta editar",
+            "Tu público responde más a ti en cámara que al pulido",
           ],
         },
         {
-          heading: "¿Cómo se prepara el material antes de iniciar la edición?",
+          heading: "¿Cuándo conviene contratar a alguien?",
           paragraphs: [
-            "Tanto si utilizas herramientas automatizadas como si contratas a un editor profesional, estructurar los archivos originales y definir el brief previene revisiones innecesarias.",
-            "Organiza los archivos de video y las pistas de audio independientes en carpetas en la nube sin compresión. Detalla las plataformas de destino, la duración esperada, las proporciones de aspecto y enlaces de referencia con el estilo visual deseado. Para evaluar la estrategia audiovisual de tu negocio, realiza nuestra [evaluación de estrategia de video](/es/evaluacion) o ponte en contacto mediante nuestra página de [contacto](/es/contacto).",
+            "Contrata cuando el video tiene un trabajo que cuesta dinero si falla, o cuando tu tiempo vale más en otra parte del negocio. Un buen paso intermedio es seguir grabando tú y delegar solo la edición; puedes pasar al manejo completo después, o nunca.",
           ],
           bullets: [
-            "Archivos de video y audio organizados en almacenamiento en la nube sin compresión adicional",
-            "Enlaces de referencia con ejemplos del ritmo, estilo gráfico y estética deseada",
-            "Especificaciones claras de plataformas de destino y formatos requeridos (9:16, 16:9, 1:1)",
-            "Responsable asignado para centralizar y coordinar las rondas de retroalimentación",
+            "El video es un anuncio pagado, el video de una propiedad o un lanzamiento",
+            "Dejaste de publicar porque no había tiempo para editar",
+            "Tus ediciones tienen vistas pero no mensajes, llamadas ni visitas",
+            "Necesitas el mismo video en español y en inglés",
+          ],
+        },
+        {
+          heading: "¿Un editor profesional también usa IA?",
+          paragraphs: [
+            "Sí, y eso es parte de por qué contratar cuesta menos que antes. Esteban Moreno Media es un estudio pequeño enfocado en IA: Esteban usa un asistente de IA para ordenar las tomas, elegir el gancho y planear los cortes antes de abrir el editor, y luego toma él mismo las decisiones de edición. El [caso de ese paso de planificación](/es/casos-de-estudio/ai-edit-prep-reel) muestra el método en uno de sus propios Reels.",
+            "Para comparar más opciones, lee [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami). El [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) explica la edición de tus clips, la página de [manejo de redes sociales](/es/manejo-de-redes-sociales-fort-lauderdale-miami) cubre los planes mensuales, y los agentes pueden empezar por la página de [bienes raíces](/es/bienes-raices).",
           ],
         },
       ],
       faqs: [
         {
-          question: "¿Pueden las herramientas de IA reemplazar por completo a un editor de video profesional?",
+          question: "¿ChatGPT puede hacer los videos de mi negocio?",
           answer:
-            "Las herramientas automatizadas no reemplazan la dirección creativa, el ritmo narrativo ni la intención emocional de una historia. Funcionan como asistentes de productividad dentro del flujo de trabajo de un editor profesional.",
+            "Puede ayudarte a planearlos: ideas, ganchos, guiones cortos y textos. La grabación y la edición siguen ocurriendo en una cámara y una app de edición, tú o alguien que contrates.",
         },
         {
-          question: "¿Cuándo es conveniente utilizar software automatizado de edición con IA?",
+          question: "¿La edición con IA alcanza para un negocio pequeño?",
           answer:
-            "Es adecuado para grabaciones internas, resúmenes preliminares de llamadas y pruebas rápidas donde el pulido visual y la identidad de marca no son prioritarios.",
+            "Para publicaciones simples y de poco riesgo, muchas veces sí. Para anuncios, propiedades y lanzamientos, las decisiones de un editor sobre los primeros segundos, el ritmo y los subtítulos suelen pesar más que la herramienta.",
         },
         {
-          question: "¿Cómo aprovecha un editor profesional la inteligencia artificial?",
-          answer:
-            "Se utiliza para acelerar la transcripción, el aislamiento de frecuencias de voz, la rotoscopía y la detección de cambios de plano, dedicando más tiempo a la narrativa y al diseño sonoro.",
+          question: "¿Cuánto cuesta contratar a alguien?",
+          answer: `Con Esteban Moreno Media, editar clips que ya grabaste parte desde ${usd(SHORT_FORM.perVideoFrom)} por video, y el manejo mensual completo de redes sociales parte desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes.`,
         },
         {
-          question: "¿Qué se debe preparar antes de contratar la edición de material existente?",
+          question: "¿Puedo empezar por mi cuenta y contratar después?",
           answer:
-            "Reúne los archivos originales de video y audio, guías visuales de marca, enlaces de referencia del estilo deseado, canales de publicación y la idea central que el espectador debe recordar.",
+            "Sí. Guarda los archivos originales de todo lo que grabes; un editor puede trabajar con ellos después, y lo que ya publicaste muestra qué temas le interesan a tu público.",
+        },
+        {
+          question: "¿Tengo que etiquetar los videos hechos con IA?",
+          answer:
+            "Plataformas como TikTok y Meta tienen reglas para etiquetar contenido realista generado con IA. Revisa la regla actual de cada plataforma antes de publicar, y nunca uses IA para mostrar algo de tu producto o propiedad que no sea cierto.",
         },
       ],
     },
