@@ -70,7 +70,12 @@ export default function AboutPage() {
                 businesses and creators across South Florida, plans the
                 content around them, and films on location when a project
                 needs it. Most work is remote and personal: you talk to the
-                person who edits your video. If you would rather describe the
+                person who edits your video. Brands that need a recurring
+                publishing rhythm can review the{" "}
+                <Link href="/pricing/growth" className="underline underline-offset-4 hover:text-[#9f3c27]">
+                  Growth monthly social plan
+                </Link>{" "}
+                before deciding what to send. If you would rather describe the
                 project in Spanish, use the{" "}
                 <Link href="/es/contacto" className="underline underline-offset-4 hover:text-[#9f3c27]">
                   contacto en español

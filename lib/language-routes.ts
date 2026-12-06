@@ -97,6 +97,8 @@ export const pairedLanguageRoutes: Record<string, string> = {
     "/es/videografo-para-fiestas-privadas-sur-de-florida",
   "/services/drone-videography-fort-lauderdale":
     "/es/videografia-con-dron-fort-lauderdale",
+  "/services/social-media-management-fort-lauderdale-miami":
+    "/es/manejo-de-redes-sociales-fort-lauderdale-miami",
   "/services/monthly-video-partner-south-florida":
     "/es/socio-de-video-mensual-sur-de-florida",
   "/services/sportfishing-videographer-miami":

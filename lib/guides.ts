@@ -175,7 +175,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "How much does a video editor in Fort Lauderdale charge?",
           paragraphs: [
-            "The cost of hiring a video editor in Fort Lauderdale depends heavily on whether you need a simple edit of footage you already recorded or full commercial production with local filming. For remote short-form editing such as Instagram Reels, TikTok videos, or YouTube Shorts using client-supplied footage, published starting rates in South Florida typically start around $150 to $250 per finished video. Esteban Moreno Media publishes a clear entry tier from $150 per video for Starter short-form editing of client-supplied footage; Ball Media Innovations publishes editing from $250, a general video-editing rate whose scope differs from a per-reel package, so compare what each price includes before choosing.",
+            `The cost of hiring a video editor in Fort Lauderdale depends heavily on whether you need a simple edit of footage you already recorded or full commercial production with local filming. For remote short-form editing such as Instagram Reels, TikTok videos, or YouTube Shorts using client-supplied footage, published starting rates in South Florida typically start around $150 to $250 per finished video. Esteban Moreno Media publishes a clear entry tier from ${usd(SHORT_FORM.perVideoFrom)} per video for Starter short-form editing of client-supplied footage; Ball Media Innovations publishes editing from $250, a general video-editing rate whose scope differs from a per-reel package, so compare what each price includes before choosing.`,
             "When you need on-location filming, corporate video production, or a dedicated camera crew in Broward County, packages range from $1,200 to $2,500 or more depending on studio time and equipment. Several local production companies like Zip In Media, Digital Cut, and C&I Studios quote projects on custom scope rather than listing flat rates online. To keep costs predictable, compare whether a quote includes raw footage rights, music licensing, motion graphics, and revision rounds before paying a deposit.",
           ],
         },
@@ -183,7 +183,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "Freelancer, studio or app: which fits a small business?",
           paragraphs: [
             "Choosing between an independent freelance editor, a full-service creative studio, or an automated mobile app comes down to your content volume, budget, and hands-on time. Automated tools like CapCut or basic templates offer quick turnaround for simple personal clips, but they cannot evaluate your message, fix poorly framed shots, or establish a consistent visual identity for a growing brand. They leave the entire creative workload and platform optimization on your shoulders.",
-            "A local freelance editor or specialized studio provides human editorial judgment, custom typography, sound balancing, and direct communication. Small, AI-first studios like Esteban Moreno Media offer focused vertical video editing from $100 per video, giving small businesses agency-grade polish without high monthly agency retainers. The [Reels editor in Fort Lauderdale](/services/reels-editor-fort-lauderdale) page explains how that edit works. Full-service production studios excel at complex multitrack shoots and large corporate films, though their overhead reflects in higher project floors. For businesses that film their own everyday operations, partnering with a dedicated local editor provides the ideal balance of speed, craft, and cost efficiency.",
+            `A local freelance editor or specialized studio provides human editorial judgment, custom typography, sound balancing, and direct communication. Small, AI-first studios like Esteban Moreno Media offer focused vertical video editing from ${usd(SHORT_FORM.perVideoFrom)} per video, giving small businesses agency-grade polish without high monthly agency retainers. The [Reels editor in Fort Lauderdale](/services/reels-editor-fort-lauderdale) page explains how that edit works. Full-service production studios excel at complex multitrack shoots and large corporate films, though their overhead reflects in higher project floors. For businesses that film their own everyday operations, partnering with a dedicated local editor provides the ideal balance of speed, craft, and cost efficiency.`,
           ],
         },
         {
@@ -197,7 +197,7 @@ const guidePairs: readonly GuidePair[] = [
       faqs: [
         {
           question: "How much does a video editor in Fort Lauderdale cost?",
-          answer: "Editing supplied footage for short-form social videos starts from $150 per video with Esteban Moreno Media, while local production packages with camera crews range from $1,200 to $2,500.",
+          answer: `Editing supplied footage for short-form social videos starts from ${usd(SHORT_FORM.perVideoFrom)} per video with Esteban Moreno Media, while local production packages with camera crews range from $1,200 to $2,500.`,
         },
         {
           question: "What is the difference between a freelance editor and a production studio in Fort Lauderdale?",
@@ -234,7 +234,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "¿Cuánto cobra un editor de video en Fort Lauderdale?",
           paragraphs: [
-            "El costo de contratar un editor de video en Fort Lauderdale depende directamente de si solo necesitas editar material ya grabado o producir una pieza comercial completa con rodaje en locación. Para la edición de video corto como Reels de Instagram, TikTok o YouTube Shorts a partir de clips propios, las tarifas iniciales verificadas en South Florida comienzan habitualmente entre $150 y $250 por video terminado. Esteban Moreno Media publica un punto de entrada claro desde $150 por video para la edición Arranque de clips grabados por el cliente; Ball Media Innovations publica edición desde $250, una tarifa general de edición cuyo alcance es distinto al de un paquete por reel, así que compara qué incluye cada precio antes de decidir.",
+            `El costo de contratar un editor de video en Fort Lauderdale depende directamente de si solo necesitas editar material ya grabado o producir una pieza comercial completa con rodaje en locación. Para la edición de video corto como Reels de Instagram, TikTok o YouTube Shorts a partir de clips propios, las tarifas iniciales verificadas en South Florida comienzan habitualmente entre $150 y $250 por video terminado. Esteban Moreno Media publica un punto de entrada claro desde ${usd(SHORT_FORM.perVideoFrom)} por video para la edición Arranque de clips grabados por el cliente; Ball Media Innovations publica edición desde $250, una tarifa general de edición cuyo alcance es distinto al de un paquete por reel, así que compara qué incluye cada precio antes de decidir.`,
             "Cuando el proyecto requiere grabación en locación o equipo técnico en Broward County, los paquetes de producción oscilan entre $1,200 y $2,500 en adelante según el equipamiento y horas de rodaje. La mayoría de productoras locales, como Zip In Media, Digital Cut o C&I Studios, no publican tarifas fijas y cotizan a la medida. Para comparar presupuestos con claridad, confirma siempre si el precio incluye derechos de música, subtítulos optimizados y rondas de cambios.",
           ],
         },
@@ -242,7 +242,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "Freelance, estudio o app: ¿cuál conviene a un negocio pequeño?",
           paragraphs: [
             "Elegir entre un editor independiente, un estudio de producción o aplicaciones móviles depende del volumen de videos, el presupuesto y tu tiempo disponible. Aplicaciones automatizadas como CapCut ofrecen plantillas rápidas para clips sencillos, pero no corrigen problemas de encuadre, no seleccionan las mejores tomas de un negocio ni construyen una narrativa de marca coherente. El trabajo de selección y optimización recae por completo en el usuario.",
-            "Un editor independiente local o un estudio especializado aporta criterio humano, diseño tipográfico, limpieza sonora y comunicación directa. Editores locales como Esteban Moreno Media ofrecen edición de video vertical desde $150 por video, permitiendo a pequeños negocios obtener calidad profesional sin pagar costos fijos de agencia. La página de [editor de videos cortos en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) explica cómo funciona esa edición. Los estudios grandes son ideales para producciones complejas con múltiples cámaras, aunque con presupuestos iniciales más elevados. Para negocios que pueden grabar su rutina diaria con el celular, trabajar con un editor especializado ofrece un equilibrio práctico entre agilidad y costo.",
+            `Un editor independiente local o un estudio especializado aporta criterio humano, diseño tipográfico, limpieza sonora y comunicación directa. Editores locales como Esteban Moreno Media ofrecen edición de video vertical desde ${usd(SHORT_FORM.perVideoFrom)} por video, permitiendo a pequeños negocios obtener calidad profesional sin pagar costos fijos de agencia. La página de [editor de videos cortos en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) explica cómo funciona esa edición. Los estudios grandes son ideales para producciones complejas con múltiples cámaras, aunque con presupuestos iniciales más elevados. Para negocios que pueden grabar su rutina diaria con el celular, trabajar con un editor especializado ofrece un equilibrio práctico entre agilidad y costo.`,
           ],
         },
         {
@@ -256,7 +256,7 @@ const guidePairs: readonly GuidePair[] = [
       faqs: [
         {
           question: "¿Cuánto cuesta un editor de video en Fort Lauderdale?",
-          answer: "Editar clips propios para redes sociales empieza desde $150 por video con Esteban Moreno Media, mientras que paquetes de producción con equipo técnico oscilan entre $1,200 y $2,500.",
+          answer: `Editar clips propios para redes sociales empieza desde ${usd(SHORT_FORM.perVideoFrom)} por video con Esteban Moreno Media, mientras que paquetes de producción con equipo técnico oscilan entre $1,200 y $2,500.`,
         },
         {
           question: "¿Cuál es la diferencia entre un editor freelance y un estudio de producción en Fort Lauderdale?",
@@ -3507,7 +3507,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "How do you choose a caption style for the viewing context?",
           paragraphs: [
             "Reels, Shorts, and TikTok clips are often watched without sound, but the right subtitle treatment depends on how much the viewer needs to understand. Talking-head clips usually need clean sentence captions so the viewer can follow a complete idea. Food, product, and event reels often work better with short emphasis words that support the visuals instead of repeating every frame.",
-            "For a business account, keep one recognizable type style for recurring content, then adjust weight, placement, and animation speed by format. A menu reel, founder tip, customer walkthrough, and service explanation can share a brand look without using the same caption rhythm.",
+            "For a business account, keep one recognizable type style for recurring content, then adjust weight, placement, and animation speed by format. A menu reel, founder tip, customer walkthrough, and service explanation can share a brand look without using the same caption rhythm. When that recurring work needs a publishing calendar alongside editing, the [Growth monthly social plan](/pricing/growth) explains the monthly setup.",
           ],
           bullets: [
             "Use full sentence captions when spoken information carries the message",

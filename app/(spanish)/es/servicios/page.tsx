@@ -187,6 +187,11 @@ export default function SpanishServicesPage() {
             <Link href="/es/videografia-con-dron-fort-lauderdale" data-cta="servicios_drone_ftl" className="font-medium text-[#9f3c27] underline underline-offset-4">videografía con dron en Fort Lauderdale</Link>.
           </p>
 
+          <p className="mt-3 text-sm leading-6 text-[#252a2d]" data-section="social-media-hub-link">
+            ¿Quieres que alguien maneje tus redes cada mes?{" "}
+            <Link href="/es/manejo-de-redes-sociales-fort-lauderdale-miami" data-cta="servicios_social_media" className="font-medium text-[#9f3c27] underline underline-offset-4">Manejo de redes sociales en Fort Lauderdale y Miami</Link>{" "}
+            planea, escribe, edita y publica en 7 plataformas, grabes tú o grabemos nosotros.
+          </p>
           <p className="mt-3 text-sm leading-6 text-[#252a2d]" data-section="monthly-partner-hub-link">
             ¿Tu empresa publica video cada mes?{" "}
             <Link href="/es/socio-de-video-mensual-sur-de-florida" data-cta="servicios_monthly_partner" className="font-medium text-[#9f3c27] underline underline-offset-4">Un socio de video mensual para empresas</Link>{" "}

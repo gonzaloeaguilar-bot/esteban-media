@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 535,
-  "approvedSitemapUrlSetSha256": "94148466f308ced02c69654ac97965624761ea8888769e9c10237bca415680a9",
+  "approvedSitemapUrlCount": 537,
+  "approvedSitemapUrlSetSha256": "60baab413ece8f70f9fc85d730b8b3c0168fee8640cee21f0fee7674110f080d",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -967,6 +967,19 @@
       "demandEvidence": "Intent gap, not a Search Console signal: the site has single-video, weekly-edit and social-plan offers, a repurposing retainer and a white-label page, but no page answers 'who can be our ongoing video production partner in South Florida' for a company buyer. No GSC query rows are claimed for it. Every figure on the page is read from lib/pricing.ts; there is no company-level price.",
       "followUpDate": "2027-01-04",
       "followUp": "GSC query+page and URL Inspection for both URLs; check that /services/monthly-video-repurposing-retainer and /services/white-label-video-editing-for-agencies did not lose impressions to the new page. Zero impressions on 2027-01-04: keep and add links rather than adding URLs.",
+      "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-06",
+      "url": [
+        "/services/social-media-management-fort-lauderdale-miami",
+        "/es/manejo-de-redes-sociales-fort-lauderdale-miami"
+      ],
+      "orderedBy": "Gonzalo (2026-12-06: yes to building the social media management pages in English and Spanish as a draft PR)",
+      "kind": "new service pair (social media management owner page)",
+      "demandEvidence": "AI-answer intent gap, not a Search Console signal: on 2026-12-06 Google AI Mode listed Esteban 7th as 'custom quote' for 'social media manager that films and edits video for small businesses in Fort Lauderdale' and did not name him for '\u00bfCu\u00e1nto cuesta el manejo de redes sociales con videos para un negocio en Miami?', citing competitor cost pages, while both monthly plans were only published in a block repeated on 44 pages with no owner page (vault-free evidence: /mnt/project-files/esteban-media/geo-question-gaps-2026-12-06.md). No GSC query rows are claimed. Every figure is read from lib/pricing.ts.",
+      "followUpDate": "2027-01-06",
+      "followUp": "GSC query+page and URL Inspection for both URLs; re-ask the two AI Mode questions. Zero impressions on 2027-01-06: keep (owner service) and link from more pages rather than adding URLs.",
       "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
     }
   ],
