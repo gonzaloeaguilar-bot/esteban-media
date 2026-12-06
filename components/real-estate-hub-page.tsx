@@ -92,11 +92,11 @@ const HUB_COPY: Record<
   }
 > = {
   en: {
-    metaTitle: "Real Estate Video, Reels & Listing Media in South Florida",
+    metaTitle: "Real Estate Video in Miami & Fort Lauderdale",
     metaDescription: `Real estate video editing, listing Reels, drone post-production, AI photo enhancement, and monthly content plans in Fort Lauderdale, Miami, and Broward. Editing from ${starterPrice}; monthly plans from ${usd(essentialPlan.price)}/mo.`,
     canonicalPath: "/real-estate",
     eyebrow: "Real Estate Media Hub · South Florida",
-    h1: "Real estate video, Reels, and listing media built for South Florida agents.",
+    h1: "Real estate video in Miami and Fort Lauderdale: Reels, listing media and monthly plans for agents.",
     lead: "Send raw listing walkthroughs for remote Reels editing or schedule scoped on-location shoots across Fort Lauderdale, Coral Gables, Aventura, Sunny Isles, and Miami.",
     priceStrip: `Remote Reels editing from ${starterPrice}/video · Listing photos from ${usd(REAL_ESTATE_MEDIA_PRICES.photoTiers[0])} · Monthly plans from ${usd(essentialPlan.price)}/mo`,
     primaryCta: "Ask about a listing or monthly plan",
@@ -170,6 +170,10 @@ const HUB_COPY: Record<
     faqHeading: "Quick answers for agents, brokers, and teams.",
     faqs: [
       {
+        q: "Who makes real estate video in Miami?",
+        a: `Esteban Moreno Media, based in Fort Lauderdale, edits listing Reels and films property video for agents in Miami-Dade and Broward, in Spanish first with fluent English. Remote editing starts at ${starterPrice} per video and monthly plans at ${usd(essentialPlan.price)}/mo. Published real estate work: AI commercials for DuPont International Realty and Reels from a Davie home tour.`,
+      },
+      {
         q: "Can I send phone footage from a listing walkthrough for remote editing?",
         a: `Yes. Remote Reels editing starts at ${starterPrice} per video (Starter). Send your raw vertical clips, property highlights, and target platform, and Esteban handles pacing, color, audio cleanup, and safe-zone captions.`,
       },
@@ -186,14 +190,14 @@ const HUB_COPY: Record<
         a: "Fort Lauderdale, Broward County, Coral Gables, Brickell, Aventura, Sunny Isles Beach, and surrounding Miami-Dade areas. Remote editing is available nationwide.",
       },
     ],
-    updatedLabel: "Updated November 2026 · Spanish-first & English available",
+    updatedLabel: "Updated December 2026 · Spanish-first & English available",
   },
   es: {
-    metaTitle: "Video Inmobiliario, Reels y Media para Bienes Raíces en South Florida",
+    metaTitle: "Video Inmobiliario en Miami y Fort Lauderdale",
     metaDescription: `Edición de Reels inmobiliarios, edición de video con dron, mejora de fotos con IA y planes mensuales para agentes en Fort Lauderdale y Miami. Edición desde ${starterPrice}; planes desde ${usd(essentialPlan.price)}/mes.`,
     canonicalPath: "/es/bienes-raices",
     eyebrow: "Centro de Media Inmobiliaria · South Florida",
-    h1: "Video inmobiliario, Reels y contenido de propiedades para agentes en South Florida.",
+    h1: "Video inmobiliario en Miami y Fort Lauderdale: Reels, contenido de propiedades y planes mensuales para agentes.",
     lead: "Envía tus clips de recorridos para edición remota de Reels o agenda grabaciones en locación en Fort Lauderdale, Coral Gables, Aventura, Sunny Isles y Miami.",
     priceStrip: `Edición remota desde ${starterPrice}/video · Fotos desde ${usd(REAL_ESTATE_MEDIA_PRICES.photoTiers[0])} · Planes mensuales desde ${usd(essentialPlan.price)}/mes`,
     primaryCta: "Cotizar una propiedad o plan mensual",
@@ -267,6 +271,10 @@ const HUB_COPY: Record<
     faqHeading: "Respuestas directas para agentes y equipos inmobiliarios.",
     faqs: [
       {
+        q: "¿Quién hace video inmobiliario en Miami?",
+        a: `Esteban Moreno Media, con base en Fort Lauderdale, edita Reels de propiedades y graba video inmobiliario para agentes en Miami-Dade y Broward, en español primero y con inglés fluido. La edición remota parte desde ${starterPrice} por video y los planes mensuales desde ${usd(essentialPlan.price)}/mes. Trabajo inmobiliario publicado: comerciales con IA para DuPont International Realty y Reels de un recorrido en Davie.`,
+      },
+      {
         q: "¿Puedo enviar clips grabados con mi celular para edición remota?",
         a: `Sí. La edición remota de Reels empieza en ${starterPrice} por video (paquete Arranque). Envías tus clips verticales y notas de la propiedad, y Esteban se encarga del ritmo, color, audio y subtítulos en zona segura.`,
       },
@@ -283,7 +291,7 @@ const HUB_COPY: Record<
         a: "Fort Lauderdale, Broward, Coral Gables, Brickell, Aventura, Sunny Isles Beach y Miami-Dade. La edición remota está disponible para agentes en todo Estados Unidos.",
       },
     ],
-    updatedLabel: "Actualizado noviembre 2026 · Español primero e inglés disponible",
+    updatedLabel: "Actualizado diciembre 2026 · Español primero e inglés disponible",
   },
 };
 
@@ -395,6 +403,7 @@ export function RealEstateHubPage({ locale }: { locale: Locale }) {
         </Container>
       </section>
 
+      <BuyerAnswer kind="real-estate-video-miami" locale={locale} />
       <BuyerAnswer kind="real-estate-monthly-plan" locale={locale} />
 
       {/* Services grid */}
