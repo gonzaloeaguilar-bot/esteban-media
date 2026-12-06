@@ -15,11 +15,11 @@ import { NicheAnswers } from "@/components/niche-answers";
 import { PublishedProjectProof } from "@/components/published-project-proof";
 import { withNicheService } from "@/lib/niche-answers";
 import { LOSING_QUERY_ANSWERS } from "@/lib/losing-query-answers";
+import { FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 
 export const metadata = buildPageMetadata({
-  title: "Brand Video Production Miami | Bilingual Studio",
-  description:
-    "Brand story videos, founder interviews, and company overview films for Miami businesses. Bilingual EN/ES shoot and edit with web and social cutdowns.",
+  title: `Brand Video Production Miami | From ${usd(FILMING_RATES.halfDay)}`,
+  description: `Brand story videos, founder interviews, and company films in Miami. Filming from ${usd(FILMING_RATES.halfDay)} half day, editing from ${usd(SHORT_FORM.perVideoFrom)}. Bilingual EN/ES production studio.`,
   path: "/services/brand-video-production-miami",
   locale: "en",
 });
@@ -31,9 +31,8 @@ export default function BrandVideoProductionMiamiPage() {
       buildServiceFaqSchema(absoluteUrl("/services/brand-video-production-miami"), PORTED_SERVICE_FAQS["/services/brand-video-production-miami"]),
       ...buildServicePageNodes({
         path: "/services/brand-video-production-miami",
-        name: "Brand Video Production Miami | Bilingual Studio",
-        description:
-          "Brand story videos, founder interviews, and company overview films for Miami businesses. Bilingual EN/ES shoot and edit with web and social cutdowns.",
+        name: `Brand Video Production Miami | From ${usd(FILMING_RATES.halfDay)}`,
+        description: `Brand story videos, founder interviews, and company films in Miami. Filming from ${usd(FILMING_RATES.halfDay)} half day, editing from ${usd(SHORT_FORM.perVideoFrom)}. Bilingual EN/ES production studio.`,
         crumb: "Brand Video Production",
       }),
       {

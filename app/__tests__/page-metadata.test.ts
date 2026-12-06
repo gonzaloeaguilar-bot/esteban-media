@@ -175,10 +175,10 @@ describe("complete page metadata", () => {
     );
 
     expect(metadata.title).toEqual({
-      absolute: "Brand Video Production Miami | Bilingual Studio",
+      absolute: "Brand Video Production Miami | From $500",
     });
     expect(metadata.description).toBe(
-      "Brand story videos, founder interviews, and company overview films for Miami businesses. Bilingual EN/ES shoot and edit with web and social cutdowns.",
+      "Brand story videos, founder interviews, and company films in Miami. Filming from $500 half day, editing from $100. Bilingual EN/ES production studio.",
     );
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);
