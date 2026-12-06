@@ -118,6 +118,7 @@ export function retainerTermsLines(locale: RetainerLocale): string[] {
 
 /** Spanish niche pages that show the monthly plans, and which add-ons each shows. */
 export const SPANISH_RETAINER_PAGES: Record<string, RetainerFocus> = {
+  "manejo-de-redes-sociales-fort-lauderdale-miami": "social",
   "retenedor-mensual-de-reutilizacion-de-video": "social",
   "produccion-masiva-de-video-para-redes-miami": "social",
   "reutilizacion-de-contenido-para-redes-miami": "social",

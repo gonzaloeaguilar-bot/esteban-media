@@ -470,6 +470,7 @@ export type SpanishNicheSection = {
 // Prune follow-up survivors (2026-11-26) read the filming phrase through its own
 // import, kept away from the shared pricing import so an edit there cannot drop it.
 import { filmingHourlyText as survivorFilmingText } from "@/lib/pricing";
+import { RETAINER_ADD_ONS, RETAINER_TERMS, SOCIAL_RETAINERS } from "@/lib/pricing";
 
 export type SpanishNichePage = {
   slug: string;
@@ -1255,7 +1256,103 @@ const nicheWave8Pages: SpanishNichePage[] = [
   },
 ];
 
+
+// Manejo de redes sociales (2026-12-06, ordenado por el dueño). Google AI Mode
+// no nombró a Esteban para "cuánto cuesta el manejo de redes sociales con
+// videos en Miami" aunque los dos planes mensuales ya estaban publicados.
+// Todas las cifras salen de lib/pricing.ts.
+const ES_SOCIAL_YOU = usd(SOCIAL_RETAINERS.youFilm.usd);
+const ES_SOCIAL_WE = usd(SOCIAL_RETAINERS.weFilm.usd);
+const ES_SOCIAL_POSTS = SOCIAL_RETAINERS.youFilm.postsPerMonth.replace("-", " a ");
+const ES_SOCIAL_PLATFORMS = SOCIAL_RETAINERS.youFilm.platforms;
+const ES_SOCIAL_SESSION = SOCIAL_RETAINERS.weFilm.filmingSessionHours;
+const ES_SOCIAL_ADS = usd(RETAINER_ADD_ONS["ad-management"].usd);
+const ES_SOCIAL_INBOX = usd(RETAINER_ADD_ONS["inbox-management"].usd);
+const ES_SOCIAL_EXTRA_ROUND = usd(RETAINER_ADD_ONS["extra-revision-round"].usd);
+const ES_SOCIAL_T = RETAINER_TERMS;
+
+const socialMediaManagementEs: SpanishNichePage = {
+  slug: "manejo-de-redes-sociales-fort-lauderdale-miami",
+  title: "Manejo de redes sociales en Fort Lauderdale y Miami",
+  metadataTitle: "Manejo de Redes Sociales Miami",
+  description: `Manejo de redes sociales para negocios en Fort Lauderdale y Miami, en español: ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas, desde ${ES_SOCIAL_YOU} al mes si grabas tú o desde ${ES_SOCIAL_WE} al mes si grabamos nosotros.`,
+  metaDescription: `Manejo de redes sociales en Fort Lauderdale y Miami: ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas, desde ${ES_SOCIAL_YOU}/mes (grabas tú) o ${ES_SOCIAL_WE}/mes (grabamos).`,
+  eyebrow: "Redes sociales / Fort Lauderdale y Miami",
+  h1: `Manejo de redes sociales en Fort Lauderdale y Miami, desde ${ES_SOCIAL_YOU} al mes.`,
+  lead: `Esteban Moreno Media planea, escribe, edita y publica las redes de tu negocio en español primero, con inglés fluido: ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas. Grabas tú con el teléfono o graba Esteban una vez al mes en tu negocio.`,
+  answerQuestion: "¿Quién maneja las redes sociales de un negocio en Fort Lauderdale o Miami, y cuánto cuesta?",
+  answerFirst: `Esteban Moreno Media maneja las redes sociales de negocios en Fort Lauderdale y Miami desde ${ES_SOCIAL_YOU} al mes si grabas tú, o desde ${ES_SOCIAL_WE} al mes si grabamos nosotros: ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas, escritas, editadas y publicadas por nosotros. Con el plan de ${ES_SOCIAL_YOU} grabas 1 a 2 horas al mes con tu teléfono y nosotros hacemos el resto. Con el plan desde ${ES_SOCIAL_WE}, Esteban graba una sesión al mes de hasta ${ES_SOCIAL_SESSION} horas en hasta 2 lugares de Broward o Miami-Dade. Ambos empiezan con el ${ES_SOCIAL_T.depositPercentOfFirstMonth}% del primer mes por adelantado, duran ${ES_SOCIAL_T.startMonths} meses y luego siguen mes a mes con ${ES_SOCIAL_T.cancelNoticeDays} días de aviso, e incluyen una ronda de cambios por pieza y un reporte mensual. Todo se trabaja en español primero, con inglés fluido.`,
+  keyword: "manejo de redes sociales en Fort Lauderdale y Miami",
+  location: "Fort Lauderdale / Broward / Miami-Dade",
+  availability: "confirmed",
+  icon: Megaphone,
+  bestFor: [
+    "Negocios hispanos que quieren publicar en español sin escribir ni editar ellos mismos.",
+    "Dueños que pueden grabar con el teléfono pero no tienen tiempo de editar ni publicar.",
+    "Negocios que necesitan que alguien grabe en el local una vez al mes.",
+    "Agentes inmobiliarios, restaurantes y servicios locales en Broward y Miami-Dade.",
+  ],
+  scopingQuestions: [
+    "¿En qué plataformas publicas hoy y cuál importa más?",
+    "¿Puedes grabar 1 a 2 horas al mes con tu teléfono, o necesitas que grabemos?",
+    "¿Tus clientes leen en español, en inglés o en ambos?",
+    "¿Quieres sumar anuncios pagados o el manejo completo de mensajes?",
+  ],
+  projectFit:
+    "Para ver trabajo real, revisa el [caso de DuPont International Realty](/es/casos-de-estudio/dupont-ai-commercial), una inmobiliaria del sur de Florida cuyas redes maneja Esteban, y las campañas de redes de [Portosole](/es/casos-de-estudio/portosole) y [Juanchis Burguer](/es/casos-de-estudio/juanchis-burguer). Si solo necesitas la edición de tus clips, mira el [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale). La versión en inglés está en [Social Media Management Fort Lauderdale & Miami](/services/social-media-management-fort-lauderdale-miami).",
+  sections: [
+    {
+      heading: "¿Cuál es la diferencia entre los dos planes mensuales?",
+      paragraphs: [
+        `Quién graba. Con el plan de ${ES_SOCIAL_YOU} al mes grabas 1 a 2 horas al mes con tu teléfono, y Esteban Moreno Media escribe, edita y publica. Con el plan desde ${ES_SOCIAL_WE} al mes, Esteban va a tu negocio para una sesión de grabación al mes, de hasta ${ES_SOCIAL_SESSION} horas y hasta 2 lugares en Broward o Miami-Dade. Ambos entregan ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas.`,
+        `Si solo quieres el plan, el calendario y los videos editados para publicarlos tú, el paquete Crecimiento parte desde ${esGrowthFrom} al mes y no incluye la publicación.`,
+      ],
+    },
+    {
+      heading: "¿Qué no está incluido y cuánto cuesta sumarlo?",
+      paragraphs: [
+        `Los anuncios pagados y el manejo completo de mensajes son extras. La gestión de anuncios de Facebook e Instagram cuesta ${ES_SOCIAL_ADS} al mes, y el presupuesto de anuncios se paga a Meta, no a nosotros. El manejo completo de mensajes, que responde comentarios y mensajes en todas las plataformas de lunes a viernes en 1 día hábil, cuesta ${ES_SOCIAL_INBOX} al mes. Lo que no esté escrito en el plan se cotiza antes de empezar.`,
+      ],
+    },
+    {
+      heading: "¿Cómo se empieza?",
+      paragraphs: [
+        `Con una llamada de descubrimiento de ${ES_SOCIAL_T.discoveryCallMinutes} minutos, sin costo, y luego una cotización escrita. Para empezar se paga el ${ES_SOCIAL_T.depositPercentOfFirstMonth}% del primer mes por adelantado, que forma parte del mes uno. Los planes empiezan con ${ES_SOCIAL_T.startMonths} meses y después siguen mes a mes, con ${ES_SOCIAL_T.cancelNoticeDays} días de aviso para terminar.`,
+      ],
+    },
+    {
+      heading: "¿A quién le maneja las redes Esteban Moreno Media?",
+      paragraphs: [
+        `DuPont International Realty, una inmobiliaria del sur de Florida, es un cliente cuyas redes maneja Esteban; su Reel del jet ski hecho con IA tuvo 3,157 vistas en Instagram, 2,071 cuentas alcanzadas y 25 compartidos en la cuenta de DuPont (Metricool, leído el 26 de noviembre de 2026). El perfil público de Google Business tiene ${googleReviewSnapshot.reviewCount} reseñas con ${String(googleReviewSnapshot.rating).replace(".", ",")} de calificación.`,
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "¿Cuánto cuesta el manejo de redes sociales en Miami?",
+      answer: `Con Esteban Moreno Media, desde ${ES_SOCIAL_YOU} al mes si grabas tú con el teléfono, o desde ${ES_SOCIAL_WE} al mes si Esteban graba una sesión al mes. Ambos incluyen ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas.`,
+    },
+    {
+      question: "¿Graban en mi negocio?",
+      answer: `Sí, con el plan desde ${ES_SOCIAL_WE} al mes: una sesión al mes, de hasta ${ES_SOCIAL_SESSION} horas y hasta 2 lugares en Broward o Miami-Dade.`,
+    },
+    {
+      question: "¿Hay contrato?",
+      answer: `Los planes empiezan con ${ES_SOCIAL_T.startMonths} meses y luego siguen mes a mes con ${ES_SOCIAL_T.cancelNoticeDays} días de aviso. Se paga el ${ES_SOCIAL_T.depositPercentOfFirstMonth}% del primer mes por adelantado, que forma parte del mes uno.`,
+    },
+    {
+      question: "¿Cuántas rondas de cambios incluye?",
+      answer: `Una ronda de cambios por video y publicación. Envía todos los cambios juntos en una lista; una ronda extra cuesta ${ES_SOCIAL_EXTRA_ROUND}.`,
+    },
+    {
+      question: "¿También manejan anuncios pagados?",
+      answer: `Como extra: la gestión de anuncios de Facebook e Instagram cuesta ${ES_SOCIAL_ADS} al mes, y el presupuesto se paga directamente a Meta.`,
+    },
+  ],
+};
+
 export const spanishNichePages: SpanishNichePage[] = [
+  socialMediaManagementEs,
   {
     slug: "edicion-de-video-para-creadores-de-comida-y-lugares-miami",
     title: "Creadores de comida y lugares",
@@ -10220,6 +10317,11 @@ const DRONE_FTL_EN = "/services/drone-videography-fort-lauderdale";
 const DRONE_FTL_ES = "/es/videografia-con-dron-fort-lauderdale";
 languageAlternatesRaw[DRONE_FTL_EN] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
 languageAlternatesRaw[DRONE_FTL_ES] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
+
+const SOCIAL_EN = "/services/social-media-management-fort-lauderdale-miami";
+const SOCIAL_ES = "/es/manejo-de-redes-sociales-fort-lauderdale-miami";
+languageAlternatesRaw[SOCIAL_EN] = { "en-US": SOCIAL_EN, "es-US": SOCIAL_ES, "x-default": SOCIAL_EN };
+languageAlternatesRaw[SOCIAL_ES] = { "en-US": SOCIAL_EN, "es-US": SOCIAL_ES, "x-default": SOCIAL_EN };
 
 const PARTNER_EN = "/services/monthly-video-partner-south-florida";
 const PARTNER_ES = "/es/socio-de-video-mensual-sur-de-florida";

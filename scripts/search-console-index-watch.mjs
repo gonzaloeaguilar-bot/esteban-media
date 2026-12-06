@@ -67,6 +67,9 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/services/ai-coaching",
   "https://estebanmorenomedia.com/es/coaching-de-ia",
   "https://estebanmorenomedia.com/es/videografia-con-dron-fort-lauderdale",
+  // Social media management owner pair (2026-12-06); recheck 2027-01-06.
+  "https://estebanmorenomedia.com/services/social-media-management-fort-lauderdale-miami",
+  "https://estebanmorenomedia.com/es/manejo-de-redes-sociales-fort-lauderdale-miami",
   // Company-level monthly video partner pair (2026-12-03); recheck 2027-01-04.
   "https://estebanmorenomedia.com/services/monthly-video-partner-south-florida",
   "https://estebanmorenomedia.com/es/socio-de-video-mensual-sur-de-florida",
