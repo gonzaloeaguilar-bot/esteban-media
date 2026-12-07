@@ -1,6 +1,7 @@
 import { resolveMergedPath } from "@/lib/consolidation";
 import { eventLanguageAlternates } from "@/lib/events";
 import { packageRoutes } from "@/lib/package-routes";
+import { CREATOR_LANE_PAIRS } from "@/lib/creator-lane-pages";
 
 export const pairedLanguageRoutes: Record<string, string> = {
   ...Object.fromEntries(Object.values(packageRoutes).map((route) => [route.en, route.es])),
@@ -10,6 +11,7 @@ export const pairedLanguageRoutes: Record<string, string> = {
       .filter(([path]) => !path.startsWith("/es"))
       .map(([path, langs]) => [path, langs["es-US"]]),
   ),
+  ...CREATOR_LANE_PAIRS,
   "/": "/es",
   "/services": "/es/servicios",
   "/real-estate": "/es/bienes-raices",

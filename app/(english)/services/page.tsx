@@ -237,6 +237,27 @@ export default function ServicesPage() {
                     "Posts planned, written, edited and published on 7 platforms, whether you film on your phone or we film.",
                 },
                 {
+                  href: "/services/how-much-does-a-youtube-editor-cost",
+                  title: "See what a YouTube editor costs",
+                  detail:
+                    "Prices by video length, subtitles and changes, for creators and new channels. Also: who can help you start a channel.",
+                },
+                {
+                  href: "/services/podcast-video-editing",
+                  title: "Edit a podcast for YouTube and clips",
+                  detail: "Episode and clip prices, with filming if you need it.",
+                },
+                {
+                  href: "/services/church-video-editing",
+                  title: "Turn sermons into clips",
+                  detail: "Church video editing from a short clip to a weekly rhythm.",
+                },
+                {
+                  href: "/services/conference-recap-video",
+                  title: "Get a conference recap video",
+                  detail: "Filming, a highlight recap and speaker clips for a South Florida event.",
+                },
+                {
                   href: "/services/monthly-video-partner-south-florida",
                   title: "Hire an ongoing video partner for your company",
                   detail:

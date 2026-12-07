@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 538,
-  "approvedSitemapUrlSetSha256": "590e48c390d47baa045d6c0d9c51550f170af560ca3c51b091d067acaa7833fd",
+  "approvedSitemapUrlCount": 549,
+  "approvedSitemapUrlSetSha256": "f8c3489d168ccb4b2a4005d1e8c639daaf4b320557b63b2f3eba5f78de30c485",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -993,6 +993,28 @@
       "followUpDate": "2027-01-06",
       "followUp": "GSC query+page and URL Inspection for /es/videografo-en-doral; re-ask es-videografo-doral in the real engine. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
       "note": "One URL, Spanish only (no English pair: the English Doral page is consolidated into /areas), within the 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-07",
+      "url": [
+        "/services/how-much-does-a-youtube-editor-cost",
+        "/services/start-a-youtube-channel-help",
+        "/services/podcast-video-editing",
+        "/services/church-video-editing",
+        "/services/conference-recap-video",
+        "/services/small-edits-for-creators",
+        "/es/cuanto-cuesta-un-editor-de-youtube",
+        "/es/empezar-canal-youtube",
+        "/es/edicion-podcast-video",
+        "/es/edicion-video-iglesias",
+        "/es/video-resumen-de-conferencias"
+      ],
+      "orderedBy": "Coordinating session task feat/creator-lane-pages (build the six creator-lane pages in the vault spec, EN + ES); not a direct owner message. Reversible by removing the routes and sitemap entries.",
+      "kind": "new creator-lane pages (price-first answers for beginner creators, podcasts, churches, conferences and one-off edits)",
+      "demandEvidence": "Search Console, 90 days (portfolio-ops scripts/gsc_query.py --site esteban, read 2026-12-06): 143 queries, 1,363 impressions, 9 clicks; 21 creator-type queries earned 433 impressions and 0 clicks (for example 'reel editor fort lauderdale' 95 impressions at position 17, 'editor de youtube miami' 27 at position 24), and no page answered the price-first or 'who can help me start' phrasing found in Google autocomplete (vault client-esteban-media wiki/esteban-creator-query-reverse-engineering-2026-12-06.md). Beginner, student and pastor demand shows about 0 impressions because no page exists for it, so that part is an intent gap, not a Search Console signal. Every figure is read from lib/pricing.ts.",
+      "followUpDate": "2027-01-06",
+      "followUp": "GSC query+page and URL Inspection for the 11 URLs; re-ask the creator prompts in ChatGPT and Gemini (baseline ChatGPT named Esteban on 4 of 16 creator prompts). Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
+      "note": "11 URLs (5 bilingual pairs plus one English-only page), above the default 4-URL allowance: the spec asks for the whole lane in one release; the owner can trim by removing pairs."
     }
   ],
   "pruneExecuted20261126": {

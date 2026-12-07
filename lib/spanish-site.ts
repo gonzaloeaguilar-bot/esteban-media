@@ -472,6 +472,7 @@ export type SpanishNicheSection = {
 import { filmingHourlyText as survivorFilmingText } from "@/lib/pricing";
 import { SUBTITLING_PRICES } from "@/lib/pricing";
 import { RETAINER_ADD_ONS, RETAINER_TERMS, SOCIAL_RETAINERS } from "@/lib/pricing";
+import { CREATOR_LANE_PAIRS, creatorEsPages } from "@/lib/creator-lane-pages";
 
 export type SpanishNichePage = {
   slug: string;
@@ -1355,8 +1356,17 @@ const socialMediaManagementEs: SpanishNichePage = {
   ],
 };
 
+// Creator-lane pages (2026-12-07): content lives in lib/creator-lane-pages.ts.
+const creatorLaneEs: SpanishNichePage[] = creatorEsPages.map(({ dive: _dive, ...page }) => ({
+  ...page,
+  location: "Fort Lauderdale / Broward / Miami-Dade / Remoto",
+  availability: "confirmed" as const,
+  icon: Video,
+}));
+
 export const spanishNichePages: SpanishNichePage[] = [
   socialMediaManagementEs,
+  ...creatorLaneEs,
   {
     slug: "edicion-de-video-para-creadores-de-comida-y-lugares-miami",
     title: "Creadores de comida y lugares",
@@ -10377,6 +10387,12 @@ const PARTNER_EN = "/services/monthly-video-partner-south-florida";
 const PARTNER_ES = "/es/socio-de-video-mensual-sur-de-florida";
 languageAlternatesRaw[PARTNER_EN] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, "x-default": PARTNER_EN };
 languageAlternatesRaw[PARTNER_ES] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, "x-default": PARTNER_EN };
+
+// Creator-lane pairs (2026-12-07), from lib/creator-lane-pages.ts.
+for (const [en, es] of Object.entries(CREATOR_LANE_PAIRS)) {
+  languageAlternatesRaw[en] = { "en-US": en, "es-US": es, "x-default": en };
+  languageAlternatesRaw[es] = { "en-US": en, "es-US": es, "x-default": en };
+}
 
 export const languageAlternates: Record<string, Record<string, string>> =
   Object.fromEntries(

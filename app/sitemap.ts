@@ -169,6 +169,13 @@ export const sitemapRoutes = [
   { path: "/es/videografia-con-dron-fort-lauderdale", priority: 0.8 },
   { path: "/services/monthly-video-partner-south-florida", priority: 0.85 },
   { path: "/services/social-media-management-fort-lauderdale-miami", priority: 0.85 },
+  // Creator-lane pages (2026-12-07).
+  { path: "/services/how-much-does-a-youtube-editor-cost", priority: 0.85 },
+  { path: "/services/start-a-youtube-channel-help", priority: 0.85 },
+  { path: "/services/podcast-video-editing", priority: 0.85 },
+  { path: "/services/church-video-editing", priority: 0.85 },
+  { path: "/services/conference-recap-video", priority: 0.85 },
+  { path: "/services/small-edits-for-creators", priority: 0.85 },
   { path: "/es/socio-de-video-mensual-sur-de-florida", priority: 0.8 },
   { path: "/services/sportfishing-videographer-miami", priority: 0.85 },
   { path: "/services/hair-restoration-video-miami", priority: 0.85 },
