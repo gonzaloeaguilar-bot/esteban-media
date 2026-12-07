@@ -65,12 +65,14 @@ describe("confirmed lead instrumentation", () => {
       lead_source: "contact",
       locale: "en",
       found_via: "chatgpt",
+      lead_source_self_reported: "chatgpt",
     });
     expect(gtag).toHaveBeenNthCalledWith(2, "event", "contact_intent", {
       contact_method: "form_submit",
       lead_source: "contact",
       locale: "en",
       found_via: "chatgpt",
+      lead_source_self_reported: "chatgpt",
     });
     for (const event of gtag.mock.calls) {
       expect(Object.keys(event[2] as object)).not.toContain("found_query");

@@ -510,39 +510,36 @@ describe("bilingual practical guides", () => {
     expect(esGuide).toBeDefined();
     if (!enGuide || !esGuide) return;
 
-    expect(enGuide.sections).toHaveLength(5);
-    expect(esGuide.sections).toHaveLength(5);
-    expect(enGuide.faqs).toHaveLength(4);
-    expect(esGuide.faqs).toHaveLength(4);
+    // 2026-12-06 (owner order): rewritten to answer "Should I use AI to make my
+    // own videos or hire someone?" answer-first, with published prices only.
+    expect(enGuide.sections).toHaveLength(6);
+    expect(esGuide.sections).toHaveLength(6);
+    expect(enGuide.faqs).toHaveLength(5);
+    expect(esGuide.faqs).toHaveLength(5);
 
     const enProse = JSON.stringify(enGuide.sections);
     const esProse = JSON.stringify(esGuide.sections);
 
-    expect(enProse).toContain(
-      "Where do automated AI video tools save time in post-production?",
-    );
-    expect(enProse).toContain(
-      "Where do automated tools struggle with pacing, emotion and context?",
-    );
-    expect(enProse).toContain("/portfolio/my-dler");
-    expect(enProse).toContain("/services/short-form-video-editor-miami");
-    expect(enProse).toContain("/services/ai-product-photography-miami");
-    expect(enProse).toContain("/guides/how-to-choose-a-video-editor-in-miami");
-    expect(enProse).toContain("/assessment");
-    expect(enProse).toContain("/contact");
+    expect(enGuide.answer.startsWith("Use AI tools yourself when")).toBe(true);
+    expect(esGuide.answer.startsWith("Usa herramientas de IA tú mismo cuando")).toBe(true);
+    expect(enProse).toContain("When is doing it yourself enough?");
+    expect(enProse).toContain("When is it worth hiring someone?");
+    expect(enProse).toContain("/case-studies/ai-edit-prep-reel");
+    expect(enProse).toContain("/guides/local-editor-vs-fiverr-vs-agency-miami");
+    expect(enProse).toContain("/guides/video-editor-vs-videographer");
+    expect(enProse).toContain("/services/reels-editor-fort-lauderdale");
+    expect(enProse).toContain("/services/social-media-management-fort-lauderdale-miami");
+    expect(enProse).toContain("/real-estate");
 
-    expect(esProse).toContain(
-      "¿Dónde ahorran tiempo las herramientas automatizadas de IA?",
-    );
-    expect(esProse).toContain(
-      "¿Dónde falla el software automatizado en narrativa, emoción y contexto?",
-    );
-    expect(esProse).toContain("/es/portafolio/my-dler");
-    expect(esProse).toContain("/es/editor-de-video-corto-para-redes-miami");
-    expect(esProse).toContain("/es/fotografia-de-producto-con-ia-miami");
-    expect(esProse).toContain("/es/guias/como-elegir-un-editor-de-video-en-miami");
-    expect(esProse).toContain("/es/evaluacion");
-    expect(esProse).toContain("/es/contacto");
+    expect(esProse).toContain("¿Cuándo basta con hacerlo tú mismo?");
+    expect(esProse).toContain("¿Cuándo conviene contratar a alguien?");
+    expect(esProse).toContain("/es/guias/editor-de-video-vs-videografo");
+    expect(esProse).toContain("/es/guias/editor-local-vs-fiverr-vs-agencia-miami");
+    expect(esProse).toContain("/es/casos-de-estudio/ai-edit-prep-reel");
+    expect(esProse).toContain("/es/guias/editor-local-vs-fiverr-vs-agencia-miami");
+    expect(esProse).toContain("/es/editor-de-reels-fort-lauderdale");
+    expect(esProse).toContain("/es/manejo-de-redes-sociales-fort-lauderdale-miami");
+    expect(esProse).toContain("/es/bienes-raices");
 
     for (const guide of [enGuide, esGuide]) {
       const structuredData = buildGuideStructuredData(guide);

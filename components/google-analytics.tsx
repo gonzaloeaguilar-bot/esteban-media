@@ -2,6 +2,7 @@ import Script from "next/script";
 
 import sitemap from "@/app/sitemap";
 import { NOINDEX_DECISIONS } from "@/lib/consolidation";
+import { FirstTouchCapture } from "@/components/first-touch-capture";
 import { buildGoogleAnalyticsScript } from "@/lib/google-analytics-script";
 import { site } from "@/lib/site";
 
@@ -22,6 +23,7 @@ export function GoogleAnalytics() {
 
   return (
     <>
+      <FirstTouchCapture />
       <Script
         id="google-tag-loader"
         src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`}
