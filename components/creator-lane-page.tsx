@@ -6,6 +6,8 @@ import { creatorEnPages, type CreatorDive, type CreatorEnPage } from "@/lib/crea
 import { smbEnPages } from "@/lib/smb-lane-pages";
 import { sfEnPages } from "@/lib/spanish-first-lane-pages";
 import { buildPageMetadata } from "@/lib/site-metadata";
+import { ToolLinks } from "@/components/tool-answer-page";
+import { TOOL_LINKS_BY_PATH } from "@/lib/tool-answer-pages";
 
 export function creatorPage(path: string): CreatorEnPage {
   const page = [...creatorEnPages, ...smbEnPages, ...sfEnPages].find((p) => p.path === path);
@@ -71,6 +73,11 @@ export function CreatorDiveBlock({ dive, path, locale }: { dive: CreatorDive; pa
           </div>
         </Container>
       </section>
+      <Container size="xl">
+        <div className="mx-auto max-w-4xl pb-4">
+          <ToolLinks links={TOOL_LINKS_BY_PATH[path] ?? []} locale={locale} />
+        </div>
+      </Container>
       <ServiceDeepDive id={dive.id} title={dive.title} destinations={dive.destinations} sections={dive.sections} />
     </>
   );

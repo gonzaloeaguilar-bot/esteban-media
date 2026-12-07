@@ -3481,13 +3481,15 @@ const guidePairs: readonly GuidePair[] = [
     en: {
       slug: "best-caption-styles-for-instagram-reels",
       // 2026-10-28: 124 impressions at position 8.6 in the 28-day brief, 0 clicks.
-      metadataTitle: "Style Captions for Reel Readability",
+      // 2026-12-07: 255 impressions, position 8.4, 3 clicks (28 days to 2026-12-05). The title now carries the
+      // observed query phrase whole; the description names what the page contains (a worked restaurant Reel).
+      metadataTitle: "How to Style Captions for Better Readability on Instagram Reels",
       title: "Best Instagram Reel caption styles for readable subtitles",
       // Round 7 (2026-10-14): top gainer in GSC this week (26 impressions at
       // 8.8, was 11; 0 clicks) with a description that answered nothing. Meta
       // only; the copy below is unchanged.
       metaDescription:
-        "Style Instagram Reel captions for better readability: bold sans-serif, two short lines, high contrast, in the safe area. Sample included.",
+        "Style Instagram Reel captions for better readability: heavy sans-serif, two short lines, in the safe area. Worked restaurant Reel example.",
       description:
         "Explore word-by-word highlighted captions, safe zone margins, and typographic styles for maximum social video engagement.",
       eyebrow: "Subtitles / Social Reels",
@@ -3571,7 +3573,10 @@ const guidePairs: readonly GuidePair[] = [
     },
     es: {
       slug: "mejores-estilos-de-subtitulos-para-reels",
-      metadataTitle: "Estilos de subtítulos para Reels",
+      // 2026-12-07: 42 impressions, position 7.5, 0 clicks (28 days to 2026-12-05).
+      metadataTitle: "Cómo hacer subtítulos legibles para Reels de Instagram",
+      metaDescription:
+        "Cinco pasos para subtítulos de Reels que se leen en el celular: borrador automático, corrección, líneas cortas, zona segura y prueba sin sonido.",
       title: "Qué estilo de subtítulos usar en Reels: legibilidad, ritmo y zona segura",
       description:
         "Elige subtítulos para Reels que se lean en celular: frases completas o palabras clave, contraste suficiente y una zona segura que no tape la interfaz.",

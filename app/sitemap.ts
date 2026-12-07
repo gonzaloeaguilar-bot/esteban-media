@@ -25,6 +25,7 @@ import { languageAlternates, spanishRoutes } from "@/lib/spanish-site";
 import { contentDateFor } from "@/lib/content-dates";
 import { absoluteUrl } from "@/lib/site";
 import { restaurantIgStudyPaths } from "@/lib/restaurant-ig-study";
+import { TOOL_EN_PATHS, TOOL_ES_PATHS } from "@/lib/tool-answer-pages";
 
 /**
  * The 2026-10-10 inventory additions, both languages: six growth-system pairs,
@@ -169,6 +170,8 @@ export const sitemapRoutes = [
   { path: "/es/videografia-con-dron-fort-lauderdale", priority: 0.8 },
   { path: "/services/monthly-video-partner-south-florida", priority: 0.85 },
   { path: "/services/social-media-management-fort-lauderdale-miami", priority: 0.85 },
+  // Tool-answer pages (2026-12-07): four free tools, EN + ES.
+  ...[...TOOL_EN_PATHS, ...TOOL_ES_PATHS].map((path) => ({ path, priority: 0.75 })),
   // Creator-lane pages (2026-12-07).
   { path: "/services/how-much-does-a-youtube-editor-cost", priority: 0.85 },
   { path: "/services/start-a-youtube-channel-help", priority: 0.85 },

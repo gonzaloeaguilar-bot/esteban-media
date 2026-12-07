@@ -473,6 +473,7 @@ import { filmingHourlyText as survivorFilmingText } from "@/lib/pricing";
 import { SUBTITLING_PRICES } from "@/lib/pricing";
 import { RETAINER_ADD_ONS, RETAINER_TERMS, SOCIAL_RETAINERS } from "@/lib/pricing";
 import { CREATOR_LANE_PAIRS, creatorEsPages } from "@/lib/creator-lane-pages";
+import { TOOL_PAGE_PAIRS } from "@/lib/tool-answer-pages";
 import { SMB_LANE_PAIRS, smbEsPages } from "@/lib/smb-lane-pages";
 import { SF_LANE_PAIRS, sfEsPages } from "@/lib/spanish-first-lane-pages";
 
@@ -10389,6 +10390,12 @@ const PARTNER_EN = "/services/monthly-video-partner-south-florida";
 const PARTNER_ES = "/es/socio-de-video-mensual-sur-de-florida";
 languageAlternatesRaw[PARTNER_EN] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, "x-default": PARTNER_EN };
 languageAlternatesRaw[PARTNER_ES] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, "x-default": PARTNER_EN };
+
+// Tool-answer pairs (2026-12-07), from lib/tool-answer-pages.ts.
+for (const [en, es] of Object.entries(TOOL_PAGE_PAIRS)) {
+  languageAlternatesRaw[en] = { "en-US": en, "es-US": es, "x-default": en };
+  languageAlternatesRaw[es] = { "en-US": en, "es-US": es, "x-default": en };
+}
 
 // Creator-lane pairs (2026-12-07), from lib/creator-lane-pages.ts.
 for (const [en, es] of Object.entries({ ...CREATOR_LANE_PAIRS, ...SMB_LANE_PAIRS, ...SF_LANE_PAIRS })) {
