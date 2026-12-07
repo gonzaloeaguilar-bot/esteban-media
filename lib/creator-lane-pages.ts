@@ -407,7 +407,7 @@ export const creatorEnPages: CreatorEnPage[] = [
     craftHeading: "What church video editing includes.",
     craft: [
       { title: "Clips that stand alone", detail: "A passage that makes sense without the build-up is cut into a short video under a minute, with captions so it can be watched without sound." },
-      { title: "Respect for the room", detail: "The edit favors the pulpit and the stage and leaves out identifiable members, especially children, unless the church has permission." },
+      { title: "Respect for the room", detail: "The edit favors the pulpit and the stage and follows the church's decisions about showing members, especially children." },
       { title: "Your language, written correctly", detail: "Captions in Spanish, English or both, with Bible references written out correctly." },
     ],
     depthHeading: "How church video editing works.",
@@ -422,7 +422,7 @@ export const creatorEnPages: CreatorEnPage[] = [
       },
       {
         question: "Who approves the clips, and what about music?",
-        body: `The pastor or the media team approves the selection and every clip before it goes out. Songs performed in a service are often under copyright, and the licence to post them online is the church's to hold and confirm; when that is unclear, the clips focus on the spoken message. People who did not agree to be on social media, especially children, are left out of the edit unless the church has permission. These choices follow the church's decisions, and Esteban flags anything that looks unclear before a clip is finished. Ask your media team to name who gives final approval, so every clip goes through a single decision and nothing is posted before the pastor has seen it.`,
+        body: `The pastor or the media team approves the selection and every clip before it goes out. Songs performed in a service are often under copyright, and the licence to post them online is the church's to hold and confirm; when that is unclear, the clips focus on the spoken message. People who did not agree to be on social media, especially children, are left out of the edit unless the church has permission. These choices follow the church's decisions. Ask your media team to name who gives final approval, so every clip goes through a single decision and nothing is posted before the pastor has seen it.`,
       },
     ],
     faqHeading: "Questions before a church sends a recording.",
@@ -461,7 +461,7 @@ export const creatorEnPages: CreatorEnPage[] = [
       destinations: "Files, passages, approvals and permissions",
       sections: [
         { heading: "What should the media team send?", paragraphs: ["The highest-quality file you have: the original camera or livestream recording, with the soundboard audio if possible. Add the date, the sermon title and the timestamps or passages the pastor wants considered. If several services are recorded, say which one is the main version so the clips come from the clearest take."] },
-        { heading: "How does approval work?", paragraphs: ["Esteban sends the selected moments and the first cuts. The pastor or media team approves them or sends one list of changes. Nothing is published by Esteban; the church posts the clips on its own accounts."] },
+        { heading: "How does approval work?", paragraphs: ["Esteban sends the selected moments and the first cuts. The pastor or media team approves them or sends one list of changes. The church decides what is posted and posts the clips on its own accounts."] },
       ],
     },
   },
@@ -495,7 +495,7 @@ export const creatorEnPages: CreatorEnPage[] = [
       },
       {
         question: "When will I get the recap?",
-        body: `The delivery date is set in the written quote, because it depends on the size of the event and how many clips you want. Plan on at least ${F.minDays} days for a standard single edit. If you need it sooner, rush delivery in 24 to 48 hours adds ${F.rushPercent}% to the project total and is confirmed in writing before the event. Send the event date, the venue and the list of speakers early, so the schedule and the filming positions can be agreed before the day. Ask for the delivery date in the quote and confirm who approves the recap on your side, so the posting plan for your sponsors and speakers is settled before the event.`,
+        body: `The delivery date is set in the written quote, because it depends on the size of the event and how many clips you want. If you need it sooner, rush delivery in 24 to 48 hours adds ${F.rushPercent}% to the project total and is confirmed in writing before the event. Send the event date, the venue and the list of speakers early, so the schedule and the filming positions can be agreed before the day. Ask for the delivery date in the quote and confirm who approves the recap on your side, so the posting plan for your sponsors and speakers is settled before the event.`,
       },
     ],
     faqHeading: "Questions from conference organizers.",
@@ -629,7 +629,7 @@ export const creatorEsPages: CreatorEsPage[] = [
     lead: `Esteban Moreno Media edita videos de YouTube según su duración final y videos cortos verticales desde ${F.from}. Aquí está lo que cambia el precio.`,
     keyword: "cuánto cuesta un editor de YouTube",
     answerQuestion: "¿Cuánto cuesta contratar a un editor de video para YouTube?",
-    answerFirst: `Esteban Moreno Media edita videos de YouTube según su duración final: ${F.yt1} por ${F.yt1MinEs} minutos, ${F.yt2} por ${F.yt2MinEs} minutos y ${F.yt3} por ${F.yt3MinEs} minutos. Lo que pasa de ${F.ytMaxMinutes} minutos se cotiza. Un video corto vertical para Shorts, Reels o TikTok empieza en ${F.from}, y los subtítulos cuestan ${F.sub} por video corto. Cada edición incluye una ronda de cambios. La edición es remota, así que puedes estar en cualquier lugar; Esteban graba en persona en Broward y Miami-Dade. Habla español primero y también inglés con fluidez, y los títulos y subtítulos pueden ir en español, inglés o ambos.`,
+    answerFirst: `Esteban Moreno Media edita videos de YouTube según su duración final: ${F.yt1} por ${F.yt1MinEs} minutos, ${F.yt2} por ${F.yt2MinEs} minutos y ${F.yt3} por ${F.yt3MinEs} minutos. Lo que pasa de ${F.ytMaxMinutes} minutos se cotiza. Un video corto vertical para Shorts, Reels o TikTok empieza en ${F.from}, y los subtítulos cuestan ${F.sub} por video corto. Cada edición incluye una ronda de cambios. La edición es remota, así que puedes estar en cualquier lugar; Esteban graba en persona en Broward y Miami-Dade. Es bilingüe y habla inglés con fluidez, y los títulos y subtítulos pueden ir en español, inglés o ambos.`,
     bestFor: [
       "Creadores que ya graban y quieren saber el precio antes de escribir.",
       "Canales que publican videos de YouTube de 2 a 15 minutos.",
@@ -691,7 +691,7 @@ export const creatorEsPages: CreatorEsPage[] = [
     lead: `Esteban Moreno Media te ayuda en tres tamaños: edición desde ${F.from} por video, plan mensual desde ${F.growth} y grabación desde ${F.half}.`,
     keyword: "cómo empezar un canal de YouTube desde cero",
     answerQuestion: "¿Quién puede ayudarme a empezar un canal de YouTube?",
-    answerFirst: `Esteban Moreno Media te ayuda a empezar un canal de YouTube en tres tamaños. Tú grabas y Esteban edita, desde ${F.from} por video corto o ${F.yt1} por un video de YouTube de 2 a 5 minutos. Esteban planea y edita contigo un mes de contenido, desde ${F.growth} al mes. O Esteban te graba, desde ${F.half} por medio día. La edición es remota, así que puedes estar en cualquier lugar; la grabación es en persona en Broward y Miami-Dade. Habla español primero y también inglés con fluidez. Nadie puede prometer vistas ni suscriptores, y esta página tampoco: te deja un canal que publica con constancia y con videos que se ven terminados.`,
+    answerFirst: `Esteban Moreno Media te ayuda a empezar un canal de YouTube en tres tamaños. Tú grabas y Esteban edita, desde ${F.from} por video corto o ${F.yt1} por un video de YouTube de 2 a 5 minutos. Esteban planea y edita contigo un mes de contenido, desde ${F.growth} al mes. O Esteban te graba, desde ${F.half} por medio día. La edición es remota, así que puedes estar en cualquier lugar; la grabación es en persona en Broward y Miami-Dade. Es bilingüe y habla inglés con fluidez. Nadie puede prometer vistas ni suscriptores, y esta página tampoco: te deja un canal que publica con constancia y con videos que se ven terminados.`,
     bestFor: [
       "Personas que quieren abrir un canal y no saben por dónde empezar.",
       "Quien ya tiene ideas pero no tiene tiempo de editar.",
@@ -844,7 +844,7 @@ export const creatorEsPages: CreatorEsPage[] = [
       {
         heading: "¿Quién aprueba los clips y qué pasa con la música?",
         paragraphs: [
-          `El pastor o el equipo de medios aprueba la selección y cada clip antes de que salga. Las canciones interpretadas en un servicio suelen tener derechos de autor, y la licencia para publicarlas en línea le corresponde a la iglesia confirmarla; cuando no está claro, los clips se centran en el mensaje hablado. Las personas que no aceptaron aparecer en redes, sobre todo los niños, se dejan fuera de la edición salvo que la iglesia tenga permiso. Estas decisiones siguen a la iglesia, y Esteban avisa de lo que parezca dudoso antes de terminar un clip. Pide al equipo de medios que nombre a una persona con la aprobación final, para que cada clip pase por una sola decisión y nada se publique antes de que el pastor lo vea.`,
+          `El pastor o el equipo de medios aprueba la selección y cada clip antes de que salga. Las canciones interpretadas en un servicio suelen tener derechos de autor, y la licencia para publicarlas en línea le corresponde a la iglesia confirmarla; cuando no está claro, los clips se centran en el mensaje hablado. Las personas que no aceptaron aparecer en redes, sobre todo los niños, se dejan fuera de la edición salvo que la iglesia tenga permiso. Estas decisiones siguen a la iglesia. Pide al equipo de medios que nombre a una persona con la aprobación final, para que cada clip pase por una sola decisión y nada se publique antes de que el pastor lo vea.`,
         ],
       },
     ],
@@ -860,7 +860,7 @@ export const creatorEsPages: CreatorEsPage[] = [
       destinations: "Archivos, pasajes, aprobaciones y permisos",
       sections: [
         { heading: "¿Qué debe enviar el equipo de medios?", paragraphs: ["El archivo de mayor calidad que tengan: la grabación original de cámara o de la transmisión, con el audio de la consola si es posible. Agreguen la fecha, el título de la prédica y los tiempos o pasajes que el pastor quiere considerar. Si se graban varios servicios, digan cuál es la versión principal para que los clips salgan de la toma más clara."] },
-        { heading: "¿Cómo funciona la aprobación?", paragraphs: ["Esteban envía los momentos elegidos y los primeros cortes. El pastor o el equipo de medios los aprueba o envía una lista de cambios. Esteban no publica nada; la iglesia sube los clips en sus propias cuentas."] },
+        { heading: "¿Cómo funciona la aprobación?", paragraphs: ["Esteban envía los momentos elegidos y los primeros cortes. El pastor o el equipo de medios los aprueba o envía una lista de cambios. La iglesia decide qué se publica y sube los clips en sus propias cuentas."] },
       ],
     },
   },
@@ -906,7 +906,7 @@ export const creatorEsPages: CreatorEsPage[] = [
       {
         heading: "¿Cuándo recibo el resumen?",
         paragraphs: [
-          `La fecha de entrega se fija en la cotización escrita, porque depende del tamaño del evento y de cuántos clips quieras. Cuenta con al menos ${F.minDays} días para una edición estándar. Si lo necesitas antes, la entrega urgente en 24 a 48 horas suma ${F.rushPercent}% al total del proyecto y se confirma por escrito antes del evento. Envía temprano la fecha, el lugar y la lista de oradores, para acordar el horario y las posiciones de grabación antes del día. Pide la fecha de entrega en la cotización y confirma quién aprueba el resumen de tu lado, para dejar resuelto el plan de publicación para patrocinadores y oradores antes del evento.`,
+          `La fecha de entrega se fija en la cotización escrita, porque depende del tamaño del evento y de cuántos clips quieras. Si lo necesitas antes, la entrega urgente en 24 a 48 horas suma ${F.rushPercent}% al total del proyecto y se confirma por escrito antes del evento. Envía temprano la fecha, el lugar y la lista de oradores, para acordar el horario y las posiciones de grabación antes del día. Pide la fecha de entrega en la cotización y confirma quién aprueba el resumen de tu lado, para dejar resuelto el plan de publicación para patrocinadores y oradores antes del evento.`,
         ],
       },
     ],
