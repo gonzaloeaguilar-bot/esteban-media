@@ -28,7 +28,7 @@ Every URL below was fetched with WebFetch on 2026-12-07. "Quote" is a phrase of 
 
 | URL | What it supports | Quote | Date on page | Checked |
 |---|---|---|---|---|
-| https://blog.youtube/inside-youtube/engaged-views-youtube-explained/ | View counts from first frame in all formats; old definition renamed engaged view; recommendations and YPP unchanged | "the very first frame going forward" | 2026-08-19, effective 2026-08-24 | 2026-12-07 |
+| https://blog.youtube/inside-youtube/engaged-views-youtube-explained/ | View counts from first frame in all formats; old definition renamed engaged view; recommendations and YPP unchanged | "counting from the very first frame" | 2026-08-19, effective 2026-08-24 | 2026-12-07 |
 | https://support.google.com/youtube/answer/2991785 | Views counted when a video starts to play across formats; co-views in public counts from November 2026 | "Views are counted the moment a video starts to play across all formats" | none shown | 2026-12-07 |
 | https://support.google.com/youtube/answer/10059070 | Shorts view counting since 2025-03-31; where Shorts are found; up to 3 minutes | "up to 3 minutes long" | none shown | 2026-12-07 |
 | https://support.google.com/youtube/answer/14328491 | Disclosure of realistic altered or synthetic content; labels; consequences of repeated non-disclosure | summary only | none shown | 2026-12-07 |
