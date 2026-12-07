@@ -6762,7 +6762,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     title: "Editor de Reels en Miami",
     metadataTitle: `Editor de Reels Miami | desde ${usd(SHORT_FORM.perVideoFrom)}`,
     description:
-      `Edición de Reels en Miami, en español: envías tus clips y recibes Reels subtitulados, listos para publicar. Edición remota para Miami-Dade desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+      `Edición de Instagram Reels en Miami (español e inglés): envías tus clips y recibes Reels subtitulados para publicar. Edición remota desde ${usd(SHORT_FORM.perVideoFrom)}.`,
     eyebrow: "Miami / video corto",
     h1: "Editor de Reels Miami: tus clips, editados y subtitulados.",
     lead:
