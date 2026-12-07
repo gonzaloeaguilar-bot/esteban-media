@@ -1024,6 +1024,7 @@ const guidePairs: readonly GuidePair[] = [
             "Platform controls, captions, account labels, and crop behavior can cover the outer parts of a frame. Keep essential information comfortably inside the composition and check the current platform preview before publishing.",
             "Avoid relying on one set of pixel measurements for every channel because interfaces can change. Save the exact wording and graphics separately so they can be repositioned when needed.",
             "A draft post or the platform's own preview shows the overlays as they are today, which no saved template can promise.",
+            "If you want a margin to work to, the free [Instagram, TikTok and YouTube Shorts safe-zone template](/instagram-tiktok-youtube-shorts-safe-zone-template) gives overlay PNGs built on Esteban Moreno Media's own working margin, not on a platform measurement.",
           ],
           bullets: [
             "Keep names and calls to action away from the top and bottom edges",
@@ -1075,6 +1076,7 @@ const guidePairs: readonly GuidePair[] = [
           paragraphs: [
             "Los controles, subtítulos, nombres de cuenta y recortes de cada plataforma pueden cubrir las partes exteriores. Mantén la información esencial dentro de la composición y revisa la vista previa actual antes de publicar.",
             "No dependas de una sola medida en píxeles para todos los canales porque las interfaces pueden cambiar. Guarda textos y gráficos por separado para poder moverlos cuando sea necesario.",
+            "Si quieres un margen de referencia, la [plantilla gratis de zona segura para Instagram, TikTok y YouTube Shorts](/es/plantilla-zona-segura-instagram-tiktok-youtube-shorts) trae PNG de superposición basados en el margen de trabajo de Esteban Moreno Media, no en una medida de la plataforma.",
           ],
           bullets: [
             "Aleja nombres y llamados a la acción de los bordes superior e inferior",
