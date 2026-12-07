@@ -2748,14 +2748,14 @@ const guidePairs: readonly GuidePair[] = [
           heading: "Where does doing it yourself usually break down?",
           paragraphs: [
             "Mostly in time and judgment, not in the tools. Each video still needs someone to pick the best take, decide what the first two seconds show, cut what does not help, and check that captions do not cover the face, the food, the property or the product. Automatic tools follow rules; they do not know which part of your clip makes someone stop scrolling.",
-            "The second break is consistency. The first month of posting is easy; posting every week for six months while running the business is where most do-it-yourself plans stop. A third is look and trust: generic templates and AI-generated scenes can make a business look like everyone else, and platforms such as TikTok and Meta have rules for labelling realistic AI-generated content, so check their current rules before you post it.",
+            "The second break is consistency. The first month of posting is easy; posting every week for months while running the business is the hard part. A third is look and trust: generic templates and AI-generated scenes can make a business look like everyone else, and platforms such as TikTok and Meta have rules for labelling realistic AI-generated content, so check their current rules before you post it.",
           ],
         },
         {
           heading: "Time, cost, quality and consistency: how do the options compare?",
           paragraphs: [
             "Doing it yourself with AI tools costs little money and a lot of your own time, every week. Hiring only the edit keeps your filming time but hands off the part that takes the most judgment. Hiring full management hands off almost everything, including writing and posting.",
-            `With Esteban Moreno Media the three published options are: an edit of clips you already filmed from ${usd(SHORT_FORM.perVideoFrom)} a video, or ${shortFormWeeklyText("en")}; the Growth package from ${packageGuidePrice("crecimiento")} a month for a plan, a calendar and edited videos you post yourself; and monthly social media management from ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month if you film for 1 to 2 hours a month on your phone, or from ${usd(SOCIAL_RETAINERS.weFilm.usd)} a month if Esteban films one session at your business. A per-video edit has a minimum turnaround of ${turnaroundFor("arranque").minimumDays} days.`,
+            `With Esteban Moreno Media the three published options are: an edit of clips you already filmed from ${usd(SHORT_FORM.perVideoFrom)} a video, or ${shortFormWeeklyText("en")}; the Growth package from ${packageGuidePrice("crecimiento")} a month for a content plan, a publishing calendar, editing and a monthly report; and monthly social media management from ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month if you film for 1 to 2 hours a month on your phone, or from ${usd(SOCIAL_RETAINERS.weFilm.usd)} a month if Esteban films one session at your business. A per-video edit has a minimum turnaround of ${turnaroundFor("arranque").minimumDays} days.`,
           ],
           bullets: [
             "Do it yourself with AI: lowest cost in money, highest cost in your weekly time",
@@ -2790,7 +2790,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "Does a professional editor use AI too?",
           paragraphs: [
-            "Yes, and that is part of why hiring costs less than it used to. Esteban Moreno Media is a small, AI-first studio: Esteban uses an AI assistant to sort takes, choose a hook and plan the cuts before he opens the editor, then makes the editing decisions himself. The [case study of that planning step](/case-studies/ai-edit-prep-reel) shows the method on one of his own Reels.",
+            "Yes. Esteban Moreno Media is a small, AI-first studio: Esteban uses an AI assistant to sort takes, choose a hook and plan the cuts before he opens the editor, then makes the editing decisions himself. The [case study of that planning step](/case-studies/ai-edit-prep-reel) shows the method on one of his own Reels.",
             "If you want to compare options further, read [local editor vs Fiverr vs an agency](/guides/local-editor-vs-fiverr-vs-agency-miami) and [video editor vs videographer](/guides/video-editor-vs-videographer). The [Reels editor page](/services/reels-editor-fort-lauderdale) compares hiring an editor with editing in CapCut, the [social media management page](/services/social-media-management-fort-lauderdale-miami) covers the monthly plans, and agents can start from the [real estate video page](/real-estate).",
           ],
         },
@@ -2854,14 +2854,14 @@ const guidePairs: readonly GuidePair[] = [
           heading: "¿Dónde suele fallar hacerlo tú mismo?",
           paragraphs: [
             "Sobre todo en tiempo y criterio, no en las herramientas. Cada video necesita que alguien elija la mejor toma, decida qué muestran los dos primeros segundos, corte lo que no ayuda y revise que los subtítulos no tapen la cara, el plato, la propiedad o el producto. Las herramientas automáticas siguen reglas; no saben qué parte de tu clip hace que alguien deje de deslizar.",
-            "La segunda falla es la constancia. El primer mes publicando es fácil; publicar cada semana durante seis meses mientras manejas el negocio es donde se detiene la mayoría de los planes hechos por uno mismo. La tercera es la imagen y la confianza: las plantillas genéricas y las escenas hechas con IA pueden hacer que tu negocio se vea como todos, y plataformas como TikTok y Meta tienen reglas para etiquetar contenido realista generado con IA, así que revisa sus reglas actuales antes de publicarlo.",
+            "La segunda falla es la constancia. El primer mes publicando es fácil; publicar cada semana durante meses mientras manejas el negocio es lo difícil. La tercera es la imagen y la confianza: las plantillas genéricas y las escenas hechas con IA pueden hacer que tu negocio se vea como todos, y plataformas como TikTok y Meta tienen reglas para etiquetar contenido realista generado con IA, así que revisa sus reglas actuales antes de publicarlo.",
           ],
         },
         {
           heading: "Tiempo, costo, calidad y constancia: ¿cómo se comparan las opciones?",
           paragraphs: [
             "Hacerlo tú con herramientas de IA cuesta poco dinero y mucho de tu tiempo, cada semana. Contratar solo la edición mantiene tu tiempo de grabación pero delega la parte que más criterio exige. Contratar el manejo completo delega casi todo, incluso escribir y publicar.",
-            `Con Esteban Moreno Media, las tres opciones publicadas son: editar clips que ya grabaste desde ${usd(SHORT_FORM.perVideoFrom)} por video, o ${shortFormWeeklyText("es")}; el paquete Crecimiento desde ${packageGuidePrice("crecimiento")} al mes con plan, calendario y videos editados que publicas tú; y el manejo mensual de redes sociales desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes si grabas 1 a 2 horas al mes con tu teléfono, o desde ${usd(SOCIAL_RETAINERS.weFilm.usd)} al mes si Esteban graba una sesión en tu negocio. La edición por video tiene un plazo mínimo de ${turnaroundFor("arranque").minimumDays} días.`,
+            `Con Esteban Moreno Media, las tres opciones publicadas son: editar clips que ya grabaste desde ${usd(SHORT_FORM.perVideoFrom)} por video, o ${shortFormWeeklyText("es")}; el paquete Crecimiento desde ${packageGuidePrice("crecimiento")} al mes con plan de contenido, calendario de publicación, edición e informe mensual; y el manejo mensual de redes sociales desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes si grabas 1 a 2 horas al mes con tu teléfono, o desde ${usd(SOCIAL_RETAINERS.weFilm.usd)} al mes si Esteban graba una sesión en tu negocio. La edición por video tiene un plazo mínimo de ${turnaroundFor("arranque").minimumDays} días.`,
           ],
           bullets: [
             "Hacerlo tú con IA: el menor costo en dinero y el mayor costo en tu tiempo semanal",
@@ -2896,7 +2896,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "¿Un editor profesional también usa IA?",
           paragraphs: [
-            "Sí, y eso es parte de por qué contratar cuesta menos que antes. Esteban Moreno Media es un estudio pequeño enfocado en IA: Esteban usa un asistente de IA para ordenar las tomas, elegir el gancho y planear los cortes antes de abrir el editor, y luego toma él mismo las decisiones de edición. El [caso de ese paso de planificación](/es/casos-de-estudio/ai-edit-prep-reel) muestra el método en uno de sus propios Reels.",
+            "Sí. Esteban Moreno Media es un estudio pequeño enfocado en IA: Esteban usa un asistente de IA para ordenar las tomas, elegir el gancho y planear los cortes antes de abrir el editor, y luego toma él mismo las decisiones de edición. El [caso de ese paso de planificación](/es/casos-de-estudio/ai-edit-prep-reel) muestra el método en uno de sus propios Reels.",
             "Para comparar más opciones, lee [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami). El [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) explica la edición de tus clips, la página de [manejo de redes sociales](/es/manejo-de-redes-sociales-fort-lauderdale-miami) cubre los planes mensuales, y los agentes pueden empezar por la página de [bienes raíces](/es/bienes-raices).",
           ],
         },
