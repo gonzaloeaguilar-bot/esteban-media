@@ -6,7 +6,6 @@ import {
   BuyerQuestionId,
   buyerQuestion,
 } from "@/lib/buyer-question-answers";
-import { getEvent } from "@/lib/events";
 import { PORTFOLIO_ITEMS } from "@/lib/portfolio";
 import {
   CREW_RECORDING_RATES,
@@ -95,14 +94,15 @@ describe("buyer-question-answers", () => {
     expect(buyerQuestion("ecommerce-product-video-miami", "en").answer).toContain(rawHalf);
   });
 
-  it("ties the Art Basel dates and the named client work to their sources in the repo", () => {
-    // Dates: lib/events.ts, read 2026-11-26 on artbasel.com/miami-beach (organizerConfirmed).
-    const edition = getEvent("art-basel").nextEdition!;
-    expect(edition.organizerConfirmed).toBe(true);
-    expect(edition.start).toBe("2026-12-04");
-    expect(edition.end).toBe("2026-12-06");
-    expect(buyerQuestion("art-basel-brand-content", "en").answer).toContain("December 4 to 6, 2026");
-    expect(buyerQuestion("art-basel-brand-content", "es").answer).toContain("4 al 6 de diciembre de 2026");
+  it("keeps the Art Basel answer free of edition dates and ties the named client work to the repo", () => {
+    // The 2026 edition ended 2026-12-06 and the organizer lists no 2027 dates yet (artbasel.com/miami-beach,
+    // read 2026-12-07), so the answer gives only the typical window and points to the official site.
+    const en = buyerQuestion("art-basel-brand-content", "en").answer;
+    const es = buyerQuestion("art-basel-brand-content", "es").answer;
+    expect(en).toContain("usually runs in the first week of December");
+    expect(es).toContain("suele celebrarse la primera semana de diciembre");
+    expect(en).not.toMatch(/December \d|\b20\d\d\b/);
+    expect(es).not.toMatch(/\d+ de diciembre|\b20\d\d\b/);
     // Client work: both are published portfolio items (lib/portfolio.ts).
     const ids = PORTFOLIO_ITEMS.map((item) => item.id as string);
     expect(ids).toContain("my-dler");

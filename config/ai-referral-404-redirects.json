@@ -1,0 +1,10 @@
+{
+  "source": "Dead internal link recorded in the vault (esteban-media-hot.md, 2026-11) and re-probed live 2026-12-07: /restaurant-video-production returned HTTP 404. AI assistants and Bing re-use addresses like this, so it lands visitors on the not-found page.",
+  "redirects": [
+    {
+      "from": "/restaurant-video-production",
+      "to": "/services/restaurant-promo-video-editing-miami",
+      "cause": "bad-internal-link"
+    }
+  ]
+}

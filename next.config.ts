@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 import consolidation from "./config/cohort-consolidation.json";
 import gsc404 from "./config/gsc-404-redirects.json";
+import aiReferral404 from "./config/ai-referral-404-redirects.json";
 
 // Executed MERGE decisions (config/cohort-consolidation.json#merges). Each
 // merged URL 301s to the same-language page that outperformed it. The
@@ -22,6 +23,12 @@ const mergeRedirects = mergeDecisions.map((entry) => ({
 // into the RSC payload and Googlebot crawled it as a link (keys fixed in the
 // same PR). The rest came from copy links to slugs that never existed. Each one
 // 301s straight to its live page. See config/gsc-404-redirects.json.
+const aiReferral404Redirects = (aiReferral404.redirects as { from: string; to: string }[]).map((entry) => ({
+  source: entry.from,
+  destination: entry.to,
+  statusCode: 301 as const,
+}));
+
 const gsc404Redirects = (gsc404.redirects as { from: string; to: string }[]).map((entry) => ({
   source: entry.from,
   destination: entry.to,
@@ -178,6 +185,7 @@ const nextConfig: NextConfig = {
       ...mergeRedirects,
       ...legacyRedirects,
       ...gsc404Redirects,
+      ...aiReferral404Redirects,
     ];
   },
 };

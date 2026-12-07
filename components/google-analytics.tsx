@@ -19,6 +19,13 @@ export function GoogleAnalytics() {
     // to one as "/not-found": 11 views in 90 days, with internal referrers such
     // as /es/sobre-esteban and /pricing/local-presence (round 2, 2026-10-14).
     ...NOINDEX_DECISIONS.map((entry) => entry.path),
+    // Live pages that are in neither list. Before this, GA4 filed their visits
+    // under "/not-found", which made real Gemini and Bing landings look like
+    // 404s (2026-12-07 audit: 4 live routes). Genuine 404s still bucket there.
+    "/card",
+    "/content-opportunities",
+    "/es/ideas-de-contenido",
+    "/unsubscribe",
   ];
 
   return (
