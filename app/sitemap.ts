@@ -181,6 +181,10 @@ export const sitemapRoutes = [
   { path: "/services/ai-video-content-small-business-miami", priority: 0.85 },
   { path: "/services/real-footage-and-ai-video-prices", priority: 0.85 },
   { path: "/services/edit-my-phone-videos-and-what-to-film-next", priority: 0.85 },
+  // Spanish-first lane pages (2026-12-07).
+  { path: "/services/why-video-and-social-content-helps-people-find-you", priority: 0.85 },
+  { path: "/services/start-on-youtube-instagram-tiktok-spanish-speaking-south-florida", priority: 0.85 },
+  { path: "/services/video-editor-for-colombian-creators-paid-in-usd", priority: 0.85 },
   { path: "/es/socio-de-video-mensual-sur-de-florida", priority: 0.8 },
   { path: "/services/sportfishing-videographer-miami", priority: 0.85 },
   { path: "/services/hair-restoration-video-miami", priority: 0.85 },

@@ -278,6 +278,21 @@ export default function ServicesPage() {
                   detail: "Edits from a short video, and a plan for what to film next.",
                 },
                 {
+                  href: "/services/start-on-youtube-instagram-tiktok-spanish-speaking-south-florida",
+                  title: "Start on YouTube, Instagram or TikTok in Spanish",
+                  detail: "Price-first help for Spanish-speaking creators and owners in South Florida.",
+                },
+                {
+                  href: "/services/video-editor-for-colombian-creators-paid-in-usd",
+                  title: "Hire an editor from Colombia, paid in US dollars",
+                  detail: "A bilingual editor for Colombia-based creators and small businesses.",
+                },
+                {
+                  href: "/services/why-video-and-social-content-helps-people-find-you",
+                  title: "Why video and social content helps people find you",
+                  detail: "A sourced explainer on Google and AI answers.",
+                },
+                {
                   href: "/services/monthly-video-partner-south-florida",
                   title: "Hire an ongoing video partner for your company",
                   detail:

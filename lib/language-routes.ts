@@ -3,6 +3,7 @@ import { eventLanguageAlternates } from "@/lib/events";
 import { packageRoutes } from "@/lib/package-routes";
 import { CREATOR_LANE_PAIRS } from "@/lib/creator-lane-pages";
 import { SMB_LANE_PAIRS } from "@/lib/smb-lane-pages";
+import { SF_LANE_PAIRS } from "@/lib/spanish-first-lane-pages";
 
 export const pairedLanguageRoutes: Record<string, string> = {
   ...Object.fromEntries(Object.values(packageRoutes).map((route) => [route.en, route.es])),
@@ -14,6 +15,7 @@ export const pairedLanguageRoutes: Record<string, string> = {
   ),
   ...CREATOR_LANE_PAIRS,
   ...SMB_LANE_PAIRS,
+  ...SF_LANE_PAIRS,
   "/": "/es",
   "/services": "/es/servicios",
   "/real-estate": "/es/bienes-raices",
