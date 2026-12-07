@@ -1,12 +1,16 @@
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 
 import { EventContentPage, EventsHubPage } from "@/components/event-content-page";
 import { EVENTS } from "@/lib/events";
 import { RAW_FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 
 describe("events restructure & dual-audience collapsible depth", () => {
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
   it("renders native <details> elements on both event pages and hubs", () => {
     const eventEn = renderToStaticMarkup(React.createElement(EventContentPage, { id: "art-basel", locale: "en" }));
     const eventEs = renderToStaticMarkup(React.createElement(EventContentPage, { id: "art-basel", locale: "es" }));
@@ -21,6 +25,11 @@ describe("events restructure & dual-audience collapsible depth", () => {
   });
 
   it("labels listed edition dates with 'confirm dates with organizer'", () => {
+    // displayEdition() drops an edition the day after it ends, so this test read the real
+    // clock and went red on 2026-12-07 (Art Basel ended 2026-12-06), failing every PR's CI.
+    // Pin the clock inside the edition window; the assertions below are unchanged.
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-01T12:00:00Z"));
     // Art Basel's dates were read on the organizer's site on 2026-11-26 and now
     // carry the "official dates" label; a guide-listed event keeps this one.
     const eventEn = renderToStaticMarkup(React.createElement(EventContentPage, { id: "sobewff", locale: "en" }));
