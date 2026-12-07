@@ -628,6 +628,23 @@ export const WATCH_URLS = [
   // YouTube video editing Miami pair re-admitted (owner decision 2026-11-24, cohort rule 1).
   "https://estebanmorenomedia.com/services/youtube-video-editing-service-miami",
   "https://estebanmorenomedia.com/es/servicio-de-edicion-de-video-para-youtube-miami",
+  // Added 2026-12-07: creator-pain guides (8 EN + 8 ES).
+  "https://estebanmorenomedia.com/guides/how-long-does-it-take-to-edit-a-10-minute-video",
+  "https://estebanmorenomedia.com/es/guias/cuanto-tarda-editar-un-video-de-10-minutos",
+  "https://estebanmorenomedia.com/guides/my-youtube-videos-get-no-views-is-it-the-editing",
+  "https://estebanmorenomedia.com/es/guias/mis-videos-de-youtube-no-tienen-vistas-es-la-edicion",
+  "https://estebanmorenomedia.com/guides/why-does-my-video-look-bad-on-youtube",
+  "https://estebanmorenomedia.com/es/guias/por-que-mi-video-se-ve-mal-en-youtube",
+  "https://estebanmorenomedia.com/guides/how-to-add-captions-to-a-video-for-instagram",
+  "https://estebanmorenomedia.com/es/guias/como-poner-subtitulos-a-un-video-de-instagram",
+  "https://estebanmorenomedia.com/guides/how-to-record-a-conference-presentation",
+  "https://estebanmorenomedia.com/es/guias/como-grabar-una-presentacion-en-una-conferencia",
+  "https://estebanmorenomedia.com/guides/how-to-pull-clips-from-a-long-video",
+  "https://estebanmorenomedia.com/es/guias/como-sacar-clips-de-un-video-largo",
+  "https://estebanmorenomedia.com/guides/how-to-make-a-video-for-a-scholarship-application",
+  "https://estebanmorenomedia.com/es/guias/como-hacer-un-video-para-una-beca",
+  "https://estebanmorenomedia.com/guides/what-camera-for-a-beginner-youtuber",
+  "https://estebanmorenomedia.com/es/guias/que-camara-para-youtuber-principiante",
 ];
 
 const WATCH_SET_EXPANSION_SCHEMA =

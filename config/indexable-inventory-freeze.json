@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 557,
-  "approvedSitemapUrlSetSha256": "86b1ddae2778c6593bbe9912aeea90fb9b8825936ac7a1607da1aeb9097df50e",
+  "approvedSitemapUrlCount": 573,
+  "approvedSitemapUrlSetSha256": "66588eddebf9d8912027b6c3aa88ab7d839f71af87742f763e48b685d91b8a30",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1017,23 +1017,50 @@
       "note": "11 URLs (5 bilingual pairs plus one English-only page), above the default 4-URL allowance: the spec asks for the whole lane in one release; the owner can trim by removing pairs."
     },
     {
-          "on": "2026-12-07",
-          "url": [
-                "/services/monthly-video-content-small-business-south-florida",
-                "/services/ai-video-content-small-business-miami",
-                "/services/real-footage-and-ai-video-prices",
-                "/services/edit-my-phone-videos-and-what-to-film-next",
-                "/es/contenido-de-video-mensual-para-negocios-sur-de-florida",
-                "/es/contenido-de-video-con-ia-para-negocios-miami",
-                "/es/video-real-y-con-ia-precios",
-                "/es/editar-mis-videos-del-celular-que-grabar"
-          ],
-          "orderedBy": "Coordinating session task feat/smb-lane-pages (build the small-business lane pages from the vault clean read); not a direct owner message. Reversible by removing the routes and sitemap entries.",
-          "kind": "new small-business lane pages (monthly video content, AI-made video for owners who do not want to film, real footage plus AI with simple prices, phone-video editing with a plan for what to film next)",
-          "demandEvidence": "Search Console, live API, 2026-09-06 to 2026-12-05 (portfolio-ops scripts/gsc_query.py --site esteban --source live-api, read 2026-12-07): 145 queries, 1,377 impressions, 9 clicks; 65 content/editor/reel/production-type queries earned 846 impressions and 0 clicks, and no query uses the monthly-content, AI-for-small-business, mixed-price or phone-footage phrasing, so for these four pages the demand is an intent gap, not a Search Console signal. Intent evidence: clean ChatGPT read of 8 small-business prompts on 2026-12-07 (vault client-esteban-media wiki/esteban-smb-lane-read-2026-12-07.md, data esteban-smb-clean-read-2026-12-07.json): Esteban named on 2 of 7 clean prompts and absent on monthly content, edit-my-phone-footage and AI plus real footage in English and Spanish, while the cited winners (Moonstone, BTO Creative House, Gisteo and others) put a flat monthly price in the first screen. Every figure on the pages is read from lib/pricing.ts.",
-          "followUpDate": "2027-01-06",
-          "followUp": "GSC query+page and URL Inspection for the 8 URLs; re-ask the four small-business prompts (EN and ES) in the ChatGPT clean lane. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
-          "note": "8 URLs (4 bilingual pairs), above the default 4-URL allowance: the spec asks for the whole lane in one release; the owner can trim by removing pairs."
+      "on": "2026-12-07",
+      "url": [
+        "/services/monthly-video-content-small-business-south-florida",
+        "/services/ai-video-content-small-business-miami",
+        "/services/real-footage-and-ai-video-prices",
+        "/services/edit-my-phone-videos-and-what-to-film-next",
+        "/es/contenido-de-video-mensual-para-negocios-sur-de-florida",
+        "/es/contenido-de-video-con-ia-para-negocios-miami",
+        "/es/video-real-y-con-ia-precios",
+        "/es/editar-mis-videos-del-celular-que-grabar"
+      ],
+      "orderedBy": "Coordinating session task feat/smb-lane-pages (build the small-business lane pages from the vault clean read); not a direct owner message. Reversible by removing the routes and sitemap entries.",
+      "kind": "new small-business lane pages (monthly video content, AI-made video for owners who do not want to film, real footage plus AI with simple prices, phone-video editing with a plan for what to film next)",
+      "demandEvidence": "Search Console, live API, 2026-09-06 to 2026-12-05 (portfolio-ops scripts/gsc_query.py --site esteban --source live-api, read 2026-12-07): 145 queries, 1,377 impressions, 9 clicks; 65 content/editor/reel/production-type queries earned 846 impressions and 0 clicks, and no query uses the monthly-content, AI-for-small-business, mixed-price or phone-footage phrasing, so for these four pages the demand is an intent gap, not a Search Console signal. Intent evidence: clean ChatGPT read of 8 small-business prompts on 2026-12-07 (vault client-esteban-media wiki/esteban-smb-lane-read-2026-12-07.md, data esteban-smb-clean-read-2026-12-07.json): Esteban named on 2 of 7 clean prompts and absent on monthly content, edit-my-phone-footage and AI plus real footage in English and Spanish, while the cited winners (Moonstone, BTO Creative House, Gisteo and others) put a flat monthly price in the first screen. Every figure on the pages is read from lib/pricing.ts.",
+      "followUpDate": "2027-01-06",
+      "followUp": "GSC query+page and URL Inspection for the 8 URLs; re-ask the four small-business prompts (EN and ES) in the ChatGPT clean lane. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
+      "note": "8 URLs (4 bilingual pairs), above the default 4-URL allowance: the spec asks for the whole lane in one release; the owner can trim by removing pairs."
+    },
+    {
+      "on": "2026-12-07",
+      "url": [
+        "/guides/how-long-does-it-take-to-edit-a-10-minute-video",
+        "/es/guias/cuanto-tarda-editar-un-video-de-10-minutos",
+        "/guides/my-youtube-videos-get-no-views-is-it-the-editing",
+        "/es/guias/mis-videos-de-youtube-no-tienen-vistas-es-la-edicion",
+        "/guides/why-does-my-video-look-bad-on-youtube",
+        "/es/guias/por-que-mi-video-se-ve-mal-en-youtube",
+        "/guides/how-to-add-captions-to-a-video-for-instagram",
+        "/es/guias/como-poner-subtitulos-a-un-video-de-instagram",
+        "/guides/how-to-record-a-conference-presentation",
+        "/es/guias/como-grabar-una-presentacion-en-una-conferencia",
+        "/guides/how-to-pull-clips-from-a-long-video",
+        "/es/guias/como-sacar-clips-de-un-video-largo",
+        "/guides/how-to-make-a-video-for-a-scholarship-application",
+        "/es/guias/como-hacer-un-video-para-una-beca",
+        "/guides/what-camera-for-a-beginner-youtuber",
+        "/es/guias/que-camara-para-youtuber-principiante"
+      ],
+      "orderedBy": "Coordinating session task feat/creator-pain-guides (build the eight creator-pain guides in the vault spec esteban-creator-lateral-moves-2026-12-07, EN + ES); not a direct owner message. Reversible by removing lib/guide-creator.ts and its registration in lib/guides.ts.",
+      "kind": "new guides answering what beginner creators type (editing time, no views, upload quality, Instagram captions, recording a conference talk, pulling clips, a scholarship video, a first camera)",
+      "demandEvidence": "Google autocomplete, read live 2026-12-07 (vault client-esteban-media wiki/esteban-creator-lateral-autocomplete-2026-12-07.json): (1) edit time: 'how long does it take to edit a 10 / 5 / 15 / 1 minute (youtube) video' (5 variants) and ES 'cuanto se tarda en editar un video de 10 minutos'; (2) no views: 10 EN variants ('my youtube videos get no views', 'why do my youtube videos get no views', ...) and ES 'porque mis videos de youtube no tienen vistas / tienen 0 vistas / pocas vistas'; (3) bad quality: 6 variants ('why does my video look bad on youtube', '1080p', '4k', 'hd', 'quality', 'why does youtube darken my videos'); (4) captions: 5 variants ('how to add captions to videos for instagram', 'how to add subtitles to video for instagram', ...); (5) conference: 5 variants ('how to record a conference presentation', 'how to record a talk', ...); (6) clips: ES 'como sacar clips de un video largo', 'sacar clips de un video largo gratis' (EN twin is the same intent, no EN autocomplete signal read); (7) scholarship: ES 'como hacer un video de presentacion para una beca' (the EN twin has no autocomplete signal, so it is a pair for hreflang parity, not a demand claim); (8) camera: 4 variants ('what is the best camera for beginner youtubers', 'camera for beginner youtubers', 'what camera do i need to start a youtube channel', 'what kind of camera do youtubers use'). Own Search Console signal is thin: 90 days 143 queries, 1,363 impressions, 9 clicks, and the existing beginner guide /guides/best-caption-styles-for-instagram-reels is the top-impression page (238 impressions, position 7.9), so guides are the proven entry door. Every platform claim cites YouTube Help read 2026-12-07; every Esteban figure is read from lib/pricing.ts.",
+      "followUpDate": "2027-01-06",
+      "followUp": "GSC query+page and URL Inspection for the 16 URLs; re-ask the creator prompts in ChatGPT and Gemini. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
+      "note": "16 URLs (8 bilingual pairs), above the default 4-URL allowance of allowedNewIndexableUrls: the task asks for the whole set in one release; the owner can trim by removing pairs. The allowance IS exceeded and this entry says so on purpose."
     }
   ],
   "pruneExecuted20261126": {

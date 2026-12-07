@@ -31,6 +31,7 @@ const CRECIMIENTO_FROM = fromAmount(PACKAGE_PRICES.crecimiento);
 const PRESENCIA_LOCAL_FROM = fromAmount(PACKAGE_PRICES["presencia-local"]);
 import { GUIDE_HUB_IDS, PHONE_FILMING_SECTIONS, guideHubPairs } from "@/lib/guide-hubs";
 import { GUIDE_COMPARISON_IDS, guideComparisonPairs } from "@/lib/guide-comparisons";
+import { GUIDE_CREATOR_IDS, guideCreatorPairs } from "@/lib/guide-creator";
 
 export const GUIDE_IDS = [
   "fort-lauderdale-video-editors-compared-guide",
@@ -81,6 +82,7 @@ export const GUIDE_IDS = [
   "video-quote-preparation-guide",
   ...GUIDE_HUB_IDS,
   ...GUIDE_COMPARISON_IDS,
+  ...GUIDE_CREATOR_IDS,
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -90,6 +92,14 @@ export type GuideSection = {
   heading: string;
   paragraphs: readonly string[];
   bullets?: readonly string[];
+  /** Optional plain table rendered in the server HTML (no client state). */
+  table?: {
+    caption: string;
+    headers: readonly string[];
+    rows: readonly (readonly string[])[];
+  };
+  /** Optional depth in a native details element, present in the served HTML. */
+  fold?: { summary: string; paragraphs: readonly string[] };
 };
 
 type GuideCopy = {
@@ -5211,6 +5221,7 @@ const guidePairs: readonly GuidePair[] = [
   },
   ...guideHubPairs,
   ...guideComparisonPairs,
+  ...guideCreatorPairs,
 ];
 
 export const guidesIndexCopy = {
