@@ -2716,7 +2716,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "What has Facebook said about Facebook Reels reach?",
           paragraphs: [
-            `Meta's Facebook Reels page, updated 19 June 2026, says an AI system gathers candidate reels, narrows them to about 10 to 100 with a lightweight model, predicts what you will find relevant, then ranks by score. It lists "whether the reel is original content" as an input to two predictions, whether you will like a reel and whether you will click an ad in it ([Meta transparency](${SRC.fbReels})). It publishes no weights, and it says the models and their signals change frequently.`,
+            `Meta's Facebook Reels page, updated 19 June 2026, says an AI system gathers candidate reels, narrows them to about 10 to 100 with a lightweight model, predicts what you will find relevant, then ranks by score. The page lists the signals behind each prediction (for example how often a reel has been watched to completion by others) ([Meta transparency](${SRC.fbReels})). It publishes no weights, and it says the models and their signals change frequently.`,
             `On originality, Meta's creators blog of 14 July 2025 says accounts that repeatedly reuse others' videos, photos or text without crediting them can lose Facebook monetization for a period and get reduced distribution on everything they share, and that copies of duplicate videos get reduced distribution ([Meta creators](${SRC.fbUnoriginal})). Meta's list of demoted content names clickbait links, engagement bait, fact-checked misinformation and content likely to break Community Standards; it does not mention unoriginal content ([Meta transparency](${SRC.fbDemote}), updated 2 July 2025).`,
           ],
           fold: {
