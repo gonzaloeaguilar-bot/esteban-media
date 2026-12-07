@@ -144,6 +144,7 @@ export type ToolPage = { id: string; kind: ToolKind; en: ToolCopy; es: ToolCopy 
 
 const YT_UPLOAD = "https://support.google.com/youtube/answer/1722171";
 const YT_THUMB = "https://support.google.com/youtube/answer/72431";
+const YT_CTR = "https://support.google.com/youtube/answer/7628154";
 const YT_SHORTS3 = "https://support.google.com/youtube/answer/15424877";
 const YT_SHORTS = "https://support.google.com/youtube/answer/10059070";
 
@@ -224,7 +225,7 @@ export const toolPages: readonly ToolPage[] = [
         summary: "The formula and a worked example",
         paragraphs: [
           "Words = minutes x words per minute. Minutes = words / words per minute. Every number on this page comes from those two lines and nothing else; there is no hidden adjustment.",
-          "Worked example: a finished script of 1,800 words read at 150 words per minute takes 12 minutes (1,800 / 150). The same script at 170 words per minute takes 10 minutes 35 seconds (1,800 / 170 = 10.59 minutes), and at 130 it takes 13 minutes 51 seconds. A 20-percent faster delivery does not save 20 percent of the time you spend recording, because retakes and breaths still happen, but it does move the finished length.",
+          "Worked example: a finished script of 1,800 words read at 150 words per minute takes 12 minutes (1,800 / 150). The same script at 170 words per minute takes 10 minutes 35 seconds (1,800 / 170 = 10.59 minutes), and at 130 it takes 13 minutes 51 seconds. Speaking about 13 percent faster (170 instead of 150 words per minute) shortens the finished video by about 12 percent, but it does not save that share of the time you spend recording, because retakes and breaths still happen, but it does move the finished length.",
         ],
       },
       faqs: [
@@ -305,7 +306,7 @@ export const toolPages: readonly ToolPage[] = [
         summary: "La fórmula y un ejemplo resuelto",
         paragraphs: [
           "Palabras = minutos x palabras por minuto. Minutos = palabras / palabras por minuto. Todos los números de esta página salen de esas dos líneas y de nada más; no hay ningún ajuste oculto.",
-          "Ejemplo: un guion terminado de 1,800 palabras leído a 150 por minuto dura 12 minutos (1,800 / 150). El mismo guion a 170 por minuto dura 10 minutos 35 segundos (1,800 / 170 = 10.59 minutos) y a 130 dura 13 minutos 51 segundos. Hablar un 20 por ciento más rápido no ahorra el 20 por ciento del tiempo que pasas grabando, porque las repeticiones y las respiraciones siguen ocurriendo, pero sí cambia la duración final.",
+          "Ejemplo: un guion terminado de 1,800 palabras leído a 150 por minuto dura 12 minutos (1,800 / 150). El mismo guion a 170 por minuto dura 10 minutos 35 segundos (1,800 / 170 = 10.59 minutos) y a 130 dura 13 minutos 51 segundos. Hablar un 13 por ciento más rápido (170 en lugar de 150 palabras por minuto) acorta el video terminado cerca de un 12 por ciento, pero no ahorra ese porcentaje del tiempo que pasas grabando, porque las repeticiones y las respiraciones siguen ocurriendo, pero sí cambia la duración final.",
         ],
       },
       faqs: [
@@ -385,8 +386,8 @@ export const toolPages: readonly ToolPage[] = [
       fold: {
         summary: "What we checked and what we could not confirm",
         paragraphs: [
-          `Read ${TOOL_READ_DATE}: YouTube Help, "Understand three-minute YouTube Shorts" and "Get started creating YouTube Shorts" (square or vertical videos up to three minutes count as Shorts; neither page states a pixel measurement for the in-app buttons). Tried the same day without a usable result: the TikTok for Business help centre (a browser request was refused and a second fetcher received an empty article page) and Meta's ad-guide pages (page not found).`,
-          "Nothing on this page claims a measurement belongs to Instagram, TikTok or YouTube. The numbers are ours, they are labelled that way inside each PNG, and the Search Console and measurement notes for this page are kept with the site's records.",
+          `Read ${TOOL_READ_DATE}: YouTube Help, "Understand three-minute YouTube Shorts" and "Get started creating YouTube Shorts" (square or vertical videos up to three minutes count as Shorts; neither page states a pixel measurement for the in-app buttons). TikTok's help centre could not be read when we checked, so the margins on this page are our own working margins, and Meta's ad-guide pages could not be found.`,
+          "Nothing on this page claims a measurement belongs to Instagram, TikTok or YouTube. The numbers are ours, they are labelled that way inside each PNG.",
         ],
       },
       faqs: [
@@ -410,6 +411,7 @@ export const toolPages: readonly ToolPage[] = [
       sources: [
         { label: "YouTube Help: Understand three-minute YouTube Shorts", url: YT_SHORTS3 },
         { label: "YouTube Help: Get started creating YouTube Shorts", url: YT_SHORTS },
+        { label: "YouTube Help: Add custom thumbnails on YouTube (recommends a 9:16 thumbnail for Shorts)", url: YT_THUMB },
       ],
       sourcesHeading: "Sources",
       readLabel: "read",
@@ -461,8 +463,8 @@ export const toolPages: readonly ToolPage[] = [
       fold: {
         summary: "Qué revisamos y qué no pudimos confirmar",
         paragraphs: [
-          `Leído ${TOOL_READ_DATE}: Ayuda de YouTube, "Understand three-minute YouTube Shorts" y "Get started creating YouTube Shorts" (los videos cuadrados o verticales de hasta tres minutos cuentan como Shorts; ninguna de las dos páginas indica una medida en píxeles para los botones de la app). Probado ese mismo día sin resultado útil: el centro de ayuda de TikTok for Business (un navegador recibió un rechazo y un segundo lector recibió una página de artículo vacía) y las páginas de la guía de anuncios de Meta (página no encontrada).`,
-          "Nada en esta página afirma que una medida pertenezca a Instagram, TikTok o YouTube. Los números son nuestros, así se indica dentro de cada PNG, y las notas de Search Console y de medición de esta página se guardan con los registros del sitio.",
+          `Leído ${TOOL_READ_DATE}: Ayuda de YouTube, "Understand three-minute YouTube Shorts" y "Get started creating YouTube Shorts" (los videos cuadrados o verticales de hasta tres minutos cuentan como Shorts; ninguna de las dos páginas indica una medida en píxeles para los botones de la app). El centro de ayuda de TikTok no se pudo leer cuando lo revisamos, así que los márgenes de esta página son nuestros márgenes de trabajo, y las páginas de la guía de anuncios de Meta no se encontraron.`,
+          "Nada en esta página afirma que una medida pertenezca a Instagram, TikTok o YouTube. Los números son nuestros, así se indica dentro de cada PNG.",
         ],
       },
       faqs: [
@@ -486,6 +488,7 @@ export const toolPages: readonly ToolPage[] = [
       sources: [
         { label: "Ayuda de YouTube: Understand three-minute YouTube Shorts", url: YT_SHORTS3 },
         { label: "Ayuda de YouTube: Get started creating YouTube Shorts", url: YT_SHORTS },
+        { label: "Ayuda de YouTube: Add custom thumbnails on YouTube (recomienda una miniatura 9:16 para Shorts)", url: YT_THUMB },
       ],
       sourcesHeading: "Fuentes",
       readLabel: "leído",
@@ -740,7 +743,10 @@ export const toolPages: readonly ToolPage[] = [
           answer: "YouTube Help recommends image formats such as JPG or PNG.",
         },
       ],
-      sources: [{ label: "YouTube Help: Add custom thumbnails on YouTube", url: YT_THUMB }],
+      sources: [
+        { label: "YouTube Help: Add custom thumbnails on YouTube", url: YT_THUMB },
+        { label: "YouTube Help: Impressions and click-through rate FAQs", url: YT_CTR },
+      ],
       sourcesHeading: "Sources",
       readLabel: "read",
       related: [
@@ -818,7 +824,10 @@ export const toolPages: readonly ToolPage[] = [
           answer: "La Ayuda de YouTube recomienda formatos de imagen como JPG o PNG.",
         },
       ],
-      sources: [{ label: "Ayuda de YouTube: Add custom thumbnails on YouTube", url: YT_THUMB }],
+      sources: [
+        { label: "Ayuda de YouTube: Add custom thumbnails on YouTube", url: YT_THUMB },
+        { label: "Ayuda de YouTube: Impressions and click-through rate FAQs", url: YT_CTR },
+      ],
       sourcesHeading: "Fuentes",
       readLabel: "leído",
       related: [

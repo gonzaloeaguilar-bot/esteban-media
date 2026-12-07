@@ -34,17 +34,17 @@ const field =
 const box = "rounded-2xl border border-[#ddd4c8] bg-[#fbf6ef] p-5 sm:p-8";
 const out = "mt-6 block rounded-xl border border-[#d6ccc0] bg-white p-5 text-base leading-7 text-[#101214]";
 
-function num(v: string, fallback: number): number {
+function num(v: string, fallback: number, max = 100000): number {
   const n = Number(v);
-  return Number.isFinite(n) && n > 0 ? n : fallback;
+  return Number.isFinite(n) && n > 0 ? Math.min(n, max) : fallback;
 }
 
 export function WordsTool({ locale }: { locale: Locale }) {
   const id = useId();
   const [minutes, setMinutes] = useState("10");
   const [wpm, setWpm] = useState("150");
-  const m = num(minutes, 10);
-  const w = num(wpm, 150);
+  const m = num(minutes, 10, 1440);
+  const w = num(wpm, 150, 400);
   const es = locale === "es";
   return (
     <div data-section="tool_words_per_minute" className={box}>
@@ -53,7 +53,7 @@ export function WordsTool({ locale }: { locale: Locale }) {
           <label htmlFor={`${id}-m`} className="block text-sm font-medium">
             {es ? "Duración del video (minutos)" : "Video length (minutes)"}
           </label>
-          <input id={`${id}-m`} name="minutes" data-filter="video_minutes" type="number" min="0.5" step="0.5" inputMode="decimal" value={minutes} onChange={(e) => setMinutes(e.target.value)} className={field} />
+          <input id={`${id}-m`} name="minutes" data-filter="video_minutes" type="number" min="0.5" max="1440" step="0.5" inputMode="decimal" value={minutes} onChange={(e) => setMinutes(e.target.value)} className={field} />
         </div>
         <div>
           <label htmlFor={`${id}-w`} className="block text-sm font-medium">
@@ -88,10 +88,10 @@ export function UploadTool({ locale }: { locale: Locale }) {
   const [video, setVideo] = useState(String(UPLOAD_DEFAULT.videoMbps));
   const [audio, setAudio] = useState(String(UPLOAD_DEFAULT.audioKbps));
   const [speed, setSpeed] = useState(String(UPLOAD_DEFAULT.uploadMbps));
-  const m = num(minutes, UPLOAD_DEFAULT.minutes);
-  const v = num(video, UPLOAD_DEFAULT.videoMbps);
+  const m = num(minutes, UPLOAD_DEFAULT.minutes, 1440);
+  const v = num(video, UPLOAD_DEFAULT.videoMbps, 1000);
   const a = Number(audio) >= 0 ? Number(audio) : UPLOAD_DEFAULT.audioKbps;
-  const s = num(speed, UPLOAD_DEFAULT.uploadMbps);
+  const s = num(speed, UPLOAD_DEFAULT.uploadMbps, 10000);
   const mb = sizeMb(m, v, a);
   const secs = uploadSeconds(mb, s);
   return (
@@ -99,11 +99,11 @@ export function UploadTool({ locale }: { locale: Locale }) {
       <form className="grid gap-4 sm:grid-cols-2" onSubmit={(e) => e.preventDefault()}>
         <div>
           <label htmlFor={`${id}-m`} className="block text-sm font-medium">{es ? "Duración (minutos)" : "Length (minutes)"}</label>
-          <input id={`${id}-m`} name="minutes" data-filter="video_minutes" type="number" min="0.5" step="0.5" inputMode="decimal" value={minutes} onChange={(e) => setMinutes(e.target.value)} className={field} />
+          <input id={`${id}-m`} name="minutes" data-filter="video_minutes" type="number" min="0.5" max="1440" step="0.5" inputMode="decimal" value={minutes} onChange={(e) => setMinutes(e.target.value)} className={field} />
         </div>
         <div>
           <label htmlFor={`${id}-v`} className="block text-sm font-medium">{es ? "Bitrate de video (Mbps)" : "Video bitrate (Mbps)"}</label>
-          <input id={`${id}-v`} name="video_mbps" data-filter="video_bitrate_mbps" type="number" min="0.5" step="0.5" inputMode="decimal" value={video} onChange={(e) => setVideo(e.target.value)} className={field} list={`${id}-vp`} />
+          <input id={`${id}-v`} name="video_mbps" data-filter="video_bitrate_mbps" type="number" min="0.5" max="1000" step="0.5" inputMode="decimal" value={video} onChange={(e) => setVideo(e.target.value)} className={field} list={`${id}-vp`} />
           <datalist id={`${id}-vp`}>
             {YT_BITRATES.flatMap((b) => (b.low === b.high ? [b.low] : [b.low, b.high])).map((x) => (<option key={x} value={x} />))}
           </datalist>
@@ -118,7 +118,7 @@ export function UploadTool({ locale }: { locale: Locale }) {
         </div>
         <div>
           <label htmlFor={`${id}-s`} className="block text-sm font-medium">{es ? "Tu velocidad de subida (Mbps)" : "Your upload speed (Mbps)"}</label>
-          <input id={`${id}-s`} name="upload_mbps" data-filter="upload_speed_mbps" type="number" min="0.5" step="0.5" inputMode="decimal" value={speed} onChange={(e) => setSpeed(e.target.value)} className={field} />
+          <input id={`${id}-s`} name="upload_mbps" data-filter="upload_speed_mbps" type="number" min="0.5" max="10000" step="0.5" inputMode="decimal" value={speed} onChange={(e) => setSpeed(e.target.value)} className={field} />
         </div>
       </form>
       <output htmlFor={`${id}-m ${id}-v ${id}-a ${id}-s`} aria-live="polite" className={out} data-calc-result>
@@ -141,8 +141,8 @@ export function ThumbnailTool({ locale }: { locale: Locale }) {
   const [kind, setKind] = useState<"video" | "short">("video");
   const [width, setWidth] = useState("1920");
   const [height, setHeight] = useState("1080");
-  const w = num(width, 1);
-  const h = num(height, 1);
+  const w = num(width, 1, 20000);
+  const h = num(height, 1, 20000);
   const ratio = w / h;
   const target = kind === "video" ? 16 / 9 : 9 / 16;
   const ratioOk = Math.abs(ratio - target) / target < 0.02;
@@ -168,11 +168,11 @@ export function ThumbnailTool({ locale }: { locale: Locale }) {
         </div>
         <div>
           <label htmlFor={`${id}-w`} className="block text-sm font-medium">{es ? "Ancho (px)" : "Width (px)"}</label>
-          <input id={`${id}-w`} name="width" data-filter="thumbnail_width" type="number" min="1" inputMode="numeric" value={width} onChange={(e) => setWidth(e.target.value)} className={field} />
+          <input id={`${id}-w`} name="width" data-filter="thumbnail_width" type="number" min="1" max="20000" inputMode="numeric" value={width} onChange={(e) => setWidth(e.target.value)} className={field} />
         </div>
         <div>
           <label htmlFor={`${id}-h`} className="block text-sm font-medium">{es ? "Alto (px)" : "Height (px)"}</label>
-          <input id={`${id}-h`} name="height" data-filter="thumbnail_height" type="number" min="1" inputMode="numeric" value={height} onChange={(e) => setHeight(e.target.value)} className={field} />
+          <input id={`${id}-h`} name="height" data-filter="thumbnail_height" type="number" min="1" max="20000" inputMode="numeric" value={height} onChange={(e) => setHeight(e.target.value)} className={field} />
         </div>
       </form>
       <output htmlFor={`${id}-k ${id}-w ${id}-h`} aria-live="polite" className={out} data-calc-result>
