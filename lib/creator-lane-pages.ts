@@ -289,8 +289,8 @@ export const creatorEnPages: CreatorEnPage[] = [
     relatedHeading: "Related pages.",
     related: [
       { title: "How much does a YouTube editor cost?", detail: "Every price by video length.", href: EN_PATH.cost },
-      { title: "Podcast video editing", detail: "Episodes and clips for a new podcast.", href: EN_PATH.podcast },
-      { title: "Content creator editing in Miami", detail: "The full creator service page.", href: "/services/content-creator-video-editing-miami" },
+      { title: "Start in Spanish in South Florida", detail: "Price-first help for Spanish-speaking creators.", href: "/services/start-on-youtube-instagram-tiktok-spanish-speaking-south-florida" },
+      { title: "Why video helps people find you", detail: "A sourced explainer on Google and AI answers.", href: "/services/why-video-and-social-content-helps-people-find-you" },
       { title: "Cómo empezar un canal de YouTube", detail: "La versión en español de esta página.", href: `/es/${ES_SLUG.start}` },
     ],
     proof: {
@@ -702,7 +702,7 @@ export const creatorEsPages: CreatorEsPage[] = [
       "¿Ya tienes videos grabados o empiezas de cero?",
       "¿En qué idioma hablarás?",
     ],
-    projectFit: `Para ver el formato, mira el [video de contenido publicado para The Great Reviewer](/es/portafolio/great-reviewer-iphone-18), mostrado como ejemplo del formato y sin ningún resultado de audiencia. Los precios completos por duración están en [cuánto cuesta un editor de YouTube](/es/${ES_SLUG.cost}). La versión en inglés está en [Who can help me start a YouTube channel?](${EN_PATH.start}).`,
+    projectFit: `Para ver el formato, mira el [video de contenido publicado para The Great Reviewer](/es/portafolio/great-reviewer-iphone-18), mostrado como ejemplo del formato y sin ningún resultado de audiencia. Los precios completos por duración están en [cuánto cuesta un editor de YouTube](/es/${ES_SLUG.cost}). Si prefieres empezar en español, lee [empezar en YouTube, Instagram o TikTok en español](/es/empezar-en-youtube-instagram-tiktok-en-espanol-sur-de-florida) y [por qué el video y las redes ayudan a que te encuentren](/es/por-que-el-contenido-en-video-y-redes-ayuda-a-que-te-encuentren). La versión en inglés está en [Who can help me start a YouTube channel?](${EN_PATH.start}).`,
     sectionsHeading: "¿Cómo empiezo sin gastar de más?",
     sections: [
       {

@@ -90,6 +90,13 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/contenido-de-video-con-ia-para-negocios-miami",
   "https://estebanmorenomedia.com/es/video-real-y-con-ia-precios",
   "https://estebanmorenomedia.com/es/editar-mis-videos-del-celular-que-grabar",
+  // Spanish-first lane pages (2026-12-07); recheck 2027-01-06.
+  "https://estebanmorenomedia.com/services/why-video-and-social-content-helps-people-find-you",
+  "https://estebanmorenomedia.com/services/start-on-youtube-instagram-tiktok-spanish-speaking-south-florida",
+  "https://estebanmorenomedia.com/services/video-editor-for-colombian-creators-paid-in-usd",
+  "https://estebanmorenomedia.com/es/por-que-el-contenido-en-video-y-redes-ayuda-a-que-te-encuentren",
+  "https://estebanmorenomedia.com/es/empezar-en-youtube-instagram-tiktok-en-espanol-sur-de-florida",
+  "https://estebanmorenomedia.com/es/editor-de-video-para-creadores-en-colombia-pago-en-dolares",
   // Social media management owner pair (2026-12-06); recheck 2027-01-06.
   "https://estebanmorenomedia.com/services/social-media-management-fort-lauderdale-miami",
   "https://estebanmorenomedia.com/es/manejo-de-redes-sociales-fort-lauderdale-miami",

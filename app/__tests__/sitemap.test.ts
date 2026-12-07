@@ -81,8 +81,8 @@ describe("portfolio sitemap entries", () => {
     // +2 = owner-ordered DuPont AI commercial case-study pair (2026-11-26).
     // -24 = prune follow-up (2026-11-26): one survivor per zero-signal cluster
     // (config/cohort-consolidation.json#prune20261126Followup).
-    expect(entries).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 16); // +16 2026-12-07: creator-pain guides (8 EN + 8 ES);  +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
-    expect(new Set(urls)).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 16); // +16 2026-12-07: creator-pain guides (8 EN + 8 ES);  +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
+    expect(entries).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6 + 16); // +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
+    expect(new Set(urls)).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6 + 16); // +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
   });
 
   it("pairs real product photography pages with reciprocal language alternatives", () => {

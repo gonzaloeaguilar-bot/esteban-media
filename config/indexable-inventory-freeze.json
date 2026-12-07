@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 573,
-  "approvedSitemapUrlSetSha256": "66588eddebf9d8912027b6c3aa88ab7d839f71af87742f763e48b685d91b8a30",
+  "approvedSitemapUrlCount": 579,
+  "approvedSitemapUrlSetSha256": "895ce5475f14050fdafb483767c0fce80a03270340695e10c94eed1f2ba2c427",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1034,6 +1034,23 @@
       "followUpDate": "2027-01-06",
       "followUp": "GSC query+page and URL Inspection for the 8 URLs; re-ask the four small-business prompts (EN and ES) in the ChatGPT clean lane. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
       "note": "8 URLs (4 bilingual pairs), above the default 4-URL allowance: the spec asks for the whole lane in one release; the owner can trim by removing pairs."
+    },
+    {
+      "on": "2026-12-07",
+      "url": [
+        "/services/why-video-and-social-content-helps-people-find-you",
+        "/services/start-on-youtube-instagram-tiktok-spanish-speaking-south-florida",
+        "/services/video-editor-for-colombian-creators-paid-in-usd",
+        "/es/por-que-el-contenido-en-video-y-redes-ayuda-a-que-te-encuentren",
+        "/es/empezar-en-youtube-instagram-tiktok-en-espanol-sur-de-florida",
+        "/es/editor-de-video-para-creadores-en-colombia-pago-en-dolares"
+      ],
+      "orderedBy": "Owner prompt 2026-12-07 (Esteban is Colombian: use that for Spanish-first creators and small businesses, and explain why content and social presence matter for being found); recorded in vault client-esteban-media wiki/esteban-colombian-spanish-first-lane-2026-12-07.md. Reversible by removing the routes and sitemap entries.",
+      "kind": "new Spanish-first lane pages (a sourced explainer on why video and social content helps people find you, a Spanish-first start page for South Florida, a Colombia-based creators page priced in USD)",
+      "demandEvidence": "Intent-gap pages, not a Search Console signal. Google autocomplete reads on 2026-12-07 returned (vault page above): 'como hacer que mi negocio aparezca en google' and 'google maps', 'como hacer videos para mi emprendimiento', 'como crecer en instagram sin pagar', 'does youtube help seo', 'does embedding youtube videos help seo', 'is seo important for youtube' and 'should i create content in english or spanish'; many short-tail Spanish seeds returned nothing, so the pages are built around what did return. Every platform and AI claim on the explainer was read at its primary source on 2026-12-07 (Google Search Central pages and the Ahrefs study of 75,000 brands, December 12, 2025) and is cited on the page; numbers that could not be read at the source were left out. Every price is read from lib/pricing.ts.",
+      "followUpDate": "2027-01-06",
+      "followUp": "GSC query+page and URL Inspection for the 6 URLs. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
+      "note": "6 URLs (3 bilingual pairs), above the default 4-URL allowance: the three pages were asked for together; the owner can trim by removing pairs. The allowance is exceeded."
     },
     {
       "on": "2026-12-07",
