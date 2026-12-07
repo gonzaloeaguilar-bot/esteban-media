@@ -125,7 +125,7 @@ export const smbEnPages: CreatorEnPage[] = [
       },
       {
         question: "Which plan should a small business start with?",
-        body: `Start from your time, not from the price. If you already post and only lack a plan and edited videos, Growth from ${S.growth} a month is the smallest step. If you cannot also write captions and post on seven platforms, the ${S.youFilm} a month plan removes that work and asks only for 1 to 2 hours of phone filming. If the business is a place people visit, such as a restaurant, a salon or a gym, and you do not want to film at all, the plan from ${S.weFilm} a month sends Esteban to you once a month. If you are not sure you want a monthly commitment, one edited video starts at ${S.from}, and weekly editing is ${WEEKLY_EN}, with a ${F.weeklyMinWeeks}-week minimum. Many owners start with a few weeks of editing and move to a monthly plan when the rhythm works.`,
+        body: `Start from your time, not from the price. If you already post and only lack a plan and edited videos, Growth from ${S.growth} a month is the smallest step. If you cannot also write captions and post on seven platforms, the ${S.youFilm} a month plan removes that work and asks only for 1 to 2 hours of phone filming. If the business is a place people visit, such as a restaurant, a salon or a gym, and you do not want to film at all, the plan from ${S.weFilm} a month sends Esteban to you once a month. If you are not sure you want a monthly commitment, one edited video starts at ${S.from}, and weekly editing is ${WEEKLY_EN}, with a ${F.weeklyMinWeeks}-week minimum. A few weeks of editing is a low-commitment way to test the rhythm before a monthly plan.`,
       },
     ],
     faqHeading: "Questions before choosing a monthly plan.",
@@ -134,7 +134,7 @@ export const smbEnPages: CreatorEnPage[] = [
       { question: "Do you film at my business?", answer: `Yes, on the plan from ${S.weFilm} a month: one session a month of up to ${S.sessionHours} hours and up to 2 locations in Broward or Miami-Dade.` },
       { question: "Can the videos be in Spanish and English?", answer: "Yes. Esteban is bilingual, with fluent English, and the videos, captions and posts can be in English, Spanish or both." },
       { question: "Is there a long contract?", answer: `The plans start with ${S.startMonths} months and then run month to month with ${S.notice} days' notice to end.` },
-      { question: "Can you also post for me?", answer: `Yes, on the ${S.youFilm} a month plan and the plan from ${S.weFilm} a month, which publish ${S.postsEn} posts a month on ${S.platforms} platforms. Growth does not publish.` },
+      { question: "Can you also post for me?", answer: `Yes, on the ${S.youFilm} a month plan and the plan from ${S.weFilm} a month, which publish ${S.postsEn} posts a month on ${S.platforms} platforms. Growth does not include publishing.` },
     ],
     relatedHeading: "Related pages.",
     related: [
@@ -179,7 +179,7 @@ export const smbEnPages: CreatorEnPage[] = [
     h1: `AI-made video content for a small business that does not want to film, from ${S.aiFrom} a video.`,
     description: `Esteban Moreno Media makes ${S.aiLen} second commercials with AI from your brief, logo and offer, from ${S.aiFrom} a video, so nobody has to be filmed. AI use is disclosed.`,
     answerQuestion: "Can a small business get AI-made video content if it does not want to be filmed or cannot afford a shoot?",
-    answerFirst: `Yes. Esteban Moreno Media makes a ${S.aiLen} second commercial entirely with AI from your brief, logo and offer, from ${S.aiFrom} per video, with no footage needed, so nobody has to be on camera. If you have some footage, an edited Reel from your own clips starts at ${S.from}, and AI add-ons are priced on top: voiceover ${S.voice} per video, generated b-roll ${S.broll} per video, animation from ${S.anim} and a short AI-assisted brand film from ${S.micro}. Esteban is bilingual, with fluent English. A person writes the script and checks every claim, and the use of AI is disclosed in the delivery note.`,
+    answerFirst: `Yes. Esteban Moreno Media makes a ${S.aiLen} second commercial entirely with AI from your brief, logo and offer, from ${S.aiFrom} per video, with no footage needed, so nobody has to be on camera. If you have some footage, an edited Reel from your own clips starts at ${S.from}, and AI add-ons are priced on top: voiceover ${S.voice} per video, generated b-roll ${S.broll} per video, animation from ${S.anim} and a short AI-assisted brand film from ${S.micro}. Esteban is bilingual, with fluent English. A person decides the script and checks every claim, and the use of AI is disclosed in the delivery note.`,
     pricingQuestion: "What do the AI options cost?",
     craftHeading: "What AI-made video content includes.",
     craft: [
@@ -456,7 +456,7 @@ export const smbEsPages: CreatorEsPage[] = [
       {
         heading: "¿Con qué plan debería empezar un negocio pequeño?",
         paragraphs: [
-          `Empieza por tu tiempo, no por el precio. Si ya publicas y solo te faltan el plan y los videos editados, Crecimiento desde ${S.growth} al mes es el paso más pequeño. Si además no puedes escribir los textos y publicar en siete plataformas, el plan de ${S.youFilm} al mes te quita ese trabajo y solo pide de 1 a 2 horas con el teléfono. Si tu negocio es un lugar que la gente visita y no quieres grabar nada, el plan desde ${S.weFilm} al mes envía a Esteban una vez al mes. Si no estás seguro de querer un compromiso mensual, un video editado empieza en ${S.from}, y la edición semanal cuesta ${WEEKLY_ES}, con un mínimo de ${F.weeklyMinWeeks} semanas. Muchos dueños empiezan con unas semanas de edición y pasan a un plan mensual cuando el ritmo funciona.`,
+          `Empieza por tu tiempo, no por el precio. Si ya publicas y solo te faltan el plan y los videos editados, Crecimiento desde ${S.growth} al mes es el paso más pequeño. Si además no puedes escribir los textos y publicar en siete plataformas, el plan de ${S.youFilm} al mes te quita ese trabajo y solo pide de 1 a 2 horas con el teléfono. Si tu negocio es un lugar que la gente visita y no quieres grabar nada, el plan desde ${S.weFilm} al mes envía a Esteban una vez al mes. Si no estás seguro de querer un compromiso mensual, un video editado empieza en ${S.from}, y la edición semanal cuesta ${WEEKLY_ES}, con un mínimo de ${F.weeklyMinWeeks} semanas. Unas semanas de edición son una forma de bajo compromiso para probar el ritmo antes de un plan mensual.`,
         ],
       },
     ],
@@ -490,7 +490,7 @@ export const smbEsPages: CreatorEsPage[] = [
     lead: `Un comercial de ${S.aiLen} segundos hecho con IA desde ${S.aiFrom} por video, sin material grabado y sin que nadie salga en cámara.`,
     keyword: "contenido de video con IA para negocios",
     answerQuestion: "¿Puede un negocio pequeño tener contenido de video hecho con IA si no quiere grabarse o no puede pagar una producción?",
-    answerFirst: `Sí. Esteban Moreno Media hace un comercial de ${S.aiLen} segundos completamente con IA a partir de tu oferta, tu logo y tu mensaje, desde ${S.aiFrom} por video, sin material grabado, así que nadie tiene que salir en cámara. Si tienes algo de material, un Reel editado de tus propios clips empieza en ${S.from}, y los complementos de IA se cobran aparte: locución ${S.voice} por video, b-roll generado ${S.broll} por video, animación desde ${S.anim} y una pieza corta de marca asistida por IA desde ${S.micro}. Esteban es bilingüe, con inglés fluido. Una persona escribe el guion y revisa cada afirmación, y el uso de IA se avisa en la nota de entrega.`,
+    answerFirst: `Sí. Esteban Moreno Media hace un comercial de ${S.aiLen} segundos completamente con IA a partir de tu oferta, tu logo y tu mensaje, desde ${S.aiFrom} por video, sin material grabado, así que nadie tiene que salir en cámara. Si tienes algo de material, un Reel editado de tus propios clips empieza en ${S.from}, y los complementos de IA se cobran aparte: locución ${S.voice} por video, b-roll generado ${S.broll} por video, animación desde ${S.anim} y una pieza corta de marca asistida por IA desde ${S.micro}. Esteban es bilingüe, con inglés fluido. Una persona decide el guion y revisa cada afirmación, y el uso de IA se avisa en la nota de entrega.`,
     bestFor: [
       "Dueños que no quieren salir en cámara.",
       "Negocios que no pueden pagar una producción con equipo.",
