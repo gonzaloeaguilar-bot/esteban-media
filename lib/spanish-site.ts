@@ -3631,7 +3631,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       "¿Buscas videos horizontales para web o clips verticales para redes sociales?",
     ],
     projectFit:
-      "Flujo de trabajo en la nube con revisión interactiva y comunicación directa.",
+      "Flujo de trabajo en la nube con revisión interactiva y comunicación directa. Si tu marca colombiana además quiere grabar en Miami o Fort Lauderdale, lee [video para marcas colombianas que entran a Estados Unidos](/es/video-para-marcas-colombianas-que-entran-a-estados-unidos).",
     updated: "2026-10-18",
     sections: REMOTE_EDITING_COLOMBIA_ES_SECTIONS,
     sectionsDisclosure: REMOTE_EDITING_COLOMBIA_ES_DISCLOSURE,
@@ -3745,7 +3745,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       "¿Requiere demostraciones de producto a cámara o cobertura general del flujo de visitantes?",
     ],
     projectFit:
-      "Grabación ágil con estabilizador de tres ejes que no interrumpe el tránsito de asistentes.",
+      "Grabación ágil con estabilizador de tres ejes que no interrumpe el tránsito de asistentes. Si tu marca viene de Colombia o de otro país de Latinoamérica, lee [video para marcas colombianas que entran a Estados Unidos](/es/video-para-marcas-colombianas-que-entran-a-estados-unidos).",
     updated: "2026-10-18",
     sections: TRADE_SHOW_BOOTH_ES_SECTIONS,
     sectionsDisclosure: TRADE_SHOW_BOOTH_ES_DISCLOSURE,

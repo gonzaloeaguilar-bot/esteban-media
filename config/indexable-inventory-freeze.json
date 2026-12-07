@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 587,
-  "approvedSitemapUrlSetSha256": "feb3bfa701b06e94ce56a673797b2f096119510c5b83a6aacdbe5fc917d7579e",
+  "approvedSitemapUrlCount": 588,
+  "approvedSitemapUrlSetSha256": "0ab2defaa68ec24a17d16ac465092b4ddeb0a549c6f7c112f41009846cb2cc90",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -968,6 +968,18 @@
       "followUpDate": "2027-01-04",
       "followUp": "GSC query+page and URL Inspection for both URLs; check that /services/monthly-video-repurposing-retainer and /services/white-label-video-editing-for-agencies did not lose impressions to the new page. Zero impressions on 2027-01-04: keep and add links rather than adding URLs.",
       "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-07",
+      "url": [
+        "/es/video-para-marcas-colombianas-que-entran-a-estados-unidos"
+      ],
+      "orderedBy": "Gonzalo (dispatch 2026-12-07: a Spanish page for the buyer prompt ChatGPT answered without naming us)",
+      "kind": "new Spanish service page (Latin American brands entering the US market)",
+      "demandEvidence": "AI-answer intent gap, not a Search Console signal: ChatGPT was asked 'Somos una marca de Colombia que entra al mercado de Estados Unidos. Quien nos puede grabar contenido/video en Miami o Fort Lauderdale, en espanol e ingles? Nombra negocios con sitios web.' and answered without naming Esteban Moreno Media. No GSC query rows are claimed. Every figure is read from lib/pricing.ts and the only client proof is the owner-approved FITCE booking in lib/verified-bookings.ts.",
+      "followUpDate": "2027-01-07",
+      "followUp": "GSC query+page and URL Inspection; re-ask the ChatGPT prompt. Zero impressions on 2027-01-07: keep and link from more pages rather than adding URLs.",
+      "note": "One Spanish-only URL within the default 4-URL demand gate allowance; no English twin."
     },
     {
       "on": "2026-12-06",

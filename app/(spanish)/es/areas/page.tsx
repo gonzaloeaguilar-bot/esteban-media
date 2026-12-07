@@ -142,6 +142,12 @@ const serviceAreaFaqs = [
 
 const projectTypeLinks = [
   {
+    href: "/es/video-para-marcas-colombianas-que-entran-a-estados-unidos",
+    title: "Video para marcas colombianas que entran a Estados Unidos",
+    detail:
+      "Grabación en Miami y Fort Lauderdale y edición remota en español e inglés para marcas latinoamericanas.",
+  },
+  {
     href: "/es/videografo-en-miami",
     title: "Video para proyectos en Miami-Dade",
     detail:
