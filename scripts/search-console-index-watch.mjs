@@ -61,6 +61,32 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/guias/necesito-video-redes-o-pagina-web-para-mi-negocio",
   "https://estebanmorenomedia.com/guides/what-to-send-a-videographer-before-asking-for-a-quote",
   "https://estebanmorenomedia.com/es/guias/que-enviar-a-un-videografo-antes-de-pedir-cotizacion",
+  // Owner-confirmed partner-flown drone videography pair (2026-11-30); recheck 2026-12-30.
+  "https://estebanmorenomedia.com/services/drone-videography-fort-lauderdale",
+  // Owner-ordered AI coaching pair (2026-12-02); recheck 2027-01-02.
+  "https://estebanmorenomedia.com/services/ai-coaching",
+  "https://estebanmorenomedia.com/es/coaching-de-ia",
+  "https://estebanmorenomedia.com/es/videografia-con-dron-fort-lauderdale",
+  // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
+  "https://estebanmorenomedia.com/es/videografo-en-doral",
+  // Creator-lane pages (2026-12-07); recheck 2027-01-06.
+  "https://estebanmorenomedia.com/services/how-much-does-a-youtube-editor-cost",
+  "https://estebanmorenomedia.com/services/start-a-youtube-channel-help",
+  "https://estebanmorenomedia.com/services/podcast-video-editing",
+  "https://estebanmorenomedia.com/services/church-video-editing",
+  "https://estebanmorenomedia.com/services/conference-recap-video",
+  "https://estebanmorenomedia.com/services/small-edits-for-creators",
+  "https://estebanmorenomedia.com/es/cuanto-cuesta-un-editor-de-youtube",
+  "https://estebanmorenomedia.com/es/empezar-canal-youtube",
+  "https://estebanmorenomedia.com/es/edicion-podcast-video",
+  "https://estebanmorenomedia.com/es/edicion-video-iglesias",
+  "https://estebanmorenomedia.com/es/video-resumen-de-conferencias",
+  // Social media management owner pair (2026-12-06); recheck 2027-01-06.
+  "https://estebanmorenomedia.com/services/social-media-management-fort-lauderdale-miami",
+  "https://estebanmorenomedia.com/es/manejo-de-redes-sociales-fort-lauderdale-miami",
+  // Company-level monthly video partner pair (2026-12-03); recheck 2027-01-04.
+  "https://estebanmorenomedia.com/services/monthly-video-partner-south-florida",
+  "https://estebanmorenomedia.com/es/socio-de-video-mensual-sur-de-florida",
   // Owner-requested bilingual private-celebration answer (2026-10-28).
   "https://estebanmorenomedia.com/services/private-party-videographer-south-florida",
   "https://estebanmorenomedia.com/es/videografo-para-fiestas-privadas-sur-de-florida",
@@ -484,10 +510,6 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/captura-y-automatizacion-de-clientes-con-ia",
   "https://estebanmorenomedia.com/services/local-presence-seo",
   "https://estebanmorenomedia.com/es/presencia-local-seo",
-  "https://estebanmorenomedia.com/services/growth-funnel-audit",
-  "https://estebanmorenomedia.com/es/auditoria-de-funnel-y-datos",
-  "https://estebanmorenomedia.com/services/custom-operations-automation",
-  "https://estebanmorenomedia.com/es/automatizacion-de-operaciones",
   "https://estebanmorenomedia.com/services/creative-production",
   "https://estebanmorenomedia.com/es/produccion-creativa",
   "https://estebanmorenomedia.com/daily-publish-prompt",

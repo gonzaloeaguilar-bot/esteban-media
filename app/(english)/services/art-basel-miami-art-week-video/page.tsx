@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Palette, Mail, Phone } from "lucide-react";
 
+import { buyerQuestion } from "@/lib/buyer-question-answers";
 import { Container } from "@/components/ui/container";
 import { PORTED_SERVICE_FAQS } from "@/lib/service-depth-content";
 import {
@@ -11,6 +12,7 @@ import {
   buildServicePageNodes,
 } from "@/components/service-depth";
 import { ART_BASEL_MIAMI_ART_WEEK_DEEP_DIVE } from "@/lib/service-deep-dive-content";
+import { RAW_FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
@@ -27,7 +29,7 @@ export const revalidate = 86_400;
 export const metadata = buildPageMetadata({
   title: "Art Basel & Miami Art Week Video",
   description:
-    "Art Basel and Miami Art Week video coverage: gallery exhibitions, artist profile films, luxury brand activations, and cultural event recap cinematography.",
+    `Who films brand content during Art Basel Miami Beach? Esteban Moreno Media: filming from ${usd(RAW_FILMING_RATES.halfDay)} for a half day, editing your footage from ${usd(SHORT_FORM.perVideoFrom)} per video.`,
   path: "/services/art-basel-miami-art-week-video",
   locale: "en",
 });
@@ -137,7 +139,11 @@ export default function Page() {
 
       <EventBookingAnswer id="art-basel" locale="en" />
 
-      <ServiceAnswerFirst service="art basel and miami art week video coverage" />
+      <ServiceAnswerFirst
+        service="art basel and miami art week video coverage"
+        questionOverride={buyerQuestion("art-basel-brand-content", "en").question}
+        answerOverride={buyerQuestion("art-basel-brand-content", "en").answer}
+      />
 
       <ServiceDeepDive
         id={ART_BASEL_MIAMI_ART_WEEK_DEEP_DIVE.id}

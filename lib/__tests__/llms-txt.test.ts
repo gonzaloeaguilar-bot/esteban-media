@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import sitemap from "@/app/sitemap";
 import { isConsolidatedPath } from "@/lib/consolidation";
 import { buildLlmsTxt } from "@/lib/llms-txt";
-import { AI_COMMERCIAL, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, usd } from "@/lib/pricing";
+import { CARE_AND_PRODUCTION_PLANS, DICTATED_PRICES_2026_12_03, EXPRESS_RULES, REVISION_ROUNDS, WEDDING_PACKAGES, YOUTUBE_LENGTH_LADDER, AI_ASSISTANTS, AI_ASSISTANT_PLANS, AI_COACHING, AI_COMMERCIAL, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, RETAINER_ADD_ONS, SOCIAL_RETAINERS, YACHT_PRODUCTION, TURNKEY_PRODUCTION_BUNDLES, ON_SITE_ADD_ONS, usd } from "@/lib/pricing";
 
 // /llms.txt is served by app/llms.txt/route.ts: the hand-written facts in
 // lib/llms-base.txt plus a page index generated from the sitemap sources.
@@ -82,10 +82,10 @@ describe("/llms.txt for AI crawlers", () => {
   });
 
   it("does not fabricate packages, prices, turnaround, or guaranteed results", () => {
-    // Drone flying stays framed narrowly; AI-assisted visual pages are now live.
-    expect(llms).toContain(
-      "Commercial drone flying is not published as a standalone promise",
-    );
+    // Drone is a partner-flown service since the owner's 2026-11-30 decision:
+    // the pilot partner flies, Esteban never does, and no drone price is quoted.
+    expect(llms).toContain("drone footage is flown by an FAA Part 107 licensed pilot partner");
+    expect(llms).toContain("Esteban does not fly the drone");
     expect(llms).toContain("Core questions these guides answer in both languages");
     expect(llms).toContain("guaranteed views/rankings.");
     // Prices ARE published since 2026-09-27 (Esteban's own packages). The
@@ -104,6 +104,30 @@ describe("/llms.txt for AI crawlers", () => {
         usd(FILMING_RATES.extraHour),
         // AI-generated commercial, owner quote 2026-11-26.
         usd(AI_COMMERCIAL.from),
+        // Monthly plans, add-ons, assistants and coaching: all from lib/pricing.ts.
+        usd(SOCIAL_RETAINERS.youFilm.usd),
+        usd(SOCIAL_RETAINERS.weFilm.usd),
+        usd(WEDDING_PACKAGES.halfDayFrom),
+        usd(WEDDING_PACKAGES.fullDayFrom),
+        usd(CARE_AND_PRODUCTION_PLANS.aiChatbotCare.amount),
+        usd(DICTATED_PRICES_2026_12_03.portraitFrom),
+        usd(DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.perPhotoFrom),
+        usd(DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.perPhotoFrom * DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.minimumPhotos),
+        usd(DICTATED_PRICES_2026_12_03.conversionWebsiteFrom),
+        usd(DICTATED_PRICES_2026_12_03.localSeoFromPerMonth),
+        usd(REVISION_ROUNDS.shortVideo),
+        usd(REVISION_ROUNDS.filmOrProject),
+        ...YOUTUBE_LENGTH_LADDER.map((r) => usd(r.usd)),
+        ...Object.values(RETAINER_ADD_ONS).filter((a) => a.usd > 0).map((a) => usd(a.usd)),
+        ...Object.values(AI_ASSISTANTS).map((a) => usd(a.usd)),
+        usd(AI_ASSISTANT_PLANS.crmPerMonth),
+        usd(AI_ASSISTANT_PLANS.carePerMonth),
+        usd(AI_ASSISTANT_PLANS.careSupportPerMonth),
+        usd(AI_ASSISTANT_PLANS.sessionPerHour),
+        usd(AI_COACHING.starterUsd),
+        usd(YACHT_PRODUCTION.fullDaySolo),
+        usd(TURNKEY_PRODUCTION_BUNDLES.multiCamFullDay),
+        usd(ON_SITE_ADD_ONS.rapidSsdDelivery),
       ],
     );
     for (const m of llms.match(/\$\d[\d,]*/g) ?? []) expect(allowed.has(m), m).toBe(true);
@@ -136,5 +160,17 @@ describe("/llms.txt for AI crawlers", () => {
     expect(llms).toContain(
       "/services/food-and-places-creator-video-editing-miami",
     );
+  });
+});
+
+describe("llms.txt monthly plans and AI services", () => {
+  it("lists the plans, add-ons, assistants and coaching with prices read from lib/pricing.ts", () => {
+    const llms = buildLlmsTxt();
+    expect(llms).toContain("## Monthly Plans, Add-ons, AI Assistants and AI Coaching");
+    expect(llms).not.toContain("{{");
+    expect(llms).toContain(`${usd(SOCIAL_RETAINERS.youFilm.usd)} a month`);
+    expect(llms).toContain(`${usd(AI_COACHING.starterUsd)}`);
+    expect(llms).toContain("https://estebanmorenomedia.com/services/ai-coaching");
+    expect(llms).toContain("https://estebanmorenomedia.com/es/coaching-de-ia");
   });
 });

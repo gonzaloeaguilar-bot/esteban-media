@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Film, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
+import { PRICING_BANDS, usd } from "@/lib/pricing";
 import { PORTED_SERVICE_FAQS } from "@/lib/service-depth-content";
 import {
   ServiceAnswerFirst,
@@ -16,6 +17,7 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "YouTube Long-Form Video Editing",
@@ -97,7 +99,7 @@ export default function Page() {
                 YouTube Long-Form Video Editing Services.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                Long-form YouTube video editing: narrative pacing, retention graph optimization, chapter markers, motion graphics, and sound design.
+                Esteban Moreno Media, based in Fort Lauderdale, edits long-form YouTube videos: narrative pacing, chapter markers, motion graphics and sound design, from {usd(PRICING_BANDS.youtube.baseMin)} to {usd(PRICING_BANDS.youtube.baseMax)} per edit, quoted in writing before work starts.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
@@ -180,6 +182,7 @@ export default function Page() {
       />
       <EventSeasonLinks locale="en" path="/services/youtube-long-form-video-editing" />
       <NicheAnswers path="/services/youtube-long-form-video-editing" fact={String(metadata.description ?? "")} />
+      <RetainerAddOns locale="en" focus="youtube" source="youtube_long_form_video_editing" />
     </main>
   );
 }

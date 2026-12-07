@@ -21,6 +21,7 @@ import { Container } from "@/components/ui/container";
 import { ServiceLandingDirectory } from "@/components/service-landing-directory";
 import { VideoBriefBuilder } from "@/components/video-brief-builder";
 import { entityIds } from "@/lib/entity-schema";
+import { FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import {
   absoluteUrl,
@@ -30,9 +31,8 @@ import {
 } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
-  title: "Video Editing, Production & Websites for South Florida Businesses",
-  description:
-    "Choose video editing, South Florida production, or a website and follow-up system based on the footage, business goal, and next inquiry you need.",
+  title: `Video Editing & Production Fort Lauderdale | From ${usd(SHORT_FORM.perVideoFrom)}`,
+  description: `Short-form video editing from ${usd(SHORT_FORM.perVideoFrom)}, on-location filming from ${usd(FILMING_RATES.halfDay)}, and websites in Fort Lauderdale & Miami. Bilingual EN/ES studio. See services.`,
   path: "/services",
   locale: "en",
 });
@@ -89,20 +89,6 @@ const growthPillars = [
       "A practical plan for Google Business Profile, Maps, Apple, Yelp, industry marketplaces, and the pages that explain a local service clearly.",
     icon: MapPin,
     href: "/services/local-presence-seo",
-  },
-  {
-    title: "Data & measurement audit",
-    detail:
-      "Audit the current journey, measurement, handoffs, and manual work before deciding which system should be built first.",
-    icon: ChartLine,
-    href: "/services/growth-funnel-audit",
-  },
-  {
-    title: "Custom operations automation",
-    detail:
-      "Project-scoped integrations, reporting workflows, and AI-assisted operations that connect approved tools and keep a human escalation path.",
-    icon: Workflow,
-    href: "/services/custom-operations-automation",
   },
   {
     title: "Creative production",
@@ -239,10 +225,49 @@ export default function ServicesPage() {
                     "Local business video, Reels, website clips, and production planning around Broward projects.",
                 },
                 {
-                  href: "/services/reels-editor-fort-lauderdale",
-                  title: "Edit Fort Lauderdale Reels",
+                  href: "/services/drone-videography-fort-lauderdale",
+                  title: "Add drone aerials in Fort Lauderdale",
                   detail:
-                    "Short-form editing for local business footage, captions, safe zones, and clear next steps.",
+                    "Aerials flown by an FAA Part 107 licensed pilot partner, planned, combined with ground footage and edited by Esteban.",
+                },
+                {
+                  href: "/services/social-media-management-fort-lauderdale-miami",
+                  title: "Have your social media managed every month",
+                  detail:
+                    "Posts planned, written, edited and published on 7 platforms, whether you film on your phone or we film.",
+                },
+                {
+                  href: "/services/how-much-does-a-youtube-editor-cost",
+                  title: "See what a YouTube editor costs",
+                  detail:
+                    "Prices by video length, subtitles and changes, for creators and new channels. Also: who can help you start a channel.",
+                },
+                {
+                  href: "/services/podcast-video-editing",
+                  title: "Edit a podcast for YouTube and clips",
+                  detail: "Episode and clip prices, with filming if you need it.",
+                },
+                {
+                  href: "/services/church-video-editing",
+                  title: "Turn sermons into clips",
+                  detail: "Church video editing from a short clip to a weekly rhythm.",
+                },
+                {
+                  href: "/services/conference-recap-video",
+                  title: "Get a conference recap video",
+                  detail: "Filming, a highlight recap and speaker clips for a South Florida event.",
+                },
+                {
+                  href: "/services/monthly-video-partner-south-florida",
+                  title: "Hire an ongoing video partner for your company",
+                  detail:
+                    "One team that films, edits and delivers every month under a written agreement set in your quote.",
+                },
+                {
+                  href: "/services/reels-editor-fort-lauderdale",
+                  title: "Short-form video editor in Fort Lauderdale",
+                  detail:
+                    "Reel editor for Fort Lauderdale business footage: captions, safe zones, and clear next steps. Also in Spanish: editor de Reels en Fort Lauderdale.",
                 },
                 {
                   href: "/services/reels-editor-miami",
@@ -284,6 +309,7 @@ export default function ServicesPage() {
                 <Link
                   key={path.href}
                   href={path.href}
+                  data-cta={`services_fast_path_${path.href.split("/").pop()}`}
                   className="group rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-5 hover:border-[#e85d3e]"
                 >
                   <h3 className="font-serif text-2xl">{path.title}</h3>
@@ -325,7 +351,7 @@ export default function ServicesPage() {
             </p>
             <p className="mt-3 max-w-3xl leading-7 text-[#252a2d]" data-section="web-line-proof">
               Websites, landing pages and AI chatbots are a published part of the work:{" "}
-              <Link href="/portfolio/titanforge" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">TitanForge</Link>, <Link href="/portfolio/gains-from-geebs" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">Gains From Geebs</Link>, <Link href="/portfolio/front-line-auto" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">Frontline Auto</Link>, <Link href="/portfolio/flas-concierge" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">Fort Lauderdale Auto Sale</Link> and the{" "}
+              <Link href="/portfolio/titanforge" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">TitanForge</Link>, <Link href="/portfolio/gains-from-geebs" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">Gains From Geebs</Link>, <Link href="/portfolio/front-line-auto" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">Frontline Auto</Link>, <Link href="/portfolio/flas-concierge" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">Fort Lauderdale Auto Sales</Link> and the{" "}
               <Link href="/portfolio/ai-lead-automation" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">two AI lead chatbots</Link>. The{" "}
               <Link href="/services/website-design-fort-lauderdale" data-cta="services_web_line" className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#7f2f20]">website and chatbot design page</Link>{" "}
               explains what each project includes. For one piece on its own, see the{" "}

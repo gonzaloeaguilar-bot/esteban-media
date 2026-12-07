@@ -14,7 +14,7 @@
  * - Landing pages have an owner price (LANDING_PAGE_PRICE in lib/pricing.ts,
  *   owner fact 2026-10-14), rendered through the {landingPrice} / {landingFrom}
 *   placeholders. Chatbots have an owner price too (CHATBOT_PRICE: from $2,000
- *   setup plus a monthly fee whose amount was NOT given), via {chatbotPrice} /
+ *   setup plus the $750 care plan), via {chatbotPrice} /
  *   {chatbotFrom}. Full websites have NO published price: they say
  *   "custom quote". No timeline exists. Never type a number here.
  * - Outside facts carry their source in the sentence (Meta's 24-hour window,
@@ -27,10 +27,11 @@
 
 import type { DeepDiveSection, RelatedService, ServiceInquiry } from "@/components/service-depth";
 import { priceSentence } from "@/lib/packages";
-import { CHATBOT_PRICE, LANDING_PAGE_PRICE, chatbotPriceText, landingPagePriceText, usd } from "@/lib/pricing";
+import { AI_ASSISTANTS, AI_COACHING, CARE_AND_PRODUCTION_PLANS, CHATBOT_PRICE, LANDING_PAGE_PRICE, chatbotPriceText, landingPagePriceText, usd } from "@/lib/pricing";
+import { aiCoachingAnswer } from "@/lib/assistants-copy";
 
 export type WebAiLocale = "en" | "es";
-export type WebAiPageId = "chatbot" | "landing";
+export type WebAiPageId = "chatbot" | "landing" | "ai-coaching";
 
 export type WebAiSection = {
   id: string;
@@ -77,7 +78,10 @@ const CHATBOT_ES = "/es/chatbot-con-ia-para-negocios";
 const LANDING_EN = "/services/landing-page-design";
 const LANDING_ES = "/es/landing-page-para-negocios";
 
-export const WEB_AI_PATHS = { chatbot: { en: CHATBOT_EN, es: CHATBOT_ES }, landing: { en: LANDING_EN, es: LANDING_ES } } as const;
+const COACHING_EN = "/services/ai-coaching";
+const COACHING_ES = "/es/coaching-de-ia";
+
+export const WEB_AI_PATHS = { chatbot: { en: CHATBOT_EN, es: CHATBOT_ES }, landing: { en: LANDING_EN, es: LANDING_ES }, "ai-coaching": { en: COACHING_EN, es: COACHING_ES } } as const;
 
 const chatbotEn: WebAiServicePage = {
   id: "chatbot",
@@ -89,7 +93,7 @@ const chatbotEn: WebAiServicePage = {
   crumb: "AI Chatbot for Small Business",
   metaTitle: "AI Chatbot for Fort Lauderdale Small Businesses",
   metaDescription:
-    "AI chatbots for Fort Lauderdale small businesses on your website and Instagram DMs: answer questions, qualify leads, hand them to you. From {chatbotFrom} setup plus a monthly fee.",
+    "AI chatbots for Fort Lauderdale small businesses on your website and Instagram DMs: answer questions, qualify leads, hand them to you. From {chatbotFrom} setup plus a {chatbotCareUsd}-a-month care plan.",
   eyebrow: "Website chat / Instagram DM / English and Spanish",
   h1: "AI chatbot for Fort Lauderdale small businesses.",
   answer:
@@ -105,7 +109,7 @@ const chatbotEn: WebAiServicePage = {
       question: "What does an AI chatbot for a small business actually do?",
       paragraphs: [
         "It does three jobs. First, it answers the questions your team answers all day: hours, location, prices you already publish, what to bring, how financing or booking works. Second, it asks a few qualifying questions, so a serious inquiry arrives with a name, a contact and what the person needs. Third, it hands that inquiry to a person instead of pretending to close it.",
-        "On the Fort Lauderdale Auto Sale project, the website concierge answers questions about inventory, Buy-Here-Pay-Here eligibility, the documents a buyer needs and lot hours. It is written to never promise a vehicle hold or quote a financing rate the dealership has not approved, and when a buyer is ready it collects their contact details and sends the inquiry to the sales team.",
+        "On the Fort Lauderdale Auto Sales project, the website concierge answers questions about inventory, Buy-Here-Pay-Here eligibility, the documents a buyer needs and lot hours. It is written to never promise a vehicle hold or quote a financing rate the dealership has not approved, and when a buyer is ready it collects their contact details and sends the inquiry to the sales team.",
       ],
       links: [{ href: "/case-studies/flas-concierge", label: "Read the FLAS concierge case study" }],
     },
@@ -122,7 +126,7 @@ const chatbotEn: WebAiServicePage = {
       question: "How much does an AI chatbot for a small business cost?",
       paragraphs: [
         "{chatbotPrice} Where a project lands above that starting price depends on four things you can see in advance: how many channels it runs on (your website, Instagram DMs, or both), how many languages it answers in, how many different questions and paths it has to handle, and where the finished inquiry has to go (an email, a text message, a booking link or the tool your team already uses).",
-        "Esteban reviews the channels and accounts you already use first, then agrees with you what to connect and who will answer each inquiry. The written quote after that review sets the build price and the monthly fee. If you also need a website, content and your Google Business Profile handled together, the All-In package covers the conversion website, the AI chatbot and lead capture, the local profile and the content in one quote.",
+        "Esteban reviews the channels and accounts you already use first, then agrees with you what to connect and who will answer each inquiry. The written quote after that review sets the build price; the monthly care plan is {chatbotCareUsd}. If you also need a website, content and your Google Business Profile handled together, the All-In package covers the conversion website, the AI chatbot and lead capture, the local profile and the content in one quote.",
       ],
       links: [{ href: "/pricing/all-in", label: "See what the All-In package includes" }],
     },
@@ -138,7 +142,7 @@ const chatbotEn: WebAiServicePage = {
       id: "spanish",
       question: "Can the chatbot answer in Spanish?",
       paragraphs: [
-        "Yes. Bilingual intake is already in the published work: the Fort Lauderdale Auto Sale concierge handles English and Spanish shoppers, and the Front Line Auto concierge was built for bilingual service intake. The bot answers in the language the customer writes in, and the inquiry your team receives is organized the same way either way.",
+        "Yes. Bilingual intake is already in the published work: the Fort Lauderdale Auto Sales concierge handles English and Spanish shoppers, and the Front Line Auto concierge was built for bilingual service intake. The bot answers in the language the customer writes in, and the inquiry your team receives is organized the same way either way.",
         "Esteban works Spanish-first, so a Spanish-speaking business can run the whole project, from the first call to the review of every answer the bot gives, in Spanish. He also works remotely with businesses in Latin America. If your customers write in both languages, the review covers both versions of every answer, so the Spanish one is written for your customers and not translated word for word.",
       ],
       links: [{ href: CHATBOT_ES, label: "Leer esta página en español" }],
@@ -147,7 +151,7 @@ const chatbotEn: WebAiServicePage = {
       id: "built-before",
       question: "What chatbots has Esteban Moreno Media built before?",
       paragraphs: [
-        "Four published projects, each with its own portfolio page. Fort Lauderdale Auto Sale: a dealership website with an AI concierge for Buy-Here-Pay-Here pre-qualification, inventory questions and lead capture. Front Line Auto: an auto repair website with an AI service concierge for repair scheduling, service quotes and bilingual intake. Gains From Geebs: an interactive fitness site with an Instagram DM AI bot that answers coaching inquiries, helps people choose a workout plan and qualifies leads around the clock. TitanForge: a web platform with an AI DM bot for lead qualification, instant booking and client intake.",
+        "Four published projects, each with its own portfolio page. Fort Lauderdale Auto Sales: a dealership website with an AI concierge for Buy-Here-Pay-Here pre-qualification, inventory questions and lead capture. Front Line Auto: an auto repair website with an AI service concierge for repair scheduling, service quotes and bilingual intake. Gains From Geebs: an interactive fitness site with an Instagram DM AI bot that answers coaching inquiries, helps people choose a workout plan and qualifies leads around the clock. TitanForge: a web platform with an AI DM bot for lead qualification, instant booking and client intake.",
         "Fort Lauderdale Auto Sales also left a public review on Esteban's Google Business Profile, quoted below exactly as it was written.",
       ],
       links: [{ href: "/portfolio/ai-lead-automation", label: "See the conversational AI chatbot work" }],
@@ -156,7 +160,7 @@ const chatbotEn: WebAiServicePage = {
   projectsHeading: "Chatbots already built",
   projectsLead: "Each card opens the portfolio page with what that project included.",
   projects: [
-    { href: "/portfolio/flas-concierge", title: "Fort Lauderdale Auto Sale (FLAS AI Concierge)", fact: "Website concierge for Buy-Here-Pay-Here pre-qualification, inventory questions and lead capture." },
+    { href: "/portfolio/flas-concierge", title: "Fort Lauderdale Auto Sales (FLAS AI Concierge)", fact: "Website concierge for Buy-Here-Pay-Here pre-qualification, inventory questions and lead capture." },
     { href: "/portfolio/front-line-auto", title: "Frontline Auto Repair & AI Service Concierge", fact: "Repair scheduling, service quotes, maintenance questions and bilingual intake on the website." },
     { href: "/portfolio/gains-from-geebs", title: "Gains From Geebs Instagram DM AI Bot", fact: "Instagram DM bot for coaching inquiries, workout plan selection and lead qualification." },
     { href: "/portfolio/titanforge", title: "TitanForge Platform & AI Bot", fact: "AI DM bot for lead qualification, instant booking and client intake." },
@@ -209,7 +213,7 @@ const chatbotEn: WebAiServicePage = {
   service: {
     name: "AI Chatbot for Small Business",
     description:
-      "Custom AI chatbots for Fort Lauderdale small businesses on websites and Instagram DMs that answer common questions, qualify inquiries and hand them to a person, in English and Spanish. From {chatbotFrom} to set up, plus a monthly fee.",
+      "Custom AI chatbots for Fort Lauderdale small businesses on websites and Instagram DMs that answer common questions, qualify inquiries and hand them to a person, in English and Spanish. From {chatbotFrom} to set up, plus a {chatbotCareUsd}-a-month care plan.",
     serviceType: "AI chatbot development",
   },
 };
@@ -224,7 +228,7 @@ const chatbotEs: WebAiServicePage = {
   crumb: "Chatbot con IA para negocios",
   metaTitle: "Chatbot con IA para negocios en Miami",
   metaDescription:
-    "Chatbots con IA para negocios en Miami en tu web y en los DM de Instagram: responden, califican la consulta y la pasan a una persona. Desde {chatbotFrom} más una cuota mensual.",
+    "Chatbots con IA para negocios en Miami en tu web y en los DM de Instagram: responden, califican la consulta y la pasan a una persona. Desde {chatbotFrom} más un plan de cuidado de {chatbotCareUsd} al mes.",
   eyebrow: "Chat en tu web / DM de Instagram / Español e inglés",
   h1: "Chatbot con IA para negocios en Miami.",
   answer:
@@ -240,7 +244,7 @@ const chatbotEs: WebAiServicePage = {
       question: "¿Qué hace un chatbot con IA para un negocio pequeño?",
       paragraphs: [
         "Hace tres trabajos. Primero, responde lo que tu equipo responde todo el día: horario, ubicación, los precios que ya publicas, qué traer, cómo funciona el financiamiento o la reserva. Segundo, hace unas pocas preguntas para calificar, así una consulta seria llega con nombre, contacto y lo que la persona necesita. Tercero, pasa esa consulta a una persona en vez de fingir que la cierra.",
-        "En el proyecto de Fort Lauderdale Auto Sale, el concierge del sitio web responde preguntas sobre inventario, requisitos de Buy-Here-Pay-Here, los documentos que necesita el comprador y el horario del lote. Está escrito para nunca prometer que aparta un carro ni dar una tasa de financiamiento que el concesionario no haya aprobado, y cuando el comprador está listo toma sus datos y envía la consulta al equipo de ventas.",
+        "En el proyecto de Fort Lauderdale Auto Sales, el concierge del sitio web responde preguntas sobre inventario, requisitos de Buy-Here-Pay-Here, los documentos que necesita el comprador y el horario del lote. Está escrito para nunca prometer que aparta un carro ni dar una tasa de financiamiento que el concesionario no haya aprobado, y cuando el comprador está listo toma sus datos y envía la consulta al equipo de ventas.",
       ],
       links: [{ href: "/es/casos-de-estudio/flas-concierge", label: "Leer el caso de estudio del concierge de FLAS" }],
     },
@@ -257,7 +261,7 @@ const chatbotEs: WebAiServicePage = {
       question: "¿Cuánto cuesta un chatbot con IA para un negocio?",
       paragraphs: [
         "{chatbotPrice} Cuánto más arriba de ese precio inicial queda un proyecto depende de cuatro cosas que puedes ver desde antes: en cuántos canales funciona (tu sitio web, los DM de Instagram o ambos), en cuántos idiomas responde, cuántas preguntas y caminos distintos tiene que manejar, y a dónde tiene que llegar la consulta terminada (un correo, un mensaje de texto, un enlace para agendar o la herramienta que tu equipo ya usa).",
-        "Primero Esteban revisa los canales y cuentas que ya usas, y luego acuerdan qué se conecta y quién responde cada consulta. La cotización por escrito después de esa revisión fija el precio de la construcción y la cuota mensual. Si además necesitas el sitio web, el contenido y tu perfil de Google Business en un solo proveedor, el paquete Todo Incluido reúne el sitio web de conversión, el chatbot y captura de clientes con IA, el perfil local y el contenido en una sola cotización.",
+        "Primero Esteban revisa los canales y cuentas que ya usas, y luego acuerdan qué se conecta y quién responde cada consulta. La cotización por escrito después de esa revisión fija el precio de la construcción; el plan de cuidado mensual es de {chatbotCareUsd}. Si además necesitas el sitio web, el contenido y tu perfil de Google Business en un solo proveedor, el paquete Todo Incluido reúne el sitio web de conversión, el chatbot y captura de clientes con IA, el perfil local y el contenido en una sola cotización.",
       ],
       links: [{ href: "/es/precios/todo-incluido", label: "Ver qué incluye el paquete Todo Incluido" }],
     },
@@ -273,7 +277,7 @@ const chatbotEs: WebAiServicePage = {
       id: "espanol",
       question: "¿El chatbot puede responder en español?",
       paragraphs: [
-        "Sí. La atención bilingüe ya está en el trabajo publicado: el concierge de Fort Lauderdale Auto Sale atiende a compradores en inglés y en español, y el de Front Line Auto se construyó para recibir clientes de servicio en los dos idiomas. El bot responde en el idioma en que escribe el cliente, y la consulta que recibe tu equipo llega organizada igual en ambos casos.",
+        "Sí. La atención bilingüe ya está en el trabajo publicado: el concierge de Fort Lauderdale Auto Sales atiende a compradores en inglés y en español, y el de Front Line Auto se construyó para recibir clientes de servicio en los dos idiomas. El bot responde en el idioma en que escribe el cliente, y la consulta que recibe tu equipo llega organizada igual en ambos casos.",
         "Esteban trabaja primero en español, así que un negocio que trabaja en español puede llevar todo el proyecto en español, desde la primera llamada hasta la revisión de cada respuesta del bot. También trabaja de forma remota con negocios en Latinoamérica. Si tus clientes escriben en los dos idiomas, la revisión cubre las dos versiones de cada respuesta, para que la de español esté escrita para tus clientes y no traducida palabra por palabra.",
       ],
       links: [{ href: CHATBOT_EN, label: "Read this page in English" }],
@@ -282,7 +286,7 @@ const chatbotEs: WebAiServicePage = {
       id: "trabajos-anteriores",
       question: "¿Qué chatbots ha desarrollado Esteban Moreno Media?",
       paragraphs: [
-        "Como desarrollador de chatbots, Esteban Moreno Media tiene cuatro proyectos publicados, cada uno con su página en el portafolio. Fort Lauderdale Auto Sale: el sitio web de un concesionario con un concierge de IA para precalificar Buy-Here-Pay-Here, responder sobre inventario y captar clientes. Front Line Auto: el sitio web de un taller mecánico con un concierge de IA para agendar reparaciones, cotizar servicios y atender en dos idiomas. Gains From Geebs: un sitio interactivo de fitness con un bot de IA en los DM de Instagram que responde consultas de entrenamiento, ayuda a elegir un plan y califica clientes a toda hora. TitanForge: una plataforma web con un bot de IA en DM para calificar clientes, agendar al instante y registrar a cada cliente nuevo.",
+        "Como desarrollador de chatbots, Esteban Moreno Media tiene cuatro proyectos publicados, cada uno con su página en el portafolio. Fort Lauderdale Auto Sales: el sitio web de un concesionario con un concierge de IA para precalificar Buy-Here-Pay-Here, responder sobre inventario y captar clientes. Front Line Auto: el sitio web de un taller mecánico con un concierge de IA para agendar reparaciones, cotizar servicios y atender en dos idiomas. Gains From Geebs: un sitio interactivo de fitness con un bot de IA en los DM de Instagram que responde consultas de entrenamiento, ayuda a elegir un plan y califica clientes a toda hora. TitanForge: una plataforma web con un bot de IA en DM para calificar clientes, agendar al instante y registrar a cada cliente nuevo.",
         "Fort Lauderdale Auto Sales también dejó una reseña pública en el perfil de Google Business de Esteban, citada abajo tal como fue escrita, en inglés.",
       ],
       links: [{ href: "/es/portafolio/ai-lead-automation", label: "Ver el trabajo de chatbots con IA" }],
@@ -291,7 +295,7 @@ const chatbotEs: WebAiServicePage = {
   projectsHeading: "Chatbots ya construidos",
   projectsLead: "Cada tarjeta abre la página del portafolio con lo que incluyó ese proyecto.",
   projects: [
-    { href: "/es/portafolio/flas-concierge", title: "Fort Lauderdale Auto Sale (Concierge IA FLAS)", fact: "Concierge en el sitio web para precalificar Buy-Here-Pay-Here, responder sobre inventario y captar clientes." },
+    { href: "/es/portafolio/flas-concierge", title: "Fort Lauderdale Auto Sales (Concierge IA FLAS)", fact: "Concierge en el sitio web para precalificar Buy-Here-Pay-Here, responder sobre inventario y captar clientes." },
     { href: "/es/portafolio/front-line-auto", title: "Frontline Auto Repair y Concierge IA de Servicio", fact: "Agenda de reparaciones, cotizaciones de servicio y atención bilingüe en el sitio web." },
     { href: "/es/portafolio/gains-from-geebs", title: "Bot de IA de Gains From Geebs para Instagram DM", fact: "Bot en los DM de Instagram para consultas de entrenamiento, elección de plan y calificación de clientes." },
     { href: "/es/portafolio/titanforge", title: "Plataforma TitanForge y bot de IA", fact: "Bot de IA en DM para calificar clientes, agendar al instante y registrar clientes." },
@@ -344,7 +348,7 @@ const chatbotEs: WebAiServicePage = {
   service: {
     name: "Chatbot con IA para negocios",
     description:
-      "Chatbots con IA a medida para negocios en Miami en sitios web y DM de Instagram que responden preguntas frecuentes, califican consultas y las pasan a una persona, en español e inglés. Desde {chatbotFrom} de configuración, más una cuota mensual.",
+      "Chatbots con IA a medida para negocios en Miami en sitios web y DM de Instagram que responden preguntas frecuentes, califican consultas y las pasan a una persona, en español e inglés. Desde {chatbotFrom} de configuración, más un plan de cuidado de {chatbotCareUsd} al mes.",
     serviceType: "Desarrollo de chatbots con IA",
   },
 };
@@ -392,7 +396,7 @@ const landingEn: WebAiServicePage = {
       question: "Who is a landing page for?",
       paragraphs: [
         "It fits any business that is about to spend money or attention sending people to one place. A restaurant launching a holiday menu or a catering offer. A real estate agent with one new listing, an open house or a home-valuation offer. A creator or coach selling one program. A Latino-owned business running ads in Spanish that need a page in Spanish to land on.",
-        "The published projects behind this service are full web systems that contain the same building blocks: Fort Lauderdale Auto Sale (inventory, financing calculators and lead capture), Gains From Geebs (interactive fitness calculators and coaching inquiries), TitanForge (client intake and booking) and Front Line Auto (repair booking). A landing page uses one of those blocks on its own.",
+        "The published projects behind this service are full web systems that contain the same building blocks: Fort Lauderdale Auto Sales (inventory, financing calculators and lead capture), Gains From Geebs (interactive fitness calculators and coaching inquiries), TitanForge (client intake and booking) and Front Line Auto (repair booking). A landing page uses one of those blocks on its own.",
       ],
     },
     {
@@ -416,7 +420,7 @@ const landingEn: WebAiServicePage = {
       id: "spanish",
       question: "Can the landing page be in Spanish?",
       paragraphs: [
-        "Yes: in Spanish, in English, or both with each version written for its own reader. Bilingual pages are part of the published work: the Fort Lauderdale Auto Sale site has bilingual interface elements for English and Spanish buyers in Broward, and this website publishes its service pages in English and Spanish, each linked to its pair.",
+        "Yes: in Spanish, in English, or both with each version written for its own reader. Bilingual pages are part of the published work: the Fort Lauderdale Auto Sales site has bilingual interface elements for English and Spanish buyers in Broward, and this website publishes its service pages in English and Spanish, each linked to its pair.",
         "Esteban works Spanish-first, so a Spanish-speaking owner can run the whole project in Spanish. He also works remotely with businesses in Latin America. For ads in Spanish, the landing page has to be in Spanish too: a Spanish ad that lands on an English page breaks the promise the ad just made.",
       ],
       links: [{ href: LANDING_ES, label: "Leer esta página en español" }],
@@ -425,7 +429,7 @@ const landingEn: WebAiServicePage = {
   projectsHeading: "Web work already built",
   projectsLead: "Each card opens the portfolio page with what that project included.",
   projects: [
-    { href: "/portfolio/flas-concierge", title: "Fort Lauderdale Auto Sale (FLAS AI Concierge)", fact: "Dealership website with a financing calculator suite, inventory filtering and lead capture." },
+    { href: "/portfolio/flas-concierge", title: "Fort Lauderdale Auto Sales (FLAS AI Concierge)", fact: "Dealership website with a financing calculator suite, inventory filtering and lead capture." },
     { href: "/portfolio/gains-from-geebs", title: "Gains From Geebs Web App & Instagram DM AI Bot", fact: "Interactive fitness platform with calculators and coaching inquiries." },
     { href: "/portfolio/titanforge", title: "TitanForge Platform & AI Bot", fact: "Custom web platform with client intake and instant booking." },
     { href: "/portfolio/front-line-auto", title: "Frontline Auto Repair & AI Service Concierge", fact: "Auto repair website with service booking and bilingual intake." },
@@ -524,7 +528,7 @@ const landingEs: WebAiServicePage = {
       question: "¿Para quién es una landing page?",
       paragraphs: [
         "Sirve a cualquier negocio que está por gastar dinero o atención en mandar gente a un solo lugar. Un restaurante que lanza un menú de temporada o un servicio de catering. Un agente inmobiliario con una propiedad nueva, una casa abierta o una oferta de valoración de vivienda. Un creador de contenido o coach que vende un solo programa. Un negocio latino que corre anuncios en español y necesita una página en español donde caigan.",
-        "Los proyectos publicados detrás de este servicio son sistemas web completos que contienen las mismas piezas: Fort Lauderdale Auto Sale (inventario, calculadoras de financiamiento y captura de clientes), Gains From Geebs (calculadoras de fitness interactivas y consultas de entrenamiento), TitanForge (registro de clientes y reservas) y Front Line Auto (reservas de servicio). Una landing page usa una de esas piezas por sí sola.",
+        "Los proyectos publicados detrás de este servicio son sistemas web completos que contienen las mismas piezas: Fort Lauderdale Auto Sales (inventario, calculadoras de financiamiento y captura de clientes), Gains From Geebs (calculadoras de fitness interactivas y consultas de entrenamiento), TitanForge (registro de clientes y reservas) y Front Line Auto (reservas de servicio). Una landing page usa una de esas piezas por sí sola.",
       ],
     },
     {
@@ -548,7 +552,7 @@ const landingEs: WebAiServicePage = {
       id: "espanol",
       question: "¿La landing page puede estar en español?",
       paragraphs: [
-        "Sí: en español, en inglés o en ambos, con cada versión escrita para su propio lector. Las páginas bilingües son parte del trabajo publicado: el sitio de Fort Lauderdale Auto Sale tiene elementos en inglés y español para los compradores de Broward, y este mismo sitio publica sus páginas de servicio en inglés y en español, cada una enlazada con su par.",
+        "Sí: en español, en inglés o en ambos, con cada versión escrita para su propio lector. Las páginas bilingües son parte del trabajo publicado: el sitio de Fort Lauderdale Auto Sales tiene elementos en inglés y español para los compradores de Broward, y este mismo sitio publica sus páginas de servicio en inglés y en español, cada una enlazada con su par.",
         "Esteban trabaja primero en español, así que un dueño de negocio que habla español puede llevar todo el proyecto en español. También trabaja de forma remota con negocios en Latinoamérica. Para anuncios en español, la landing page también tiene que estar en español: un anuncio en español que cae en una página en inglés rompe la promesa que el anuncio acaba de hacer.",
       ],
       links: [{ href: LANDING_EN, label: "Read this page in English" }],
@@ -557,7 +561,7 @@ const landingEs: WebAiServicePage = {
   projectsHeading: "Trabajo web ya construido",
   projectsLead: "Cada tarjeta abre la página del portafolio con lo que incluyó ese proyecto.",
   projects: [
-    { href: "/es/portafolio/flas-concierge", title: "Fort Lauderdale Auto Sale (Concierge IA FLAS)", fact: "Sitio web de concesionario con calculadoras de financiamiento, filtro de inventario y captura de clientes." },
+    { href: "/es/portafolio/flas-concierge", title: "Fort Lauderdale Auto Sales (Concierge IA FLAS)", fact: "Sitio web de concesionario con calculadoras de financiamiento, filtro de inventario y captura de clientes." },
     { href: "/es/portafolio/gains-from-geebs", title: "Gains From Geebs Web App y bot de IA para Instagram DM", fact: "Plataforma de fitness interactiva con calculadoras y consultas de entrenamiento." },
     { href: "/es/portafolio/titanforge", title: "Plataforma TitanForge y bot de IA", fact: "Plataforma web a medida con registro de clientes y reservas al instante." },
     { href: "/es/portafolio/front-line-auto", title: "Frontline Auto Repair y Concierge IA de Servicio", fact: "Sitio web de taller mecánico con reservas de servicio y atención bilingüe." },
@@ -613,9 +617,278 @@ const landingEs: WebAiServicePage = {
   },
 };
 
+const coachingEn: WebAiServicePage = {
+  id: "ai-coaching",
+  locale: "en",
+  path: COACHING_EN,
+  alternatePath: COACHING_ES,
+  servicesHref: "/services",
+  servicesLabel: "Services",
+  crumb: "AI Coaching",
+  metaTitle: "AI Coaching: Get Started With Your Own AI Assistant",
+  metaDescription:
+    "Live one-on-one help to start with AI: set up your own assistant in Claude or ChatGPT and learn to use it. From {coachingStarter} for the first session, then {coachingHour} an hour.",
+  eyebrow: "One-on-one / Claude or ChatGPT / English and Spanish",
+  h1: "AI coaching: start with an assistant of your own.",
+  answer:
+    "Esteban Moreno Media coaches people and small businesses who want to start using AI. In live working sessions we set up your own assistant in Claude or ChatGPT with you, teach you to ask it clearly and check what it gives back, and leave you with a routine you can repeat. It starts at {coachingStarter} for a first live working session, then {coachingHour} an hour.",
+  heroNote:
+    "Sessions run remotely, in English or Spanish. You build it, we guide you, and you keep everything you made.",
+  primaryCta: "Book an AI session",
+  secondaryCta: "See what a session covers",
+  sectionsEyebrow: "What people ask first",
+  sections: [
+    {
+      id: "what-it-is",
+      question: "What is AI coaching, and who is it for?",
+      paragraphs: [
+        "It is live, one-on-one help getting started with an AI assistant such as Claude or ChatGPT. You bring a real task from your own work or life, and we work on it together on your screen, so you finish the session with something that already runs, not with notes about what is possible.",
+        "It fits a business owner who keeps meaning to try AI and has not started, a creator or professional who tried it once and got generic answers, or someone who wants their own assistant set up properly: instructions that sound like them, their documents loaded, a few tasks handed off. It is not a course and it does not require any technical background.",
+      ],
+    },
+    {
+      id: "session",
+      question: "What happens in a session?",
+      paragraphs: [
+        "We start with one task you want off your plate, such as answering the same customer emails, drafting posts, summarizing documents or planning your week. Then you build the assistant yourself while we guide each step: writing its instructions, giving it the right material, testing it on your real example and fixing what is off.",
+        "Each session ends on time. Afterward you receive a written recap with the instructions and prompts we used, so you can repeat the steps without us. The first session is also where we decide together whether a second one is worth your money; if it is not, we say so.",
+      ],
+    },
+    {
+      id: "cost",
+      question: "How much does AI coaching cost?",
+      paragraphs: [
+        "{coachingPrice} The two-hour minimum is enough to set up one assistant and test it on a real task. After that you add hours only when you want them.",
+        "Training a team or a group has no fixed price: it is quoted for the group after a short call about what each person needs. Subscriptions to Claude, ChatGPT or any other tool are paid by you directly, at cost, with no markup.",
+      ],
+      links: [{ href: "/pricing", label: "See all prices" }],
+    },
+    {
+      id: "technical",
+      question: "Do I need to be technical to start with AI?",
+      paragraphs: [
+        "No. If you can write an email you can write an instruction for an assistant. The skill that matters is describing the task clearly and checking the answer, and that is what the sessions practice, using your own examples.",
+        "What you need is a computer, an account with the tool you want to use, and one task you actually do. If you do not have an account yet, we help you decide which tool fits that task before you pay for anything.",
+      ],
+    },
+    {
+      id: "tool",
+      question: "Should I start with Claude or ChatGPT?",
+      paragraphs: [
+        "Start with the one you already pay for or already know, because the habits you build transfer to the other. If you have neither, we choose by looking at your task and the way you work, then set up that one.",
+        "We do not promise that one tool is better for everything. Both change often, so we set up your assistant in a way that does not depend on one feature, and your instructions can be moved to another tool later.",
+      ],
+    },
+    {
+      id: "done-for-you",
+      question: "Can you build it for me instead of coaching me?",
+      paragraphs: [
+        "Yes. If you would rather not build it yourself, we build business assistants for you, from {assistantsFrom} each as a one-time price, including the system the assistant runs on. Coaching is for people who want to understand and own the thing; building is for people who want it done.",
+        "Many people start with a coaching session to see what they actually need, and then decide whether to build it themselves or have us build it. You are not locked into either.",
+      ],
+      links: [{ href: "/pricing", label: "See the business assistants and prices" }],
+    },
+    {
+      id: "spanish",
+      question: "Can sessions be in Spanish?",
+      paragraphs: [
+        "Yes. Sessions can run in English or Spanish, and your assistant can be set up to answer in either language or both. If you work with customers in both languages, we test the assistant in both so the Spanish answers read naturally and are not translated word for word.",
+        "We also work remotely with people in Latin America, so you do not need to be in South Florida.",
+      ],
+      links: [{ href: COACHING_ES, label: "Leer esta página en español" }],
+    },
+  ],
+  projectsHeading: "",
+  projectsLead: "",
+  projects: [],
+  reviewLabel: "",
+  deepDive: {
+    id: "ai-coaching-keep-reading",
+    title: "Before you book",
+    destinations: "What to bring, what not to paste into an AI, what coaching will not do",
+    sections: [
+      {
+        heading: "What should I bring to the first session?",
+        paragraphs: [
+          "One task you really do, with one or two real examples: the emails you answer, the post you write, the document you summarize. A laptop with your account for Claude or ChatGPT already signed in, if you have one. A rough idea of who reads the result and what a good one looks like.",
+        ],
+      },
+      {
+        heading: "What should I not paste into an AI?",
+        paragraphs: [
+          "Passwords, bank or card numbers, and anything a client or a law or contract says must stay private. Settings about how a tool stores and uses what you type differ by product and plan and change over time, so we check the current setting for your account together before you put real business material in. When in doubt, we use an example with the names removed.",
+        ],
+      },
+      {
+        heading: "What will coaching not do?",
+        paragraphs: [
+          "It does not promise income, leads or time saved. What an assistant changes for you depends on your task and how you use it, so we set it up, test it on your real work and adjust from what happens. It also does not replace your judgment: you read and approve what the assistant produces before it goes anywhere.",
+        ],
+      },
+    ],
+  },
+  intakeHeading: "",
+  intakeLead: "",
+  inquiry: {
+    serviceId: "ai_coaching",
+    serviceName: "AI coaching",
+    goalPrompt: "get started with my own AI assistant and learn to use it",
+    assetPrompt: "one task I want help with and which AI tool I use, if any",
+    proofHref: "/pricing",
+    proofLabel: "See all prices",
+  },
+  relatedHeading: "Related services",
+  related: [
+    { title: "AI chatbot for small business", detail: "A bot on your website or Instagram that answers customers and hands serious inquiries to you.", href: CHATBOT_EN },
+    { title: "Website design in Fort Lauderdale", detail: "A full website, mobile-first and bilingual when you need it.", href: "/services/website-design-fort-lauderdale" },
+    { title: "AI lead capture and automation", detail: "Email and text follow-up and the hand-off rules around an assistant.", href: "/services/ai-lead-capture-automation" },
+  ],
+  service: {
+    name: "AI Coaching",
+    description:
+      "Live one-on-one coaching to start with AI: set up your own assistant in Claude or ChatGPT, learn to prompt it and build a repeatable routine, in English or Spanish. From {coachingStarter} for the first session, then {coachingHour} an hour.",
+    serviceType: "AI coaching and training",
+  },
+};
+
+const coachingEs: WebAiServicePage = {
+  id: "ai-coaching",
+  locale: "es",
+  path: COACHING_ES,
+  alternatePath: COACHING_EN,
+  servicesHref: "/es/servicios",
+  servicesLabel: "Servicios",
+  crumb: "Coaching de IA",
+  metaTitle: "Coaching de IA: empieza con tu propio asistente",
+  metaDescription:
+    "Ayuda en vivo, uno a uno, para empezar con IA: configura tu propio asistente en Claude o ChatGPT y aprende a usarlo. Desde {coachingStarter} por la primera sesión, luego {coachingHour} por hora.",
+  eyebrow: "Uno a uno / Claude o ChatGPT / Español e inglés",
+  h1: "Coaching de IA: empieza con un asistente propio.",
+  answer:
+    "Esteban Moreno Media acompaña a personas y negocios pequeños que quieren empezar a usar IA. En sesiones de trabajo en vivo configuramos contigo tu propio asistente en Claude o ChatGPT, te enseñamos a pedirle las cosas con claridad y a revisar lo que te devuelve, y te dejamos una rutina que puedes repetir. Empieza en {coachingStarter} por una primera sesión de trabajo en vivo, y después son {coachingHour} por hora.",
+  heroNote:
+    "Las sesiones son remotas, en español o en inglés. Tú lo construyes, nosotros te guiamos y todo lo que hagas es tuyo.",
+  primaryCta: "Reservar una sesión de IA",
+  secondaryCta: "Ver qué cubre una sesión",
+  sectionsEyebrow: "Lo primero que preguntan",
+  sections: [
+    {
+      id: "que-es",
+      question: "¿Qué es el coaching de IA y para quién es?",
+      paragraphs: [
+        "Es ayuda en vivo, uno a uno, para empezar con un asistente de IA como Claude o ChatGPT. Traes una tarea real de tu trabajo o de tu vida y la resolvemos juntos en tu pantalla, así terminas la sesión con algo que ya funciona, no con apuntes de lo que es posible.",
+        "Sirve al dueño de un negocio que siempre quiere probar la IA y no ha empezado, al creador o profesional que la probó una vez y recibió respuestas genéricas, o a quien quiere su asistente bien configurado: instrucciones que suenen como tú, tus documentos cargados y algunas tareas delegadas. No es un curso y no hace falta ningún conocimiento técnico.",
+      ],
+    },
+    {
+      id: "sesion",
+      question: "¿Qué pasa en una sesión?",
+      paragraphs: [
+        "Empezamos con una tarea que quieres quitarte de encima, por ejemplo responder los mismos correos de clientes, preparar publicaciones, resumir documentos o planear tu semana. Luego construyes el asistente tú mismo y te guiamos en cada paso: escribir sus instrucciones, darle el material correcto, probarlo con tu ejemplo real y corregir lo que falle.",
+        "Cada sesión termina a la hora acordada. Después recibes un resumen escrito con las instrucciones que usamos, para que puedas repetir los pasos sin nosotros. En la primera sesión también decidimos juntos si una segunda vale tu dinero; si no, te lo decimos.",
+      ],
+    },
+    {
+      id: "costo",
+      question: "¿Cuánto cuesta el coaching de IA?",
+      paragraphs: [
+        "{coachingPrice} Las dos horas mínimas alcanzan para configurar un asistente y probarlo con una tarea real. Después sumas horas solo cuando las quieras.",
+        "Capacitar a un equipo o a un grupo no tiene un precio fijo: se cotiza para el grupo después de una llamada corta sobre lo que necesita cada persona. Las suscripciones a Claude, ChatGPT u otra herramienta las pagas tú directamente, al costo, sin recargo.",
+      ],
+      links: [{ href: "/es/precios", label: "Ver todos los precios" }],
+    },
+    {
+      id: "tecnico",
+      question: "¿Necesito ser técnico para empezar con IA?",
+      paragraphs: [
+        "No. Si sabes escribir un correo, sabes escribirle una instrucción a un asistente. Lo que importa es describir bien la tarea y revisar la respuesta, y eso es lo que practican las sesiones, con tus propios ejemplos.",
+        "Necesitas una computadora, una cuenta en la herramienta que quieras usar y una tarea que de verdad haces. Si todavía no tienes cuenta, te ayudamos a decidir qué herramienta le va a esa tarea antes de que pagues nada.",
+      ],
+    },
+    {
+      id: "herramienta",
+      question: "¿Empiezo con Claude o con ChatGPT?",
+      paragraphs: [
+        "Empieza con la que ya pagas o ya conoces, porque los hábitos que formes sirven para la otra. Si no tienes ninguna, elegimos según tu tarea y tu forma de trabajar, y configuramos esa.",
+        "No prometemos que una herramienta sea mejor para todo. Ambas cambian seguido, así que configuramos tu asistente de forma que no dependa de una sola función, y tus instrucciones se pueden pasar a otra herramienta después.",
+      ],
+    },
+    {
+      id: "hecho-por-ti",
+      question: "¿Pueden construirlo por mí en vez de enseñarme?",
+      paragraphs: [
+        "Sí. Si prefieres no construirlo tú, construimos asistentes para tu negocio, desde {assistantsFrom} cada uno como pago único, incluyendo el sistema en el que corre el asistente. El coaching es para quien quiere entender y ser dueño de lo que usa; construirlo es para quien quiere que ya esté hecho.",
+        "Mucha gente empieza con una sesión para ver qué necesita de verdad y después decide si lo construye ella misma o si lo construimos nosotros. No quedas atado a ninguna de las dos.",
+      ],
+      links: [{ href: "/es/precios", label: "Ver los asistentes para negocios y sus precios" }],
+    },
+    {
+      id: "espanol",
+      question: "¿Las sesiones pueden ser en español?",
+      paragraphs: [
+        "Sí. Las sesiones pueden ser en español o en inglés, y tu asistente se puede configurar para responder en cualquiera de los dos idiomas o en ambos. Si atiendes clientes en los dos idiomas, probamos el asistente en ambos para que las respuestas en español suenen naturales y no traducidas palabra por palabra.",
+        "También trabajamos de forma remota con personas en Latinoamérica, así que no necesitas estar en el sur de Florida.",
+      ],
+      links: [{ href: COACHING_EN, label: "Read this page in English" }],
+    },
+  ],
+  projectsHeading: "",
+  projectsLead: "",
+  projects: [],
+  reviewLabel: "",
+  deepDive: {
+    id: "coaching-ia-sigue-leyendo",
+    title: "Antes de reservar",
+    destinations: "Qué traer, qué no pegar en una IA, qué no hace el coaching",
+    sections: [
+      {
+        heading: "¿Qué debo traer a la primera sesión?",
+        paragraphs: [
+          "Una tarea que de verdad haces, con uno o dos ejemplos reales: los correos que respondes, la publicación que escribes, el documento que resumes. Una computadora con tu cuenta de Claude o ChatGPT ya abierta, si tienes una. Una idea aproximada de quién lee el resultado y cómo se ve uno bueno.",
+        ],
+      },
+      {
+        heading: "¿Qué no debo pegar en una IA?",
+        paragraphs: [
+          "Contraseñas, números de banco o de tarjeta, y cualquier cosa que un cliente, una ley o un contrato pida mantener privada. Las opciones sobre cómo una herramienta guarda y usa lo que escribes cambian según el producto y el plan, y cambian con el tiempo, así que revisamos juntos la opción actual de tu cuenta antes de que pongas material real del negocio. Si hay duda, usamos un ejemplo sin nombres.",
+        ],
+      },
+      {
+        heading: "¿Qué no hace el coaching?",
+        paragraphs: [
+          "No promete ingresos, clientes ni tiempo ahorrado. Lo que un asistente cambia para ti depende de tu tarea y de cómo lo uses, así que lo configuramos, lo probamos con tu trabajo real y ajustamos según lo que pase. Tampoco reemplaza tu criterio: tú lees y apruebas lo que produce el asistente antes de que salga a cualquier parte.",
+        ],
+      },
+    ],
+  },
+  intakeHeading: "",
+  intakeLead: "",
+  inquiry: {
+    serviceId: "ai_coaching",
+    serviceName: "coaching de IA",
+    goalPrompt: "empezar con mi propio asistente de IA y aprender a usarlo",
+    assetPrompt: "una tarea con la que quiero ayuda y qué herramienta de IA uso, si uso alguna",
+    proofHref: "/es/precios",
+    proofLabel: "Ver todos los precios",
+  },
+  relatedHeading: "Servicios relacionados",
+  related: [
+    { title: "Chatbot con IA para negocios", detail: "Un bot en tu web o en los DM de Instagram que responde a tus clientes y te pasa las consultas serias.", href: CHATBOT_ES },
+    { title: "Diseño web en Fort Lauderdale", detail: "Un sitio completo, pensado para el celular y bilingüe si lo necesitas.", href: "/es/diseno-web-fort-lauderdale" },
+    { title: "Editor de Reels en Fort Lauderdale", detail: "Los videos cortos que llevan a la gente a tu negocio.", href: "/es/editor-de-reels-fort-lauderdale" },
+  ],
+  service: {
+    name: "Coaching de IA",
+    description:
+      "Coaching en vivo, uno a uno, para empezar con IA: configura tu propio asistente en Claude o ChatGPT, aprende a pedirle las cosas y crea una rutina que puedas repetir, en español o inglés. Desde {coachingStarter} por la primera sesión, luego {coachingHour} por hora.",
+    serviceType: "Coaching y capacitación en IA",
+  },
+};
+
 export const WEB_AI_PAGES: Record<WebAiPageId, Record<WebAiLocale, WebAiServicePage>> = {
   chatbot: { en: chatbotEn, es: chatbotEs },
   landing: { en: landingEn, es: landingEs },
+  "ai-coaching": { en: coachingEn, es: coachingEs },
 };
 
 /**
@@ -629,7 +902,12 @@ export function fillPrices(text: string, locale: WebAiLocale): string {
     .replaceAll("{landingPrice}", landingPagePriceText(locale))
     .replaceAll("{landingFrom}", usd(LANDING_PAGE_PRICE.from))
     .replaceAll("{chatbotPrice}", chatbotPriceText(locale))
-    .replaceAll("{chatbotFrom}", usd(CHATBOT_PRICE.from));
+    .replaceAll("{chatbotFrom}", usd(CHATBOT_PRICE.from))
+    .replaceAll("{chatbotCareUsd}", usd(CARE_AND_PRODUCTION_PLANS.aiChatbotCare.amount))
+    .replaceAll("{coachingPrice}", aiCoachingAnswer(locale))
+    .replaceAll("{coachingStarter}", usd(AI_COACHING.starterUsd))
+    .replaceAll("{coachingHour}", usd(AI_COACHING.perHour))
+    .replaceAll("{assistantsFrom}", usd(Math.min(...Object.values(AI_ASSISTANTS).map((a) => a.usd))));
 }
 
 function fillDeep<T>(value: T, locale: WebAiLocale): T {

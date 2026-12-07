@@ -64,7 +64,7 @@ const questions = [
   {
     question: "Can the project be handled in Spanish?",
     answer:
-      "Yes. Spanish is Esteban's primary language. He can also communicate in English at an intermediate level.",
+      "Yes. Spanish is Esteban's primary language. He is also fluent in English, so projects can run in either language.",
   },
   {
     question: "What information helps Esteban review a local project?",

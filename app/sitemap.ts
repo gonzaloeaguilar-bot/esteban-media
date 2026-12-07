@@ -31,10 +31,11 @@ import { restaurantIgStudyPaths } from "@/lib/restaurant-ig-study";
  * five daily tool pairs, the two case-study hubs, /lens and /fort-lauderdale.
  */
 export const inventoryAdditions20261010Paths: readonly string[] = [
-  ...growthSystems.flatMap((system) => [
-    `/services/${system.slug}`,
-    `/es/${system.spanishSlug}`,
-  ]),
+  // Growth-system pairs merged by owner order 2026-11-29 (funnel audit,
+  // operations automation) 301 to their targets and leave this list.
+  ...growthSystems
+    .flatMap((system) => [`/services/${system.slug}`, `/es/${system.spanishSlug}`])
+    .filter((path) => !isConsolidatedPath(path)),
   "/daily-publish-prompt",
   "/daily-hook-planner",
   "/daily-shot-list-planner",
@@ -97,6 +98,8 @@ export const sitemapRoutes = [
   { path: "/es/chatbot-con-ia-para-negocios", priority: 0.8 },
   { path: "/services/landing-page-design", priority: 0.85 },
   { path: "/es/landing-page-para-negocios", priority: 0.8 },
+  { path: "/services/ai-coaching", priority: 0.85 },
+  { path: "/es/coaching-de-ia", priority: 0.8 },
   { path: "/services/ai-product-photography-miami", priority: 0.85 },
   { path: "/services/product-photography-miami", priority: 0.85 },
   { path: "/services/dental-video-marketing-south-florida", priority: 0.85 },
@@ -162,6 +165,18 @@ export const sitemapRoutes = [
   { path: "/services/yacht-party-videographer-miami", priority: 0.85 },
   { path: "/services/private-party-videographer-south-florida", priority: 0.85 },
   { path: "/es/videografo-para-fiestas-privadas-sur-de-florida", priority: 0.8 },
+  { path: "/services/drone-videography-fort-lauderdale", priority: 0.85 },
+  { path: "/es/videografia-con-dron-fort-lauderdale", priority: 0.8 },
+  { path: "/services/monthly-video-partner-south-florida", priority: 0.85 },
+  { path: "/services/social-media-management-fort-lauderdale-miami", priority: 0.85 },
+  // Creator-lane pages (2026-12-07).
+  { path: "/services/how-much-does-a-youtube-editor-cost", priority: 0.85 },
+  { path: "/services/start-a-youtube-channel-help", priority: 0.85 },
+  { path: "/services/podcast-video-editing", priority: 0.85 },
+  { path: "/services/church-video-editing", priority: 0.85 },
+  { path: "/services/conference-recap-video", priority: 0.85 },
+  { path: "/services/small-edits-for-creators", priority: 0.85 },
+  { path: "/es/socio-de-video-mensual-sur-de-florida", priority: 0.8 },
   { path: "/services/sportfishing-videographer-miami", priority: 0.85 },
   { path: "/services/hair-restoration-video-miami", priority: 0.85 },
   { path: "/services/chiropractic-video-marketing-miami", priority: 0.85 },

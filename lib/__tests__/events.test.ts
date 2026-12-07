@@ -84,12 +84,20 @@ describe("annual events section pages", () => {
     expect(getPairedLanguageRoute(EVENTS_HUB_PATHS.en)).toBe(EVENTS_HUB_PATHS.es);
   });
 
-  it("says plainly the pages are not affiliated and never claims Esteban filmed the event", () => {
+  it("says plainly the pages are not affiliated and claims filming only where it happened (FITCE)", () => {
     for (const event of EVENTS) {
       const en = getEventPageCopy(event.id, "en");
       const es = getEventPageCopy(event.id, "es");
-      expect(en.proof.text).toContain(`Esteban has not filmed`);
-      expect(es.proof.text).toContain(`Esteban no ha grabado`);
+      if (event.id === "fitce") {
+        // Verified booking 2026-11-19 (owner-approved proof): states the job, claims no result.
+        expect(en.proof.text).toContain("Esteban filmed FITCE on November 19, 2026");
+        expect(es.proof.text).toContain("Esteban grabó FITCE el 19 de noviembre de 2026");
+        expect(en.proof.text).toContain("no result is claimed");
+        expect(es.proof.text).toContain("no se afirma ningún resultado");
+      } else {
+        expect(en.proof.text).toContain(`Esteban has not filmed`);
+        expect(es.proof.text).toContain(`Esteban no ha grabado`);
+      }
       expect(en.faqs[0].answer).toContain("not affiliated with, sponsored by or endorsed by");
       expect(es.faqs[0].answer).toContain("no está afiliado");
       // On-location filming is a paid add-on, said on the page itself.

@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { ArrowRight, WandSparkles, Mail, Phone } from "lucide-react";
 
+import { buyerQuestion } from "@/lib/buyer-question-answers";
 import { Container } from "@/components/ui/container";
 import {
+  ServiceAnswerFirst,
   ServiceCraft,
   ServiceFaqs,
   ServiceInquiryRail,
@@ -11,13 +13,14 @@ import {
   buildServicePageNodes,
 } from "@/components/service-depth";
 import { ECOMMERCE_VIDEO_DEPTH } from "@/lib/service-depth-content";
+import { RAW_FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "E-Commerce Product Video Editor Miami",
   description:
-    "Product video editing for Shopify stores, Amazon listing videos, D2C brand video ads, and feature callout edits in Miami.",
+    `Product videos for Miami ecommerce brands: Shopify, Amazon and D2C edits from ${usd(SHORT_FORM.perVideoFrom)} per video, product filming from ${usd(RAW_FILMING_RATES.halfDay)} for a half day.`,
   path: "/services/ecommerce-product-video-editor-miami",
   locale: "en",
 });
@@ -111,6 +114,13 @@ export default function EcommerceProductVideoEditorMiamiPage() {
           </div>
         </Container>
       </section>
+
+      <ServiceAnswerFirst
+        service="ecommerce product video in Miami"
+        sectionId="ecommerce-answer"
+        questionOverride={buyerQuestion("ecommerce-product-video-miami", "en").question}
+        answerOverride={buyerQuestion("ecommerce-product-video-miami", "en").answer}
+      />
 
       <section className="pb-12 sm:pb-16">
         <Container size="xl">

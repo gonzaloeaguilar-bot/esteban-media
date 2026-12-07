@@ -12,7 +12,13 @@ import { SignalIntro } from "@/components/signal-intro";
 import { ClosingCredits, PackagesSection } from "@/components/packages-section";
 import { KeepReading } from "@/components/keep-reading";
 import { PortfolioTeaser } from "@/components/portfolio-teaser";
+import { FILMING_RATES, SHORT_FORM } from "@/lib/pricing";
 import { englishRootMetadata } from "@/lib/site-metadata";
+
+// Prices come only from lib/pricing.ts: editing "from $100 a video"
+// (SHORT_FORM.perVideoFrom) and filming "from $500" for a half day
+// (FILMING_RATES.halfDay). Spanish stays in the snippet for Spanish searchers.
+const HOME_DESCRIPTION = `Video production and editing in Fort Lauderdale, Broward and Miami-Dade: editing from $${SHORT_FORM.perVideoFrom} a video, filming from $${FILMING_RATES.halfDay}. Edición de video en español.`;
 
 export const metadata: Metadata = {
   // Keep the observed homepage intent in one bounded contract: video editing,
@@ -35,12 +41,21 @@ export const metadata: Metadata = {
   // Read the same three queries in GSC after 2026-11-06. If clicks are still
   // zero, the snippet was not the constraint and this should be reverted rather
   // than iterated: 0.8 impressions a day cannot carry more work than this.
+  // 2026-11-30: GSC 11-02..11-28 "editor de video fort lauderdale" shows this
+  // English page at pos 2.7 (36 impr, 0 clicks). Spanish searchers see an English
+  // snippet; say "en español" in it. Measure the same query 14/28 days after merge.
+  // 2026-12-03 CTR rewrite. GSC live 2026-11-03..12-01: this page ranks pos 1-2
+  // for "video production services" (12 impr), "fort lauderdale video
+  // production" (11), "edicion de video en fort lauderdale" (5), "product video
+  // production" and "videographer services" with 0 clicks. The prior title said
+  // "Video Editor" only, so a production searcher saw the wrong service. Now it
+  // names both services and the city, and the description carries two published
+  // prices plus the Spanish hint. Recheck the same queries 2026-12-18.
   title: {
     absolute:
-      "Fort Lauderdale Video Production & Editing | Esteban Moreno Media",
+      "Video Production & Editing in Fort Lauderdale | Esteban Moreno Media",
   },
-  description:
-    "Video editing, on-location capture and social content for businesses in Fort Lauderdale, Broward and Miami-Dade. Spanish-first, English available. Editor de video en Fort Lauderdale y Miami.",
+  description: HOME_DESCRIPTION,
   // Next REPLACES a nested openGraph/twitter object instead of merging it with
   // the root layout's, so spreading the root defaults is what keeps og:image,
   // og:url, og:type, og:site_name, og:locale and the large twitter card on "/".
@@ -48,15 +63,13 @@ export const metadata: Metadata = {
   // with no image and a "summary" card (SEO/GEO audit 2026-10-10, finding 1).
   openGraph: {
     ...englishRootMetadata.openGraph,
-    title: "Fort Lauderdale Video Production & Editing | Esteban Moreno Media",
-    description:
-      "Video editing, on-location capture and social content for businesses in Fort Lauderdale, Broward and Miami-Dade. Spanish-first, English available. Editor de video en Fort Lauderdale y Miami.",
+    title: "Video Production & Editing in Fort Lauderdale | Esteban Moreno Media",
+    description: HOME_DESCRIPTION,
   },
   twitter: {
     ...englishRootMetadata.twitter,
-    title: "Fort Lauderdale Video Production & Editing | Esteban Moreno Media",
-    description:
-      "Video editing, on-location capture and social content for businesses in Fort Lauderdale, Broward and Miami-Dade. Spanish-first, English available. Editor de video en Fort Lauderdale y Miami.",
+    title: "Video Production & Editing in Fort Lauderdale | Esteban Moreno Media",
+    description: HOME_DESCRIPTION,
   },
 };
 

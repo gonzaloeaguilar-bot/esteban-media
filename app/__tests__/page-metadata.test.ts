@@ -138,6 +138,22 @@ describe("complete page metadata", () => {
     );
   });
 
+  it("makes the ranking Miami short-video result explicit about service, language, and starting price", () => {
+    const metadata = buildSpanishNicheMetadata(
+      "editor-de-video-corto-para-redes-miami",
+    );
+
+    expect(metadata.title).toBe("Editor de Videos Cortos Miami | $100");
+    expect(metadata.description).toBe(
+      "Editor de videos cortos en Miami: envías tus clips y recibes Reels, TikToks y Shorts con subtítulos legibles, en español. Edición remota desde $100 por video.",
+    );
+    expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
+    expect(metadata.description?.length).toBeLessThanOrEqual(160);
+    expect(metadata.alternates?.canonical).toBe(
+      "/es/editor-de-video-corto-para-redes-miami",
+    );
+  });
+
   it("verifies desk recommendations page metadata and self-canonical", async () => {
     const { metadata } = await import(
       "../(english)/desk-recommendations/page"
@@ -151,5 +167,37 @@ describe("complete page metadata", () => {
     expect(metadata.openGraph?.url).toBe(
       "https://estebanmorenomedia.com/desk-recommendations",
     );
+  });
+
+  it("verifies Miami brand video production metadata and snippet CTR criteria", async () => {
+    const { metadata } = await import(
+      "../(english)/services/brand-video-production-miami/page"
+    );
+
+    expect(metadata.title).toEqual({
+      absolute: "Brand Video Production Miami | From $500",
+    });
+    expect(metadata.description).toBe(
+      "Brand story videos, founder interviews, and company films in Miami. Filming from $500 half day, editing from $100. Bilingual EN/ES production studio.",
+    );
+    expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
+    expect(metadata.description?.length).toBeLessThanOrEqual(160);
+    expect(metadata.alternates?.canonical).toBe(
+      "/services/brand-video-production-miami",
+    );
+  });
+
+  it("verifies /services metadata includes city, published starting prices, and bilingual cue for CTR", async () => {
+    const { metadata } = await import("../(english)/services/page");
+
+    expect(metadata.title).toEqual({
+      absolute: "Video Editing & Production Fort Lauderdale | From $100",
+    });
+    expect(metadata.description).toBe(
+      "Short-form video editing from $100, on-location filming from $500, and websites in Fort Lauderdale & Miami. Bilingual EN/ES studio. See services.",
+    );
+    expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
+    expect(metadata.description?.length).toBeLessThanOrEqual(160);
+    expect(metadata.alternates?.canonical).toBe("/services");
   });
 });

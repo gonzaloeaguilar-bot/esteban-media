@@ -7,6 +7,7 @@ import VideoProductionFtlPage from "../(english)/services/video-production-fort-
 import ShortFormMiamiPage from "../(english)/services/short-form-video-editor-miami/page";
 
 import { caseStudyPairs } from "@/lib/case-studies";
+import { googleReviewSnapshot } from "@/lib/client-reviews";
 import { PORTFOLIO_ITEMS } from "@/lib/portfolio";
 
 describe("proof blocks on three money pages", () => {
@@ -29,7 +30,9 @@ describe("proof blocks on three money pages", () => {
     const html = render();
     expect(html).toContain("em-revband");
     expect(html).toContain("public reviews on Google");
-    expect(html).toContain("19 public reviews on Google");
+    // The count comes from the live snapshot (pnpm reviews:sync), so it is
+    // read from there; a literal here broke on every sync.
+    expect(html).toContain(`${googleReviewSnapshot.reviewCount} public reviews on Google`);
     expect(html).toContain("Real client feedback, verified on Google.");
   });
 
@@ -53,7 +56,7 @@ describe("proof blocks on three money pages", () => {
     }
 
     // Specific verified places used across the pages:
-    // - Fort Lauderdale Auto Sale / Fort Lauderdale Auto Sales
+    // - Fort Lauderdale Auto Sales / Fort Lauderdale Auto Sales
     // Port Everglades was removed on 2026-11-26: it only "existed" because the
     // old Banacol copy mentioned it in a generic South Florida paragraph.
     // Esteban never filmed there, so the venue line claimed work that was not
@@ -62,7 +65,7 @@ describe("proof blocks on three money pages", () => {
     // - Bar Door Monkey / Bar Door Monkey Miami
     // - Caro Sells Miami
     const expectedVenues = [
-      "Fort Lauderdale Auto Sale",
+      "Fort Lauderdale Auto Sales",
       "Healthy Smile Miami",
       "Bar Door Monkey",
       "Caro Sells Miami",

@@ -26,8 +26,8 @@ import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
-  title: "Short-Form Video Editor Miami | TikTok, Shorts & Reels",
-  description: `Send raw clips for remote editing into Instagram Reels, TikToks, and YouTube Shorts for creators and businesses in Miami-Dade. Spanish-first service. From ${usd(SHORT_FORM.perVideoFrom)} per video.`,
+  title: "Short-Form Video Editor Miami | TikTok & YouTube Shorts",
+  description: `Send raw clips for remote editing into TikToks and YouTube Shorts, with Reels versions on request, for creators and businesses in Miami-Dade. Spanish-first. From ${usd(SHORT_FORM.perVideoFrom)} per video.`,
   path: "/services/short-form-video-editor-miami",
   locale: "en",
 });
@@ -95,13 +95,20 @@ export default function ShortFormVideoEditorPage() {
                 separately when the footage still needs to be filmed.
               </p>
               <p className="mt-4 max-w-2xl text-sm leading-6 text-[#252a2d]">
+                If recurring clips need a publishing rhythm as well as editing, the{" "}
+                <Link href="/pricing/growth" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+                  Growth monthly social plan
+                </Link>{" "}
+                explains the content plan, publishing calendar, editing, and monthly report.
+              </p>
+              <p className="mt-4 max-w-2xl text-sm leading-6 text-[#252a2d]">
                 Need an edit specifically for Instagram Reels in Miami? Start with the{" "}
                 <Link href="/services/reels-editor-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
                   reel editor in Miami
                 </Link>{" "}
                 page or the Spanish{" "}
                 <Link href="/es/editor-de-reels-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
-                  editor de Reels en Miami
+                  editor de reels Miami
                 </Link>{" "}
                 route instead. For Broward businesses, see the{" "}
                 <Link href="/services/reels-editor-fort-lauderdale" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
@@ -112,12 +119,12 @@ export default function ShortFormVideoEditorPage() {
                   editor de videos cortos en Fort Lauderdale
                 </Link>
                 ), or visit{" "}
-                <Link href="/services/youtube-long-form-video-editing" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
-                  YouTube long-form video editing
+                <Link href="/services/youtube-video-editing-service-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+                  YouTube editor in Miami
                 </Link>{" "}
                 (and{" "}
-                <Link href="/es/edicion-de-video-largo-para-youtube" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
-                  edición de video para YouTube en español
+                <Link href="/es/servicio-de-edicion-de-video-para-youtube-miami" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+                  editor de YouTube en Miami
                 </Link>
                 ) for full horizontal episodes. This page is the broader route when the same supplied footage needs versions for Reels, TikTok, or YouTube Shorts.
               </p>

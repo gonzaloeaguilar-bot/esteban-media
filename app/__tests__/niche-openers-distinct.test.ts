@@ -91,9 +91,9 @@ describe("niche-specific answer-first openers on 8 service pages", () => {
 
     // Doral page
     const doralHtml = renderToStaticMarkup(React.createElement(VideoProductionDoralPage));
-    expect(doralHtml).toContain("on site at your Doral facility");
-    expect(doralHtml).toContain("video editing is handled remotely");
-    expect(doralHtml).toContain("agreed project by project from Esteban&#x27;s base in Fort Lauderdale");
+    expect(doralHtml).toContain("Filming at your Doral facility");
+    expect(doralHtml).toContain("Spanish-speaking videographer in Doral");
+    expect(doralHtml).toContain("confirmed in writing before a shoot date is promised");
   });
 
   it("renders distinct Spanish answer-first openers for the 8 paired niche pages", () => {

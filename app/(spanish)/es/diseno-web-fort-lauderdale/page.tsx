@@ -7,6 +7,7 @@ import { WebsiteProjectIntake } from "@/components/website-project-intake";
 import { OwnerFactAnswers } from "@/components/owner-fact-answers";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
+import { AssistantsSection } from "@/components/assistants-section";
 
 export const metadata = buildPageMetadata({
   title: "Diseño Web Fort Lauderdale & Chatbots con IA",
@@ -141,7 +142,7 @@ export default function DisenoWebFortLauderdalePage() {
     },
     {
       id: "flas-concierge",
-      title: "Fort Lauderdale Auto Sale (Concierge IA FLAS)",
+      title: "Fort Lauderdale Auto Sales (Concierge IA FLAS)",
       category: "Concesionario & Financiamiento BHPH",
       description:
         "Sistema web para concesionario y bot concierge de IA creado para precalificación de financiamiento Buy-Here-Pay-Here, inventarios y captura de clientes en tiempo real.",
@@ -153,7 +154,7 @@ export default function DisenoWebFortLauderdalePage() {
       title: "Chatbots de IA Conversacionales (Casos Geebs y FLAS)",
       category: "IA Conversacional & Automatización",
       description:
-        "Chatbots de IA conversacional 24/7 desarrollados a la medida para Geebs y Fort Lauderdale Auto Sale (FLAS) para automatizar atención al cliente, calificar prospectos y agendar citas automáticamente.",
+        "Chatbots de IA conversacional 24/7 desarrollados a la medida para Geebs y Fort Lauderdale Auto Sales (FLAS) para automatizar atención al cliente, calificar prospectos y agendar citas automáticamente.",
       tags: ["Bot Coaching Geebs", "Bot Financiero FLAS", "Captura IA 24/7"],
       href: "/es/portafolio/ai-lead-automation",
     },
@@ -251,10 +252,10 @@ export default function DisenoWebFortLauderdalePage() {
             {[
               { icon: MapPinned, title: "Ayuda a que te encuentren cerca", body: "Revisa que Google Business Profile, Google Maps y Yelp muestren tus servicios y datos de contacto correctos. Si trabajas en bienes raíces, revisa Zillow, Homes.com y Realtor.com cuando esas cuentas sean pertinentes y tengas acceso.", href: "/es/presencia-local-seo", link: "Ver presencia local" },
               { icon: MessagesSquare, title: "Responde las consultas en redes", body: "Conecta los mensajes de Instagram, Facebook o TikTok con una respuesta clara y una persona de tu equipo. ManyChat puede ayudar a organizar respuestas si tu cuenta y la plataforma lo permiten.", href: "/es/captura-y-automatizacion-de-clientes-con-ia", link: "Ver seguimiento de consultas" },
-              { icon: Workflow, title: "Envía cada solicitud a la persona indicada", body: "Conecta formularios web, solicitudes de citas, correo y SMS con consentimiento mediante herramientas como Twilio. Acordamos quién recibe cada solicitud y qué ocurre si falla un paso automático.", href: "/es/automatizacion-de-operaciones", link: "Ver apoyo operativo" },
+              { icon: Workflow, title: "Envía cada solicitud a la persona indicada", body: "Conecta formularios web, solicitudes de citas, correo y SMS con consentimiento mediante herramientas como Twilio. Acordamos quién recibe cada solicitud y qué ocurre si falla un paso automático.", href: "/es/captura-y-automatizacion-de-clientes-con-ia", link: "Ver apoyo operativo" },
               { icon: BarChart3, title: "Mira qué contenido genera consultas", body: "Combina el trabajo de foto y video con reportes de herramientas como Metricool. Revisa qué ve la gente y dónde te contacta antes de planear el próximo contenido.", href: "/es/produccion-creativa", link: "Ver producción creativa" },
               { icon: Search, title: "Explica mejor tus servicios en buscadores", body: "Revisa las páginas de servicio, los perfiles locales y los detalles técnicos que ayudan a los buscadores a leer tu sitio. Reportamos la visibilidad observada en buscadores y asistentes de IA; nadie puede garantizar una posición.", href: "/es/presencia-local-seo", link: "Ver apoyo en búsquedas" },
-              { icon: ShieldCheck, title: "Encuentra las fallas antes de comprar más herramientas", body: "Revisa de dónde llegan las consultas, dónde se detienen y qué tareas repite tu equipo. Recibes una lista de arreglos por prioridad según los accesos y datos disponibles; toda prueba de seguridad requiere permiso por escrito y un alcance definido.", href: "/es/auditoria-de-funnel-y-datos", link: "Ver evaluación" },
+              { icon: ShieldCheck, title: "Encuentra las fallas antes de comprar más herramientas", body: "Revisa de dónde llegan las consultas, dónde se detienen y qué tareas repite tu equipo. Recibes una lista de arreglos por prioridad según los accesos y datos disponibles; toda prueba de seguridad requiere permiso por escrito y un alcance definido.", href: "/es/landing-page-para-negocios", link: "Ver evaluación" },
             ].map((service) => {
               const Icon = service.icon;
               return (
@@ -473,6 +474,7 @@ export default function DisenoWebFortLauderdalePage() {
           </div>
         </Container>
       </section>
+      <AssistantsSection locale="es" source="diseno_web_ftl" />
     </main>
   );
 }

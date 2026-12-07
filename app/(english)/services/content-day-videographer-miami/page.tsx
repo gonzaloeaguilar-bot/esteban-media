@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
+import { DERIVED_PRICES, usd } from "@/lib/pricing";
 import { PORTED_SERVICE_FAQS } from "@/lib/service-depth-content";
 import {
   ServiceAnswerFirst,
@@ -16,6 +17,7 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "Content Day Videographer Miami",
@@ -97,7 +99,7 @@ export default function ContentDayVideographerMiamiPage() {
                 Content Day Videographer in Miami.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                Record eight to sixteen high-impact short-form videos in one structured half-day session with studio lighting, wireless audio, and on-camera direction.
+                Esteban Moreno Media films a full content day for brands in Miami and Broward and delivers {DERIVED_PRICES.contentDayVideos} edited vertical videos with English or Spanish captions for {usd(DERIVED_PRICES.contentDay)}: a month of social posts from one shoot, with wireless audio and on-camera direction.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
@@ -180,6 +182,7 @@ export default function ContentDayVideographerMiamiPage() {
       />
       <EventSeasonLinks locale="en" path="/services/content-day-videographer-miami" />
       <NicheAnswers path="/services/content-day-videographer-miami" fact={String(metadata.description ?? "")} />
+      <RetainerAddOns locale="en" focus="social" source="content_day_videographer_miami" />
     </main>
   );
 }

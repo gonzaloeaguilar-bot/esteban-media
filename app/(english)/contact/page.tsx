@@ -9,7 +9,7 @@ import { whatsappHref } from "@/lib/packages";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 
-const CAPTURE_SOURCES = ["caption-safe-zone", "footage-handoff", "executive-interview", "reels-editor-fort-lauderdale", "short-form-editor-miami", "event-attendee-interview", "caption-guide", "large-files-guide", "real-estate-monthly-plan", "mastermind-filming-price", "town-hall-filming-price", "keys-retreat-filming-price", "case-study", ...CENTRAL_FLORIDA_CAPTURE_SOURCES] as const;
+const CAPTURE_SOURCES = ["caption-safe-zone", "footage-handoff", "executive-interview", "reels-editor-fort-lauderdale", "short-form-editor-miami", "event-attendee-interview", "caption-guide", "large-files-guide", "real-estate-monthly-plan", "real-estate-video-miami", "mastermind-filming-price", "town-hall-filming-price", "keys-retreat-filming-price", "case-study", ...CENTRAL_FLORIDA_CAPTURE_SOURCES] as const;
 
 const contactDescription =
   "Start a video editing project or request a South Florida shoot. Send footage or filming needs, goal, deadline, and finished formats to Esteban Moreno Media.";
@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "In which languages can we communicate during the project?",
     answer:
-      "Direct project communication is Spanish-first, with intermediate English communication available for briefs, creative scoping, and revision rounds.",
+      "Direct project communication is Spanish-first, with fluent English communication available for briefs, creative scoping, and revision rounds.",
   },
   {
     question: "Is on-location videography available in Miami, Broward, and Palm Beach?",

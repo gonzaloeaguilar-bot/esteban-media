@@ -2,8 +2,10 @@ import Link from "next/link";
 import { NeedSomeoneThisWeek } from "@/components/need-someone-this-week";
 import { ArrowRight, MessageCircle } from "lucide-react";
 
+import { buyerQuestion } from "@/lib/buyer-question-answers";
 import { Container } from "@/components/ui/container";
 import {
+  ServiceAnswerFirst,
   ServiceCraft,
   ServiceDeepDive,
   ServiceFaqs,
@@ -14,6 +16,7 @@ import {
 import { QUINCEANERA_DEPTH as depth } from "@/lib/service-depth-content";
 import { QUINCEANERA_DEEP_DIVE as dive } from "@/lib/service-deep-dive-content";
 import { priceSentence, whatsappHref } from "@/lib/packages";
+import { RAW_FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
@@ -23,7 +26,7 @@ const path = "/services/quinceanera-video-miami";
 
 export const metadata = buildPageMetadata({
   title: "Quinceañera Videographer & Video in Miami",
-  description: "Highlight films and social edits for quinceañeras in Miami and Fort Lauderdale, edited from your footage, with on-location filming as a paid add-on.",
+  description: `Quinceañera highlight film and Instagram clips in Hialeah, Miami and Fort Lauderdale, edited from your footage from ${usd(SHORT_FORM.perVideoFrom)} per video; on-location filming is a paid add-on.`,
   path,
   locale: "en",
 });
@@ -126,6 +129,13 @@ export default function Page() {
           </div>
         </Container>
       </section>
+
+      <ServiceAnswerFirst
+        service="quinceañera video in Hialeah and Miami"
+        sectionId="quinceanera-answer"
+        questionOverride={buyerQuestion("quinceanera-hialeah-instagram", "en").question}
+        answerOverride={buyerQuestion("quinceanera-hialeah-instagram", "en").answer}
+      />
 
       <ServiceCraft heading={depth.craftHeading} cards={depth.craft} sectionId="quinceanera-craft" />
       <ServiceDeepDive id={dive.id} title={dive.title} destinations={dive.destinations} sections={dive.sections} />

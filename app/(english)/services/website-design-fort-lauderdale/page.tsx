@@ -7,6 +7,7 @@ import { WebsiteProjectIntake } from "@/components/website-project-intake";
 import { OwnerFactAnswers } from "@/components/owner-fact-answers";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
+import { AssistantsSection } from "@/components/assistants-section";
 
 export const metadata = buildPageMetadata({
   title: "Website Design Fort Lauderdale & Custom AI Chatbots",
@@ -141,7 +142,7 @@ export default function WebsiteDesignFortLauderdalePage() {
     },
     {
       id: "flas-concierge",
-      title: "Fort Lauderdale Auto Sale (FLAS AI Concierge)",
+      title: "Fort Lauderdale Auto Sales (FLAS AI Concierge)",
       category: "Car Dealership & AI BHPH Financing",
       description:
         "Dealership web platform and intelligent AI concierge bot built for Buy-Here-Pay-Here financing pre-qualification, vehicle inventory lookup, and instant lead capture.",
@@ -153,7 +154,7 @@ export default function WebsiteDesignFortLauderdalePage() {
       title: "Conversational AI Lead Chatbots (Geebs & FLAS)",
       category: "Conversational AI & Lead Automation",
       description:
-        "Bespoke 24/7 conversational AI chatbots engineered for Geebs and Fort Lauderdale Auto Sale (FLAS) to automate customer inquiries, pre-qualify leads, and drive instant booked appointments.",
+        "Bespoke 24/7 conversational AI chatbots engineered for Geebs and Fort Lauderdale Auto Sales (FLAS) to automate customer inquiries, pre-qualify leads, and drive instant booked appointments.",
       tags: ["Geebs Coaching Bot", "FLAS Financing Bot", "24/7 AI Lead Capture"],
       href: "/portfolio/ai-lead-automation",
     },
@@ -368,10 +369,10 @@ export default function WebsiteDesignFortLauderdalePage() {
             {[
               { icon: MapPinned, title: "Help nearby customers find you", body: "Check that your Google Business Profile, Google Maps, and Yelp listings show accurate services and contact details. For real-estate teams, review Zillow, Homes.com, and Realtor.com when those accounts are relevant and accessible.", href: "/services/local-presence-seo", link: "Explore local presence" },
               { icon: MessagesSquare, title: "Respond to social inquiries", body: "Connect Instagram, Facebook, or TikTok messages to a clear response and a person on your team. ManyChat can help organize replies when your account and the platform allow it.", href: "/services/ai-lead-capture-automation", link: "Explore inquiry follow-up" },
-              { icon: Workflow, title: "Get each request to the right person", body: "Connect website forms, appointment requests, email, and consented SMS through tools such as Twilio. Agree on who receives each request and what happens when an automated step fails.", href: "/services/custom-operations-automation", link: "Explore operations support" },
+              { icon: Workflow, title: "Get each request to the right person", body: "Connect website forms, appointment requests, email, and consented SMS through tools such as Twilio. Agree on who receives each request and what happens when an automated step fails.", href: "/services/ai-lead-capture-automation", link: "Explore operations support" },
               { icon: BarChart3, title: "See which content brings inquiries", body: "Use photo and video work alongside channel reports from tools such as Metricool. Review what people watch and where they contact you before planning the next piece of content.", href: "/services/creative-production", link: "Explore creative work" },
               { icon: Search, title: "Make your services easier to understand in search", body: "Review service pages, local listings, and the technical details that help search engines read your site. Report observed search and AI-assistant visibility; placement is never guaranteed.", href: "/services/local-presence-seo", link: "Explore search support" },
-              { icon: ShieldCheck, title: "Find the gaps before buying more tools", body: "Review where inquiries arrive, where they stop, and which tasks your team repeats. You receive a prioritized list of fixes based on the access and data available; any security testing requires written permission and a defined scope.", href: "/services/growth-funnel-audit", link: "Explore the assessment" },
+              { icon: ShieldCheck, title: "Find the gaps before buying more tools", body: "Review where inquiries arrive, where they stop, and which tasks your team repeats. You receive a prioritized list of fixes based on the access and data available; any security testing requires written permission and a defined scope.", href: "/services/landing-page-design", link: "Explore the assessment" },
             ].map((service) => {
               const Icon = service.icon;
               return (
@@ -484,6 +485,7 @@ export default function WebsiteDesignFortLauderdalePage() {
           </div>
         </Container>
       </section>
+      <AssistantsSection locale="en" source="website_design_ftl" />
     </main>
   );
 }

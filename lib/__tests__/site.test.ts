@@ -24,7 +24,7 @@ describe("site contact details", () => {
 
   it("publishes Esteban's canonical YouTube channel", () => {
     expect(site.youtube).toBe(
-      "https://www.youtube.com/@estebanmorenolopez3811",
+      "https://www.youtube.com/@estebanmorenomedia",
     );
   });
 
@@ -46,7 +46,7 @@ describe("site contact details", () => {
 
   it("keeps homepage descriptions concise and source-faithful", () => {
     expect(site.description).toBe(
-      "Esteban Moreno Media: video editing, AI content & social production for South Florida businesses. Spanish-first, English too. Fort Lauderdale — fast quote.",
+      "Esteban Moreno Media: bilingual video editor in Fort Lauderdale for Reels, events and real estate. Editor de video en español e inglés. Fast written quote.",
     );
     expect(spanishSite.description).toBe(
       "Esteban Moreno Media: edición de video, contenido con IA y producción para redes en South Florida. En español y en inglés. Fort Lauderdale — cotiza rápido.",

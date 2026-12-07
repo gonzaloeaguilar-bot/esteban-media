@@ -34,10 +34,10 @@ describe("Website Design & AI Chatbot QA Test Suite", () => {
     expect(frontline?.websiteUrl).toBe("https://frontlineautosfl.com/");
 
     const flas = getPortfolioItemById("flas-concierge");
-    expect(flas?.websiteUrl).toBe("https://fortlauderdaleautosale.com");
+    expect(flas?.websiteUrl).toBe("https://www.fortlauderdaleautosales.com");
 
     const chatbots = getPortfolioItemById("ai-lead-automation");
-    expect(chatbots?.websiteUrl).toBe("https://fortlauderdaleautosale.com");
+    expect(chatbots?.websiteUrl).toBe("https://www.fortlauderdaleautosales.com");
   });
 
   it("verifies factual current-website copy for Gains From Geebs", () => {

@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { NeedSomeoneThisWeek } from "@/components/need-someone-this-week";
+import { FITCE_BOOKING } from "@/lib/verified-bookings";
+import { DERIVED_PRICES, usd } from "@/lib/pricing";
 import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
@@ -98,7 +100,7 @@ export default function CorporateEventVideographerFortLauderdalePage() {
                 Corporate Event Videographer in Fort Lauderdale.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                On-location video capture and recap editing for Broward County conventions, corporate meetings and multi-day summits. Coverage, sound, and deliverables are scoped before the event date.
+                Esteban Moreno Media films corporate events and conferences in Fort Lauderdale: on-location capture and recap editing for Broward County conventions, corporate meetings and multi-day summits. He filmed FITCE at the Broward County Convention Center in {FITCE_BOOKING.monthYear.en}. The event day package (a full day of filming, a 1–2 minute recap, {DERIVED_PRICES.eventDayClips} speaker or interview clips and the raw files) is {usd(DERIVED_PRICES.eventDay)}; coverage, sound and deliverables are confirmed in writing before the event date.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
@@ -113,15 +115,15 @@ export default function CorporateEventVideographerFortLauderdalePage() {
 
             <div className="rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-6">
               <Camera className="size-8 text-[#e85d3e]" aria-hidden="true" />
-              <h2 className="mt-5 font-serif text-3xl">What published event video proof is available?</h2>
+              <h2 className="mt-5 font-serif text-3xl">Which Fort Lauderdale event has Esteban filmed?</h2>
               <p className="mt-4 text-sm leading-6 text-[#252a2d]">
-                <strong>Healthy Smile Miami</strong>: social-media videos for a South Florida clinic. Esteban filmed on location, video and sound, then edited and delivered the finished pieces. For a filmed event, see the <Link href="/portfolio/diana-jack" className="underline decoration-[#e85d3e] underline-offset-4">Diana &amp; Jack</Link> wedding film.
+                <strong>FITCE</strong>, the Florida International Trade and Cultural Expo, at the Broward County Convention Center on {FITCE_BOOKING.date.en}: eight hours of on-location filming for {FITCE_BOOKING.client.en}, with the raw 4K files delivered by Google Drive. That footage is not published. For finished event footage you can watch, see the <Link href="/portfolio/diana-jack" className="underline decoration-[#e85d3e] underline-offset-4">Diana &amp; Jack</Link> wedding film.
               </p>
               <Link
-                href="/portfolio/healthy-smile"
+                href="/events/fitce-fort-lauderdale-video"
                 className="group mt-6 inline-flex items-center gap-2 text-sm font-medium text-[#9f3c27]"
               >
-                Review Healthy Smile Video Proof
+                See the FITCE booking
                 <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
             </div>
@@ -150,6 +152,17 @@ export default function CorporateEventVideographerFortLauderdalePage() {
                 </h2>
                 <p className="mt-3 max-w-2xl text-sm leading-6 text-[#252a2d]">
                   Email or call to reserve event video coverage dates in Broward County.
+                </p>
+                <p className="mt-2 max-w-2xl text-sm leading-6 text-[#252a2d]">
+                  Outdoor venue? Aerial establishing shots are flown by an FAA Part 107 licensed pilot partner where the venue and airspace allow:{" "}
+                  <Link
+                    href="/services/drone-videography-fort-lauderdale"
+                    data-cta="corporate_event_ftl_drone"
+                    className="font-medium text-[#9f3c27] underline underline-offset-4"
+                  >
+                    drone videography in Fort Lauderdale
+                  </Link>
+                  .
                 </p>
               </div>
               <div className="flex flex-wrap gap-3">

@@ -84,6 +84,7 @@ describe("one owner page per query", () => {
   it("keeps the owner titles of the English Reels pages", () => {
     expect(titleText(reelsMiamiMetadata.title)).toContain("Reels Editor Miami");
     expect(String(reelsMiamiMetadata.description)).toMatch(/^Reel editor in Miami/);
-    expect(titleText(reelsFtlMetadata.title)).toContain("Reel Editor in Fort Lauderdale");
+    expect(titleText(reelsFtlMetadata.title)).toContain("Reels Editor in Fort Lauderdale");
+    expect(String(reelsFtlMetadata.description)).toContain("Fort Lauderdale Reels editor");
   });
 });

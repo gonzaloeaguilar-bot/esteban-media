@@ -7,6 +7,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
+import { AboutStudioProof } from "@/components/about-studio-proof";
 import { AboutWhoIs } from "@/components/about-who-is";
 import { ClientReviews } from "@/components/client-reviews";
 import { OnSetMedia } from "@/components/on-set-media";
@@ -19,7 +20,7 @@ const aboutDescription =
   "Meet Esteban Moreno, founder of Esteban Moreno Media in Fort Lauderdale. Spanish-first video editing, AI-assisted content, social planning, and scoped projects.";
 
 export const metadata = buildPageMetadata({
-  title: "Esteban Moreno | Founder & Video Editor",
+  title: "Esteban Moreno Media | About Founder Esteban Moreno",
   description: aboutDescription,
   path: "/about",
   locale: "en",
@@ -27,7 +28,7 @@ export const metadata = buildPageMetadata({
 });
 
 const principles = [
-  "Personal, direct communication in Spanish, with intermediate English available.",
+  "Personal, direct communication in Spanish, with fluent English available.",
   "Real proof only. No invented logos, testimonials, or view-count promises.",
   "Published portfolio credits stay limited to the work that can be verified.",
 ];
@@ -69,7 +70,12 @@ export default function AboutPage() {
                 businesses and creators across South Florida, plans the
                 content around them, and films on location when a project
                 needs it. Most work is remote and personal: you talk to the
-                person who edits your video. If you would rather describe the
+                person who edits your video. Brands that need a recurring
+                publishing rhythm can review the{" "}
+                <Link href="/pricing/growth" className="underline underline-offset-4 hover:text-[#9f3c27]">
+                  Growth monthly social plan
+                </Link>{" "}
+                before deciding what to send. If you would rather describe the
                 project in Spanish, use the{" "}
                 <Link href="/es/contacto" className="underline underline-offset-4 hover:text-[#9f3c27]">
                   contacto en español
@@ -137,6 +143,7 @@ export default function AboutPage() {
       </section>
       <ClientReviews locale="en" />
       <AboutWhoIs locale="en" path="/about" />
+      <AboutStudioProof locale="en" />
       {/* The directory and Spanish-hub links that used to open this page, kept
           for the internal-link graph and for readers who want them, in the
           footer area where they no longer push the person down the page. */}

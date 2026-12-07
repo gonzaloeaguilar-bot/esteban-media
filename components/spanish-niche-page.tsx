@@ -43,6 +43,8 @@ import { DefinitionAnswer } from "@/components/definition-answer";
 import { PageUpdated } from "@/components/page-updated";
 import { PriorityLinks } from "@/components/priority-links";
 import { SectorQuotePath } from "@/components/sector-quote-path";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
+import { SPANISH_RETAINER_PAGES } from "@/lib/retainer-copy";
 
 
 type NicheLinkContext = {
@@ -576,6 +578,19 @@ const nicheLinkContext: Record<string, NicheLinkContext> = {
     ],
   },
   "produccion-de-video-doral-miami": {
+    areaHref: "/es/areas#miami-dade",
+    areaLabel: "Ver cobertura en Miami-Dade y Broward",
+    note: "Servicios de grabación y edición para zona comercial de Doral.",
+    serviceIds: ["videografia", "edicion"],
+    projects: [
+      {
+        href: "/es/portafolio/bar-door-monkey",
+        title: "Bar Door Monkey Miami",
+        detail: "Producción comercial y edición.",
+      },
+    ],
+  },
+  "videografo-en-doral": {
     areaHref: "/es/areas#miami-dade",
     areaLabel: "Ver cobertura en Miami-Dade y Broward",
     note: "Servicios de grabación y edición para zona comercial de Doral.",
@@ -2014,6 +2029,7 @@ export function SpanishNichePage({
       <SeasonalAnswer path={`/es/${page.slug}`} />
       <NicheAnswers path={`/es/${page.slug}`} fact={page.description} omitCost={liftNicheCost} />
       <PriorityLinks path={`/es/${page.slug}`} locale="es" />
+      {SPANISH_RETAINER_PAGES[slug] ? <RetainerAddOns locale="es" focus={SPANISH_RETAINER_PAGES[slug]} source={slug.replace(/-/g, "_")} /> : null}
     </main>
   );
 }

@@ -102,7 +102,9 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
         google_search: "Búsqueda en Google",
         google_maps: "Google Maps",
         instagram: "Instagram",
+        linkedin: "LinkedIn",
         tiktok: "TikTok",
+        directory: "Directorio (Yelp, Clutch, Thumbtack)",
         referral: "Me lo recomendaron",
         other: "Otro",
       }
@@ -117,7 +119,9 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
         google_search: "Google search",
         google_maps: "Google Maps",
         instagram: "Instagram",
+        linkedin: "LinkedIn",
         tiktok: "TikTok",
+        directory: "A directory (Yelp, Clutch, Thumbtack)",
         referral: "Someone recommended you",
         other: "Something else",
       };
@@ -156,7 +160,6 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
           name="phone"
           type="tel"
           autoComplete="tel"
-          required
           value={phone}
           onChange={(event) => setPhone(event.target.value)}
           className="mt-1.5 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-3 text-base text-white placeholder:text-[#d8d0c7] focus:border-[#f0b384] focus:outline-none"

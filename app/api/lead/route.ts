@@ -8,6 +8,7 @@ import {
 import { safeLeadEvent, type NotificationStatus } from "@/lib/cdp-event";
 import { buildLeadRow, insertLead, markEmailSent } from "@/lib/lead-store";
 import { sendLeadEmails } from "@/lib/lead-email";
+import { detectLeadSpam } from "@/lib/lead-spam";
 
 export const runtime = "nodejs";
 
@@ -28,6 +29,23 @@ export async function POST(request: Request) {
       return NextResponse.json(
         { success: false, error: validation.error },
         { status: 400 }
+      );
+    }
+
+    // Scripted submissions get the normal success answer but are never stored
+    // or emailed (neither Esteban nor the address the script typed in).
+    const spam = detectLeadSpam(body as Record<string, unknown>, request.headers.get("user-agent") || "");
+    if (spam) {
+      console.warn("[LEAD_SPAM_BLOCKED]", JSON.stringify({ reason: spam, source: body.source }));
+      return NextResponse.json(
+        {
+          success: true,
+          leadId: generateLeadId(),
+          message: body.locale === "es"
+            ? "¡Gracias! Tu solicitud ha sido recibida correctamente."
+            : "Thank you! Your inquiry has been successfully received.",
+        },
+        { status: 200 },
       );
     }
 

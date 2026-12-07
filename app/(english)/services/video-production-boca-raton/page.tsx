@@ -87,7 +87,7 @@ const content: GeoServicePageContent = {
     {
       question: "Is the work done in Spanish or English?",
       answer:
-        "Esteban works Spanish-first, with intermediate English. Briefs, feedback and on-screen captions can be in either language; say which one your customers read when you send the clips.",
+        "Esteban works Spanish-first, with fluent English. Briefs, feedback and on-screen captions can be in either language; say which one your customers read when you send the clips.",
     },
     {
       question: "Do you also cover West Palm Beach and Delray Beach?",

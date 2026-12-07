@@ -13,6 +13,7 @@ import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "Real Estate Video Sunny Isles",
@@ -157,6 +158,7 @@ export default function RealEstateVideoSunnyIslesPage() {
         sectionId="ported-faq"
       />
       <NicheAnswers path="/services/real-estate-video-sunny-isles" fact={String(metadata.description ?? "")} />
+      <RetainerAddOns locale="en" focus="real-estate" source="real_estate_video_sunny_isles" />
     </main>
   );
 }

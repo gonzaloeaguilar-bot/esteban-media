@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Video, Mail, Phone } from "lucide-react";
 
+import { buyerQuestion } from "@/lib/buyer-question-answers";
 import { Container } from "@/components/ui/container";
 import { PORTED_SERVICE_FAQS, serviceSiblings } from "@/lib/service-depth-content";
 import {
@@ -112,7 +113,8 @@ export default function VideoProductionDoralPage() {
       </section>
       <ServiceAnswerFirst
         service="video production in Doral"
-        answerOverride={`B2B video production in Doral covers commercial overviews, facility walkthroughs, and distributor product videos for logistics companies and commercial brands. Esteban Moreno Media is based in Fort Lauderdale and serves Doral and Miami-Dade selectively as a service-area business, with no public walk-in studio. On-location filming takes place on site at your Doral facility, with full production days starting from ${usd(PACKAGE_PRICES["presencia-local"].kind === "from" ? PACKAGE_PRICES["presencia-local"].amount : 1600)}, while video editing is handled remotely from Fort Lauderdale starting from ${usd(PACKAGE_PRICES.arranque.kind === "from" ? PACKAGE_PRICES.arranque.amount : 100)} per video on the Starter package. Filming in Doral is agreed project by project from Esteban's base in Fort Lauderdale, keeping travel boundaries transparent, with Spanish-first communication and intermediate English.`}
+        questionOverride={buyerQuestion("doral-spanish-videographer", "en").question}
+        answerOverride={buyerQuestion("doral-spanish-videographer", "en").answer}
       />
       <OwnerFactAnswers path="/services/video-production-doral-miami" />
 

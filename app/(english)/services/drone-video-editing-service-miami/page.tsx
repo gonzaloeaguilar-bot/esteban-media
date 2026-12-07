@@ -112,8 +112,15 @@ export default function DroneVideoEditingServiceMiamiPage() {
                 >
                   Banacol
                 </Link>{" "}
-                project (past agency work in Colombia) Esteban captured three days of aerial footage in Urabá on assignment with the Jungelbox agency. In South Florida, aerial shoots are flown by a separately verified FAA Part 107 pilot.
+                case study (past agency work in Colombia, 2021) shows three days of aerial footage of export operations in Urabá for the Jungelbox agency. In South Florida, aerial footage is flown by an FAA Part 107 licensed pilot partner (a separately verified FAA Part 107 pilot), while Esteban plans, directs and edits.
               </p>
+              <Link
+                href="/services/drone-videography-fort-lauderdale"
+                data-cta="drone_editing_to_drone_ftl"
+                className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-[#9f3c27] underline underline-offset-4"
+              >
+                Need the flight too? Drone videography in Fort Lauderdale
+              </Link>
               <Link
                 href="/case-studies/banacol"
                 data-cta="drone_hero_proof"

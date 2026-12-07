@@ -43,7 +43,7 @@ export const site = {
     href: "tel:+13054974478",
   },
   instagram: "https://www.instagram.com/steeban1/",
-  youtube: "https://www.youtube.com/@estebanmorenolopez3811",
+  youtube: "https://www.youtube.com/@estebanmorenomedia",
   // Esteban's personal LinkedIn, rebuilt 2026-10-14 (headline "Short-Form Video
   // Editor (Reels, TikTok, Shorts) in Fort Lauderdale & Miami"). curl_cffi
   // (impersonate=chrome) returned 999 on 2026-10-14, LinkedIn's bot wall, which
@@ -54,6 +54,13 @@ export const site = {
   // 2026-08-14. This is the entity link between the site and the profile that
   // carries the reviews; it is NOT a licence to emit aggregateRating here.
   googleBusinessProfile: "https://maps.google.com/?cid=12305289738935181687",
+  // The same profile's public reviews page. metadata.placeId read live from the
+  // Business Information API 2026-11-30. Unlike the Maps link, this URL returns
+  // server HTML that names the business (curl_cffi impersonate=chrome: 200), so
+  // an AI engine that cannot run Maps' JavaScript can still open the reviews.
+  googlePlaceId: "ChIJz5tunn0FmqERd6F9Q9Irxao",
+  googleReviewsPage:
+    "https://search.google.com/local/reviews?placeid=ChIJz5tunn0FmqERd6F9Q9Irxao",
   // Bing imported the Google profile; verified live 2026-10-07.
   bingPlaces: "https://www.bing.com/maps?ypid=YN6BD50BCE86C81774",
   // Yelp business profile added at the owner's direction on 2026-11-09. This
@@ -98,6 +105,24 @@ export const site = {
   // Person entity as `linkedin` above.
   facebook: "https://www.facebook.com/profile.php?id=61583136001307",
   linkedinCompany: "https://www.linkedin.com/company/esteban-moreno-media/",
+  // Third-party directory listings for the business. Each returned HTTP 200
+  // with the business name in the body to curl_cffi (impersonate=chrome) on
+  // 2026-11-30 (vault esteban-account-catalog). Business sameAs only.
+  sortlist: "https://www.sortlist.com/agency/esteban-moreno-media",
+  manta: "https://www.manta.com/c/m1hdz1k/esteban-moreno-media",
+  bbb: "https://www.bbb.org/us/fl/fort-lauderdale/profile/video-production-services/esteban-moreno-media-0633-92090446",
+  eventective: "https://www.eventective.com/fort-lauderdale-fl/esteban-moreno-media-807861.html",
+  chamberOfCommerce:
+    "https://www.chamberofcommerce.com/business-directory/florida/fort-lauderdale/video-production-service/2034608767-esteban-moreno-media",
+  productionHelp: "https://productionhelp.io/vendor/esteban-moreno-media/",
+  // Marketplace profiles held in Esteban's own name, so they identify the
+  // Person, never the business. Same 200 check, 2026-11-30. Contra's bare
+  // profile URL redirects to its /services tab; the bare form is canonical.
+  upwork: "https://www.upwork.com/freelancers/~01dcf32b51ccc525d9",
+  contra: "https://contra.com/esteban_moreno_lopez_69qn8dv6",
+  fiverr: "https://www.fiverr.com/estebanmoreno_m",
+  // Not listed yet (2026-11-30): DesignRush 404 (under review), GigSalad
+  // redirects to a category page (pending approval), Hotfrog has no public URL.
   // TODO(gigsalad): add the GigSalad profile here and to the business sameAs
   // once it is public. Esteban owns the signup; no public URL exists yet
   // (2026-11-26). Do not guess a slug.
@@ -109,7 +134,7 @@ export const site = {
   microsoftClarityProjectId: process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID,
   location: "Fort Lauderdale, FL",
   description:
-    "Esteban Moreno Media: video editing, AI content & social production for South Florida businesses. Spanish-first, English too. Fort Lauderdale — fast quote.",
+    "Esteban Moreno Media: bilingual video editor in Fort Lauderdale for Reels, events and real estate. Editor de video en español e inglés. Fast written quote.",
 };
 
 export type Service = {

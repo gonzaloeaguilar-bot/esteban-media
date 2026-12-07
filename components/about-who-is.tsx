@@ -34,9 +34,11 @@ export function AboutWhoIs({ locale, path }: { locale: "en" | "es"; path: string
                 Lauderdale, Florida, y fundador de {site.name}. Edita Reels, TikToks, Shorts y videos más
                 largos para negocios y creadores de Broward y Miami-Dade, planifica contenido para redes,
                 usa herramientas de IA cuando ayudan y graba en locación en proyectos seleccionados.
+                Esteban lleva más de 8 años grabando y editando video; Esteban Moreno Media es el nombre de
+                estudio con el que trabaja desde 2025.
               </p>
               <p>
-                Atiende primero en español, con inglés intermedio. La mayoría de los proyectos son remotos:
+                Atiende primero en español, con inglés fluido. La mayoría de los proyectos son remotos:
                 envías el material que ya tienes y lo recibes editado. Editar un video cuesta desde {from}.
                 Para hablar con él, llama o escribe por WhatsApp al {site.phone.display}, o por correo a{" "}
                 {site.email}.
@@ -53,15 +55,18 @@ export function AboutWhoIs({ locale, path }: { locale: "en" | "es"; path: string
                 Lauderdale, Florida, and the founder of {site.name}. He edits Reels, TikToks, Shorts and
                 longer videos for businesses and creators in Broward and Miami-Dade, plans social content,
                 uses AI tools where they help, and films on location for selected projects.
+                Esteban has filmed and edited video for 8+ years; Esteban Moreno Media is the studio name he
+                has worked under since 2025.
               </p>
               <p>
-                He works in Spanish first, with intermediate English. Most projects are remote: you send the
+                He works in Spanish first, with fluent English. Most projects are remote: you send the
                 footage you already have and get it back edited. Editing one video starts at {from}. To reach
                 him, call or WhatsApp {site.phone.display}, or email {site.email}.
               </p>
               <p>
                 Other public figures share the name Esteban Moreno. This page is about the video editor in
-                Fort Lauderdale.
+                Fort Lauderdale. Businesses that need content, a website, and local visibility together can review
+                the <Link href="/pricing/all-in" className={a}>All-In package</Link>.
               </p>
             </>
           )}

@@ -1,6 +1,7 @@
 import { resolveMergedPath } from "@/lib/consolidation";
 import { eventLanguageAlternates } from "@/lib/events";
 import { packageRoutes } from "@/lib/package-routes";
+import { CREATOR_LANE_PAIRS } from "@/lib/creator-lane-pages";
 
 export const pairedLanguageRoutes: Record<string, string> = {
   ...Object.fromEntries(Object.values(packageRoutes).map((route) => [route.en, route.es])),
@@ -10,6 +11,7 @@ export const pairedLanguageRoutes: Record<string, string> = {
       .filter(([path]) => !path.startsWith("/es"))
       .map(([path, langs]) => [path, langs["es-US"]]),
   ),
+  ...CREATOR_LANE_PAIRS,
   "/": "/es",
   "/services": "/es/servicios",
   "/real-estate": "/es/bienes-raices",
@@ -18,12 +20,11 @@ export const pairedLanguageRoutes: Record<string, string> = {
   "/services/conversion-websites": "/es/sitios-web-de-conversion",
   "/services/ai-lead-capture-automation": "/es/captura-y-automatizacion-de-clientes-con-ia",
   "/services/local-presence-seo": "/es/presencia-local-seo",
-  "/services/growth-funnel-audit": "/es/auditoria-de-funnel-y-datos",
-  "/services/custom-operations-automation": "/es/automatizacion-de-operaciones",
   "/services/creative-production": "/es/produccion-creativa",
   "/services/website-design-fort-lauderdale": "/es/diseno-web-fort-lauderdale",
   "/services/ai-chatbot-for-small-business": "/es/chatbot-con-ia-para-negocios",
   "/services/landing-page-design": "/es/landing-page-para-negocios",
+  "/services/ai-coaching": "/es/coaching-de-ia",
   "/services/corporate-event-videographer-fort-lauderdale":
     "/es/videografo-para-eventos-corporativos-fort-lauderdale",
   "/services/networking-event-videographer-miami":
@@ -96,6 +97,12 @@ export const pairedLanguageRoutes: Record<string, string> = {
     "/es/videografo-para-fiestas-en-yates-miami",
   "/services/private-party-videographer-south-florida":
     "/es/videografo-para-fiestas-privadas-sur-de-florida",
+  "/services/drone-videography-fort-lauderdale":
+    "/es/videografia-con-dron-fort-lauderdale",
+  "/services/social-media-management-fort-lauderdale-miami":
+    "/es/manejo-de-redes-sociales-fort-lauderdale-miami",
+  "/services/monthly-video-partner-south-florida":
+    "/es/socio-de-video-mensual-sur-de-florida",
   "/services/sportfishing-videographer-miami":
     "/es/videografo-de-pesca-deportiva-miami",
   "/services/hair-restoration-video-miami":

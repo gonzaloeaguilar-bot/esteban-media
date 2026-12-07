@@ -13,7 +13,7 @@
 //   - the only new owner facts are the 2026-10-14 ones (filming from $80 per
 //     hour, editing per video, vlogs yes, Latin American clients remote);
 //   - no client, result, follower count, drone work or on-camera UGC is claimed;
-//     English is "intermediate".
+//     language: native Spanish, fluent English (owner-confirmed 2026-11-29).
 //
 // Shape: one question-shaped H2 per section, the answer in the first sentence,
 // 100-180 words, rendered by <OwnerFactAnswers path=... /> (server-rendered).
@@ -60,7 +60,7 @@ const VIDEOGRAPHER_COST_FTL: OwnerFactSection = {
   heading: "How much does a videographer cost in Fort Lauderdale?",
   paragraphs: [
     `A videographer in Fort Lauderdale with Esteban Moreno Media costs ${filmingPriceText("en")}, and editing is priced separately, from ${perVideo} per video on the Starter package. A full production day at your business, with planning, filming and the edit, is the Local Presence package, ${enLocal()}. Every shoot gets a written quote before the date is booked, so the hours, the place and the finished files are agreed first.`,
-    `Two lines on the quote keep the price easy to read: filming time and editing. An hour of filming that becomes three short videos is billed as the filming plus three edits, not as a package with a vague total. If you already have footage, there is no filming line and you pay for editing only. Esteban works from Fort Lauderdale across Broward and Miami-Dade, in Spanish first with intermediate English; for a shoot in Miami-Dade, see the [videographer in Miami](/services/videographer-miami) page.`,
+    `Two lines on the quote keep the price easy to read: filming time and editing. An hour of filming that becomes three short videos is billed as the filming plus three edits, not as a package with a vague total. If you already have footage, there is no filming line and you pay for editing only. Esteban works from Fort Lauderdale across Broward and Miami-Dade, in Spanish first with fluent English; for a shoot in Miami-Dade, see the [videographer in Miami](/services/videographer-miami) page.`,
   ],
 };
 
@@ -104,7 +104,7 @@ const FREELANCE_RATES_EN: OwnerFactSection = {
   id: "freelance-editor-rates",
   heading: "What are freelance video editor rates?",
   paragraphs: [
-    `Freelance video editor rates usually come per video, per hour or per project, and the published market range for one edited short-form video is ${market("en")}. Esteban Moreno Media is a freelance editor based in Fort Lauderdale who prices per video: from ${perVideo} for a Reel, TikTok or Short on the Starter package, or ${shortFormWeeklyText("en")} on a weekly plan. Longer work is quoted by band: a YouTube edit is ${band("youtube")}, and a corporate or explainer edit is ${band("corporate")}.`,
+    `Freelance video editor rates usually come per video, per hour or per project, and the published market range for one edited short-form video is ${market("en")}. Esteban Moreno Media is a small, AI-first studio in Fort Lauderdale where Esteban edits personally, and it prices per video: from ${perVideo} for a Reel, TikTok or Short on the Starter package, or ${shortFormWeeklyText("en")} on a weekly plan. Longer work is quoted by band: a YouTube edit is ${band("youtube")}, and a corporate or explainer edit is ${band("corporate")}.`,
     `To compare two freelancers fairly, ask both the same questions: how many rounds of changes are included, who keeps the project files, and whether captions and extra sizes cost more. The [freelance video editor vs post-production agency guide](/guides/freelance-video-editor-vs-post-agency) compares freelance video editor rates with agency hourly billing, and when each one fits. Remote editing works the same from anywhere in the US.`,
   ],
 };
@@ -144,7 +144,7 @@ const SHORT_EDITOR_MIAMI_ES: OwnerFactSection = {
   heading: "¿Buscas un editor de videos cortos en Miami?",
   paragraphs: [
     `Esteban Moreno Media es un editor de videos cortos en Miami y Fort Lauderdale que edita Reels, TikToks y YouTube Shorts a partir de los clips que tú grabas, desde ${perVideo} por video con el paquete Arranque. Si publicas cada semana, el mismo servicio va ${shortFormWeeklyText("es")}, con un mínimo de ${T.minimumWeeks} semanas, y cada video semanal dura hasta ${T.maxVideoSeconds} segundos.`,
-    `La edición es a distancia, así que no importa en qué parte de Miami-Dade estés: envías los archivos originales, Esteban corta las pausas, ordena la historia, pone subtítulos dentro de la zona segura y exporta en vertical 9:16. Si además necesitas que alguien grabe en tu negocio, la grabación va ${filmingPriceText("es")}. Todo se habla en español, y su inglés es intermedio para proyectos bilingües. Las tarifas publicadas del mercado para un video corto van de ${market("es")}.`,
+    `La edición es a distancia, así que no importa en qué parte de Miami-Dade estés: envías los archivos originales, Esteban corta las pausas, ordena la historia, pone subtítulos dentro de la zona segura y exporta en vertical 9:16. Si además necesitas que alguien grabe en tu negocio, la grabación va ${filmingPriceText("es")}. Todo se habla en español, y su inglés es fluido para proyectos bilingües. Las tarifas publicadas del mercado para un video corto van de ${market("es")}.`,
   ],
 };
 
@@ -163,8 +163,8 @@ const REELS_FREELANCE_ES: OwnerFactSection = {
   id: "reels-freelance-o-agencia",
   heading: "¿Editor de Reels freelance o agencia?",
   paragraphs: [
-    `Un editor de Reels freelance conviene cuando quieres hablar directo con quien edita y pagar por video; una agencia conviene cuando la campaña necesita varios especialistas a la vez. Esteban Moreno Media es un editor freelance: la persona que lee tus notas es la misma que hace el cambio, y el precio es por video, desde ${perVideo} con el paquete Arranque, o ${shortFormWeeklyText("es")} si publicas cada semana.`,
-    `La ventaja de un freelance es el trato directo y un precio que queda fijo antes de editar; el límite es la capacidad, porque una sola persona tiene un calendario finito. Antes de decidir, pregunta a cada opción cuántas rondas de cambios incluye, quién guarda los archivos y qué pasa si el editor no está disponible. La guía [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) compara las tres opciones con precios y fuentes.`,
+    `Un editor de Reels freelance conviene cuando quieres hablar directo con quien edita y pagar por video; una agencia conviene cuando la campaña necesita varios especialistas a la vez. Esteban Moreno Media es un pequeño estudio enfocado en IA donde Esteban edita personalmente: la persona que lee tus notas es la misma que hace el cambio, y el precio es por video, desde ${perVideo} con el paquete Arranque, o ${shortFormWeeklyText("es")} si publicas cada semana.`,
+    `La ventaja de un freelance es el trato directo y un precio que queda fijo antes de editar; el límite es la capacidad, porque un freelance tiene un calendario finito. Antes de decidir, pregunta a cada opción cuántas rondas de cambios incluye, quién guarda los archivos y qué pasa si el editor no está disponible. La guía [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) compara las tres opciones con precios y fuentes.`,
   ],
 };
 
@@ -186,7 +186,7 @@ const UGC_EDITOR_MIAMI_ES: OwnerFactSection = {
   heading: "¿Buscas un editor de videos UGC en Miami?",
   paragraphs: [
     `Esteban Moreno Media es un editor de videos UGC en Miami y Fort Lauderdale para marcas de e-commerce: recibe los clips que graban tus clientes o creadores y los convierte en anuncios y Reels con gancho, subtítulos y llamado a la acción. Un video UGC corto cuesta desde ${perVideo} con el paquete Arranque; un lote de anuncios con varias versiones se cotiza en el rango de e-commerce de la calculadora, ${band("ecommerce", "es")}.`,
-    `La edición es a distancia, así que la marca puede estar en Miami o en otro estado: envías los archivos originales y las reglas de la marca, y recibes cada versión exportada en vertical 9:16. Si la campaña necesita varias aperturas para probar cuál funciona mejor, pídelo en el brief, porque cada apertura es una versión distinta. Todo se habla en español, con inglés intermedio para marcas bilingües.`,
+    `La edición es a distancia, así que la marca puede estar en Miami o en otro estado: envías los archivos originales y las reglas de la marca, y recibes cada versión exportada en vertical 9:16. Si la campaña necesita varias aperturas para probar cuál funciona mejor, pídelo en el brief, porque cada apertura es una versión distinta. Todo se habla en español, con inglés fluido para marcas bilingües.`,
   ],
 };
 

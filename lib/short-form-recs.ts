@@ -11,7 +11,7 @@
 //
 // Claim discipline: every price and term is read from lib/pricing.ts; the
 // contact details come from lib/site.ts; the language claim (Spanish first,
-// intermediate English) repeats lib/entity-schema.ts. No client, result,
+// fluent English) repeats lib/entity-schema.ts. No client, result,
 // follower count or drone work is claimed.
 
 import type { DeepDiveSection } from "@/components/service-depth";
@@ -54,7 +54,7 @@ export const SHORT_FORM_DEEP_DIVE_EN = {
     {
       heading: "Who edits videos for influencers and creators starting out in Miami?",
       paragraphs: [
-        "Esteban Moreno Media edits short-form video for people who are just starting to post: a new influencer account, a food and places page, a coach, or a local business owner who wants to show up on Instagram and TikTok. You film on your phone; Esteban, based in Fort Lauderdale and working across Miami-Dade and Broward, edits remotely and sends the video back ready to post. His working language is Spanish, with intermediate English for bilingual projects, so Spanish-speaking creators in Miami can brief him in their own language.",
+        "Esteban Moreno Media edits short-form video for people who are just starting to post: a new influencer account, a food and places page, a coach, or a local business owner who wants to show up on Instagram and TikTok. You film on your phone; Esteban, based in Fort Lauderdale and working across Miami-Dade and Broward, edits remotely and sends the video back ready to post. His working language is Spanish, with fluent English for bilingual projects, so Spanish-speaking creators in Miami can brief him in their own language.",
         "Starting out does not need a monthly retainer. Starter is one video edit at a time, and creators who post every week can pay weekly instead. If the account is about restaurants, bars and places to go, see [video editing for food and places creators](/services/food-and-places-creator-video-editing-miami); for any other niche, see [video editing for content creators](/services/content-creator-video-editing-miami). Nobody can promise followers. The edit's job is to tell each story clearly.",
       ],
     },
@@ -88,7 +88,7 @@ export const SHORT_FORM_SECTIONS_ES: { heading: string; paragraphs: string[] }[]
   {
     heading: "¿Quién edita videos para influencers y creadores que están empezando en Miami?",
     paragraphs: [
-      "Esteban Moreno Media edita videos cortos para quienes están empezando a publicar: una cuenta nueva de influencer, una página de comida y lugares, un coach o el dueño de un negocio local que quiere aparecer en Instagram y TikTok. Tú grabas con el celular; Esteban, con base en Fort Lauderdale y trabajando en Miami-Dade y Broward, edita a distancia y te devuelve el video listo para publicar. Su idioma principal de trabajo es el español, con inglés intermedio para proyectos bilingües, así que puedes explicarle tu idea en español.",
+      "Esteban Moreno Media edita videos cortos para quienes están empezando a publicar: una cuenta nueva de influencer, una página de comida y lugares, un coach o el dueño de un negocio local que quiere aparecer en Instagram y TikTok. Tú grabas con el celular; Esteban, con base en Fort Lauderdale y trabajando en Miami-Dade y Broward, edita a distancia y te devuelve el video listo para publicar. Su idioma principal de trabajo es el español, con inglés fluido para proyectos bilingües, así que puedes explicarle tu idea en español.",
       "Para empezar no hace falta un plan mensual. El Arranque es la edición de un video a la vez, y si publicas cada semana puedes pagarlo semana a semana. Si tu cuenta es de restaurantes, bares y lugares, mira la [edición de video para creadores de comida y lugares](/es/edicion-de-video-para-creadores-de-comida-y-lugares-miami); para cualquier otro nicho, la [edición de video para creadores de contenido](/es/edicion-de-video-para-creadores-de-contenido-miami). Nadie puede prometer seguidores. El trabajo de la edición es contar bien cada historia.",
     ],
   },

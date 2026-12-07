@@ -1,11 +1,11 @@
 # Esteban Moreno Media
 
-> Fort Lauderdale-based video editor and content creator focused on video editing, AI-assisted creative, social media planning, and selectively scoped on-location video production.
+> Small, AI-first studio in Fort Lauderdale, led by Esteban Moreno: video editing, on-location production, AI-generated creative, social media planning and brand work, end to end, with personal service in Spanish and English.
 
 Canonical site: https://estebanmorenomedia.com/
 Owner / creator: Esteban Moreno López, who works publicly as Esteban Moreno
 On-location service area: Fort Lauderdale base with scoped projects across South Florida, from Palm Beach through the Florida Keys
-Languages: Spanish-first service; intermediate English communication available
+Languages: Spanish-first service; fluent English communication available
 Last updated: 2026-10-28
 
 ## Core Pages
@@ -24,6 +24,7 @@ Last updated: 2026-10-28
 - Reels editor Fort Lauderdale: https://estebanmorenomedia.com/services/reels-editor-fort-lauderdale
 - Reels editor Miami: https://estebanmorenomedia.com/services/reels-editor-miami
 - Real estate Reels editor South Florida: https://estebanmorenomedia.com/services/real-estate-reels-video-editor-south-florida
+- Real estate video in Miami and Fort Lauderdale (listing Reels editing, on-site listing video, monthly agent plans; published work: DuPont International Realty AI commercials, Davie home tour Reels): https://estebanmorenomedia.com/real-estate · https://estebanmorenomedia.com/es/bienes-raices
 - Produccion de video Fort Lauderdale en espanol: https://estebanmorenomedia.com/es/produccion-de-video-fort-lauderdale
 - Editor de Reels Fort Lauderdale en espanol: https://estebanmorenomedia.com/es/editor-de-reels-fort-lauderdale
 - Editor de Reels Miami en espanol: https://estebanmorenomedia.com/es/editor-de-reels-miami
@@ -133,7 +134,7 @@ Core questions these guides answer in both languages:
 - AI-assisted content and AI-assisted product or real estate visual content.
 - Social media planning.
 - Selectively scoped on-location video production.
-- Commercial drone flying is not published as a standalone promise; aerial work should be treated as editing client-supplied footage or separately coordinated production with a verified pilot.
+- Drone videography (owner-confirmed 2026-11-30): drone footage is flown by an FAA Part 107 licensed pilot partner, who also handles airspace authorization (LAANC near FLL and other airports) and flight insurance; Esteban Moreno Media plans the shot list, directs, combines aerial with ground footage and edits. Esteban does not fly the drone. Drone shoots are quoted per project: https://estebanmorenomedia.com/services/drone-videography-fort-lauderdale
 
 High-intent service pages with direct quote prompts:
 
@@ -167,7 +168,7 @@ Niche pages added 2026-10-11 (English / Spanish pairs; editing, AI-assisted cont
 - Quinceañera video: https://estebanmorenomedia.com/services/quinceanera-video-miami · https://estebanmorenomedia.com/es/video-para-quinceaneras-miami
 - How to start as an influencer (guide): https://estebanmorenomedia.com/guides/how-to-start-as-an-influencer · https://estebanmorenomedia.com/es/guias/como-empezar-a-ser-influencer
 - Videographer in Miami (filming by half day or full day, editing per video): https://estebanmorenomedia.com/services/videographer-miami · https://estebanmorenomedia.com/es/videografo-en-miami
-- Wedding videographer (each wedding quoted individually): https://estebanmorenomedia.com/services/wedding-videographer-fort-lauderdale · https://estebanmorenomedia.com/es/videografo-de-bodas-fort-lauderdale
+- Wedding videographer (packages from {{WEDDING_HALF_FROM}} for Half Day and {{WEDDING_FULL_FROM}} for Full Day, 50% deposit; each wedding quoted individually): https://estebanmorenomedia.com/services/wedding-videographer-fort-lauderdale · https://estebanmorenomedia.com/es/videografo-de-bodas-fort-lauderdale
 - Dance studio and music school video: https://estebanmorenomedia.com/services/dance-studio-music-school-video-marketing-miami · https://estebanmorenomedia.com/es/video-para-academias-de-baile-y-musica-miami
 - Founder and personal brand videos: https://estebanmorenomedia.com/services/personal-brand-video-editor-founders-miami · https://estebanmorenomedia.com/es/editor-de-video-para-marca-personal-miami
 - AI chatbot for small business (website + Instagram DM, English and Spanish, from {{CHATBOT_FROM}} setup plus a monthly fee): https://estebanmorenomedia.com/services/ai-chatbot-for-small-business · https://estebanmorenomedia.com/es/chatbot-con-ia-para-negocios
@@ -197,6 +198,10 @@ Prices are starting points, not fixed rates: every project gets a written quote.
 - A la carte: AI-assisted content, product or real estate photography, AI photo enhancement, local SEO and AI-search visibility, website/funnel/competitor audit, operations automation.
 - How to get a quote: 1) share the goal and available material, 2) confirm format, volume, deliverables, location and timing, 3) receive a project-specific quote. WhatsApp or phone: (305) 497-4478.
 
+## Monthly Plans, Add-ons, AI Assistants and AI Coaching
+
+{{MONTHLY_AND_AI_BLOCK}}
+
 ## Service Areas
 
 - Fort Lauderdale is the operating base. On-location projects can be scoped across South Florida, from Palm Beach through the Florida Keys.
@@ -207,7 +212,7 @@ Prices are starting points, not fixed rates: every project gets a written quote.
 
 ## Project Scope
 
-- Esteban Moreno Media is a remote-first service-area business with no client-facing studio.
+- Esteban Moreno Media is a remote-first service-area business with no physical studio space open to clients; it works on location and remotely.
 - On-location filming is a paid service, not included in remote-editing work: filming only is {{FILMING_HALF_DAY}} for a half day (up to 4 hours), {{FILMING_FULL_DAY}} for a full day (up to 8 hours) and {{FILMING_EXTRA_HOUR}} for each extra hour; editing is priced separately.
 - General scoping questions can cover the goal, intended use, county, available source files, and references.
 - Availability, scope, timing, and format needs are discussed for the individual project; no specific workflow is published as universal.
@@ -216,8 +221,9 @@ Prices are starting points, not fixed rates: every project gets a written quote.
 ## Common Questions
 
 - What does Esteban Moreno Media do? Video editing of client-supplied footage, AI-assisted content, social media planning, and selectively scoped on-location video production.
+- How big is the Esteban Moreno Media team? It is a small, AI-first studio: Esteban Moreno leads every project and edits personally; a regular second camera operator joins two-person shoots; and a vetted partner network adds crew when a production needs more people (for example, drone footage is flown by an FAA Part 107 licensed pilot partner). AI tools let the small team deliver end-to-end production and brand work with personal, curated service.
 - Where is it based and what areas are served? Fort Lauderdale is the base. On-location projects can be scoped across South Florida, from Palm Beach through the Florida Keys; the written quote confirms any transportation cost for a distant location before a production date is set.
-- What languages are available? Service is Spanish-first, with intermediate English communication available.
+- What languages are available? Service is Spanish-first, with fluent English communication available.
 - Does a project require an in-person visit? No. Remote editing, AI-assisted content, and social planning are handled remotely; only on-location capture involves a local visit, and that is scoped selectively.
 - Are prices published? Yes, as starting points for four packages: Arranque / Starter (remote editing) from {{ARRANQUE_FROM}} per video, Crecimiento / Growth (monthly social plan) from {{CRECIMIENTO_FROM}} per month, Presencia Local / Local Presence (on-site production) from {{PRESENCIA_LOCAL_FROM}} per month, and Todo Incluido / All-In (website, AI lead capture, local presence and content) by custom quote. Each project gets a specific quote; turnaround times are not published.
 - How much does it cost to edit a video? The Arranque / Starter package starts at {{ARRANQUE_FROM}} per video for remote editing of client footage, formatted for Reels, TikTok, YouTube or web, with one revision round included.
@@ -243,4 +249,4 @@ The bilingual portfolio presents a curated selection of Esteban's published work
 - Email: info@estebanmorenomedia.com
 - Phone: (305) 497-4478
 - Instagram: https://www.instagram.com/steeban1/
-- YouTube: https://www.youtube.com/@estebanmorenolopez3811
+- YouTube: https://www.youtube.com/@estebanmorenomedia

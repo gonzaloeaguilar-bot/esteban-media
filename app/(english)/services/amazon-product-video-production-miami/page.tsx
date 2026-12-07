@@ -16,12 +16,12 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
-import { PACKAGE_PRICES, usd } from "@/lib/pricing";
+import { COMMERCIAL_VIDEO_TIERS, DERIVED_PRICES, PACKAGE_PRICES, usd } from "@/lib/pricing";
 
 export const metadata = buildPageMetadata({
   title: "Amazon Product Video Miami",
   description:
-    "Amazon product video production in Miami: white cyclorama studio filming, unboxing demonstrations, 16:9 main listing videos, and vertical Amazon Inspire clips.",
+    "Amazon product video production in Miami: filming at your location, unboxing demonstrations, 16:9 main listing videos, and vertical Amazon Inspire clips.",
   path: "/services/amazon-product-video-production-miami",
   locale: "en",
 });
@@ -38,7 +38,7 @@ export default function AmazonProductVideoMiamiPage() {
         path: "/services/amazon-product-video-production-miami",
         name: "Amazon Product Video Miami",
         description:
-          "Amazon product video production, Brand Store showcase films, and vertical Inspire product reels filmed on studio cycloramas in Miami.",
+          "Amazon product video production, Brand Store showcase films, and vertical Inspire product reels filmed at the client's location in Miami.",
         crumb: "Amazon Product Video Miami",
       }),
       {
@@ -98,7 +98,7 @@ export default function AmazonProductVideoMiamiPage() {
                 Amazon Product Commercial Video.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                Crisp white cyclorama studio production, technical feature callouts, unboxing flows, and Amazon compliance-checked videos engineered to convert browsing shoppers.
+                Esteban Moreno Media makes product videos for Amazon and e-commerce brands in Miami: technical feature callouts, unboxing flows and Amazon compliance-checked edits. Product videos are {usd(DERIVED_PRICES.productVideoPerProduct)} per product, minimum {DERIVED_PRICES.productVideoMinimum} products from one half-day shoot at your location; founder-led product demos ({COMMERCIAL_VIDEO_TIERS.basic.duration}) start from {usd(COMMERCIAL_VIDEO_TIERS.basic.from)}.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
@@ -131,7 +131,7 @@ export default function AmazonProductVideoMiamiPage() {
 
       <ServiceAnswerFirst
         service="amazon product video in Miami"
-        answerOverride={`Amazon product video production creates compliant marketplace videos, main-image demonstration shorts, and Brand Store videos for e-commerce sellers in Miami and Doral. Esteban Moreno Media is based in Fort Lauderdale and structures product videos to adhere to Amazon guidelines, emphasizing dimensions, core benefits, unboxing flow, and sound-off readability. Remote editing for sellers who already have raw clips starts from ${usd(PACKAGE_PRICES.arranque.kind === "from" ? PACKAGE_PRICES.arranque.amount : 100)} per video on the Starter package. For brands needing hands-on filming, full production days start from ${usd(PACKAGE_PRICES["presencia-local"].kind === "from" ? PACKAGE_PRICES["presencia-local"].amount : 1600)} under the Local Presence package, with written scopes confirming deliverables before filming starts. Communication is Spanish-first, with intermediate English available for brand teams.`}
+        answerOverride={`Amazon product video production creates compliant marketplace videos, main-image demonstration shorts, and Brand Store videos for e-commerce sellers in Miami and Doral. Esteban Moreno Media is based in Fort Lauderdale and structures product videos to adhere to Amazon guidelines, emphasizing dimensions, core benefits, unboxing flow, and sound-off readability. Remote editing for sellers who already have raw clips starts from ${usd(PACKAGE_PRICES.arranque.kind === "from" ? PACKAGE_PRICES.arranque.amount : 100)} per video on the Starter package. For brands needing hands-on filming, full production days start from ${usd(PACKAGE_PRICES["presencia-local"].kind === "from" ? PACKAGE_PRICES["presencia-local"].amount : 1600)} under the Local Presence package, with written scopes confirming deliverables before filming starts. Communication is Spanish-first, with fluent English available for brand teams.`}
       />
 
       <ServiceDeepDive

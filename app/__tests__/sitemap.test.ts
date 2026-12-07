@@ -81,8 +81,8 @@ describe("portfolio sitemap entries", () => {
     // +2 = owner-ordered DuPont AI commercial case-study pair (2026-11-26).
     // -24 = prune follow-up (2026-11-26): one survivor per zero-signal cluster
     // (config/cohort-consolidation.json#prune20261126Followup).
-    expect(entries).toHaveLength(601 - 50 + 4 + 2 - 24);
-    expect(new Set(urls)).toHaveLength(601 - 50 + 4 + 2 - 24);
+    expect(entries).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11); // +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
+    expect(new Set(urls)).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11); // +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
   });
 
   it("pairs real product photography pages with reciprocal language alternatives", () => {
@@ -110,7 +110,7 @@ describe("portfolio sitemap entries", () => {
     for (const path of inventoryAdditions20261010Paths) {
       expect(byUrl.has(`https://estebanmorenomedia.com${path}`), path).toBe(true);
     }
-    expect(inventoryAdditions20261010Paths).toHaveLength(26);
+    expect(inventoryAdditions20261010Paths).toHaveLength(22); // 4 retired by owner order 2026-11-29
 
     for (const [en, es] of Object.entries(paired)) {
       const expected = {

@@ -104,7 +104,7 @@ export default function AutomotiveVideoMarketingMiamiPage() {
               <Video className="size-8 text-[#e85d3e]" aria-hidden="true" />
               <h2 className="mt-5 font-serif text-3xl">Automotive video proof</h2>
               <p className="mt-4 text-sm leading-6 text-[#252a2d]">
-                No vehicle video is published yet. <strong>Homeowners</strong> is a social video Esteban edited from footage supplied by the agency 300 Bees; his dealership work is the <Link href="/case-studies/flas-concierge" className="underline decoration-[#e85d3e] underline-offset-4">Fort Lauderdale Auto Sale web system and AI concierge</Link>.
+                No vehicle video is published yet. <strong>Homeowners</strong> is a social video Esteban edited from footage supplied by the agency 300 Bees; his dealership work is the <Link href="/case-studies/flas-concierge" className="underline decoration-[#e85d3e] underline-offset-4">Fort Lauderdale Auto Sales web system and AI concierge</Link>.
               </p>
               <Link
                 href="/portfolio/homeowners"

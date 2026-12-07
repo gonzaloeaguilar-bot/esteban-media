@@ -1,3 +1,39 @@
+## 2026-12-04 — Remote editor content-depth refinement (growth starvation, local-only)
+
+- Existing route `/es/contratar-editor-de-video-remoto` now leads with the concrete outcome: material the visitor already recorded becomes publishable Reels, Shorts, YouTube videos, ads, or site clips. The compact branded search title is `Editor Remoto: Videos Listos`; the visible H1 retains the fuller outcome without exceeding the title-length guard.
+- Added one server-rendered decision section, `¿Edición remota o grabación nueva?`, so the reader can choose between using supplied footage and arranging a separately scoped shoot. It links to the existing delivery and editor-vs-videographer guides. The FAQ now asks for the practical quote handoff instead of making an unsupported “best editor” claim. Existing structured data renders it as `FAQPage`.
+- Evidence: `pnpm lastmod:update` updated only `/es/contratar-editor-de-video-remoto` to 2026-12-04; `npm run typecheck --silent`, `npm test`, `pnpm rail-adoption:check`, and `pnpm build` passed. A production-build server raw-HTML read returned the title, H1, opening answer, decision heading, FAQ, both guide links, and `FAQPage`. Local candidate only: not committed, pushed, merged, deployed, or outcome-measured.
+- Next: `cto-qa-lead` independently reviews this exact diff. After an authorized release, verify the canonical production raw HTML and compare the same GSC page/query row after an adequate observation window; clicks and inquiries are unmeasured.
+## 2026-12-03 — Monthly video partner pair (branch feat/b2b-agreements-page)
+
+- New: `/services/monthly-video-partner-south-florida` + `/es/socio-de-video-mensual-sur-de-florida` (component `components/monthly-video-partner-page.tsx`, copy `lib/monthly-video-partner-content.ts`, answer-first block in `lib/buyer-question-answers.ts` id `monthly-video-partner`). Audience: company-level buyer signing a recurring agreement. No company price and no contract terms are published: "set in a written quote".
+- Every number is read from `lib/pricing.ts` / `lib/verified-bookings.ts`; guarded by `app/__tests__/monthly-video-partner.test.ts`.
+- Sitemap 533 -> 535, freeze count/sha + approvedAdditions, GSC watch set. Follow-up 2027-01-04: check the two neighbour pages (repurposing retainer, white-label) did not lose impressions.
+- Inbound links: /services fast-path card and /es/servicios line only. More sibling links can follow in a second PR (review packet cap).
+
+## 2026-11-30 — Drone videography inbound links + wording cleanup (branch feat/drone-ftl-links)
+
+- Follows PR #890 (merged 7fc223b3; both URLs live 200, analytics gate PASS, IndexNow 200). Links to the pair from: EN/ES drone editing pages, /services fast path, /es/servicios, real-estate hub EN+ES plans note, yacht hospitality FTL, corporate event FTL.
+- `lib/llms-base.txt` drone line (line 136, separate hunk from PR #888) now states the partner-pilot fact; `lib/__tests__/llms-txt.test.ts` updated.
+- Owner rule applied to older copy: DRONE_NEAR_ME, the EN drone editing hero and the Banacol case study (EN+ES) no longer say Esteban flew/shot/captured the aerials; Banacol now says he delivered the aerial footage and that South Florida flights are flown by the partner pilot. `overnight-round-5` role phrase moved from "aerial capture only" to "aerial footage only". Guard: `app/__tests__/drone-ftl-links.test.ts` (with a negative control).
+- text-parity baseline refreshed for 3 changed ES routes only (761 vs 772 on main).
+
+## 2026-11-30 — Drone videography Fort Lauderdale pair (branch feat/drone-videography-ftl)
+
+- New: `/services/drone-videography-fort-lauderdale` + `/es/videografia-con-dron-fort-lauderdale` (component `components/drone-videography-page.tsx`, copy `lib/drone-videography-content.ts`). Demand: 2026-11-29 search-term map; owner confirmed drone as a partner service 2026-11-30. GSC 2026-08-31..11-28 query contains "dron": 0 rows.
+- Owner wording rule guarded by `app/__tests__/drone-videography-ftl.test.ts`: "flown by an FAA Part 107 licensed pilot partner" / "volado por un piloto aliado con licencia FAA Part 107"; Esteban never flies, is licensed or owns the drone; partner unnamed; LAANC and insurance are the partner's. Shoot quoted per project; only lib/pricing.ts add-ons cited.
+- Sitemap 529 -> 531, freeze count/sha + approvedAdditions, GSC watch set. Follow-up 2026-12-30.
+- Inbound links, llms-base line and drone-wording cleanup on older pages ship in a follow-up PR (review packet cap).
+
+## 2026-11-29 — Priority-growth owned-site CTR candidate (local-only)
+
+- Work ID: `priority-growth:2026-11-29:esteban`; immutable brief SHA-256 `b7e70625ff061a181cad006fd13a43f46829557db8b00f2eeaf8d8b71f33db8d`.
+- Evidence: GSC window ending 2026-11-25 recorded 0 clicks from 7 impressions for `editor de videos cortos miami` on `/es/editor-de-video-corto-para-redes-miami`, despite position 1. The existing result title did not expose the published starting price.
+- Change: the existing Spanish short-video owner page now emits `Editor de Videos Cortos Miami | $100`; its description retains the editor role and Miami-Dade, and states Reels, TikTok, Shorts, supplied clips, Spanish attention, readable captions, and the published `desde $100 por video` price from `SHORT_FORM`. No new page, schema claim, or price source was added. `app/__tests__/page-metadata.test.ts` locks the served title, description length, and canonical route.
+- Date ledger: `pnpm lastmod:update` refreshed only `/es/editor-de-video-corto-para-redes-miami` to 2026-11-29.
+- Checks before commit: `npm test` 237 files / 4,115 tests PASS; `pnpm typecheck` PASS; `pnpm lint` PASS; `pnpm rail-adoption:check` PASS; `pnpm build` PASS; `git diff --check` PASS. Initial title exceeded the effective 60-character search-title budget (full suite caught it); replaced with the 59-character branded title rather than weakening the guard.
+- Next: create exactly one candidate commit, run `priority-growth-project-verify.sh --site esteban --repo . --baseline 37a851dd8d47f481f8d838122e70959dec92a2c0 --require-commit`, then hand the commit to the adapter for independent review/release. Candidate only: not pushed, merged, deployed, or measured.
+
 ## 2026-11-26 — Prune follow-up: one survivor per zero-signal cluster (branch seo/prune-followup)
 
 - 24 more indexed zero-signal pages 301 (statusCode 301) to a cluster survivor; sitemap 551 -> 527 (533 after #851 added 6 case-study URLs); freeze count/sha, lastmod ledger, GSC watch set (-24), llms-base and text-parity baseline (203 routes) follow. Fresh evidence: GSC 90d 2026-08-28..11-26 (0 impressions on every source), GA4 0 sessions / 0 lead events, URL Inspection: every source Submitted and indexed.
@@ -1140,3 +1176,9 @@ Configuration-gated conversion-observability implementation is present locally, 
 - Branch/PR: `feat/demand-wave-vsl-depth-20261129`, commits `8653628b` + `e2e69b47`, [PR #861](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/861). Quality record: `.cortex/quality-payloads/PR-861.json`.
 - Validation: `pnpm lint` (27 existing warnings, 0 errors), `pnpm typecheck`, `pnpm test` (237 files / 4,115 tests), `pnpm rail-adoption:check`, `pnpm lastmod:update` (no date change; shared templates excluded), `git diff --check`; `pnpm build` compiled and type-validated with the same pre-existing warnings. Remote checks are pending.
 - Next: after merge/deploy, `cto-qa-lead` verifies the raw EN/ES HTML links; `cto-seo-lead` reads comparable GSC page/query CTR plus the `caption_guide_reels_editing_service` event at T+28. No traffic, ranking, click or inquiry impact is claimed yet.
+## 2026-11-29 — Fort Lauderdale homepage and Reels intent repair (local)
+
+- Fresh live GSC evidence: homepage owns `editor de video fort lauderdale` (37 impressions, position 2.65, 0 clicks); `/services/reels-editor-fort-lauderdale` owns `editor de reels fort lauderdale` (41 impressions, position 9.15, 0 clicks). The competing rows confirm a routing/clarity problem, not a need for new generic city URLs.
+- Updated existing surfaces only: homepage search/OG/X copy now leads with `Video Editor in Fort Lauderdale` and preserves the factual Spanish-first/intermediate-English boundary; server-rendered home closing links include the dedicated Fort Lauderdale Reels page; that page's title, service/schema name, service description, and answer label consistently name `Reels Editor in Fort Lauderdale`; sitewide entity description removes the unsupported "fast quote" wording.
+- Page ledger: `pnpm lastmod:update` updated `/` and `/services/reels-editor-fort-lauderdale` to 2026-11-29. Local verification: `pnpm test` (237 files / 4,117 tests), `pnpm typecheck`, `pnpm lint` (0 errors, 27 pre-existing warnings), `pnpm build`, `pnpm rail-adoption:check` (3 tests), `git diff --check`; generated raw HTML includes both revised title/description pairs.
+- Local-only branch: `feat/soflo-geo-ten-fixes-20261129`; no commit, PR, deployment, production check, or business outcome. Required next verifier: `cto-qa-lead` should review the exact diff and raw output; after authorized release, read canonical production HTML and compare the same GSC rows at T+28.

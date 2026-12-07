@@ -3,6 +3,8 @@ import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
 import { buyerQuestion } from "@/lib/buyer-question-answers";
+import { FITCE_BOOKING } from "@/lib/verified-bookings";
+import { DERIVED_PRICES, FILMING_RATES, RAW_FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 import { PORTED_SERVICE_FAQS } from "@/lib/service-depth-content";
 import {
   ServiceAnswerFirst,
@@ -116,15 +118,22 @@ export default function TradeShowBoothVideographerFortLauderdalePage() {
 
             <div className="rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-6">
               <Camera className="size-8 text-[#e85d3e]" aria-hidden="true" />
-              <h2 className="mt-5 font-serif text-3xl">What on-set event proof is available?</h2>
+              <h2 className="mt-5 font-serif text-3xl">What do you get for a trade show day?</h2>
+              <ul className="mt-4 grid gap-2 text-sm leading-6 text-[#252a2d]">
+                <li><strong>Half day</strong> (up to {FILMING_RATES.halfDayHours} hours of filming): {usd(RAW_FILMING_RATES.halfDay)}</li>
+                <li><strong>Full day</strong> (up to {FILMING_RATES.fullDayHours} hours): {usd(RAW_FILMING_RATES.fullDay)}</li>
+                <li><strong>Raw 4K camera files</strong> by Google Drive or Dropbox link, handoff time agreed in writing</li>
+                <li><strong>Edited clips or a recap</strong>, optional: from {usd(SHORT_FORM.perVideoFrom)} per video</li>
+                <li><strong>Event day package</strong>: full day of filming, a 1–2 minute recap, {DERIVED_PRICES.eventDayClips} interview clips and the raw files, {usd(DERIVED_PRICES.eventDay)}</li>
+              </ul>
               <p className="mt-4 text-sm leading-6 text-[#252a2d]">
-                Review verified on-location event videography and commercial production filmed by Esteban Moreno across South Florida. Explore our published <Link href="/portfolio/diana-jack" className="underline decoration-[#e85d3e] underline-offset-4">event film portfolio</Link>.
+                Done before: <strong>FITCE</strong>, the Florida International Trade and Cultural Expo, at {FITCE_BOOKING.venue.en} on {FITCE_BOOKING.date.en}, {FITCE_BOOKING.hoursOnLocation} hours on location. For finished event footage you can watch, see the <Link href="/portfolio/diana-jack" className="underline decoration-[#e85d3e] underline-offset-4">Diana &amp; Jack</Link> wedding film.
               </p>
               <Link
-                href="/portfolio/diana-jack"
+                href="/events/fitce-fort-lauderdale-video"
                 className="group mt-6 inline-flex items-center gap-2 text-sm font-medium text-[#9f3c27]"
               >
-                Watch Published Event Work
+                See the FITCE booking
                 <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
             </div>

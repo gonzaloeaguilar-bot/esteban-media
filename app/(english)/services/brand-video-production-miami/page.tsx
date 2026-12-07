@@ -14,11 +14,12 @@ import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
 import { PublishedProjectProof } from "@/components/published-project-proof";
 import { withNicheService } from "@/lib/niche-answers";
+import { LOSING_QUERY_ANSWERS } from "@/lib/losing-query-answers";
+import { FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 
 export const metadata = buildPageMetadata({
-  title: "Brand Video Production Miami",
-  description:
-    "Brand story videos, founder manifestos, and company overview video production for businesses in Miami.",
+  title: `Brand Video Production Miami | From ${usd(FILMING_RATES.halfDay)}`,
+  description: `Brand story videos, founder interviews, and company films in Miami. Filming from ${usd(FILMING_RATES.halfDay)} half day, editing from ${usd(SHORT_FORM.perVideoFrom)}. Bilingual EN/ES production studio.`,
   path: "/services/brand-video-production-miami",
   locale: "en",
 });
@@ -30,9 +31,8 @@ export default function BrandVideoProductionMiamiPage() {
       buildServiceFaqSchema(absoluteUrl("/services/brand-video-production-miami"), PORTED_SERVICE_FAQS["/services/brand-video-production-miami"]),
       ...buildServicePageNodes({
         path: "/services/brand-video-production-miami",
-        name: "Brand Video Production Miami",
-        description:
-          "Brand story videos, founder manifestos, and company overview video production for businesses in Miami.",
+        name: `Brand Video Production Miami | From ${usd(FILMING_RATES.halfDay)}`,
+        description: `Brand story videos, founder interviews, and company films in Miami. Filming from ${usd(FILMING_RATES.halfDay)} half day, editing from ${usd(SHORT_FORM.perVideoFrom)}. Bilingual EN/ES production studio.`,
         crumb: "Brand Video Production",
       }),
       {
@@ -40,7 +40,7 @@ export default function BrandVideoProductionMiamiPage() {
         "@id": absoluteUrl("/services/brand-video-production-miami#service"),
         name: "Brand Video Production Miami",
         description:
-          "Brand manifesto videos, founder story video production, and commercial brand positioning videos in Miami.",
+          "Brand story videos, founder interviews, and company overview films for Miami businesses, with bilingual EN/ES production and editing.",
         provider: { "@id": absoluteUrl("/#business") },
         areaServed: "Miami / South Florida",
         serviceType: "Brand video production",
@@ -111,7 +111,11 @@ export default function BrandVideoProductionMiamiPage() {
           </div>
         </Container>
       </section>
-      <ServiceAnswerFirst service="Brand video production" />
+      <ServiceAnswerFirst
+        service="Brand video production"
+        questionOverride={LOSING_QUERY_ANSWERS["brand-video-production-miami"].question}
+        answerOverride={LOSING_QUERY_ANSWERS["brand-video-production-miami"].answer}
+      />
 
       <section className="pb-12 sm:pb-16">
         <Container size="xl">

@@ -255,13 +255,13 @@ describe("niche batch 2026-10-06 — claim discipline", () => {
     }
   });
 
-  it("never sells drone piloting or full bilingual fluency", () => {
-    // Esteban holds no Part 107 certificate, and his working language is Spanish
-    // with intermediate English. Both are live claim restrictions in AGENTS.md.
+  it("never sells drone piloting", () => {
+    // Esteban holds no Part 107 certificate (claim restriction in AGENTS.md).
+    // The former "no full bilingual fluency" ban was dropped 2026-11-29: the
+    // owner confirmed Esteban is bilingual (native Spanish, fluent English).
     for (const [name] of BATCH) {
       const text = prose(name).toLowerCase();
       expect(text, `${name} offers to fly`).not.toMatch(/\bwe fly|our drone|drone pilot|part 107\b/);
-      expect(text, `${name} claims fluency`).not.toMatch(/fully bilingual|totalmente bilingue/);
     }
   });
 

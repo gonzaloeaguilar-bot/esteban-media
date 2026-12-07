@@ -28,8 +28,11 @@ export const personEntityJsonLd = {
   "@id": entityIds.person,
   name: site.founder.fullName,
   alternateName: site.founder.name,
+  // Experience vs founding date (owner, 2026-11-30): 8+ years of filming and
+  // editing; the studio name dates from 2025 (see foundingDate on #business).
+  // Never "10 years". The visible /about copy says the same.
   description:
-    "Spanish-first video editor and content creator based in Fort Lauderdale, with intermediate English communication available.",
+    "Spanish-first video editor and content creator based in Fort Lauderdale, with fluent English communication available. He has filmed and edited video for 8+ years and has worked under the Esteban Moreno Media studio name since 2025.",
   // Round 2 (2026-10-14): autocomplete for "esteban moreno" lists other people
   // with the name; this line and the visible "Who is Esteban Moreno?" section on
   // /about say which one this is.
@@ -40,12 +43,15 @@ export const personEntityJsonLd = {
   image: absoluteUrl("/about/esteban-on-location.jpg"),
   // The Google Business Profile is the business listing, not the person; it
   // stays on the #business sameAs only (SEO/GEO audit 2026-10-10, fix 7).
-  sameAs: [site.instagram, site.youtube, site.linkedin],
+  // Upwork, Contra and Fiverr are marketplace profiles in Esteban's own name;
+  // the owner asked (2026-12-01) for them on the business too, so they appear
+  // in both sameAs lists.
+  sameAs: [site.instagram, site.linkedin, site.upwork, site.contra, site.fiverr],
   jobTitle: "Video editor and content creator",
   worksFor: {
     "@id": entityIds.business,
   },
-  knowsLanguage: ["Spanish", "English (intermediate)"],
+  knowsLanguage: ["Spanish", "English"],
   workLocation: [
     { "@type": "City", name: "Fort Lauderdale, Florida" },
     { "@type": "AdministrativeArea", name: "Broward County, Florida" },
@@ -73,6 +79,9 @@ export const localBusinessEntityJsonLd = {
   "@type": ["LocalBusiness", "ProfessionalService"],
   "@id": entityIds.business,
   name: site.name,
+  // Searchers shorten the studio name ("esteban media", GSC 2026-11); name the
+  // short form so the query resolves to this entity, not a different company.
+  alternateName: ["Esteban Media"],
   url: absoluteUrl("/"),
   email: site.email,
   telephone: site.phone.e164,
@@ -123,7 +132,6 @@ export const localBusinessEntityJsonLd = {
   areaServed: entityServiceAreas,
   sameAs: [
     site.instagram,
-    site.youtube,
     site.googleBusinessProfile,
     site.bingPlaces,
     site.yelp,
@@ -139,19 +147,31 @@ export const localBusinessEntityJsonLd = {
     site.twine,
     site.facebook,
     site.linkedinCompany,
+    site.sortlist,
+    site.manta,
+    site.bbb,
+    site.eventective,
+    site.chamberOfCommerce,
+    site.productionHelp,
+    site.upwork,
+    site.contra,
+    site.fiverr,
   ],
   knowsLanguage: ["en", "es"],
-  availableLanguage: ["Spanish", "English (intermediate)"],
+  availableLanguage: ["Spanish", "English"],
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "project inquiries",
     email: site.email,
     telephone: site.phone.e164,
-    availableLanguage: ["Spanish", "English (intermediate)"],
+    availableLanguage: ["Spanish", "English"],
   },
   founder: {
     "@id": entityIds.person,
   },
+  // The studio NAME dates from 2025; Esteban's own experience (8+ years) is on
+  // the Person. Directories that read "founded 2025" as "new" get both facts.
+  foundingDate: "2025",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Creative production services",

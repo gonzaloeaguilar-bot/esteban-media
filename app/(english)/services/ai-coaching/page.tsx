@@ -1,0 +1,22 @@
+import { buildServicePageNodes } from "@/components/service-depth";
+import { WebAiServicePageView, buildWebAiMetadata } from "@/components/web-ai-service-page";
+import { getWebAiPage } from "@/lib/web-ai-services";
+
+const page = getWebAiPage("ai-coaching", "en");
+
+export const metadata = buildWebAiMetadata("ai-coaching", "en");
+
+export default function Page() {
+  return (
+    <WebAiServicePageView
+      id="ai-coaching"
+      locale="en"
+      pageNodes={buildServicePageNodes({
+        path: page.path,
+        name: page.metaTitle,
+        description: page.metaDescription,
+        crumb: page.crumb,
+      })}
+    />
+  );
+}

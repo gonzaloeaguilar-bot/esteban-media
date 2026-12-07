@@ -20,7 +20,6 @@ describe("digital-systems service catalog", () => {
       "Metricool",
       "Make your services easier to understand in search",
       "Find the gaps before buying more tools",
-      'href: "/services/growth-funnel-audit"',
     ]) {
       expect(english).toContain(label);
     }
@@ -34,7 +33,6 @@ describe("digital-systems service catalog", () => {
       "Metricool",
       "Explica mejor tus servicios en buscadores",
       "Encuentra las fallas antes de comprar más herramientas",
-      'href: "/es/auditoria-de-funnel-y-datos"',
     ]) {
       expect(spanish).toContain(label);
     }

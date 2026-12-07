@@ -3,6 +3,8 @@
  * Validates, formats, and dispatches lead notifications.
  */
 
+import { formatFirstTouch, sanitizeFirstTouch, type FirstTouch } from "@/lib/first-touch";
+
 export type LeadSource =
   | "brief-builder"
   | "budget-estimator"
@@ -36,6 +38,7 @@ export type LeadSource =
   | "large-files-guide"
   | "trade-show-raw-files"
   | "real-estate-monthly-plan"
+  | "real-estate-video-miami"
   | "mastermind-filming-price"
   | "town-hall-filming-price"
   | "keys-retreat-filming-price"
@@ -74,6 +77,7 @@ const LEAD_SOURCES = new Set<LeadSource>([
   "large-files-guide",
   "trade-show-raw-files",
   "real-estate-monthly-plan",
+  "real-estate-video-miami",
   "mastermind-filming-price",
   "town-hall-filming-price",
   "keys-retreat-filming-price",
@@ -109,7 +113,9 @@ export const FOUND_VIA_OPTIONS = [
   "google_search",
   "google_maps",
   "instagram",
+  "linkedin",
   "tiktok",
+  "directory",
   "referral",
   "other",
 ] as const;
@@ -134,7 +140,9 @@ export const FOUND_VIA_LABELS: Record<FoundVia, string> = {
   google_search: "Búsqueda en Google / Google search",
   google_maps: "Google Maps",
   instagram: "Instagram",
+  linkedin: "LinkedIn",
   tiktok: "TikTok",
+  directory: "Directorio (Yelp, Clutch, Thumbtack) / Directory",
   referral: "Recomendación / Referral",
   other: "Otro / Other",
 };
@@ -173,6 +181,7 @@ export interface LeadPayload {
   notes?: string;
   foundVia?: FoundVia;
   foundQuery?: string;
+  firstTouch?: FirstTouch;
   eventDeliveryPreference?: EventDeliveryPreference;
 }
 
@@ -190,8 +199,11 @@ export function validateLeadPayload(payload: Partial<LeadPayload>): { valid: boo
   if (!payload.email || typeof payload.email !== "string" || !payload.email.includes("@")) {
     return { valid: false, error: "A valid email address is required." };
   }
-  if (!payload.phone || typeof payload.phone !== "string" || !payload.phone.trim()) {
-    return { valid: false, error: "A phone number is required." };
+  // Phone is optional (2026-11-29): email is the required reply channel. GA4
+  // showed 7 form starts -> 2 submits in 7 days; the notifier already handles
+  // a lead without a phone.
+  if (payload.phone !== undefined && payload.phone !== null && typeof payload.phone !== "string") {
+    return { valid: false, error: "Phone must be text." };
   }
   if (!payload.source || typeof payload.source !== "string") {
     return { valid: false, error: "Lead source identifier is required." };
@@ -234,6 +246,8 @@ export function formatLeadSummary(payload: LeadPayload): string {
       `Lo que escribió / What they typed: "${payload.foundQuery.replace(/\s+/g, " ").trim().slice(0, FOUND_QUERY_MAX)}"`,
     );
   }
+  const firstTouchLine = formatFirstTouch(sanitizeFirstTouch(payload.firstTouch));
+  if (firstTouchLine) lines.push(`Primer contacto / First touch: ${firstTouchLine}`);
   if (isEventDeliveryPreference(payload.eventDeliveryPreference)) {
     const label = payload.eventDeliveryPreference === "original-files"
       ? "Original files"

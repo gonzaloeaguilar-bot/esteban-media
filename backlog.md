@@ -1,8 +1,18 @@
+## 2026-12-04 — Remote editor content-depth refinement
+
+- [x] Prepare `/es/contratar-editor-de-video-remoto` for the existing remote-editor intent: outcome-specific metadata and H1, two-sentence answer-first opening, a server-rendered remote-editing-vs-new-filming decision section, practical quote-handoff FAQ, two existing Spanish guide links, and an updated page-date ledger. Local gates passed: `npm run typecheck --silent`, `npm test`, `pnpm rail-adoption:check`, `pnpm build`, and raw production-build HTML inspection.
+- [ ] `cto-qa-lead`: independently review the local diff. After authorized release, verify canonical production raw HTML; `cto-seo-lead` compares the same query/page row after an adequate observation window. Search clicks and inquiries remain unmeasured.
+
 ## 2026-11-26 — Commercial-intent package
 
 - [x] Money wall, ES videographer price page, hire wording, quinceañera 301 consolidation, "Need someone this week?" block, proof links, contact_click lead_type + landing_page (branch geo/commercial-intent-package).
 - [ ] After merge + deploy: curl the 2 quinceañera 301s, raw-HTML check of `/es/cuanto-cobra-un-videografo-en-miami`, run analytics-gate.mjs on the changed URLs, and read GA4 contact_click by lead_type/landing_page at T+14.
 - [ ] Refresh the stale Spanish text-parity baseline (stale since 2026-10-29) and resolve the services-config ladder false positive it triggers.
+
+## 2026-11-29 — Fort Lauderdale homepage and Reels intent repair
+
+- [x] Refine the existing homepage and Fort Lauderdale Reels owner page without adding URLs: exact service/city metadata across search and social cards, an English homepage route to the dedicated Reels service, corrected entity language wording, consistent Reels service/schema labels, and refreshed page dates. Live GSC read: homepage `editor de video fort lauderdale` 37 impressions, position 2.65, 0 clicks; dedicated Reels page `editor de reels fort lauderdale` 41 impressions, position 9.15, 0 clicks.
+- [ ] After merge and deployment, verify canonical raw HTML for `/` and `/services/reels-editor-fort-lauderdale`; at T+28 compare the same query-page rows. Traffic and inquiry effect remain unmeasured.
 
 ## 2026-11-25 — Priority-growth owned_site_ctr on HVAC & Contractor Video Production Florida (priority-growth:2026-11-25:esteban)
 
@@ -157,6 +167,11 @@
 - [ ] Release and verify the contextual `/es/areas` link from the Spanish editor-versus-videographer guide after sibling review; implementation and validation record: `.ai/internal-links-es-areas-2026-10-13.md`.
 
 # Esteban Moreno Media — Backlog
+
+## 2026-11-29 — Priority-growth owned-site CTR: Spanish Miami short-video page
+
+- [x] Refine the existing `/es/editor-de-video-corto-para-redes-miami` search result for `editor de videos cortos miami` (GSC 2026-11-25: position 1, 7 impressions, 0 clicks): concise service-and-price title, specific Spanish snippet, regression coverage, and page-date ledger update.
+- [ ] Adapter: independently review the committed candidate, then release through its governed path. After release, confirm the canonical raw HTML title/description and compare a like-for-like GSC query × page window; clicks and inquiries remain unmeasured until then.
 
 ## 2026-11-20 — Gains From Geebs Shorts content depth
 

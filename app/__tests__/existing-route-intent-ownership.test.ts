@@ -20,7 +20,10 @@ describe("existing-route intent ownership", () => {
     expect(shortForm).toContain('href="/es/editor-de-reels-miami"');
     expect(shortForm).toContain('href="/services/reels-editor-fort-lauderdale"');
     expect(shortForm).toContain('href="/services/youtube-long-form-video-editing"');
-    expect(shortForm).toContain('href="/es/edicion-de-video-largo-para-youtube"');
+    // 2026-11-29: Miami YouTube searches landed on this short-form page, so its
+    // YouTube choice now routes to the dedicated Miami YouTube pair.
+    expect(shortForm).toContain('href="/services/youtube-video-editing-service-miami"');
+    expect(shortForm).toContain('href="/es/servicio-de-edicion-de-video-para-youtube-miami"');
     expect(shortForm).toContain("Can your phone clips be edited remotely, or should you book a local shoot first?");
     expect(shortForm).toContain("no discovery call required");
   });

@@ -26,7 +26,7 @@ Read this file before changing the repository. Obsidian is the project-context s
 - Phone: `(305) 497-4478`
 - Base: Fort Lauderdale; service-area business with no public studio
 - Markets: Broward and Miami-Dade; Palm Beach County is an expansion area
-- Language: Spanish-first; intermediate English
+- Language: bilingual — native Spanish, fluent English (owner-confirmed by Gonzalo 2026-11-29; replaces the earlier "intermediate English")
 - Confirmed priorities: video editing, AI-assisted content, social content planning, and selectively scoped on-location production
 
 Never invent clients, results, reviews, prices, turnaround, credentials, addresses, equipment, language fluency, or availability. Do not publish Esteban's home address. Do not strengthen Palm Beach positioning without real local evidence.

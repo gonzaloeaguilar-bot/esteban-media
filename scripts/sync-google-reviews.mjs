@@ -266,7 +266,9 @@ async function main() {
   }
 
   // Atomic write: a reader (the build) must never see a half-written JSON.
-  const temporary = `${SNAPSHOT_PATH}.tmp`;
+  // A URL interpolated into a string is "file:///...", which fs reads as a
+  // relative path and fails ENOENT; build the temp path as a URL too.
+  const temporary = new URL(`${SNAPSHOT_PATH.href}.tmp`);
   writeFileSync(temporary, `${JSON.stringify(next, null, 2)}\n`);
   renameSync(temporary, SNAPSHOT_PATH);
   console.log(`Wrote ${SNAPSHOT_PATH.pathname.replace(/^.*\/data\//, "data/")}.`);

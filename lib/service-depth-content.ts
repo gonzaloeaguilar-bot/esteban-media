@@ -363,12 +363,12 @@ export const AI_CHATBOT_LEAD_AUTOMATION_DEPTH: Depth = {
     {
       question: "What chatbots has Esteban Moreno Media already built?",
       answer:
-        "Four published projects, each with its own portfolio page. Fort Lauderdale Auto Sale runs a website concierge for Buy-Here-Pay-Here pre-qualification, inventory questions, and lead capture. Front Line Auto runs a service concierge for repair scheduling, service quotes, and bilingual intake. Gains From Geebs runs an Instagram DM bot for coaching inquiries and plan selection. TitanForge runs a DM bot for lead qualification, instant booking, and client intake.",
+        "Four published projects, each with its own portfolio page. Fort Lauderdale Auto Sales runs a website concierge for Buy-Here-Pay-Here pre-qualification, inventory questions, and lead capture. Front Line Auto runs a service concierge for repair scheduling, service quotes, and bilingual intake. Gains From Geebs runs an Instagram DM bot for coaching inquiries and plan selection. TitanForge runs a DM bot for lead qualification, instant booking, and client intake.",
     },
     {
       question: "Can the chatbot answer customers in English and Spanish?",
       answer:
-        "Yes. Bilingual intake is already in the published work: the Fort Lauderdale Auto Sale concierge handles English and Spanish shoppers, and the Front Line Auto concierge was built for bilingual service intake. The bot answers in the language the customer writes in, and the inquiry the team receives is organised the same way either way. Esteban works in Spanish first, so a Spanish-speaking business can run the whole project, from the first call to the review of every answer, in Spanish.",
+        "Yes. Bilingual intake is already in the published work: the Fort Lauderdale Auto Sales concierge handles English and Spanish shoppers, and the Front Line Auto concierge was built for bilingual service intake. The bot answers in the language the customer writes in, and the inquiry the team receives is organised the same way either way. Esteban works in Spanish first, so a Spanish-speaking business can run the whole project, from the first call to the review of every answer, in Spanish.",
     },
     {
       question: "Can I get an AI chatbot for WhatsApp?",
@@ -390,7 +390,7 @@ export const AI_CHATBOT_LEAD_AUTOMATION_DEPTH: Depth = {
     },
     {
       title: "FLAS AI Concierge Case Study",
-      detail: "How the Fort Lauderdale Auto Sale concierge pre-qualifies buyers and captures leads.",
+      detail: "How the Fort Lauderdale Auto Sales concierge pre-qualifies buyers and captures leads.",
       href: "/case-studies/flas-concierge",
     },
     {
@@ -2139,7 +2139,7 @@ export const PORTED_SERVICE_FAQS: Readonly<Record<string, readonly ServiceFaq[]>
     {
       question: "Where is Amazon product filming conducted in Miami?",
       answer:
-        "Filming takes place on clean cyclorama studio backdrops in Miami, tabletop lighting stages, or practical lifestyle environments across South Florida.",
+        "Filming takes place at your location in South Florida: a clean tabletop setup for product shots, or the practical lifestyle spaces where the product is used.",
     },
   ],
   "/services/cosmetics-product-video-miami": [
@@ -2348,9 +2348,14 @@ export const PORTED_SERVICE_FAQS: Readonly<Record<string, readonly ServiceFaq[]>
   ],
   "/services/contractor-video-marketing-florida": [
     {
-      question: "How do you capture roofing and solar installations safely without interfering with crews?",
+      question: "What does HVAC video production in Florida include?",
       answer:
-        "Filming uses ground cinema cameras and extended elevated mast mounts to capture high-angle roof progress without stepping into active safety harness zones.",
+        "HVAC video starts with one of two paths: edit the jobsite footage your crew already shoots, or book on-location filming. Filming and editing are priced separately and quoted in writing before work begins; the published rates are on the pricing page. Typical HVAC subjects are an install walkthrough, a before-and-after replacement, a tech introduction, and a short explainer on a common service call.",
+    },
+    {
+      question: "How do you capture roofing and solar installations without interfering with crews?",
+      answer:
+        "Filming is planned around the crew's schedule and the company's own jobsite safety rules, and the camera stays on the ground or in areas the crew clears. Anything that needs work at height is agreed with the contractor beforehand rather than assumed.",
     },
     {
       question: "Can you film emergency AC replacements or post-storm roof repairs on short notice?",
@@ -3092,6 +3097,7 @@ const RAW_SPANISH_SIBLING_CLUSTERS: readonly (readonly string[])[] = [
   [
     "edicion-de-video-miami-beach",
     "produccion-de-video-doral-miami",
+    "videografo-en-doral",
     "video-para-pequenos-negocios-pembroke-pines",
     "video-creativo-wynwood-miami",
     "produccion-de-video-fort-lauderdale",
@@ -3227,7 +3233,7 @@ export const PRECONSTRUCTION_DEPTH: NicheWave8Depth = {
     {
       question: "Who approves the disclaimers and the English and Spanish copy?",
       answer:
-        "The developer does. Esteban places disclaimers, rendering labels and sales claims exactly as your counsel or marketing team supplies them, and he does not write legal language. He works Spanish first, with intermediate English, so the English captions should be checked by someone on your side before publishing. That review is part of the plan, and it keeps every version consistent with the sales materials.",
+        "The developer does. Esteban places disclaimers, rendering labels and sales claims exactly as your counsel or marketing team supplies them, and he does not write legal language. He works Spanish first, with fluent English, so the English captions should be checked by someone on your side before publishing. That review is part of the plan, and it keeps every version consistent with the sales materials.",
     },
     {
       question: "Can Esteban film the sales gallery or the model unit?",
@@ -3393,7 +3399,7 @@ export const MORTGAGE_BROKER_DEPTH: NicheWave8Depth = {
     {
       question: "Should mortgage videos be in Spanish, English or both?",
       answer:
-        "In the language your clients use when they call you. Many South Florida loan officers serve Spanish-speaking families first, so Spanish-first videos with English captions, or separate English cuts, are common. Esteban works Spanish first, with intermediate English, so English scripts and captions should be reviewed by someone on your team before they go out.",
+        "In the language your clients use when they call you. Many South Florida loan officers serve Spanish-speaking families first, so Spanish-first videos with English captions, or separate English cuts, are common. Esteban works Spanish first, with fluent English, so English scripts and captions should be reviewed by someone on your team before they go out.",
     },
   ],
   relatedHeading: "Related services for financial professionals.",
@@ -3625,7 +3631,7 @@ export const WEDDING_DEPTH: NicheWave8Depth = {
     {
       question: "Can we plan our wedding video in Spanish?",
       answer:
-        "Yes. Spanish is Esteban's first working language, and his English is intermediate, so bilingual families can plan in whichever language is easier. Tell him which speeches or vows are in which language so captions, if you want them, are planned from the start.",
+        "Yes. Spanish is Esteban's first working language and he is fluent in English, so bilingual families can plan in whichever language is easier. Tell him which speeches or vows are in which language so captions, if you want them, are planned from the start.",
     },
   ],
   relatedHeading: "Related services for weddings and celebrations.",
@@ -3737,7 +3743,7 @@ export const FOUNDER_BRAND_DEPTH: NicheWave8Depth = {
     {
       question: "Can the videos be in Spanish and in English?",
       answer:
-        "Yes. Esteban works mainly in Spanish, with intermediate English for bilingual projects, and captions can go in either language. If you record the same idea twice, once in each language, each version is edited on its own rather than translated in subtitles only.",
+        "Yes. Esteban works mainly in Spanish, with fluent English for bilingual projects, and captions can go in either language. If you record the same idea twice, once in each language, each version is edited on its own rather than translated in subtitles only.",
     },
     {
       question: "How much does founder video editing cost?",

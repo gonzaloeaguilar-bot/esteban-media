@@ -18,6 +18,7 @@ import {
   ARRANQUE_WEEKLY_TERMS,
   ARRANQUE_WEEKLY_FROM,
   SHORT_FORM,
+  SOCIAL_RETAINERS,
   filmingPriceText,
   turnaroundFor,
   TURNKEY_PRODUCTION_BUNDLES,
@@ -175,7 +176,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "How much does a video editor in Fort Lauderdale charge?",
           paragraphs: [
-            "The cost of hiring a video editor in Fort Lauderdale depends heavily on whether you need a simple edit of footage you already recorded or full commercial production with local filming. For remote short-form editing such as Instagram Reels, TikTok videos, or YouTube Shorts using client-supplied footage, published starting rates in South Florida typically start around $150 to $250 per finished video. Esteban Moreno Media publishes a clear entry tier from $150 per video for Starter short-form editing of client-supplied footage; Ball Media Innovations publishes editing from $250, a general video-editing rate whose scope differs from a per-reel package, so compare what each price includes before choosing.",
+            `The cost of hiring a video editor in Fort Lauderdale depends heavily on whether you need a simple edit of footage you already recorded or full commercial production with local filming. For remote short-form editing such as Instagram Reels, TikTok videos, or YouTube Shorts using client-supplied footage, published starting rates in South Florida typically start around $150 to $250 per finished video. Esteban Moreno Media publishes a clear entry tier from ${usd(SHORT_FORM.perVideoFrom)} per video for Starter short-form editing of client-supplied footage; Ball Media Innovations publishes editing from $250, a general video-editing rate whose scope differs from a per-reel package, so compare what each price includes before choosing.`,
             "When you need on-location filming, corporate video production, or a dedicated camera crew in Broward County, packages range from $1,200 to $2,500 or more depending on studio time and equipment. Several local production companies like Zip In Media, Digital Cut, and C&I Studios quote projects on custom scope rather than listing flat rates online. To keep costs predictable, compare whether a quote includes raw footage rights, music licensing, motion graphics, and revision rounds before paying a deposit.",
           ],
         },
@@ -183,7 +184,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "Freelancer, studio or app: which fits a small business?",
           paragraphs: [
             "Choosing between an independent freelance editor, a full-service creative studio, or an automated mobile app comes down to your content volume, budget, and hands-on time. Automated tools like CapCut or basic templates offer quick turnaround for simple personal clips, but they cannot evaluate your message, fix poorly framed shots, or establish a consistent visual identity for a growing brand. They leave the entire creative workload and platform optimization on your shoulders.",
-            "A local freelance editor or specialized studio provides human editorial judgment, custom typography, sound balancing, and direct communication. Freelancers like Esteban Moreno Media offer focused vertical video editing from $150 per video, giving small businesses agency-grade polish without high monthly agency retainers. The [Reels editor in Fort Lauderdale](/services/reels-editor-fort-lauderdale) page explains how that edit works. Full-service production studios excel at complex multitrack shoots and large corporate films, though their overhead reflects in higher project floors. For businesses that film their own everyday operations, partnering with a dedicated local editor provides the ideal balance of speed, craft, and cost efficiency.",
+            `A local freelance editor or specialized studio provides human editorial judgment, custom typography, sound balancing, and direct communication. Small, AI-first studios like Esteban Moreno Media offer focused vertical video editing from ${usd(SHORT_FORM.perVideoFrom)} per video, giving small businesses agency-grade polish without high monthly agency retainers. The [Reels editor in Fort Lauderdale](/services/reels-editor-fort-lauderdale) page explains how that edit works. Full-service production studios excel at complex multitrack shoots and large corporate films, though their overhead reflects in higher project floors. For businesses that film their own everyday operations, partnering with a dedicated local editor provides the ideal balance of speed, craft, and cost efficiency.`,
           ],
         },
         {
@@ -197,7 +198,7 @@ const guidePairs: readonly GuidePair[] = [
       faqs: [
         {
           question: "How much does a video editor in Fort Lauderdale cost?",
-          answer: "Editing supplied footage for short-form social videos starts from $150 per video with Esteban Moreno Media, while local production packages with camera crews range from $1,200 to $2,500.",
+          answer: `Editing supplied footage for short-form social videos starts from ${usd(SHORT_FORM.perVideoFrom)} per video with Esteban Moreno Media, while local production packages with camera crews range from $1,200 to $2,500.`,
         },
         {
           question: "What is the difference between a freelance editor and a production studio in Fort Lauderdale?",
@@ -234,7 +235,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "¿Cuánto cobra un editor de video en Fort Lauderdale?",
           paragraphs: [
-            "El costo de contratar un editor de video en Fort Lauderdale depende directamente de si solo necesitas editar material ya grabado o producir una pieza comercial completa con rodaje en locación. Para la edición de video corto como Reels de Instagram, TikTok o YouTube Shorts a partir de clips propios, las tarifas iniciales verificadas en South Florida comienzan habitualmente entre $150 y $250 por video terminado. Esteban Moreno Media publica un punto de entrada claro desde $150 por video para la edición Arranque de clips grabados por el cliente; Ball Media Innovations publica edición desde $250, una tarifa general de edición cuyo alcance es distinto al de un paquete por reel, así que compara qué incluye cada precio antes de decidir.",
+            `El costo de contratar un editor de video en Fort Lauderdale depende directamente de si solo necesitas editar material ya grabado o producir una pieza comercial completa con rodaje en locación. Para la edición de video corto como Reels de Instagram, TikTok o YouTube Shorts a partir de clips propios, las tarifas iniciales verificadas en South Florida comienzan habitualmente entre $150 y $250 por video terminado. Esteban Moreno Media publica un punto de entrada claro desde ${usd(SHORT_FORM.perVideoFrom)} por video para la edición Arranque de clips grabados por el cliente; Ball Media Innovations publica edición desde $250, una tarifa general de edición cuyo alcance es distinto al de un paquete por reel, así que compara qué incluye cada precio antes de decidir.`,
             "Cuando el proyecto requiere grabación en locación o equipo técnico en Broward County, los paquetes de producción oscilan entre $1,200 y $2,500 en adelante según el equipamiento y horas de rodaje. La mayoría de productoras locales, como Zip In Media, Digital Cut o C&I Studios, no publican tarifas fijas y cotizan a la medida. Para comparar presupuestos con claridad, confirma siempre si el precio incluye derechos de música, subtítulos optimizados y rondas de cambios.",
           ],
         },
@@ -242,7 +243,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "Freelance, estudio o app: ¿cuál conviene a un negocio pequeño?",
           paragraphs: [
             "Elegir entre un editor independiente, un estudio de producción o aplicaciones móviles depende del volumen de videos, el presupuesto y tu tiempo disponible. Aplicaciones automatizadas como CapCut ofrecen plantillas rápidas para clips sencillos, pero no corrigen problemas de encuadre, no seleccionan las mejores tomas de un negocio ni construyen una narrativa de marca coherente. El trabajo de selección y optimización recae por completo en el usuario.",
-            "Un editor independiente local o un estudio especializado aporta criterio humano, diseño tipográfico, limpieza sonora y comunicación directa. Editores locales como Esteban Moreno Media ofrecen edición de video vertical desde $150 por video, permitiendo a pequeños negocios obtener calidad profesional sin pagar costos fijos de agencia. La página de [editor de videos cortos en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) explica cómo funciona esa edición. Los estudios grandes son ideales para producciones complejas con múltiples cámaras, aunque con presupuestos iniciales más elevados. Para negocios que pueden grabar su rutina diaria con el celular, trabajar con un editor especializado ofrece un equilibrio práctico entre agilidad y costo.",
+            `Un editor independiente local o un estudio especializado aporta criterio humano, diseño tipográfico, limpieza sonora y comunicación directa. Editores locales como Esteban Moreno Media ofrecen edición de video vertical desde ${usd(SHORT_FORM.perVideoFrom)} por video, permitiendo a pequeños negocios obtener calidad profesional sin pagar costos fijos de agencia. La página de [editor de videos cortos en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) explica cómo funciona esa edición. Los estudios grandes son ideales para producciones complejas con múltiples cámaras, aunque con presupuestos iniciales más elevados. Para negocios que pueden grabar su rutina diaria con el celular, trabajar con un editor especializado ofrece un equilibrio práctico entre agilidad y costo.`,
           ],
         },
         {
@@ -256,7 +257,7 @@ const guidePairs: readonly GuidePair[] = [
       faqs: [
         {
           question: "¿Cuánto cuesta un editor de video en Fort Lauderdale?",
-          answer: "Editar clips propios para redes sociales empieza desde $150 por video con Esteban Moreno Media, mientras que paquetes de producción con equipo técnico oscilan entre $1,200 y $2,500.",
+          answer: `Editar clips propios para redes sociales empieza desde ${usd(SHORT_FORM.perVideoFrom)} por video con Esteban Moreno Media, mientras que paquetes de producción con equipo técnico oscilan entre $1,200 y $2,500.`,
         },
         {
           question: "¿Cuál es la diferencia entre un editor freelance y un estudio de producción en Fort Lauderdale?",
@@ -1972,7 +1973,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "Should you hire a freelance videographer or a production company?",
           paragraphs: [
             `Hire a freelance videographer when one person can film what you need and you want to talk directly with whoever holds the camera; hire a production company when the shoot needs a crew, several cameras or someone running sound, lights and talent at the same time. Esteban Moreno Media is the freelance option: Esteban films ${filmingPriceText("en")}, and edits the footage himself, so the person who filmed is the person who cuts.`,
-            `The trade-off is size. A freelancer suits interviews, a business's space, a product in use or a small event; a production company suits a commercial with actors, a multi-room conference or a set that needs a director and a producer. Ask both for the same written quote: hours on location, number of people, finished files and rounds of changes. A full production day with Esteban, planning, filming and the edit, starts from ${packageGuidePrice("presencia-local")} per production day.`,
+            `The trade-off is size. A freelancer suits interviews, a business's space, a product in use or a small event; a production company suits a commercial with actors, a multi-room conference or a set that needs a director and a producer. Ask both for the same written quote: hours on location, number of people, finished files and rounds of changes. Local Presence, the monthly plan with planning, filming at your business and the edit, starts from ${packageGuidePrice("presencia-local")} per month.`,
           ],
         },
         {
@@ -2150,7 +2151,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "¿Videógrafo freelance o productora?",
           paragraphs: [
             `Contrata un videógrafo freelance cuando una sola persona puede grabar lo que necesitas y quieres hablar directo con quien opera la cámara; contrata una productora cuando la grabación necesita un equipo, varias cámaras o alguien a cargo del sonido, la luz y las personas al mismo tiempo. Esteban Moreno Media es la opción freelance: Esteban graba ${filmingPriceText("es")}, y edita él mismo el material, así que quien grabó es quien edita.`,
-            `La diferencia está en el tamaño. Un freelance encaja con entrevistas, el espacio de un negocio, un producto en uso o un evento pequeño; una productora encaja con un comercial con actores, una conferencia en varias salas o un set que necesita director y productor. Pide a los dos la misma cotización por escrito: horas en locación, cuántas personas van, archivos finales y rondas de cambios. Un día completo de producción con Esteban, con planificación, grabación y edición, parte desde ${packageGuidePrice("presencia-local")} por día de producción.`,
+            `La diferencia está en el tamaño. Un freelance encaja con entrevistas, el espacio de un negocio, un producto en uso o un evento pequeño; una productora encaja con un comercial con actores, una conferencia en varias salas o un set que necesita director y productor. Pide a los dos la misma cotización por escrito: horas en locación, cuántas personas van, archivos finales y rondas de cambios. Presencia Local, el plan mensual con planificación, grabación en tu negocio y edición, parte desde ${packageGuidePrice("presencia-local")} al mes.`,
           ],
         },
         {
@@ -2440,7 +2441,7 @@ const guidePairs: readonly GuidePair[] = [
       description:
         "Learn what a Miami corporate video quote needs to cover, from filming and editing to deliverables and review terms, before you compare budgets.",
       eyebrow: "Video Pricing Guide",
-      answer: `Corporate video production in Miami does not have one all-in price: the quote depends on the filming scope, number of finished videos, and post-production work. Esteban's Local Presence offer starts from ${packageGuidePrice("presencia-local")} per production day, but that is a filming starting price—not a complete corporate-video price: editing, deliverables, review terms, and usage need a project-specific written quote.`,
+      answer: `Corporate video production in Miami does not have one all-in price: the quote depends on the filming scope, number of finished videos, and post-production work. Esteban's Local Presence offer starts from ${packageGuidePrice("presencia-local")} per month, but that is a filming starting price—not a complete corporate-video price: editing, deliverables, review terms, and usage need a project-specific written quote.`,
       proof: {
         href: "/portfolio/healthy-smile",
         title: "Healthy Smile Miami",
@@ -2453,7 +2454,7 @@ const guidePairs: readonly GuidePair[] = [
           // on this guide; the answer now opens the page as its own H2.
           heading: "How much does video production cost in Miami?",
           paragraphs: [
-            `Video production in Miami with Esteban Moreno Media starts from ${packageGuidePrice("presencia-local")} per production day on the Local Presence package, with planning, filming and the edit for one business. Shorter shoots are billed by time: filming is ${filmingPriceText("en")}. Editing is priced per video, from ${usd(SHORT_FORM.perVideoFrom)} for a short social video on the Starter package, and a corporate or explainer edit falls in the calculator's corporate band, ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)}.`,
+            `Video production in Miami with Esteban Moreno Media starts from ${packageGuidePrice("presencia-local")} per month on the Local Presence package, with planning, filming and the edit for one business. Shorter shoots are billed by time: filming is ${filmingPriceText("en")}. Editing is priced per video, from ${usd(SHORT_FORM.perVideoFrom)} for a short social video on the Starter package, and a corporate or explainer edit falls in the calculator's corporate band, ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)}.`,
             `Those bands were checked against a published market range of ${usd(PRICING_BANDS.corporate.marketMin)}–${usd(PRICING_BANDS.corporate.marketMax)} for a medium or explainer project, and they are deliberately not full-crew production-company rates, which assume a director, a producer and several operators. Every project gets a written quote that separates filming time, the number of finished videos and the rounds of changes, so two quotes can be compared line by line rather than by total.`,
           ],
         },
@@ -2518,7 +2519,7 @@ const guidePairs: readonly GuidePair[] = [
       description:
         "Guía de costos, presupuestos y factores de alcance para la producción y edición de video corporativo en Miami.",
       eyebrow: "Guía de Precios",
-      answer: `Presencia Local de Esteban parte desde ${packageGuidePrice("presencia-local")} por jornada de producción. Es un precio inicial de grabación, no el precio completo de un video corporativo: edición, entregables, revisiones y uso necesitan una cotización escrita para el proyecto.`,
+      answer: `Presencia Local de Esteban parte desde ${packageGuidePrice("presencia-local")} al mes. Es un precio inicial de grabación, no el precio completo de un video corporativo: edición, entregables, revisiones y uso necesitan una cotización escrita para el proyecto.`,
       proof: {
         href: "/es/portafolio/healthy-smile",
         title: "Healthy Smile Miami",
@@ -2530,7 +2531,7 @@ const guidePairs: readonly GuidePair[] = [
           // DM-1 (2026-10-14): ES twin of the answer-first price H2.
           heading: "¿Cuánto cuesta la producción de video en Miami?",
           paragraphs: [
-            `La producción de video en Miami con Esteban Moreno Media parte desde ${packageGuidePrice("presencia-local")} por día de producción con el paquete Presencia Local, con planificación, grabación y edición para un negocio. Las grabaciones más cortas se cobran por tiempo: la grabación va ${filmingPriceText("es")}. La edición se cobra por video, desde ${usd(SHORT_FORM.perVideoFrom)} por un video corto para redes con el paquete Arranque, y una edición corporativa o explicativa entra en el rango corporativo de la calculadora, de ${usd(PRICING_BANDS.corporate.baseMin)} a ${usd(PRICING_BANDS.corporate.baseMax)}.`,
+            `La producción de video en Miami con Esteban Moreno Media parte desde ${packageGuidePrice("presencia-local")} al mes con el paquete Presencia Local, con planificación, grabación y edición para un negocio. Las grabaciones más cortas se cobran por tiempo: la grabación va ${filmingPriceText("es")}. La edición se cobra por video, desde ${usd(SHORT_FORM.perVideoFrom)} por un video corto para redes con el paquete Arranque, y una edición corporativa o explicativa entra en el rango corporativo de la calculadora, de ${usd(PRICING_BANDS.corporate.baseMin)} a ${usd(PRICING_BANDS.corporate.baseMax)}.`,
             `Esos rangos se compararon con un rango publicado del mercado de ${usd(PRICING_BANDS.corporate.marketMin)} a ${usd(PRICING_BANDS.corporate.marketMax)} por un proyecto mediano o explicativo, y a propósito no son tarifas de una productora con equipo completo, que suponen director, productor y varios operadores. Cada proyecto recibe una cotización por escrito que separa el tiempo de grabación, la cantidad de videos terminados y las rondas de cambios, así dos cotizaciones se comparan línea por línea y no solo por el total.`,
           ],
         },
@@ -2551,7 +2552,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "¿Qué detalles debes enviar para comparar cotizaciones?",
           paragraphs: [
-            "Las diferencias principales suelen venir de lo que debe ocurrir antes de editar y de cuántas versiones finales necesita el proyecto. Cada supuesto debe quedar por escrito. [Presencia Local](/es/precios/presencia-local) parte desde un precio por jornada de producción; no es una cotización completa para un video corporativo.",
+            "Las diferencias principales suelen venir de lo que debe ocurrir antes de editar y de cuántas versiones finales necesita el proyecto. Cada supuesto debe quedar por escrito. [Presencia Local](/es/precios/presencia-local) parte desde un precio mensual publicado; no es una cotización completa para un video corporativo.",
             "Un brief corto y concreto reduce supuestos. Incluye lo conocido y marca lo que todavía necesita recomendación.",
           ],
           bullets: [
@@ -2717,213 +2718,213 @@ const guidePairs: readonly GuidePair[] = [
     id: "ai-vs-human-editor-guide",
     en: {
       slug: "ai-video-editing-vs-human-editor",
-      metadataTitle: "AI Video Editing vs Human Editor",
-      title: "AI video editing tools vs hiring a professional video editor",
+      metadataTitle: "Make Videos With AI or Hire an Editor",
+      title: "Should I use AI to make my own videos or hire someone? An honest answer for small businesses",
       description:
-        "Compare automated AI video tools with human video post-production for pacing, storytelling, audio mastering, and brand consistency.",
-      eyebrow: "Tool Comparison",
-      answer:
-        "Automated AI tools accelerate initial transcription, silence removal, and basic formatting, while professional human video editors provide narrative structure, rhythm, custom sound design, color grading, and brand positioning tailored to audience retention.",
+        "When AI tools like ChatGPT and CapCut are enough to make your own business videos, when hiring an editor pays off, and what each option costs in time and money.",
+      eyebrow: "Do it yourself or hire",
+      answer: `Use AI tools yourself when you post a few times a month, can film on your phone and have time each week to edit: ChatGPT for ideas and scripts plus an editing app with automatic captions is enough to start. Hire someone when the video has to sell (an ad, a listing, a launch), when you cannot keep posting week after week, or when the time you spend editing costs more than the edit. At Esteban Moreno Media, editing clips you already filmed starts at ${usd(SHORT_FORM.perVideoFrom)} a video, and full monthly social media management starts at ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month.`,
       proof: {
-        href: "/portfolio/my-dler",
-        title: "My D'ler",
+        href: "/portfolio",
+        title: "Published editing work",
         description:
-          "Approved portfolio credits include human video editing and brand post-production. Linked as a published example; nothing published confirms identical workflows across all projects.",
+          "Review published work before deciding whether to hire; nothing published confirms the scope or result of another project.",
       },
       sections: [
         {
-          heading: "Where do automated AI video tools save time in post-production?",
+          heading: "What can you do yourself with AI tools today?",
           paragraphs: [
-            "Automated video editing software has advanced significantly in handling repetitive, time-intensive utility tasks. Algorithms can ingest raw interview footage, transcribe speech to text, flag silent pauses, and generate timestamped subtitle files in minutes.",
-            "For content creators and businesses managing high volumes of raw footage, AI tools provide practical speed for preliminary rough assemblies. Automated transcript searching allows creators to locate specific spoken phrases across multiple takes without manually scrubbing through hours of footage.",
+            "A lot of the slow, mechanical part of a short video. A chat assistant such as ChatGPT can turn a rough idea into a few hooks and a short script, or list questions your customers ask that each deserve one video. Phone editing apps can add automatic captions, remove silences, reframe a horizontal clip to vertical and apply a template, often in minutes.",
+            "For a business owner who already films on the phone, that is enough to publish simple, useful clips: a quick tip, a product shown in use, an answer to one common question. Nothing about that requires an editor.",
           ],
           bullets: [
-            "Automated subtitle generation and timing synchronization across multi-platform exports",
-            "Silence and filler-word detection to create initial conversational rough assemblies",
-            "Keyword-based transcript searching across large volumes of raw recorded interviews",
-            "Automated aspect ratio reframing from widescreen master clips to vertical social snippets",
+            "Ideas, hooks and short scripts from a chat assistant",
+            "Automatic captions and silence removal in an editing app",
+            "Reframing a horizontal clip to 9:16 for Reels, TikTok and Shorts",
+            "Templates for a consistent look on simple posts",
           ],
         },
         {
-          heading: "Where do automated tools struggle with pacing, emotion and context?",
+          heading: "Where does doing it yourself usually break down?",
           paragraphs: [
-            "While AI tools can follow mechanical rules like deleting silence, they lack creative judgment. Effective video editing is built on rhythm, comedic timing, emotional tension, and intentional pauses that allow important points to resonate with viewers.",
-            "Algorithmic tools often insert generic stock B-roll based on literal keyword matches rather than contextual narrative meaning. In contrast, experienced human editors craft narrative momentum, shape character arcs, and design multi-layered sound environments that keep audiences engaged throughout the video.",
-            "Refining published creative work such as the [My D'ler portfolio project](/portfolio/my-dler) requires deliberate human judgment to balance brand identity, pacing, and visual style. For high-converting social video campaigns, exploring specialized [short-form video editing services](/services/short-form-video-editor-miami) and dedicated [TikTok ad video editor services in Miami](/services/tiktok-ad-video-editor-miami) ensures your creative assets match platform audience expectations.",
-          ],
-          bullets: [
-            "Nuanced comedic and dramatic pacing that algorithms cannot replicate",
-            "Contextual B-roll curation that reinforces narrative meaning rather than literal word matches",
-            "Multi-track audio cleanup, voice equalization, and broadcast loudness leveling (-14 to -16 LUFS)",
-            "Cohesive color grading and visual consistency aligned with brand guidelines",
+            "Mostly in time and judgment, not in the tools. Each video still needs someone to pick the best take, decide what the first two seconds show, cut what does not help, and check that captions do not cover the face, the food, the property or the product. Automatic tools follow rules; they do not know which part of your clip makes someone stop scrolling.",
+            "The second break is consistency. The first month of posting is easy; posting every week for months while running the business is the hard part. A third is look and trust: generic templates and AI-generated scenes can make a business look like everyone else, and platforms such as TikTok and Meta have rules for labelling realistic AI-generated content, so check their current rules before you post it.",
           ],
         },
         {
-          heading: "How do professional editors use AI in a hybrid workflow?",
+          heading: "Time, cost, quality and consistency: how do the options compare?",
           paragraphs: [
-            "The most effective approach is not choosing between human creativity and AI efficiency, but combining both. Professional editors use AI utilities as accelerator tools within established editing workstations (such as DaVinci Resolve Studio and Premiere Pro).",
-            "By offloading speech transcription, automated rotoscoping, voice isolation, and initial scene detection to AI assistants, editors gain more focused time to dedicate toward narrative pacing, bespoke sound design, custom motion graphics, and strategic storytelling. A similar balance applies to visual assets, where [AI product photography in Miami](/services/ai-product-photography-miami) combines computational enhancement with professional creative direction.",
+            "Doing it yourself with AI tools costs little money and a lot of your own time, every week. Hiring only the edit keeps your filming time but hands off the part that takes the most judgment. Hiring full management hands off almost everything, including writing and posting.",
+            `With Esteban Moreno Media the three published options are: an edit of clips you already filmed from ${usd(SHORT_FORM.perVideoFrom)} a video, or ${shortFormWeeklyText("en")}; the Growth package from ${packageGuidePrice("crecimiento")} a month for a content plan, a publishing calendar, editing and a monthly report; and monthly social media management from ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month if you film for 1 to 2 hours a month on your phone, or from ${usd(SOCIAL_RETAINERS.weFilm.usd)} a month if Esteban films one session at your business. A per-video edit has a minimum turnaround of ${turnaroundFor("arranque").minimumDays} days.`,
           ],
           bullets: [
-            "AI-assisted vocal isolation and background noise reduction for clean audio tracks",
-            "Smart rotoscoping and depth masking for precise color adjustments and graphics layering",
-            "Transcript-based assembly cuts refined through manual editorial judgment",
-            "Automated closed captions paired with custom typography and brand styling",
+            "Do it yourself with AI: lowest cost in money, highest cost in your weekly time",
+            `Hire the edit only: from ${usd(SHORT_FORM.perVideoFrom)} a video; you film, an editor cuts`,
+            `Hire full management: from ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month; planned, edited, written and posted for you`,
           ],
         },
         {
-          heading: "How do you choose between AI software and a professional editor?",
+          heading: "When is doing it yourself enough?",
           paragraphs: [
-            "Selecting the appropriate editing approach depends on the business stakes, audience, and distribution goals of your video assets.",
-            "Low-stakes content—such as internal team updates, raw webinar replays, or simple personal vlog drafts—often benefits from the speed and low cost of automated AI apps. In these cases, functional clarity outweighs cinematic polish.",
-            "High-stakes commercial assets—including brand documentaries, client testimonial videos, paid advertising campaigns, and flagship service explainers—require professional post-production. To explore criteria for evaluating external partners, consult our guide on [how to choose a video editor in Miami](/guides/how-to-choose-a-video-editor-in-miami) or review the distinction between camera capture and post-production in [video editor vs videographer](/guides/video-editor-vs-videographer).",
+            "Doing it yourself is enough when the stakes of each video are low and you enjoy the work. That honestly covers a lot of small businesses at the start, and nobody should pay for editing they do not need.",
           ],
           bullets: [
-            "Internal updates and webinar recaps: automated AI apps deliver quick, budget-friendly baseline trims",
-            "Client testimonials and brand films: professional human editing ensures narrative cohesion and high viewer trust",
-            "Paid social ad campaigns: expert hook pacing and custom audio mastering directly affect conversion performance",
+            "You post a few times a month and can keep that pace",
+            "The videos inform rather than sell: tips, behind the scenes, quick answers",
+            "You already film on your phone and like editing",
+            "Your audience responds to you on camera more than to polish",
           ],
         },
         {
-          heading: "How should you prepare a footage brief for human or hybrid editing?",
+          heading: "When is it worth hiring someone?",
           paragraphs: [
-            "Whether you work with an automated editing tool or hire a dedicated post-production specialist, organizing your source footage and project brief upfront prevents costly revisions.",
-            "Ensure raw camera files and separate microphone audio are compiled in structured cloud folders. Outline target platforms, desired video length, aspect ratios, and reference links demonstrating the style and energy you want to achieve. If you are evaluating strategic video options for your business, complete our [video strategy assessment](/assessment) or connect directly through our [contact](/contact) page.",
+            "Hire when a video has a job that costs money if it fails, or when your time is worth more somewhere else in the business. A good middle step is to keep filming yourself and hand off only the edit; you can move to full management later, or never.",
           ],
           bullets: [
-            "Source video and audio files organized in uncompressed cloud storage folders",
-            "Reference video links illustrating desired pacing, typography, and graphic style",
-            "Clear platform specifications and required deliverable formats (9:16, 16:9, 1:1)",
-            "Designated project owner responsible for providing consolidated feedback rounds",
+            "The video is a paid ad, a listing video or a launch",
+            "You stopped posting because there was no time to edit",
+            "Your own edits get views but no messages, calls or visits",
+            "You need the same video in Spanish and English",
+          ],
+        },
+        {
+          heading: "Does a professional editor use AI too?",
+          paragraphs: [
+            "Yes. Esteban Moreno Media is a small, AI-first studio: Esteban uses an AI assistant to sort takes, choose a hook and plan the cuts before he opens the editor, then makes the editing decisions himself. The [case study of that planning step](/case-studies/ai-edit-prep-reel) shows the method on one of his own Reels.",
+            "If you want to compare options further, read [local editor vs Fiverr vs an agency](/guides/local-editor-vs-fiverr-vs-agency-miami) and [video editor vs videographer](/guides/video-editor-vs-videographer). The [Reels editor page](/services/reels-editor-fort-lauderdale) compares hiring an editor with editing in CapCut, the [social media management page](/services/social-media-management-fort-lauderdale-miami) covers the monthly plans, and agents can start from the [real estate video page](/real-estate).",
           ],
         },
       ],
       faqs: [
         {
-          question: "Can AI tools completely replace a professional video editor?",
+          question: "Can ChatGPT make my business videos for me?",
           answer:
-            "Automated AI tools cannot replace human creative direction, comedic timing, emotional storytelling, or brand-specific nuance. They serve as efficiency utilities within an editor's workflow rather than autonomous replacements.",
+            "It can help you plan them: ideas, hooks, short scripts and caption text. The filming and the edit still happen in a camera and an editing app, by you or by someone you hire.",
         },
         {
-          question: "When is it suitable to use automated AI video editing apps?",
+          question: "Is AI video editing good enough for a small business?",
           answer:
-            "Automated apps work well for low-stakes internal recordings, rough webinar cuts, and quick prototype drafts where production polish and brand consistency are not primary requirements.",
+            "For simple, low-stakes posts, often yes. For ads, listings and launches, the choices an editor makes about the first seconds, the pacing and the captions usually matter more than the tool.",
         },
         {
-          question: "How do professional video editors use AI in their workflow?",
-          answer:
-            "Editors use AI for automated speech-to-text transcription, background noise isolation, rotoscoping masks, and scene detection, allowing more focused time on narrative pacing and sound design.",
+          question: "How much does it cost to hire someone instead?",
+          answer: `With Esteban Moreno Media, editing clips you already filmed starts at ${usd(SHORT_FORM.perVideoFrom)} a video, and full monthly social media management starts at ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month.`,
         },
         {
-          question: "What should I prepare before hiring an editor for existing footage?",
+          question: "Can I start on my own and hire later?",
           answer:
-            "Provide organized raw video files, audio tracks, brand guidelines, reference links for editing style, target platforms, and a summary of the core message you want viewers to retain.",
+            "Yes. Keep the original files of everything you film; an editor can work from those later, and posts you already made show which topics your audience responds to.",
+        },
+        {
+          question: "Do I have to label AI-generated videos?",
+          answer:
+            "Platforms such as TikTok and Meta have rules for labelling realistic AI-generated content. Check each platform's current rule before posting, and never use AI to show something about your product or property that is not true.",
         },
       ],
     },
     es: {
       slug: "edicion-de-video-con-ia-vs-editor-profesional",
-      metadataTitle: "Edición Video IA vs Editor Humano",
-      title: "Herramientas de edición con IA vs contratar un editor profesional",
+      metadataTitle: "¿Videos con IA tú mismo o contratar?",
+      title: "¿Hago mis propios videos con IA o contrato a alguien? Una respuesta honesta para negocios pequeños",
       description:
-        "Comparación entre software automatizado de IA y postproducción humana en narrativa, ritmo, masterización de audio y coherencia de marca.",
-      eyebrow: "Comparación de Herramientas",
-      answer:
-        "Las herramientas automatizadas de IA aceleran transcripciones, cortes de silencios y formatos iniciales, mientras que un editor profesional aporta estructura narrativa, ritmo visual, diseño de audio, colorimetría y posicionamiento de marca.",
+        "Cuándo bastan herramientas de IA como ChatGPT y CapCut para hacer los videos de tu negocio, cuándo conviene contratar un editor y cuánto cuesta cada opción en tiempo y dinero.",
+      eyebrow: "Hacerlo tú o contratar",
+      answer: `Usa herramientas de IA tú mismo cuando publicas pocas veces al mes, grabas con el teléfono y tienes tiempo cada semana para editar: ChatGPT para ideas y guiones más una app de edición con subtítulos automáticos alcanzan para empezar. Contrata a alguien cuando el video tiene que vender (un anuncio, una propiedad, un lanzamiento), cuando no logras publicar semana tras semana, o cuando el tiempo que pasas editando vale más que la edición. En Esteban Moreno Media, editar clips que ya grabaste parte desde ${usd(SHORT_FORM.perVideoFrom)} por video, y el manejo mensual completo de redes sociales parte desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes.`,
       proof: {
-        href: "/es/portafolio/my-dler",
-        title: "My D'ler",
+        href: "/es/portafolio",
+        title: "Trabajo de edición publicado",
         description:
-          "Los créditos aprobados del portafolio incluyen postproducción y edición de marca humana. Se enlaza como ejemplo publicado; nada publicado confirma flujos idénticos en todo caso.",
+          "Revisa trabajo publicado antes de decidir si contratas; nada publicado confirma el alcance ni el resultado de otro proyecto.",
       },
       sections: [
         {
-          heading: "¿Dónde ahorran tiempo las herramientas automatizadas de IA?",
+          heading: "¿Qué puedes hacer tú mismo hoy con herramientas de IA?",
           paragraphs: [
-            "El software de edición automatizada ha progresado notablemente en la resolución de tareas mecánicas y repetitivas. Los algoritmos actuales pueden procesar grabaciones en bruto, transcribir diálogos a texto, detectar pausas de silencio y generar subtítulos sincronizados en cuestión de minutos.",
-            "Para creadores de contenido y empresas con grandes volúmenes de material grabado, las herramientas de IA ofrecen velocidad práctica para ensamblajes preliminares. La búsqueda en transcripciones permite ubicar declaraciones específicas entre múltiples tomas sin revisar manualmente horas de grabación.",
+            "Mucho de la parte lenta y mecánica de un video corto. Un asistente como ChatGPT puede convertir una idea suelta en varios ganchos y un guion corto, o listar las preguntas que hacen tus clientes, cada una buena para un video. Las apps de edición del teléfono pueden poner subtítulos automáticos, quitar silencios, pasar un clip horizontal a vertical y aplicar una plantilla, muchas veces en minutos.",
+            "Para un dueño de negocio que ya graba con el teléfono, eso alcanza para publicar clips simples y útiles: un consejo rápido, un producto en uso, la respuesta a una pregunta común. Nada de eso exige un editor.",
           ],
           bullets: [
-            "Generación y sincronización automática de subtítulos para exportaciones en múltiples plataformas",
-            "Detección y corte automático de pausas silenciosas para armar cortes preliminares de diálogo",
-            "Búsqueda por palabras clave en transcripciones dentro de archivos extensos de entrevistas",
-            "Reencuadre automatizado de tomas horizontales a formatos verticales para redes sociales",
+            "Ideas, ganchos y guiones cortos con un asistente de chat",
+            "Subtítulos automáticos y corte de silencios en una app de edición",
+            "Pasar un clip horizontal a 9:16 para Reels, TikTok y Shorts",
+            "Plantillas para un estilo constante en publicaciones simples",
           ],
         },
         {
-          heading: "¿Dónde falla el software automatizado en narrativa, emoción y contexto?",
+          heading: "¿Dónde suele fallar hacerlo tú mismo?",
           paragraphs: [
-            "Aunque las herramientas de IA ejecutan reglas mecánicas como recortar silencios, carecen de criterio creativo. La edición de video efectiva se fundamenta en el ritmo, la intención dramática o cómica y las pausas deliberadas que permiten al espectador asimilar mensajes clave.",
-            "Los programas automatizados suelen insertar planos de apoyo (B-roll) genéricos basados en coincidencias literales de palabras sin entender el contexto del relato. En cambio, un editor profesional estructura la progresión narrativa, define el arco emocional y diseña una atmósfera sonora que mantiene la atención del público.",
-            "El desarrollo de proyectos creativos como el [portafolio de My D'ler](/es/portafolio/my-dler) requiere criterio humano para equilibrar identidad de marca, ritmo visual y estética. Para campañas de alto impacto en redes, consultar [servicios de editor de video corto para redes en Miami](/es/editor-de-video-corto-para-redes-miami) y [editor de video para anuncios de TikTok en Miami](/es/editor-de-video-corto-para-redes-miami) asegura que las piezas cumplan con las exigencias de cada plataforma.",
-          ],
-          bullets: [
-            "Ritmo narrativo y pausas con intención emocional que los algoritmos no pueden replicar",
-            "Selección de planos de apoyo contextualmente relevantes en lugar de inserciones literales incoherentes",
-            "Limpieza de audio multipista, ecualización de voces y balance de volumen según estándares web (-14 a -16 LUFS)",
-            "Corrección de color y etalonaje coherente con la identidad visual de la marca",
+            "Sobre todo en tiempo y criterio, no en las herramientas. Cada video necesita que alguien elija la mejor toma, decida qué muestran los dos primeros segundos, corte lo que no ayuda y revise que los subtítulos no tapen la cara, el plato, la propiedad o el producto. Las herramientas automáticas siguen reglas; no saben qué parte de tu clip hace que alguien deje de deslizar.",
+            "La segunda falla es la constancia. El primer mes publicando es fácil; publicar cada semana durante meses mientras manejas el negocio es lo difícil. La tercera es la imagen y la confianza: las plantillas genéricas y las escenas hechas con IA pueden hacer que tu negocio se vea como todos, y plataformas como TikTok y Meta tienen reglas para etiquetar contenido realista generado con IA, así que revisa sus reglas actuales antes de publicarlo.",
           ],
         },
         {
-          heading: "¿Cómo integran la IA los editores profesionales en un flujo híbrido?",
+          heading: "Tiempo, costo, calidad y constancia: ¿cómo se comparan las opciones?",
           paragraphs: [
-            "El enfoque más eficaz no consiste en elegir entre creatividad humana o automatización de IA, sino en integrar ambas. Los editores profesionales utilizan herramientas de IA como aceleradores dentro de suites de postproducción consolidadas (como DaVinci Resolve Studio y Premiere Pro).",
-            "Al delegar la transcripción de diálogos, la rotoscopía automática, el aislamiento de voces y la detección de cambios de plano en asistentes de IA, el editor dispone de más tiempo para la narrativa, el diseño sonoro y los gráficos en movimiento. Un balance similar ocurre en fotografía comercial, donde la [fotografía de producto con IA en Miami](/es/fotografia-de-producto-con-ia-miami) combina asistencia computacional con dirección creativa humana.",
+            "Hacerlo tú con herramientas de IA cuesta poco dinero y mucho de tu tiempo, cada semana. Contratar solo la edición mantiene tu tiempo de grabación pero delega la parte que más criterio exige. Contratar el manejo completo delega casi todo, incluso escribir y publicar.",
+            `Con Esteban Moreno Media, las tres opciones publicadas son: editar clips que ya grabaste desde ${usd(SHORT_FORM.perVideoFrom)} por video, o ${shortFormWeeklyText("es")}; el paquete Crecimiento desde ${packageGuidePrice("crecimiento")} al mes con plan de contenido, calendario de publicación, edición e informe mensual; y el manejo mensual de redes sociales desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes si grabas 1 a 2 horas al mes con tu teléfono, o desde ${usd(SOCIAL_RETAINERS.weFilm.usd)} al mes si Esteban graba una sesión en tu negocio. La edición por video tiene un plazo mínimo de ${turnaroundFor("arranque").minimumDays} días.`,
           ],
           bullets: [
-            "Aislamiento de voz y reducción de ruido asistidos por IA para pistas de audio limpias",
-            "Rotoscopía inteligente y máscaras de profundidad para ajustes de color y capas gráficas precisas",
-            "Armado inicial basado en transcripciones refinado mediante criterio editorial humano",
-            "Subtítulos generados automáticamente con tipografía y diseño gráfico personalizados",
+            "Hacerlo tú con IA: el menor costo en dinero y el mayor costo en tu tiempo semanal",
+            `Contratar solo la edición: desde ${usd(SHORT_FORM.perVideoFrom)} por video; tú grabas, un editor corta`,
+            `Contratar el manejo completo: desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes; planeado, editado, escrito y publicado por ti`,
           ],
         },
         {
-          heading: "¿Cómo elegir entre software automatizado y un editor profesional?",
+          heading: "¿Cuándo basta con hacerlo tú mismo?",
           paragraphs: [
-            "La decisión sobre qué método utilizar depende de la visibilidad, los objetivos comerciales y la audiencia de cada video.",
-            "El contenido de bajo compromiso—como actualizaciones internas de equipo, grabaciones de seminarios web o borradores informales—aprovecha la rapidez y bajo costo de las aplicaciones de IA. En estos casos, la claridad funcional prima sobre el acabado cinemático.",
-            "Los videos comerciales de alta relevancia—como testimoniales de clientes, campañas publicitarias pagadas y videos de marca—requieren postproducción profesional. Para conocer criterios de selección de especialistas, revisa nuestra guía sobre [cómo elegir un editor de video en Miami](/es/guias/como-elegir-un-editor-de-video-en-miami) o consulta la diferencia entre grabación y postproducción en [editor de video vs videógrafo](/es/guias/editor-de-video-vs-videografo).",
+            "Hacerlo tú basta cuando lo que está en juego en cada video es poco y disfrutas el trabajo. Con honestidad, eso cubre a muchos negocios pequeños al principio, y nadie debería pagar una edición que no necesita.",
           ],
           bullets: [
-            "Actualizaciones internas y grabaciones de llamadas: las aplicaciones de IA ofrecen soluciones rápidas y económicas",
-            "Testimoniales de clientes y videos de marca: la edición profesional humana garantiza coherencia y credibilidad",
-            "Anuncios pagados en redes sociales: el montaje de ganchos iniciales y el diseño de sonido influyen directamente en la conversión",
+            "Publicas pocas veces al mes y puedes mantener ese ritmo",
+            "Los videos informan más que venden: consejos, detrás de cámaras, respuestas rápidas",
+            "Ya grabas con el teléfono y te gusta editar",
+            "Tu público responde más a ti en cámara que al pulido",
           ],
         },
         {
-          heading: "¿Cómo se prepara el material antes de iniciar la edición?",
+          heading: "¿Cuándo conviene contratar a alguien?",
           paragraphs: [
-            "Tanto si utilizas herramientas automatizadas como si contratas a un editor profesional, estructurar los archivos originales y definir el brief previene revisiones innecesarias.",
-            "Organiza los archivos de video y las pistas de audio independientes en carpetas en la nube sin compresión. Detalla las plataformas de destino, la duración esperada, las proporciones de aspecto y enlaces de referencia con el estilo visual deseado. Para evaluar la estrategia audiovisual de tu negocio, realiza nuestra [evaluación de estrategia de video](/es/evaluacion) o ponte en contacto mediante nuestra página de [contacto](/es/contacto).",
+            "Contrata cuando el video tiene un trabajo que cuesta dinero si falla, o cuando tu tiempo vale más en otra parte del negocio. Un buen paso intermedio es seguir grabando tú y delegar solo la edición; puedes pasar al manejo completo después, o nunca.",
           ],
           bullets: [
-            "Archivos de video y audio organizados en almacenamiento en la nube sin compresión adicional",
-            "Enlaces de referencia con ejemplos del ritmo, estilo gráfico y estética deseada",
-            "Especificaciones claras de plataformas de destino y formatos requeridos (9:16, 16:9, 1:1)",
-            "Responsable asignado para centralizar y coordinar las rondas de retroalimentación",
+            "El video es un anuncio pagado, el video de una propiedad o un lanzamiento",
+            "Dejaste de publicar porque no había tiempo para editar",
+            "Tus ediciones tienen vistas pero no mensajes, llamadas ni visitas",
+            "Necesitas el mismo video en español y en inglés",
+          ],
+        },
+        {
+          heading: "¿Un editor profesional también usa IA?",
+          paragraphs: [
+            "Sí. Esteban Moreno Media es un estudio pequeño enfocado en IA: Esteban usa un asistente de IA para ordenar las tomas, elegir el gancho y planear los cortes antes de abrir el editor, y luego toma él mismo las decisiones de edición. El [caso de ese paso de planificación](/es/casos-de-estudio/ai-edit-prep-reel) muestra el método en uno de sus propios Reels.",
+            "Para comparar más opciones, lee [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) y [editor de video vs videógrafo](/es/guias/editor-de-video-vs-videografo). El [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) compara contratar a un editor con editar en CapCut, la página de [manejo de redes sociales](/es/manejo-de-redes-sociales-fort-lauderdale-miami) cubre los planes mensuales, y los agentes pueden empezar por la página de [bienes raíces](/es/bienes-raices).",
           ],
         },
       ],
       faqs: [
         {
-          question: "¿Pueden las herramientas de IA reemplazar por completo a un editor de video profesional?",
+          question: "¿ChatGPT puede hacer los videos de mi negocio?",
           answer:
-            "Las herramientas automatizadas no reemplazan la dirección creativa, el ritmo narrativo ni la intención emocional de una historia. Funcionan como asistentes de productividad dentro del flujo de trabajo de un editor profesional.",
+            "Puede ayudarte a planearlos: ideas, ganchos, guiones cortos y textos. La grabación y la edición siguen ocurriendo en una cámara y una app de edición, tú o alguien que contrates.",
         },
         {
-          question: "¿Cuándo es conveniente utilizar software automatizado de edición con IA?",
+          question: "¿La edición con IA alcanza para un negocio pequeño?",
           answer:
-            "Es adecuado para grabaciones internas, resúmenes preliminares de llamadas y pruebas rápidas donde el pulido visual y la identidad de marca no son prioritarios.",
+            "Para publicaciones simples y de poco riesgo, muchas veces sí. Para anuncios, propiedades y lanzamientos, las decisiones de un editor sobre los primeros segundos, el ritmo y los subtítulos suelen pesar más que la herramienta.",
         },
         {
-          question: "¿Cómo aprovecha un editor profesional la inteligencia artificial?",
-          answer:
-            "Se utiliza para acelerar la transcripción, el aislamiento de frecuencias de voz, la rotoscopía y la detección de cambios de plano, dedicando más tiempo a la narrativa y al diseño sonoro.",
+          question: "¿Cuánto cuesta contratar a alguien?",
+          answer: `Con Esteban Moreno Media, editar clips que ya grabaste parte desde ${usd(SHORT_FORM.perVideoFrom)} por video, y el manejo mensual completo de redes sociales parte desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes.`,
         },
         {
-          question: "¿Qué se debe preparar antes de contratar la edición de material existente?",
+          question: "¿Puedo empezar por mi cuenta y contratar después?",
           answer:
-            "Reúne los archivos originales de video y audio, guías visuales de marca, enlaces de referencia del estilo deseado, canales de publicación y la idea central que el espectador debe recordar.",
+            "Sí. Guarda los archivos originales de todo lo que grabes; un editor puede trabajar con ellos después, y lo que ya publicaste muestra qué temas le interesan a tu público.",
+        },
+        {
+          question: "¿Tengo que etiquetar los videos hechos con IA?",
+          answer:
+            "Plataformas como TikTok y Meta tienen reglas para etiquetar contenido realista generado con IA. Revisa la regla actual de cada plataforma antes de publicar, y nunca uses IA para mostrar algo de tu producto o propiedad que no sea cierto.",
         },
       ],
     },
@@ -2957,7 +2958,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "What should communication with an editor look like before you hire?",
           paragraphs: [
             "Good scoping questions arrive before any price does: what the video is for, where it will be published, how long it should run, what footage exists, who approves it and when it is needed. An editor who quotes without asking those is guessing, and the guess usually shows up later as extra rounds or a surprise invoice.",
-            "Language matters in South Florida, so confirm it plainly instead of assuming. Esteban works Spanish-first with intermediate English: briefs, calls and notes in Spanish are his strongest channel, and English-language projects are handled in writing where it helps precision. For a published example of on-location work, see [Healthy Smile Miami](/portfolio/healthy-smile), a dental clinic's social videos filmed and edited on assignment with 300 Bees, and its [case study](/case-studies/healthy-smile). Agree in writing on the number of revision rounds and how feedback will be sent.",
+            "Language matters in South Florida, so confirm it plainly instead of assuming. Esteban works Spanish-first with fluent English: briefs, calls and notes in Spanish are his strongest channel, and English-language projects are handled in writing where it helps precision. For a published example of on-location work, see [Healthy Smile Miami](/portfolio/healthy-smile), a dental clinic's social videos filmed and edited on assignment with 300 Bees, and its [case study](/case-studies/healthy-smile). Agree in writing on the number of revision rounds and how feedback will be sent.",
           ],
         },
       ],
@@ -2989,7 +2990,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "¿Cómo debería ser la comunicación con un editor antes de contratarlo?",
           paragraphs: [
             "Las buenas preguntas de alcance llegan antes que el precio: para qué es el video, dónde se publicará, cuánto debe durar, qué material existe, quién lo aprueba y para cuándo se necesita. Un editor que cotiza sin preguntar eso está adivinando, y la adivinanza suele aparecer después como rondas extra o una factura inesperada.",
-            "En South Florida el idioma importa, así que confírmalo sin suponer. Esteban trabaja primero en español y tiene un inglés intermedio: los briefs, las llamadas y las notas en español son su canal más fuerte, y los proyectos en inglés se apoyan en lo escrito para ganar precisión. Como ejemplo de trabajo en locación, mira [Healthy Smile Miami](/es/portafolio/healthy-smile), videos para redes de una clínica dental grabados y editados por encargo de 300 Bees, y su [caso de estudio](/es/casos-de-estudio/healthy-smile). Para edición remota en español, revisa el servicio de [editor de video en Miami](/es/editor-de-video-miami).",
+            "En South Florida el idioma importa, así que confírmalo sin suponer. Esteban trabaja primero en español y tiene un inglés fluido: los briefs, las llamadas y las notas en español son su canal más fuerte, y los proyectos en inglés se apoyan en lo escrito para ganar precisión. Como ejemplo de trabajo en locación, mira [Healthy Smile Miami](/es/portafolio/healthy-smile), videos para redes de una clínica dental grabados y editados por encargo de 300 Bees, y su [caso de estudio](/es/casos-de-estudio/healthy-smile). Para edición remota en español, revisa el servicio de [editor de video en Miami](/es/editor-de-video-miami).",
           ],
         },
       ],
@@ -3470,18 +3471,18 @@ const guidePairs: readonly GuidePair[] = [
     en: {
       slug: "best-caption-styles-for-instagram-reels",
       // 2026-10-28: 124 impressions at position 8.6 in the 28-day brief, 0 clicks.
-      metadataTitle: "Style Captions for Readable Reels",
+      metadataTitle: "Style Captions for Reel Readability",
       title: "Best Instagram Reel caption styles for readable subtitles",
       // Round 7 (2026-10-14): top gainer in GSC this week (26 impressions at
       // 8.8, was 11; 0 clicks) with a description that answered nothing. Meta
       // only; the copy below is unchanged.
       metaDescription:
-        "Style Instagram Reel captions with high-contrast type in the central safe area. Use full sentences for spoken clips; use emphasis words when visuals lead.",
+        "Style Instagram Reel captions for better readability: bold sans-serif, two short lines, high contrast, in the safe area. Sample included.",
       description:
         "Explore word-by-word highlighted captions, safe zone margins, and typographic styles for maximum social video engagement.",
       eyebrow: "Subtitles / Social Reels",
       answer:
-        "For Instagram Reels, use high-contrast subtitles in the central safe area. Choose full-sentence captions for spoken explanations and short emphasis captions when the footage carries most of the message.",
+        "To style captions for better readability on Instagram Reels, use a heavy sans-serif in white with a dark outline or card, keep each caption to two short lines, and place it in the central safe area, clear of the buttons and account name. Use full sentences when someone is speaking and one or two emphasis words when the footage carries the message.",
       proof: {
         href: "/portfolio/bar-door-monkey",
         title: "Bar Door Monkey Miami",
@@ -3489,6 +3490,13 @@ const guidePairs: readonly GuidePair[] = [
           "Approved portfolio credits include published caption video formatting. Linked as a public sample; not published as evidence of identical deliverables in every engagement.",
       },
       sections: [
+        {
+          heading: "How do you style captions for better readability on Instagram Reels?",
+          paragraphs: [
+            "Use a heavy sans-serif in white, add a dark outline or a soft dark card behind the words, and keep each caption to two short lines of a few words. Put the block in the central safe area so the like and comment buttons, the account name and the caption bar never cover it. The result is a Reel a viewer can read on a bright phone, at arm's length, with the sound off.",
+            "A sample for a restaurant Reel: the spoken line is \"We open at five, and Thursday is half-price oysters.\" Show it as two lines, \"We open at five\" and then \"Thursday: half-price oysters\", and highlight only \"half-price\" when it is said. Each line appears with the words and leaves before the next one. Preview the finished cut on a phone before you publish, then compare it with the checklist below.",
+          ],
+        },
         {
           heading: "How do you keep captions inside the safe zone?",
           paragraphs: [
@@ -3500,7 +3508,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "How do you choose a caption style for the viewing context?",
           paragraphs: [
             "Reels, Shorts, and TikTok clips are often watched without sound, but the right subtitle treatment depends on how much the viewer needs to understand. Talking-head clips usually need clean sentence captions so the viewer can follow a complete idea. Food, product, and event reels often work better with short emphasis words that support the visuals instead of repeating every frame.",
-            "For a business account, keep one recognizable type style for recurring content, then adjust weight, placement, and animation speed by format. A menu reel, founder tip, customer walkthrough, and service explanation can share a brand look without using the same caption rhythm.",
+            "For a business account, keep one recognizable type style for recurring content, then adjust weight, placement, and animation speed by format. A menu reel, founder tip, customer walkthrough, and service explanation can share a brand look without using the same caption rhythm. When that recurring work needs a publishing calendar alongside editing, the [Growth monthly social plan](/pricing/growth) explains the monthly setup.",
           ],
           bullets: [
             "Use full sentence captions when spoken information carries the message",
@@ -4407,7 +4415,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "How much does a freelance video editor charge?",
           paragraphs: [
-            `It depends on how the editor bills: per video, per hour or per project. Esteban Moreno Media, an independent editor based in Fort Lauderdale, edits one Reel, TikTok or Short from your own clips for ${usd(SHORT_FORM.perVideoFrom)} per video (Starter), so the price is fixed before the edit starts. Agencies more often bill by the hour: Clutch's video production pricing guide says most agencies charge $100 to $149 an hour. Before you compare quotes, ask each editor the same three questions: how many rounds of changes are included, who keeps the project files, and whether captions and extra sizes such as 9:16 and 1:1 cost more. A per-video price and an hourly rate only compare once you know how many hours a video takes. The [local editor vs Fiverr vs agency guide](/guides/local-editor-vs-fiverr-vs-agency-miami) has the full figures and their sources.`,
+            `It depends on how the editor bills: per video, per hour or per project. Esteban Moreno Media, a small, AI-first studio in Fort Lauderdale where Esteban edits personally, edits one Reel, TikTok or Short from your own clips for ${usd(SHORT_FORM.perVideoFrom)} per video (Starter), so the price is fixed before the edit starts. Agencies more often bill by the hour: Clutch's video production pricing guide says most agencies charge $100 to $149 an hour. Before you compare quotes, ask each editor the same three questions: how many rounds of changes are included, who keeps the project files, and whether captions and extra sizes such as 9:16 and 1:1 cost more. A per-video price and an hourly rate only compare once you know how many hours a video takes. The [local editor vs Fiverr vs agency guide](/guides/local-editor-vs-fiverr-vs-agency-miami) has the full figures and their sources.`,
           ],
         },
         {
@@ -4452,7 +4460,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "¿Cuánto cobra un editor de video freelance?",
           paragraphs: [
-            `Depende de cómo cobra: por video, por hora o por proyecto. Esteban Moreno Media, un editor independiente con base en Fort Lauderdale, edita un Reel, TikTok o Short con tus propios clips por ${usd(SHORT_FORM.perVideoFrom)} por video (paquete Arranque), así que el precio queda fijo antes de empezar la edición. Las agencias cobran más a menudo por hora: la guía de precios de producción de video de Clutch dice que la mayoría cobra entre $100 y $149 por hora. Antes de comparar cotizaciones, hazle a cada editor las mismas tres preguntas: cuántas rondas de cambios incluye, quién se queda con los archivos del proyecto y si los subtítulos y los formatos extra, como 9:16 y 1:1, cuestan más. Un precio por video y una tarifa por hora solo se pueden comparar cuando sabes cuántas horas toma un video. La [guía de editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) tiene las cifras completas y sus fuentes.`,
+            `Depende de cómo cobra: por video, por hora o por proyecto. Esteban Moreno Media, un pequeño estudio enfocado en IA en Fort Lauderdale donde Esteban edita personalmente, edita un Reel, TikTok o Short con tus propios clips por ${usd(SHORT_FORM.perVideoFrom)} por video (paquete Arranque), así que el precio queda fijo antes de empezar la edición. Las agencias cobran más a menudo por hora: la guía de precios de producción de video de Clutch dice que la mayoría cobra entre $100 y $149 por hora. Antes de comparar cotizaciones, hazle a cada editor las mismas tres preguntas: cuántas rondas de cambios incluye, quién se queda con los archivos del proyecto y si los subtítulos y los formatos extra, como 9:16 y 1:1, cuestan más. Un precio por video y una tarifa por hora solo se pueden comparar cuando sabes cuántas horas toma un video. La [guía de editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) tiene las cifras completas y sus fuentes.`,
           ],
         },
         {
@@ -4676,7 +4684,7 @@ const guidePairs: readonly GuidePair[] = [
         "Effective 5-question interview framework to elicit authentic, story-driven customer video testimonials.",
       eyebrow: "Testimonials / Script Template",
       answer:
-        "Ask client about their situation before working with you, their hesitation, the turning point, and specific measurable results achieved.",
+        "A client testimonial video script is a list of questions, not lines to read. Ask the customer, in the order the story happened, about their situation before working with you, what made them hesitate, the moment they decided, what changed afterwards and who they would recommend you to, then ask them to repeat each question inside their answer so every clip stands alone. Below you will find a copy-and-paste opening to read aloud, twelve interview questions with follow-ups, a one-sentence permission line and a cut order for a one to two minute website version. Nothing in it is written for the customer: the words are theirs, and the edit builds the story from their answers.",
       proof: {
         href: "/portfolio/healthy-smile",
         title: "Healthy Smile Miami",
@@ -4710,9 +4718,44 @@ const guidePairs: readonly GuidePair[] = [
           ],
         },
         {
+          heading: "What can I read to the customer before the camera rolls?",
+          paragraphs: [
+            "Copy this opening, fill in the brackets and read it aloud, so every customer hears the same ground rules and answers in a usable way:",
+            "\"Thanks for doing this, [name]. There are no wrong answers, and we can redo any answer as many times as you like. Please start every answer by repeating the question in your own words, for example, 'Before I hired [business], I...'. Speak to me, not to the camera. Take a breath before you answer. We will only publish this with your written permission, and you can watch the cut before it goes live. Ready? Tell me your name, your business, and what you do.\"",
+            "Close the same way each time: \"Is there anything we did not ask that you want people to know?\" That last answer is often the best clip, because the customer says it without a prompt.",
+          ],
+        },
+        {
+          heading: "Which testimonial interview questions can I copy as they are?",
+          paragraphs: [
+            "Ask these in order, one at a time, and pause two seconds after each answer so the editor has a clean cut. Follow-ups go in brackets; use one only if the first answer is short or vague. Skip a question the customer already answered, and never reword one to hint at the answer you want: a leading question produces a stiff answer, and the viewer hears it. If the customer gives a number, ask them to say what it was measured against. If they stumble, say nothing and let them restart; the pause is cut out later. Twelve questions fill about 15 to 20 minutes of recording.",
+          ],
+          bullets: [
+            "What does your business do, and who do you serve?",
+            "What was the problem you needed solved? [How long had it been going on?]",
+            "What had you already tried? [What did not work?]",
+            "How did you find [business]?",
+            "What almost stopped you from hiring us? [What worried you?]",
+            "What made you say yes?",
+            "What was the first thing you noticed after we started?",
+            "What is different in your day or your business now? [A number, a date, a before-and-after.]",
+            "What was it like to work with us? [Describe one moment.]",
+            "What would you say to someone who is unsure?",
+            "Who is this a good fit for, and who is it not?",
+            "Is there anything we did not ask that you want people to know?",
+          ],
+        },
+        {
+          heading: "What should a testimonial video permission line say?",
+          paragraphs: [
+            "Get consent in writing before filming and again before publishing. A plain sentence you can adapt: \"I, [full name], agree that [business] may record me and publish the video, my name, my job title and my words on its website, social media accounts and advertising. I understand I may ask to see the final cut before it is published.\" Add the platforms, the start date and an end date if the customer wants one, and have them sign and date it.",
+            "Keep the signed file with the footage. This is a working template, not legal advice: if a testimonial mentions health, money or results, have your own lawyer review it, and never write the customer's words for them or publish lines they did not say.",
+          ],
+        },
+        {
           heading: "How much does a customer testimonial video cost in Miami?",
           paragraphs: [
-            `If the interview is already recorded, the editing is priced on the calculator's corporate band: ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)} per project, an editing-led freelancer range with a 10% introductory discount, checked against a published market of ${usd(PRICING_BANDS.corporate.marketMin)}–${usd(PRICING_BANDS.corporate.marketMax)}. If it still has to be filmed, filming on location is ${filmingPriceText("en")}, or the [Local Presence](/pricing/local-presence) package starts from ${packageGuidePrice("presencia-local")} per production day, covering pre-production, capture and editing.`,
+            `If the interview is already recorded, the editing is priced on the calculator's corporate band: ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)} per project, an editing-led freelancer range with a 10% introductory discount, checked against a published market of ${usd(PRICING_BANDS.corporate.marketMin)}–${usd(PRICING_BANDS.corporate.marketMax)}. If it still has to be filmed, filming on location is ${filmingPriceText("en")}, or the [Local Presence](/pricing/local-presence) package starts from ${packageGuidePrice("presencia-local")} per month, covering pre-production, capture and editing.`,
             "These are budgeting starting points, not a quote. The price moves with how many customers are interviewed, how many short cut-downs are needed for social, and whether captions or a second language are part of the delivery. Full-crew Miami production companies quote on a different model, with a larger crew on set, so their ranges are not directly comparable.",
           ],
         },
@@ -4780,7 +4823,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "¿Cuánto cuesta un video testimonial en Miami?",
           paragraphs: [
-            `Si la entrevista ya está grabada, la edición se calcula con la banda corporativa de la calculadora: ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)} por proyecto, un rango de editor independiente con un descuento introductorio del 10 %, comparado con un mercado publicado de ${usd(PRICING_BANDS.corporate.marketMin)}–${usd(PRICING_BANDS.corporate.marketMax)}. Si todavía hay que grabarla, la grabación en locación va ${filmingPriceText("es")}, o el paquete [Presencia Local](/es/precios/presencia-local) parte desde ${packageGuidePrice("presencia-local")} por jornada de producción, con preproducción, grabación y edición.`,
+            `Si la entrevista ya está grabada, la edición se calcula con la banda corporativa de la calculadora: ${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)} por proyecto, un rango de editor independiente con un descuento introductorio del 10 %, comparado con un mercado publicado de ${usd(PRICING_BANDS.corporate.marketMin)}–${usd(PRICING_BANDS.corporate.marketMax)}. Si todavía hay que grabarla, la grabación en locación va ${filmingPriceText("es")}, o el paquete [Presencia Local](/es/precios/presencia-local) parte desde ${packageGuidePrice("presencia-local")} al mes, con preproducción, grabación y edición.`,
             "Son puntos de partida para presupuestar, no una cotización. El precio cambia según cuántos clientes se entrevisten, cuántos cortes breves se necesiten para redes y si la entrega incluye subtítulos o un segundo idioma. Las productoras de Miami con equipo completo cotizan con otro modelo, con más personas en el set, así que sus rangos no se comparan directamente.",
           ],
         },
@@ -4950,7 +4993,7 @@ const guidePairs: readonly GuidePair[] = [
       title: "How much does a restaurant video cost in Miami?",
       description: "Compare Esteban's restaurant editing starting prices, indicative filming ranges, and monthly options before requesting a Miami restaurant video quote.",
       eyebrow: "Restaurant video costs",
-      answer: `Esteban Moreno Media's Starter editing package starts from ${packageGuidePrice("arranque")} per video; restaurant filming can be scoped through Local Presence from ${packageGuidePrice("presencia-local")} per production day. Existing footage, filming needs, finished versions, and publishing frequency change the quote.`,
+      answer: `Esteban Moreno Media's Starter editing package starts from ${packageGuidePrice("arranque")} per video; restaurant filming can be scoped through Local Presence from ${packageGuidePrice("presencia-local")} per month. Existing footage, filming needs, finished versions, and publishing frequency change the quote.`,
       proof: {
         href: "/portfolio/bar-door-monkey",
         title: "Bar Door Monkey Miami",
@@ -4967,7 +5010,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "How does filming at the restaurant change the budget?",
           paragraphs: [
-            `Filming at the restaurant, without editing, is ${filmingPriceText("en")}. The [Local Presence package](/pricing/local-presence) separately starts from ${packageGuidePrice("presencia-local")} per production day. The capture add-on and package describe different scopes; neither should be treated as an all-inclusive restaurant campaign or combined without reviewing what is included. The indicative capture range uses the same editing-led freelancer basis and introductory discount.`,
+            `Filming at the restaurant, without editing, is ${filmingPriceText("en")}. The [Local Presence package](/pricing/local-presence) separately starts from ${packageGuidePrice("presencia-local")} per month. The capture add-on and package describe different scopes; neither should be treated as an all-inclusive restaurant campaign or combined without reviewing what is included. The indicative capture range uses the same editing-led freelancer basis and introductory discount.`,
             "Explain whether the camera needs to cover food preparation, plated dishes, staff speaking, or the dining room. Share the location, access arrangements, proposed filming window, and any restrictions during service. Those details help separate time spent filming from editing afterward. Review the [restaurant promo video service](/services/restaurant-promo-video-editing-miami), then ask for a written breakdown of capture, editing, final versions, and any additional expenses before agreeing to the shoot.",
           ],
         },
@@ -4988,7 +5031,7 @@ const guidePairs: readonly GuidePair[] = [
       ],
       faqs: [
         { question: "What is Esteban's starting price for an editing project?", answer: `Starter begins from ${packageGuidePrice("arranque")} per video. Posting every week, it is ${shortFormWeeklyText("en")}. The quote identifies which scope applies.` },
-        { question: "Is restaurant filming included in the editing price?", answer: `Do not assume it is included. Filming is ${filmingPriceText("en")}, while Local Presence starts from ${packageGuidePrice("presencia-local")} per production day.` },
+        { question: "Is restaurant filming included in the editing price?", answer: `Do not assume it is included. Filming is ${filmingPriceText("en")}, while Local Presence starts from ${packageGuidePrice("presencia-local")} per month.` },
         { question: "Is there a monthly option?", answer: `Growth starts from ${packageGuidePrice("crecimiento")} per month. Confirm the content scope and whether filming is required before comparing it with a standalone edit.` },
         { question: "Can I see a restaurant example?", answer: "See the [Bar Door Monkey project](/portfolio/bar-door-monkey), a Miami restaurant promo with videography and editing for Instagram. Its published credits do not establish your project's price." },
       ],
@@ -4999,7 +5042,7 @@ const guidePairs: readonly GuidePair[] = [
       title: "¿Cuánto cuesta un video para restaurante en Miami?",
       description: "Revisa los precios iniciales de edición de Esteban, los rangos orientativos de grabación y las opciones mensuales para tu restaurante en Miami.",
       eyebrow: "Precios para restaurantes",
-      answer: `El paquete Arranque de Esteban Moreno Media parte desde ${packageGuidePrice("arranque")} por video; para grabar en tu restaurante, Presencia Local parte desde ${packageGuidePrice("presencia-local")} por jornada de producción. El material disponible, la grabación, las versiones y la frecuencia de publicación cambian la cotización.`,
+      answer: `El paquete Arranque de Esteban Moreno Media parte desde ${packageGuidePrice("arranque")} por video; para grabar en tu restaurante, Presencia Local parte desde ${packageGuidePrice("presencia-local")} al mes. El material disponible, la grabación, las versiones y la frecuencia de publicación cambian la cotización.`,
       proof: {
         href: "/es/portafolio/bar-door-monkey",
         title: "Bar Door Monkey Miami",
@@ -5016,7 +5059,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "¿Qué cambia si necesitas grabar en el restaurante?",
           paragraphs: [
-            `La grabación en el restaurante, sin edición, va ${filmingPriceText("es")}. Por separado, [Presencia Local](/es/precios/presencia-local) parte desde ${packageGuidePrice("presencia-local")} por jornada de producción. No son servicios idénticos ni cantidades que debas sumar sin revisar lo incluido. El rango de grabación mantiene la misma base de profesional independiente y descuento introductorio.`,
+            `La grabación en el restaurante, sin edición, va ${filmingPriceText("es")}. Por separado, [Presencia Local](/es/precios/presencia-local) parte desde ${packageGuidePrice("presencia-local")} al mes. No son servicios idénticos ni cantidades que debas sumar sin revisar lo incluido. El rango de grabación mantiene la misma base de profesional independiente y descuento introductorio.`,
             "Explica si quieres mostrar la preparación de los platos, conversar con el equipo o recorrer el comedor. Comparte la dirección, el acceso disponible, el horario propuesto y las limitaciones durante el servicio. Así puedes separar la grabación de la edición posterior. Revisa el servicio de [video promocional para restaurantes](/es/edicion-de-video-promocional-para-restaurantes-miami) y pide que la propuesta detalle grabación, edición, versiones finales y gastos adicionales antes de acordar la sesión.",
           ],
         },
@@ -5037,7 +5080,7 @@ const guidePairs: readonly GuidePair[] = [
       ],
       faqs: [
         { question: "¿Cuál es el precio inicial de edición?", answer: `Arranque parte desde ${packageGuidePrice("arranque")} por video. Si publicas cada semana, es ${shortFormWeeklyText("es")}. La cotización indica cuál corresponde a tu pedido.` },
-        { question: "¿La edición incluye grabar en mi restaurante?", answer: `Debes confirmarlo. La grabación va ${filmingPriceText("es")}; Presencia Local parte desde ${packageGuidePrice("presencia-local")} por jornada de producción.` },
+        { question: "¿La edición incluye grabar en mi restaurante?", answer: `Debes confirmarlo. La grabación va ${filmingPriceText("es")}; Presencia Local parte desde ${packageGuidePrice("presencia-local")} al mes.` },
         { question: "¿Hay una opción mensual?", answer: `Crecimiento parte desde ${packageGuidePrice("crecimiento")} al mes. Confirma las piezas incluidas y si necesitas grabación antes de compararlo con un proyecto de edición individual.` },
         { question: "¿Dónde puedo ver un ejemplo para restaurantes?", answer: "Mira el [proyecto Bar Door Monkey](/es/portafolio/bar-door-monkey), con grabación y edición para el Instagram de un restaurante de Miami. Sus créditos no establecen el precio de tu proyecto." },
       ],
@@ -5201,7 +5244,7 @@ export const guidesIndexCopy = {
       {
         question: "What do the cost guides say a video edit costs?",
         paragraphs: [
-          `The cost guides quote the prices Esteban Moreno Media publishes. One edited short video starts at ${usd(SHORT_FORM.perVideoFrom)}. Weekly editing is ${shortFormWeeklyText("en")}, with a ${ARRANQUE_WEEKLY_TERMS.minimumWeeks}-week minimum, and each weekly video comes back in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours. A monthly social media plan, with the content calendar and the editing, starts at ${PACKAGE_PRICES.crecimiento.kind === "from" ? usd(PACKAGE_PRICES.crecimiento.amount) : ""} a month. Filming at your business starts at ${PACKAGE_PRICES["presencia-local"].kind === "from" ? usd(PACKAGE_PRICES["presencia-local"].amount) : ""} per production day. The guides also show market ranges from other sources, such as ${usd(SHORT_FORM.marketMin)} to ${usd(SHORT_FORM.marketMax)} per short-form video, so you can compare before you ask anyone for a quote. Every project still gets a written quote before work starts. All prices are on [the pricing page](/pricing).`,
+          `The cost guides quote the prices Esteban Moreno Media publishes. One edited short video starts at ${usd(SHORT_FORM.perVideoFrom)}. Weekly editing is ${shortFormWeeklyText("en")}, with a ${ARRANQUE_WEEKLY_TERMS.minimumWeeks}-week minimum, and each weekly video comes back in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours. A monthly social media plan, with the content calendar and the editing, starts at ${PACKAGE_PRICES.crecimiento.kind === "from" ? usd(PACKAGE_PRICES.crecimiento.amount) : ""} a month. Filming at your business starts at ${PACKAGE_PRICES["presencia-local"].kind === "from" ? usd(PACKAGE_PRICES["presencia-local"].amount) : ""} per month. The guides also show market ranges from other sources, such as ${usd(SHORT_FORM.marketMin)} to ${usd(SHORT_FORM.marketMax)} per short-form video, so you can compare before you ask anyone for a quote. Every project still gets a written quote before work starts. All prices are on [the pricing page](/pricing).`,
         ],
       },
     ],
@@ -5238,7 +5281,7 @@ export const guidesIndexCopy = {
       {
         question: "¿Cuánto cuesta editar un video según las guías de costos?",
         paragraphs: [
-          `Las guías de costos citan los precios que publica Esteban Moreno Media. Un video corto editado cuesta desde ${usd(SHORT_FORM.perVideoFrom)}. La edición semanal cuesta ${shortFormWeeklyText("es")}, con un mínimo de ${ARRANQUE_WEEKLY_TERMS.minimumWeeks} semanas, y cada video semanal se entrega en ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} a ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} horas. Un plan mensual de redes, con el calendario de contenido y la edición, empieza en ${PACKAGE_PRICES.crecimiento.kind === "from" ? usd(PACKAGE_PRICES.crecimiento.amount) : ""} al mes. La grabación en tu negocio empieza en ${PACKAGE_PRICES["presencia-local"].kind === "from" ? usd(PACKAGE_PRICES["presencia-local"].amount) : ""} por día de producción. Las guías también muestran rangos del mercado de otras fuentes, como ${usd(SHORT_FORM.marketMin)} a ${usd(SHORT_FORM.marketMax)} por video corto, para que compares antes de pedir una cotización. Cada proyecto recibe una cotización por escrito antes de empezar. Todos los precios están en [la página de precios](/es/precios).`,
+          `Las guías de costos citan los precios que publica Esteban Moreno Media. Un video corto editado cuesta desde ${usd(SHORT_FORM.perVideoFrom)}. La edición semanal cuesta ${shortFormWeeklyText("es")}, con un mínimo de ${ARRANQUE_WEEKLY_TERMS.minimumWeeks} semanas, y cada video semanal se entrega en ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} a ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} horas. Un plan mensual de redes, con el calendario de contenido y la edición, empieza en ${PACKAGE_PRICES.crecimiento.kind === "from" ? usd(PACKAGE_PRICES.crecimiento.amount) : ""} al mes. La grabación en tu negocio empieza en ${PACKAGE_PRICES["presencia-local"].kind === "from" ? usd(PACKAGE_PRICES["presencia-local"].amount) : ""} al mes. Las guías también muestran rangos del mercado de otras fuentes, como ${usd(SHORT_FORM.marketMin)} a ${usd(SHORT_FORM.marketMax)} por video corto, para que compares antes de pedir una cotización. Cada proyecto recibe una cotización por escrito antes de empezar. Todos los precios están en [la página de precios](/es/precios).`,
         ],
       },
     ],

@@ -23,7 +23,7 @@ import {
  * Claim discipline is the same as lib/service-depth-content.ts: no price, no
  * turnaround, no guarantee, no result, no statistic without a source. Esteban
  * does not hold a Part 107 certificate, so nothing here offers to fly a drone,
- * and his working language is Spanish with intermediate English, so nothing here
+ * and his working language is Spanish with fluent English, so nothing here
  * claims full fluency in both.
  */
 
@@ -191,7 +191,7 @@ export const CORPORATE_EVENT_DEEP_DIVE: DeepDive = {
         {
           heading: "How should you budget for filming at the venue?",
           paragraphs: [
-            `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per production day. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
+            `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per month. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
             "Send the venue, schedule, access arrangements, and the parts of the event that must be recorded. Explain whether speeches, audience reactions, interviews, or venue details are priorities. If activities overlap, flag that before coverage is agreed. Ask the quote to identify filming, sound requirements, editing, final versions, and any separately priced needs. An event date and a package starting price alone cannot establish the coverage or availability for your specific booking.",
           ],
         },
@@ -241,7 +241,7 @@ export const CORPORATE_EVENT_FTL_DEEP_DIVE: DeepDive = {
     {
       heading: "How should you budget for filming at the venue?",
       paragraphs: [
-        `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per production day. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
+        `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per month. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
         "Send the venue, schedule, access arrangements, and the parts of the event that must be recorded. Explain whether speeches, audience reactions, interviews, or venue details are priorities. If activities overlap, flag that before coverage is agreed. Ask the quote to identify filming, sound requirements, editing, final versions, and any separately priced needs. An event date and a package starting price alone cannot establish the coverage or availability for your specific booking.",
       ],
     },
@@ -291,7 +291,7 @@ export const NETWORKING_EVENT_DEEP_DIVE: DeepDive = {
     {
       heading: "How should you budget for filming at the venue?",
       paragraphs: [
-        `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per production day. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
+        `[Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per month. Filming only, without editing, is ${filmingPriceText("en")}. These are different ways to scope work; do not add them together or assume either covers the entire event without checking the proposal. Full-crew production companies use a different model.`,
         "Send the venue, schedule, access arrangements, and the parts of the event that must be recorded. Explain whether speeches, audience reactions, interviews, or venue details are priorities. If activities overlap, flag that before coverage is agreed. Ask the quote to identify filming, sound requirements, editing, final versions, and any separately priced needs. An event date and a package starting price alone cannot establish the coverage or availability for your specific booking.",
       ],
     },
@@ -344,7 +344,7 @@ export const GYM_DEEP_DIVE: DeepDive = {
     {
       heading: "What does it cost to film at the gym or studio?",
       paragraphs: [
-        `On-site work runs through [Local Presence](/pricing/local-presence), from ${localPresenceFrom} per production day. It covers pre-production, on-location capture, post-capture editing and deliverables in the formats you need, for Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}. Do not add the two together; they are different ways of scoping the same need.`,
+        `On-site work runs through [Local Presence](/pricing/local-presence), from ${localPresenceFrom} per month. It covers pre-production, on-location capture, post-capture editing and deliverables in the formats you need, for Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}. Do not add the two together; they are different ways of scoping the same need.`,
         "A gym shoot is easier to price when the schedule is fixed in advance: which class, which hour, which trainers, and whether members will be in frame. Quiet hours make filming faster and remove most permission questions. Send that schedule with the request, and the proposal can say exactly what will be filmed and what will be delivered.",
       ],
     },
@@ -387,7 +387,7 @@ export const SALON_COST_DEEP_DIVE: DeepDive = {
     {
       heading: "What does filming inside the salon cost?",
       paragraphs: [
-        `When the shop wants someone to come and film, [Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per production day and includes pre-production, on-location capture, post-capture editing and deliverables in the formats you need, in Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}; the two are alternatives, not a sum.`,
+        `When the shop wants someone to come and film, [Local Presence](/pricing/local-presence) starts from ${localPresenceFrom} per month and includes pre-production, on-location capture, post-capture editing and deliverables in the formats you need, in Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}; the two are alternatives, not a sum.`,
         "A salon shoot goes faster when it is booked around the appointment book rather than against it. Pick a block when a stylist or barber has a willing client, a chair near consistent light, and a few minutes free for one useful line to camera. Send that plan with the request so the proposal can state what will be filmed and delivered.",
       ],
     },
@@ -416,7 +416,7 @@ export const SPA_DEEP_DIVE: DeepDive = {
     {
       heading: "What does filming at the spa cost?",
       paragraphs: [
-        `On-site filming runs through [Local Presence](/pricing/local-presence), from ${localPresenceFrom} per production day: pre-production, on-location capture, post-capture editing and deliverables in the formats you need, for Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}. They are two ways to scope the work, not amounts to add together.`,
+        `On-site filming runs through [Local Presence](/pricing/local-presence), from ${localPresenceFrom} per month: pre-production, on-location capture, post-capture editing and deliverables in the formats you need, for Fort Lauderdale, Broward and selected Miami-Dade projects. Filming only, without editing, is ${filmingPriceText("en")}. They are two ways to scope the work, not amounts to add together.`,
         "Most spas are easiest to film before opening or in a quiet block between bookings, when rooms are set and nobody is waiting. Send the hours available, the rooms to show, and whether any staff member will speak to camera. The proposal can then state what will be filmed, what will be delivered, and what stays out of frame.",
       ],
     },
@@ -750,7 +750,7 @@ export const EXECUTIVE_INTERVIEW_DEEP_DIVE: DeepDive = {
     {
       heading: "How should a company prepare an executive for a filmed interview in Miami?",
       paragraphs: [
-        "Preparing executives for a filmed interview starts with room selection and messaging clarity rather than memorizing scripts. Choose a quiet office or conference room with minimal HVAC noise and indirect natural light; glass-heavy rooms can create acoustic echo that dampens speech quality. Instead of reading a rigid script, provide the executive with three to five core conversational bullet points, allowing their answers to sound authoritative and natural. Esteban sets up balanced softbox lighting and dual-channel wireless lavaliers or directional boom microphones to ensure broadcast-quality voice clarity. Questions are framed off-camera so the executive speaks directly to a conversational interviewer. For customer success stories, see [customer testimonial video script template](/guides/customer-testimonial-video-script-template); for team profiles, see [business video production Miami](/services/business-video-production-miami).",
+        "Preparing executives for a filmed interview starts with room selection and messaging clarity rather than memorizing scripts. Choose a quiet office or conference room with minimal HVAC noise and indirect natural light; glass-heavy rooms can create acoustic echo that dampens speech quality. Instead of reading a rigid script, provide the executive with three to five core conversational bullet points, allowing their answers to sound authoritative and natural. Esteban sets up balanced softbox lighting and dual-channel wireless lavaliers or directional boom microphones to ensure broadcast-quality voice clarity. Questions are framed off-camera so the executive speaks directly to a conversational interviewer. For customer success stories, see [customer testimonial video script template](/guides/customer-testimonial-video-script-template); for team profiles, see [business video production Miami](/services/small-business-video-production-miami).",
       ],
     },
     {
@@ -1125,18 +1125,18 @@ export const LUXURY_WATCH_DEEP_DIVE: DeepDive = {
 export const AMAZON_PRODUCT_DEEP_DIVE: DeepDive = {
   id: "amazon-product-video",
   title: "How does compliant product video production improve Amazon listing conversions?",
-  destinations: "White cyclorama staging, high-CRI softbox lighting, mobile Inspire cuts, and Amazon compliance.",
+  destinations: "Filming at your location, clean product setups, mobile Inspire cuts, and Amazon compliance.",
   sections: [
     {
       heading: "How does compliant product video production improve Amazon listing conversions?",
       paragraphs: [
-        "E-commerce brands, private-label manufacturers, and Amazon FBA sellers across Miami and Doral depend on high-definition listing videos to explain product utility, demonstrate physical scale, and reduce costly customer return rates. Online shoppers cannot touch or hold physical products, making authentic video demonstration essential for consumer purchase confidence. Esteban produces compliant Amazon main-image and brand-story videos using full-frame cinema sensors, calibrated high-CRI studio softboxes, and clean white cyclorama backgrounds that satisfy strict Amazon video guidelines. Filming highlights tactile features, assembly steps, material durability, and key product benefits in crisp 1080p and 4K resolution. These clean product videos replace misleading computer-generated graphics with authentic physical proof, addressing common shopper objections and boosting organic Amazon search ranking. For related e-commerce product photography, explore [AI product photography Miami](/services/ai-product-photography-miami); to review production day rates, consult our [pricing guide](/pricing).",
+        "E-commerce brands, private-label manufacturers, and Amazon FBA sellers across Miami and Doral depend on high-definition listing videos to explain product utility, demonstrate physical scale, and reduce costly customer return rates. Online shoppers cannot touch or hold physical products, making authentic video demonstration essential for consumer purchase confidence. Esteban produces compliant Amazon main-image and brand-story videos filmed at your location on a clean, uncluttered setup that follows Amazon's video guidelines. Filming highlights tactile features, assembly steps, material durability, and key product benefits in crisp 1080p and 4K resolution. These clean product videos replace misleading computer-generated graphics with authentic physical proof, addressing common shopper objections and boosting organic Amazon search ranking. For related e-commerce product photography, explore [AI product photography Miami](/services/ai-product-photography-miami); to review production day rates, consult our [pricing guide](/pricing).",
       ],
     },
     {
       heading: "What video formats and deliverables do Amazon FBA sellers receive?",
       paragraphs: [
-        "E-commerce brand managers require structured video deliverables optimized for both desktop product detail carousels and mobile shopping feeds. Esteban coordinates with brand managers to review product packaging, key selling propositions, and competitor listings before filming begins. Deliverables include a comprehensive sixty-second horizontal product listing video featuring clear text callouts that highlight dimensions, materials, and usage scenarios without background clutter. Additionally, post-production editors deliver thirty-second vertical video cutdowns formatted for Amazon Inspire feeds, TikTok Shop, and Meta performance video ads. Video files are encoded to Amazon's exact bitrate, aspect ratio, and audio loudness specifications to ensure instant platform upload without technical rejection. These professional video assets empower direct-to-consumer brands to elevate their visual storefront and increase buy-box conversion rates. To see verified commercial product filming, watch our [Bar Door Monkey commercial spot](/portfolio/bar-door-monkey); to book a studio product filming session, contact us via our [contact page](/contact).",
+        "E-commerce brand managers require structured video deliverables optimized for both desktop product detail carousels and mobile shopping feeds. Esteban coordinates with brand managers to review product packaging, key selling propositions, and competitor listings before filming begins. Deliverables include a comprehensive sixty-second horizontal product listing video featuring clear text callouts that highlight dimensions, materials, and usage scenarios without background clutter. Additionally, Esteban delivers thirty-second vertical video cutdowns formatted for Amazon Inspire feeds, TikTok Shop, and Meta performance video ads. Video files are encoded to Amazon's exact bitrate, aspect ratio, and audio loudness specifications to ensure instant platform upload without technical rejection. These professional video assets empower direct-to-consumer brands to elevate their visual storefront and increase buy-box conversion rates. To see verified commercial product filming, watch our [Bar Door Monkey commercial spot](/portfolio/bar-door-monkey); to book a product filming session, contact us via our [contact page](/contact).",
       ],
     },
   ],
@@ -1144,19 +1144,19 @@ export const AMAZON_PRODUCT_DEEP_DIVE: DeepDive = {
 
 export const COSMETICS_PRODUCT_DEEP_DIVE: DeepDive = {
   id: "cosmetics-product-video",
-  title: "How does studio macro cinematography showcase cosmetics and skincare in Miami?",
+  title: "How does close-up product video showcase cosmetics and skincare in Miami?",
   destinations: "Macro pipette drips, velvety cream textures, true skin tones, and short-form ad reels.",
   sections: [
     {
-      heading: "How does studio macro cinematography showcase cosmetics and skincare in Miami?",
+      heading: "How does close-up product video showcase cosmetics and skincare in Miami?",
       paragraphs: [
-        "Cosmetics labels, clean skincare brands, and beauty product founders across Miami Beach, Wynwood, and Downtown Miami rely on high-precision macro studio cinematography to capture the radiant texture, viscosity, and application of beauty formulations. Flat product photography cannot convey the velvety richness of moisturizing creams, the fluid suspension of facial serums, or the pearlescent finish of liquid highlighters. Esteban utilizes specialized 1:1 macro cinema optics, calibrated softbox diffusion, and motorized revolving turntables to document beauty products with luminous clarity. Camera passes capture pipette dropper drips, cream swirls, gentle pump disbursements, and smooth on-skin absorption under flattering daylight-balanced lighting. Every shoot preserves natural, pore-accurate skin tones while preventing harsh specular reflections on cosmetic glass bottles and metallic packaging. For related luxury product cinematography, explore our [luxury watch video Miami](/services/luxury-watch-video-miami); to review production day rates, visit our [pricing page](/pricing).",
+        "Cosmetics labels, clean skincare brands, and beauty product founders across Miami Beach, Wynwood, and Downtown Miami rely on close-up product video to capture the radiant texture, viscosity, and application of beauty formulations. Flat product photography cannot convey the velvety richness of moisturizing creams, the fluid suspension of facial serums, or the pearlescent finish of liquid highlighters. Esteban films beauty products in close-up at your location, with soft, even lighting, so the texture reads clearly on a phone screen. Camera passes capture pipette dropper drips, cream swirls, gentle pump disbursements, and smooth on-skin absorption under flattering daylight-balanced lighting. Every shoot preserves natural, pore-accurate skin tones while preventing harsh specular reflections on cosmetic glass bottles and metallic packaging. For related luxury product cinematography, explore our [luxury watch video Miami](/services/luxury-watch-video-miami); to review production day rates, visit our [pricing page](/pricing).",
       ],
     },
     {
       heading: "What video assets help beauty brands launch skincare lines on social media?",
       paragraphs: [
-        "Direct-to-consumer cosmetics companies depend on dynamic short-form video creative to drive profitable customer acquisition across Instagram Reels, TikTok, and YouTube Shorts. Esteban produces a tailored visual asset suite designed to stop user scrolling and build formula credibility. Deliverables include an elegant forty-five-second master brand showcase film scored with sophisticated contemporary sound design, alongside six fifteen-second vertical application reels showcasing product texture reveals, ingredient benefits, and tactile packaging unboxings. In post-production, subtle typographic overlays highlight active ingredients—such as hyaluronic acid, botanical extracts, and peptides—without cluttering the aesthetic frame. These tactile video reels provide beauty founders with compelling visual assets to secure retail distribution, launch influencer gifting campaigns, and increase direct e-commerce sales. To review our published visual storytelling, view our [Diana and Jack event film](/portfolio/diana-jack); to plan a studio beauty and skincare shoot, reach out through our [contact page](/contact).",
+        "Direct-to-consumer cosmetics companies depend on dynamic short-form video creative to drive profitable customer acquisition across Instagram Reels, TikTok, and YouTube Shorts. Esteban produces a tailored visual asset suite designed to stop user scrolling and build formula credibility. Deliverables include an elegant forty-five-second master brand showcase film scored with sophisticated contemporary sound design, alongside six fifteen-second vertical application reels showcasing product texture reveals, ingredient benefits, and tactile packaging unboxings. In post-production, subtle typographic overlays highlight active ingredients—such as hyaluronic acid, botanical extracts, and peptides—without cluttering the aesthetic frame. These tactile video reels provide beauty founders with compelling visual assets to secure retail distribution, launch influencer gifting campaigns, and increase direct e-commerce sales. To review our published visual storytelling, view our [Diana and Jack event film](/portfolio/diana-jack); to plan a beauty and skincare shoot, reach out through our [contact page](/contact).",
       ],
     },
   ],
@@ -1250,7 +1250,7 @@ export const YACHT_PARTY_DEEP_DIVE: DeepDive = {
     {
       heading: "How does yacht party videography capture milestone celebrations on Miami waters?",
       paragraphs: [
-        "Milestone birthday celebrations, bachelorette gatherings, and private luxury boat parties departing from the Miami River, Coconut Grove, and Haulover Inlet demand high-energy videography to preserve unforgettable moments on the water. Celebrating with close friends aboard a chartered day yacht features spontaneous laughter, aft-deck dancing against the Biscayne Bay skyline, and refreshing dips in shallow sandbar shallows. Esteban provides discreet single-operator on-water videography utilizing compact weather-resistant camera bodies, three-axis handheld gimbal stabilization, and polarizing filters that enhance turquoise Atlantic waters and sunny sky contrast. Moving fluidly between foredeck sunbeds, flybridge helm lounges, and stern swim platforms, the camera captures genuine guest camaraderie without crowding party space. These vibrant celebration videos deliver lasting memories that guests rewatch and share for years. For wedding weekend coverage, see [rehearsal dinner videographer Miami](/services/wedding-videographer-miami); to check on-location filming rates, consult our [pricing plans](/pricing).",
+        "Milestone birthday celebrations, bachelorette gatherings, and private luxury boat parties departing from the Miami River, Coconut Grove, and Haulover Inlet demand high-energy videography to preserve unforgettable moments on the water. Celebrating with close friends aboard a chartered day yacht features spontaneous laughter, aft-deck dancing against the Biscayne Bay skyline, and refreshing dips in shallow sandbar shallows. Esteban provides discreet on-water videography utilizing compact weather-resistant camera bodies, three-axis handheld gimbal stabilization, and polarizing filters that enhance turquoise Atlantic waters and sunny sky contrast. Moving fluidly between foredeck sunbeds, flybridge helm lounges, and stern swim platforms, the camera captures genuine guest camaraderie without crowding party space. These vibrant celebration videos deliver lasting memories that guests rewatch and share for years. For wedding weekend coverage, see [rehearsal dinner videographer Miami](/services/wedding-videographer-miami); to check on-location filming rates, consult our [pricing plans](/pricing).",
       ],
     },
     {

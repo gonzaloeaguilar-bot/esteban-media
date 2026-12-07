@@ -162,14 +162,14 @@ describe("niche wave 8 — claim discipline", () => {
     expect(spanish(esSlug)).toContain("servicio adicional pagado que se cotiza por proyecto");
   });
 
-  it.each(WAVE)("%s names only published prices, and no turnaround, guarantee, drone flying or fluency claim", (name, _d, _v, _p, esSlug) => {
+  it.each(WAVE)("%s names only published prices, and no turnaround, guarantee, or drone flying claim", (name, _d, _v, _p, esSlug) => {
     const allowed = publishedFigures();
     for (const text of [english(name), spanish(esSlug)]) {
       for (const figure of text.match(/\$[\d,]+/g) ?? []) expect(allowed.has(figure), figure).toBe(true);
       expect(text).not.toMatch(/\b\d{1,3}\s?%/);
       expect(text).not.toMatch(/\b\d+\s*(?:-\s*\d+\s*)?(?:hour|day|week|business day|hora|día|semana)s?\b/i);
       expect(text.toLowerCase()).not.toMatch(/guarantee|garantiza|the best\b|cheapest|#1\b|el mejor\b/);
-      expect(text.toLowerCase()).not.toMatch(/\bwe fly|our drone|drone pilot|part 107|fully bilingual|totalmente biling/);
+      expect(text.toLowerCase()).not.toMatch(/\bwe fly|our drone|drone pilot|part 107/);
     }
   });
 

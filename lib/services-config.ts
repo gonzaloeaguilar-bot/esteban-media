@@ -27,6 +27,7 @@ import {
   REAL_ESTATE_MEDIA_PRICES,
   TURNKEY_PRODUCTION_BUNDLES,
   YACHT_PRODUCTION,
+  DERIVED_PRICES,
 } from "@/lib/pricing";
 
 export type Currency = "USD";
@@ -102,6 +103,16 @@ export const REAL_ESTATE_MEDIA = {
       name: { en: "Premium listing video", es: "Video premium de la propiedad" },
       amount: REAL_ESTATE_MEDIA_PRICES.premiumListingVideoPerMinute,
       unit: "per-minute",
+    },
+    {
+      id: "listing-reel",
+      name: { en: `Vertical listing reel (up to ${DERIVED_PRICES.listingReelMaxSeconds} seconds)`, es: `Reel vertical de la propiedad (hasta ${DERIVED_PRICES.listingReelMaxSeconds} segundos)` },
+      amount: DERIVED_PRICES.listingReel,
+    },
+    {
+      id: "listing-walkthrough",
+      name: { en: "Listing walkthrough video (horizontal + vertical cut)", es: "Video recorrido de la propiedad (horizontal + versión vertical)" },
+      amount: DERIVED_PRICES.listingWalkthrough,
     },
   ] satisfies LineItem[],
 

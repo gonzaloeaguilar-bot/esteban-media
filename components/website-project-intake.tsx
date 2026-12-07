@@ -97,7 +97,6 @@ export function WebsiteProjectIntake({ locale, source = "website-design-intake" 
           name="phone"
           type="tel"
           autoComplete="tel"
-          required
           value={phone}
           onChange={(event) => setPhone(event.target.value)}
           className="mt-1.5 min-h-12 w-full rounded-lg border border-[#b9afa2] bg-white px-3 text-base text-[#101214] placeholder:text-[#5a6066] focus:border-[#c84a2c] focus:outline-none"

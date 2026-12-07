@@ -16,6 +16,7 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "Monthly Video Repurposing Retainer",
@@ -180,6 +181,7 @@ export default function Page() {
       />
       <EventSeasonLinks locale="en" path="/services/monthly-video-repurposing-retainer" />
       <NicheAnswers path="/services/monthly-video-repurposing-retainer" fact={String(metadata.description ?? "")} />
+      <RetainerAddOns locale="en" focus="social" source="monthly_video_repurposing_retainer" />
     </main>
   );
 }

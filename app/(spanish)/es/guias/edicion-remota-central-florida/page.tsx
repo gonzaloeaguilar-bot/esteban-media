@@ -35,7 +35,7 @@ const experiments = [
   {
     city: "Kissimmee",
     title: "Material de eventos en español e inglés",
-    body: "Cuando un organizador ya tiene clips de celular o cámara, la edición puede convertirlos en un resumen, anuncio o secuencia para redes. Define primero qué idioma necesita cada audiencia, si los subtítulos serán en español, inglés o ambos, y cuál es el mensaje aprobado. Esteban trabaja primero en español y usa inglés intermedio para la comunicación del proyecto; el alcance se define con el material real.",
+    body: "Cuando un organizador ya tiene clips de celular o cámara, la edición puede convertirlos en un resumen, anuncio o secuencia para redes. Define primero qué idioma necesita cada audiencia, si los subtítulos serán en español, inglés o ambos, y cuál es el mensaje aprobado. Esteban trabaja primero en español y usa inglés fluido para la comunicación del proyecto; el alcance se define con el material real.",
     source: "kissimmee-bilingual-event-edit",
   },
   {

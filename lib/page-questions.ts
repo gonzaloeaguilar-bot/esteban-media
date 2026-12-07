@@ -6,7 +6,7 @@
 // is not removed: crawlers read it).
 //
 // Claim discipline: only what the site already publishes (Fort Lauderdale
-// base, Spanish-first with intermediate English, editing from supplied
+// base, Spanish-first with fluent English, editing from supplied
 // footage, on-location work scoped per project) plus general craft knowledge.
 // Prices are read from lib/pricing.ts / lib/packages.ts, never typed here.
 // Study figures come from data/studies/miami-restaurant-instagram-2026.json.
@@ -16,7 +16,7 @@
 
 import study from "@/data/studies/miami-restaurant-instagram-2026.json";
 import { priceSentence } from "@/lib/packages";
-import { filmingPriceText, shortFormPriceText, filmingPriceShortText } from "@/lib/pricing";
+import { conversionWebsitePriceText, filmingPriceText, filmingPriceShortText, leadCapturePriceText, localSeoPriceText, shortFormPriceText } from "@/lib/pricing";
 
 export type PageQuestion = {
   path: string;
@@ -40,7 +40,7 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
     heading: "Can I hire a TikTok editor?",
     paragraphs: [
       "Yes. A TikTok editor is hired by the video or by the batch, and the work happens remotely from clips you already have: phone recordings, product demos, a founder talking to camera, or UGC from creators. You send the footage, the offer and the call to action; the editor cuts a hook for the first seconds, adds captions inside TikTok's safe zones and exports 9:16, plus 4:5 or 1:1 when the same ad also runs on Meta.",
-      `Esteban Moreno Media edits TikTok ads and organic TikToks from Fort Lauderdale for businesses in Miami and remote clients, Spanish-first with intermediate English. Starter is ${shortFormPriceText("en")}, and every project gets a written quote before the edit starts. To hire, send three things in one message: a link to the footage, what the video has to sell, and the date it has to go live.`,
+      `Esteban Moreno Media edits TikTok ads and organic TikToks from Fort Lauderdale for businesses in Miami and remote clients, Spanish-first with fluent English. Starter is ${shortFormPriceText("en")}, and every project gets a written quote before the edit starts. To hire, send three things in one message: a link to the footage, what the video has to sell, and the date it has to go live.`,
     ],
   },
   // Row 111: autocomplete "how to edit food videos", "video editing for restaurant".
@@ -62,7 +62,7 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
     heading: "Is there a UGC video editor in Fort Lauderdale?",
     paragraphs: [
       "Yes. Esteban Moreno Media is based in Fort Lauderdale and edits UGC for brands in Broward, Miami-Dade and remote clients. The editing itself does not depend on where the brand is: creators upload their clips to a shared folder, and the edits come back as ad variations with different hooks, captions and lengths for Meta and TikTok, so a Fort Lauderdale brand and one in another state get the same process.",
-      `Being local matters when the brand also needs product footage filmed, for example a product in use at the store or at an event. On-location filming is a paid service, ${filmingPriceShortText("en")}. Editing creator clips is Starter, ${shortFormPriceText("en")}. Communication is Spanish-first with intermediate English, and the [Fort Lauderdale service area page](/fort-lauderdale) lists what else is available close to the base.`,
+      `Being local matters when the brand also needs product footage filmed, for example a product in use at the store or at an event. On-location filming is a paid service, ${filmingPriceShortText("en")}. Editing creator clips is Starter, ${shortFormPriceText("en")}. Communication is Spanish-first with fluent English, and the [Fort Lauderdale service area page](/fort-lauderdale) lists what else is available close to the base.`,
     ],
   },
 
@@ -128,6 +128,48 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
       "El trabajo de presencia local hace que un negocio sea fácil de encontrar y de evaluar donde la gente busca un servicio local: Google Business Profile y Google Maps, Apple Maps, Yelp y los marketplaces de su propia industria, como Zillow u Homes.com para bienes raíces. El nombre, el teléfono, el horario y los servicios deben leerse igual en cada uno y en el sitio web.",
       `En el sitio web incluye SEO técnico, la estructura de las páginas de servicio y los chequeos de indexación en Google Search Console, además de reportes de lo que realmente se observa en los resultados de búsqueda y en las respuestas de asistentes de IA. Lo que se puede cambiar depende de las políticas de cada plataforma y de quién es dueño de cada cuenta. No se garantiza ninguna posición en Google, Maps o un asistente de IA; el trabajo hace que el negocio sea más claro de evaluar y reporta lo que se movió. Se cotiza dentro del paquete Todo Incluido, ${allInEs}.`,
     ],
+  },
+  {
+    path: "/services/conversion-websites",
+    locale: "en",
+    id: "how-much-does-a-conversion-website-cost",
+    heading: "How much does a conversion website cost?",
+    paragraphs: [conversionWebsitePriceText("en"), "What moves the price: the number of pages, whether the copy and photos already exist or have to be written and produced, forms and integrations such as a calendar, a CRM or a chatbot, and whether the site runs in English and Spanish. You get one written quote before work starts, so the number you approve is the number you pay. Every figure here is a starting point from the published list; compare the other options on the [pricing page](/pricing)."],
+  },
+  {
+    path: "/es/sitios-web-de-conversion",
+    locale: "es",
+    id: "cuanto-cuesta-un-sitio-web-de-conversion",
+    heading: "¿Cuánto cuesta un sitio web de conversión?",
+    paragraphs: [conversionWebsitePriceText("es"), "Lo que mueve el precio: el número de páginas, si los textos y las fotos ya existen o hay que escribirlos y producirlos, los formularios e integraciones como un calendario, un CRM o un chatbot, y si el sitio funciona en español e inglés. Recibes una cotización por escrito antes de empezar, así que el número que apruebas es el que pagas. Todas las cifras son precios de partida de la lista publicada; compara las demás opciones en la [página de precios](/es/precios)."],
+  },
+  {
+    path: "/services/ai-lead-capture-automation",
+    locale: "en",
+    id: "how-much-does-ai-lead-capture-cost",
+    heading: "How much does AI lead capture and follow-up cost?",
+    paragraphs: [leadCapturePriceText("en"), "What moves the price: how many forms, channels and follow-up steps you need, whether your leads already live in a CRM, and how many people on your team answer them. A first version that routes every new lead to the right person usually costs less than a full follow-up system with texts, emails and reminders. You get one written quote before work starts. Every figure here is a starting point from the published list; compare the other options on the [pricing page](/pricing)."],
+  },
+  {
+    path: "/es/captura-y-automatizacion-de-clientes-con-ia",
+    locale: "es",
+    id: "cuanto-cuesta-la-captura-de-clientes-con-ia",
+    heading: "¿Cuánto cuesta la captura de clientes con IA y el seguimiento?",
+    paragraphs: [leadCapturePriceText("es"), "Lo que mueve el precio: cuántos formularios, canales y pasos de seguimiento necesitas, si tus contactos ya viven en un CRM y cuántas personas de tu equipo los atienden. Una primera versión que envía cada contacto nuevo a la persona correcta suele costar menos que un sistema completo de seguimiento con textos, correos y recordatorios. Recibes una cotización por escrito antes de empezar. Todas las cifras son precios de partida de la lista publicada; compara las demás opciones en la [página de precios](/es/precios)."],
+  },
+  {
+    path: "/services/local-presence-seo",
+    locale: "en",
+    id: "how-much-does-local-seo-cost",
+    heading: "How much does local presence and SEO work cost?",
+    paragraphs: [localSeoPriceText("en"), "What moves the price: how many Google Business Profiles and locations you have, how many service pages need work, whether reviews and listings are already set up, and how often you want reports. A single location with a clean profile costs less than several locations that need cleanup. You get one written quote before work starts. Every figure here is a starting point from the published list; compare the other options on the [pricing page](/pricing)."],
+  },
+  {
+    path: "/es/presencia-local-seo",
+    locale: "es",
+    id: "cuanto-cuesta-la-presencia-local-seo",
+    heading: "¿Cuánto cuesta el trabajo de presencia local y SEO?",
+    paragraphs: [localSeoPriceText("es"), "Lo que mueve el precio: cuántos perfiles de Google Business y ubicaciones tienes, cuántas páginas de servicio necesitan trabajo, si las reseñas y los listados ya están creados y cada cuánto quieres reportes. Una sola ubicación con un perfil ordenado cuesta menos que varias ubicaciones que necesitan limpieza. Recibes una cotización por escrito antes de empezar. Todas las cifras son precios de partida de la lista publicada; compara las demás opciones en la [página de precios](/es/precios)."],
   },
   {
     path: "/services/growth-funnel-audit",
