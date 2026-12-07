@@ -3,6 +3,8 @@
  * Validates, formats, and dispatches lead notifications.
  */
 
+import { formatFirstTouch, sanitizeFirstTouch, type FirstTouch } from "@/lib/first-touch";
+
 export type LeadSource =
   | "brief-builder"
   | "budget-estimator"
@@ -111,7 +113,9 @@ export const FOUND_VIA_OPTIONS = [
   "google_search",
   "google_maps",
   "instagram",
+  "linkedin",
   "tiktok",
+  "directory",
   "referral",
   "other",
 ] as const;
@@ -136,7 +140,9 @@ export const FOUND_VIA_LABELS: Record<FoundVia, string> = {
   google_search: "Búsqueda en Google / Google search",
   google_maps: "Google Maps",
   instagram: "Instagram",
+  linkedin: "LinkedIn",
   tiktok: "TikTok",
+  directory: "Directorio (Yelp, Clutch, Thumbtack) / Directory",
   referral: "Recomendación / Referral",
   other: "Otro / Other",
 };
@@ -175,6 +181,7 @@ export interface LeadPayload {
   notes?: string;
   foundVia?: FoundVia;
   foundQuery?: string;
+  firstTouch?: FirstTouch;
   eventDeliveryPreference?: EventDeliveryPreference;
 }
 
@@ -239,6 +246,8 @@ export function formatLeadSummary(payload: LeadPayload): string {
       `Lo que escribió / What they typed: "${payload.foundQuery.replace(/\s+/g, " ").trim().slice(0, FOUND_QUERY_MAX)}"`,
     );
   }
+  const firstTouchLine = formatFirstTouch(sanitizeFirstTouch(payload.firstTouch));
+  if (firstTouchLine) lines.push(`Primer contacto / First touch: ${firstTouchLine}`);
   if (isEventDeliveryPreference(payload.eventDeliveryPreference)) {
     const label = payload.eventDeliveryPreference === "original-files"
       ? "Original files"

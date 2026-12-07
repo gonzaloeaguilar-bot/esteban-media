@@ -11,10 +11,20 @@
  * identity and locale go to GA4; the PII stays in the /api/lead payload.
  */
 
+import { readFirstTouch } from "@/lib/first-touch";
 import type { FoundVia, LeadSource } from "@/lib/lead-responder";
 import type { EventDeliveryPreference } from "@/lib/lead-responder";
 
-type Gtag = (command: "event", name: string, params?: Record<string, unknown>) => void;
+function readFirstTouchSafe() {
+  try {
+    const storage = (globalThis as { window?: { sessionStorage?: Storage } }).window?.sessionStorage;
+    return storage ? readFirstTouch(storage) : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+type Gtag =(command: "event", name: string, params?: Record<string, unknown>) => void;
 /**
  * The site's one writer (lib/google-analytics-script.ts `sendEvent`). It takes
  * the event NAME first — it is not gtag. Calling it gtag-style, with a leading
@@ -77,7 +87,14 @@ export function trackLeadSubmit(
   const emit = typeof send === "function"
     ? (name: string, params: Record<string, unknown>) => send(name, params)
     : (name: string, params: Record<string, unknown>) => gtag("event", name, params);
-  const found = foundVia ? { found_via: foundVia } : {};
+  // found_via is the legacy name; lead_source_self_reported is the contract
+  // parameter on the `lead` event (same slug). lead_source_first_touch is the
+  // coarse channel (ai:chatgpt, google, direct...) the visitor never typed.
+  const touch = readFirstTouchSafe();
+  const found = {
+    ...(foundVia ? { found_via: foundVia, lead_source_self_reported: foundVia } : {}),
+    ...(touch ? { lead_source_first_touch: touch.channel } : {}),
+  };
   const delivery = eventDeliveryPreference ? { event_delivery_preference: eventDeliveryPreference } : {};
   emit("lead_submit", { lead_source: leadSource, locale, ...found, ...delivery });
   emit("contact_intent", {
