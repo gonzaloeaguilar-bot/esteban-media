@@ -1,6 +1,6 @@
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 
 import { EventContentPage, EventsHubPage } from "@/components/event-content-page";
 import { EVENTS } from "@/lib/events";
@@ -23,19 +23,28 @@ describe("events restructure & dual-audience collapsible depth", () => {
   it("labels listed edition dates with 'confirm dates with organizer'", () => {
     // Art Basel's dates were read on the organizer's site on 2026-11-26 and now
     // carry the "official dates" label; a guide-listed event keeps this one.
-    const eventEn = renderToStaticMarkup(React.createElement(EventContentPage, { id: "sobewff", locale: "en" }));
-    const eventEs = renderToStaticMarkup(React.createElement(EventContentPage, { id: "sobewff", locale: "es" }));
-    const officialEn = renderToStaticMarkup(React.createElement(EventContentPage, { id: "art-basel", locale: "en" }));
-    const officialEs = renderToStaticMarkup(React.createElement(EventContentPage, { id: "art-basel", locale: "es" }));
-    expect(officialEn).toContain("Official dates for 2026 (from the organizer&#x27;s site)");
-    expect(officialEs).toContain("Fechas oficiales para 2026 (del sitio del organizador)");
-    const hubEn = renderToStaticMarkup(React.createElement(EventsHubPage, { locale: "en" }));
-    const hubEs = renderToStaticMarkup(React.createElement(EventsHubPage, { locale: "es" }));
+    // The clock is pinned to the day after that read: displayEdition() hides an
+    // edition once it has ended, so on a real clock this test broke on
+    // 2026-12-07, the day after Art Basel 2026 closed.
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date("2026-11-27T12:00:00Z"));
+    try {
+      const eventEn = renderToStaticMarkup(React.createElement(EventContentPage, { id: "sobewff", locale: "en" }));
+      const eventEs = renderToStaticMarkup(React.createElement(EventContentPage, { id: "sobewff", locale: "es" }));
+      const officialEn = renderToStaticMarkup(React.createElement(EventContentPage, { id: "art-basel", locale: "en" }));
+      const officialEs = renderToStaticMarkup(React.createElement(EventContentPage, { id: "art-basel", locale: "es" }));
+      expect(officialEn).toContain("Official dates for 2026 (from the organizer&#x27;s site)");
+      expect(officialEs).toContain("Fechas oficiales para 2026 (del sitio del organizador)");
+      const hubEn = renderToStaticMarkup(React.createElement(EventsHubPage, { locale: "en" }));
+      const hubEs = renderToStaticMarkup(React.createElement(EventsHubPage, { locale: "es" }));
 
-    expect(eventEn).toContain("confirm dates with organizer");
-    expect(hubEn).toContain("confirm dates with organizer");
-    expect(eventEs).toContain("confirmar fechas con el organizador");
-    expect(hubEs).toContain("confirmar fechas con el organizador");
+      expect(eventEn).toContain("confirm dates with organizer");
+      expect(hubEn).toContain("confirm dates with organizer");
+      expect(eventEs).toContain("confirmar fechas con el organizador");
+      expect(hubEs).toContain("confirmar fechas con el organizador");
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   it("top screen of Art Basel event page includes answer, what Esteban films, pricing and contact", () => {
