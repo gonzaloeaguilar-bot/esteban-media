@@ -195,6 +195,13 @@ export default function SpanishServicesPage() {
             <Link href="/es/editar-mis-videos-del-celular-que-grabar" data-cta="servicios_smb_phone" className="font-medium text-[#9f3c27] underline underline-offset-4">editar tus videos del celular</Link>.
           </p>
 
+          <p className="mt-3 text-sm leading-6 text-[#252a2d]" data-section="spanish-first-lane-hub-link">
+            ¿Hablas español y quieres empezar en redes?{" "}
+            <Link href="/es/empezar-en-youtube-instagram-tiktok-en-espanol-sur-de-florida" data-cta="servicios_sf_start" className="font-medium text-[#9f3c27] underline underline-offset-4">Empezar en YouTube, Instagram o TikTok en español</Link>,{" "}
+            <Link href="/es/por-que-el-contenido-en-video-y-redes-ayuda-a-que-te-encuentren" data-cta="servicios_sf_why" className="font-medium text-[#9f3c27] underline underline-offset-4">por qué el video y las redes ayudan a que te encuentren</Link> y{" "}
+            <Link href="/es/editor-de-video-para-creadores-en-colombia-pago-en-dolares" data-cta="servicios_sf_colombia" className="font-medium text-[#9f3c27] underline underline-offset-4">editor para creadores en Colombia, con pago en dólares</Link>.
+          </p>
+
           <p className="mt-3 text-sm leading-6 text-[#252a2d]" data-section="creator-lane-hub-link">
             ¿Eres creador, tienes un podcast o una iglesia?{" "}
             <Link href="/es/cuanto-cuesta-un-editor-de-youtube" data-cta="servicios_creator_cost" className="font-medium text-[#9f3c27] underline underline-offset-4">Cuánto cuesta un editor de YouTube</Link>,{" "}
