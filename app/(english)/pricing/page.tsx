@@ -1,3 +1,4 @@
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 import { filmingPriceText } from "@/lib/pricing";
 import Link from "next/link";
 
@@ -12,6 +13,7 @@ import { packagesJsonLd, priceSentence } from "@/lib/packages";
 import { pageLastModified } from "@/lib/page-lastmod";
 import { absoluteUrl } from "@/lib/site";
 import { buildPageMetadata } from "@/lib/site-metadata";
+import { AssistantsSection } from "@/components/assistants-section";
 
 const PATH = "/pricing";
 
@@ -127,6 +129,8 @@ export default function PricingPage() {
 
       <PackagesSection locale="en" />
       <PricingAnswer locale="en" />
+      <RetainerAddOns locale="en" focus="all" source="pricing_hub" />
+      <AssistantsSection locale="en" source="pricing_hub" />
       <ClientReviews locale="en" compact />
       <ContactCta locale="en" />
       <ClosingCredits locale="en" />

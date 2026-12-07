@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 import consolidation from "./config/cohort-consolidation.json";
+import gsc404 from "./config/gsc-404-redirects.json";
 
 // Executed MERGE decisions (config/cohort-consolidation.json#merges). Each
 // merged URL 301s to the same-language page that outperformed it. The
@@ -11,6 +12,17 @@ const mergeDecisions = consolidation.merges as { from: string; to: string }[];
 // quinceañera merges of PR #837. A "/path/" request is first normalised by
 // Next's own trailing-slash 308, so only the bare form is needed.
 const mergeRedirects = mergeDecisions.map((entry) => ({
+  source: entry.from,
+  destination: entry.to,
+  statusCode: 301 as const,
+}));
+
+// URLs Search Console reported as Not found (404) on 2026-11-29. Most were
+// `<real-page>-<number>`: a React key built as `${href}-${index}` was written
+// into the RSC payload and Googlebot crawled it as a link (keys fixed in the
+// same PR). The rest came from copy links to slugs that never existed. Each one
+// 301s straight to its live page. See config/gsc-404-redirects.json.
+const gsc404Redirects = (gsc404.redirects as { from: string; to: string }[]).map((entry) => ({
   source: entry.from,
   destination: entry.to,
   statusCode: 301 as const,
@@ -165,6 +177,7 @@ const nextConfig: NextConfig = {
       },
       ...mergeRedirects,
       ...legacyRedirects,
+      ...gsc404Redirects,
     ];
   },
 };

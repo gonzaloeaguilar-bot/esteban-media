@@ -18,7 +18,7 @@ describe("localized home metadata", () => {
   it("publishes concise English and Spanish root metadata with brand entity", () => {
     expect(englishRootMetadata).toMatchObject({
       title: {
-        default: `Video Editor in Fort Lauderdale · Editor de video en español | ${site.name}`,
+        default: `Video Production & Editing in Fort Lauderdale | ${site.name}`,
         template: `%s | ${site.name}`,
       },
       description: site.description,
@@ -63,17 +63,17 @@ describe("localized home metadata", () => {
 
     const englishHomeSource = source("app/(english)/page.tsx");
     expect(englishHomeSource).toContain(
-      'absolute:\n      "Video Editor in Fort Lauderdale · Editor de video en español | Esteban Moreno Media"',
+      'absolute:\n      "Video Production & Editing in Fort Lauderdale | Esteban Moreno Media"',
     );
     expect(englishHomeSource).toContain(
-      "Video Editor in Fort Lauderdale",
+      "Video Production & Editing in Fort Lauderdale",
     );
-    expect(englishHomeSource).toContain(
-      "Bilingual: editor de video en español e inglés.",
-    );
-    expect(
-      englishHomeSource.match(/Bilingual: editor de video en español e inglés\./g),
-    ).toHaveLength(3);
+    expect(englishHomeSource).toContain("Edición de video en español.");
+    // One shared description feeds meta, Open Graph and Twitter, and its
+    // prices are read from lib/pricing.ts, never typed into the page.
+    expect(englishHomeSource).toContain("SHORT_FORM.perVideoFrom");
+    expect(englishHomeSource).toContain("FILMING_RATES.halfDay");
+    expect(englishHomeSource.match(/HOME_DESCRIPTION/g)).toHaveLength(4);
     expect(englishHomeSource).toContain("openGraph:");
     expect(englishHomeSource).toContain("twitter:");
   });
@@ -92,12 +92,14 @@ describe("localized home metadata", () => {
     expect(og.type).toBe("website");
     expect(og.siteName).toBe(site.name);
     expect(og.locale).toBe("en_US");
-    expect(og.title).toBe("Video Editor in Fort Lauderdale · Editor de video en español | Esteban Moreno Media");
-    expect(og.description).toContain("Bilingual: editor de video en español e inglés.");
+    expect(og.title).toBe("Video Production & Editing in Fort Lauderdale | Esteban Moreno Media");
+    expect(og.description).toContain("editing from $100 a video, filming from $500");
+    expect(og.description).toContain("Edición de video en español.");
+    expect((og.description as string).length).toBeLessThanOrEqual(170);
     expect(twitter.card).toBe("summary_large_image");
     expect(twitter.images).toEqual([socialImage.url]);
-    expect(twitter.title).toBe("Video Editor in Fort Lauderdale · Editor de video en español | Esteban Moreno Media");
-    expect(twitter.description).toContain("editor de video en español e inglés.");
+    expect(twitter.title).toBe("Video Production & Editing in Fort Lauderdale | Esteban Moreno Media");
+    expect(twitter.description).toContain("Fort Lauderdale");
   });
 
   it("verifies brand entity presence and optimal character bounds for CTR", () => {

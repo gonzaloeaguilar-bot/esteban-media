@@ -33,10 +33,10 @@ band is that range narrowed to Esteban's typical scope, less 10%, rounded to $25
 | Service | Market band (2026) | Applied band | In market range? |
 |---|---|---|---|
 | Short-form social | $100–500 per video | **from $100 per video; $85/week (1 video) or $160/week (2 videos)** | 2026-10-08: priced like Starter (owner: "Starter is really just 1 video edit"); the old $350–675 band contradicted it. 5-pack = 5 × $100; no 15/30-a-month short-form price is published. See `SHORT_FORM` in lib/pricing.ts |
-| YouTube edit | $300–1,500 | **$450–850** | yes |
+| YouTube edit | $300–1,500 | **$250–850** (ladder: $250 for 2-5 min, $450 for 5-10, $650 for 10-15, longer quoted) | yes |
 | Corporate / explainer | $500–2,500 | **$725–1,450** | yes |
-| Real-estate video | $250–1,200 | **$575–1,075** | yes |
-| Ecommerce / product | $250–1,200 | **$400–775** | yes |
+| Real-estate video | $250–1,200 | **$350–750** (multi-cut paid-ad package; the listing reel $199 and walkthrough $349 are filmed and edited listing media) | yes |
+| Ecommerce / product | $250–1,200 | **$250–500** (UGC pack of 5 at $1,250 is $250 each) | yes |
 | On-location capture add-on | $300–1,000 half-day | **+$500–900** (owner filming rates 2026-11-26: $500 half day up to 4 h, $900 full day up to 8 h, $150 extra hour) | owner-set |
 
 Volume multipliers (5-video pack, 15/month, 30/month) and the 1.25× express

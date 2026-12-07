@@ -36,6 +36,7 @@ export type LeadSource =
   | "large-files-guide"
   | "trade-show-raw-files"
   | "real-estate-monthly-plan"
+  | "real-estate-video-miami"
   | "mastermind-filming-price"
   | "town-hall-filming-price"
   | "keys-retreat-filming-price"
@@ -74,6 +75,7 @@ const LEAD_SOURCES = new Set<LeadSource>([
   "large-files-guide",
   "trade-show-raw-files",
   "real-estate-monthly-plan",
+  "real-estate-video-miami",
   "mastermind-filming-price",
   "town-hall-filming-price",
   "keys-retreat-filming-price",

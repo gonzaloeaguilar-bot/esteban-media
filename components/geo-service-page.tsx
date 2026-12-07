@@ -71,6 +71,8 @@ export type GeoServicePageContent = {
    * states its own answer here instead.
    */
   answerFirst?: string;
+  /** Question-shaped H2 for the answer-first block; defaults to the generated one. */
+  answerQuestion?: string;
   /**
    * H2 over the price sheet. Round 6 (2026-10-14): the old default lower-cased
    * the SEO name into "How much does reels editor fort lauderdale cost?" on all
@@ -283,7 +285,7 @@ export function GeoServicePage({
         </Container>
       </section>
 
-      <ServiceAnswerFirst service={content.answerService ?? content.serviceType} answerOverride={content.answerFirst} />
+      <ServiceAnswerFirst service={content.answerService ?? content.serviceType} answerOverride={content.answerFirst} questionOverride={content.answerQuestion} />
       {content.nearMe ? <NearMeAnswer content={content.nearMe} /> : null}
       <ClientReviews locale="en" compact />
       {content.venueLine ? (

@@ -250,7 +250,7 @@ function FooterList({
       <h2 className="text-xs font-medium uppercase text-[#9f978e]">{title}</h2>
       <ul className="mt-4 space-y-2 text-sm">
         {items.map((item) => (
-          <li key={`${item.href}-${item.label}`}>
+          <li key={`${item.label}|${item.href}`}>
             <Link
               href={item.href}
               className="-ml-2 inline-flex min-h-10 items-center rounded-md px-2 text-[#f6f1ea] hover:text-[#ffb49e]"

@@ -175,7 +175,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "How much does a video editor in Fort Lauderdale charge?",
           paragraphs: [
-            `The cost of hiring a video editor in Fort Lauderdale depends heavily on whether you need a simple edit of footage you already recorded or full commercial production with local filming. For remote short-form editing such as Instagram Reels, TikTok videos, or YouTube Shorts using client-supplied footage, published starting rates in South Florida typically run from about ${usd(SHORT_FORM.perVideoFrom)} to $250 per finished video. Esteban Moreno Media publishes a clear entry tier from ${usd(SHORT_FORM.perVideoFrom)} per video for Starter short-form editing of client-supplied footage; Ball Media Innovations publishes editing from $250, a general video-editing rate whose scope differs from a per-reel package, so compare what each price includes before choosing.`,
+            `The cost of hiring a video editor in Fort Lauderdale depends heavily on whether you need a simple edit of footage you already recorded or full commercial production with local filming. For remote short-form editing such as Instagram Reels, TikTok videos, or YouTube Shorts using client-supplied footage, published starting rates in South Florida typically start around $150 to $250 per finished video. Esteban Moreno Media publishes a clear entry tier from ${usd(SHORT_FORM.perVideoFrom)} per video for Starter short-form editing of client-supplied footage; Ball Media Innovations publishes editing from $250, a general video-editing rate whose scope differs from a per-reel package, so compare what each price includes before choosing.`,
             "When you need on-location filming, corporate video production, or a dedicated camera crew in Broward County, packages range from $1,200 to $2,500 or more depending on studio time and equipment. Several local production companies like Zip In Media, Digital Cut, and C&I Studios quote projects on custom scope rather than listing flat rates online. To keep costs predictable, compare whether a quote includes raw footage rights, music licensing, motion graphics, and revision rounds before paying a deposit.",
           ],
         },
@@ -183,7 +183,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "Freelancer, studio or app: which fits a small business?",
           paragraphs: [
             "Choosing between an independent freelance editor, a full-service creative studio, or an automated mobile app comes down to your content volume, budget, and hands-on time. Automated tools like CapCut or basic templates offer quick turnaround for simple personal clips, but they cannot evaluate your message, fix poorly framed shots, or establish a consistent visual identity for a growing brand. They leave the entire creative workload and platform optimization on your shoulders.",
-            "A local freelance editor or specialized studio provides human editorial judgment, custom typography, sound balancing, and direct communication. Freelancers like Esteban Moreno Media offer focused vertical video editing from $150 per video, giving small businesses agency-grade polish without high monthly agency retainers. The [Reels editor in Fort Lauderdale](/services/reels-editor-fort-lauderdale) page explains how that edit works. Full-service production studios excel at complex multitrack shoots and large corporate films, though their overhead reflects in higher project floors. For businesses that film their own everyday operations, partnering with a dedicated local editor provides the ideal balance of speed, craft, and cost efficiency.",
+            `A local freelance editor or specialized studio provides human editorial judgment, custom typography, sound balancing, and direct communication. Small, AI-first studios like Esteban Moreno Media offer focused vertical video editing from ${usd(SHORT_FORM.perVideoFrom)} per video, giving small businesses agency-grade polish without high monthly agency retainers. The [Reels editor in Fort Lauderdale](/services/reels-editor-fort-lauderdale) page explains how that edit works. Full-service production studios excel at complex multitrack shoots and large corporate films, though their overhead reflects in higher project floors. For businesses that film their own everyday operations, partnering with a dedicated local editor provides the ideal balance of speed, craft, and cost efficiency.`,
           ],
         },
         {
@@ -234,7 +234,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "¿Cuánto cobra un editor de video en Fort Lauderdale?",
           paragraphs: [
-            `El costo de contratar un editor de video en Fort Lauderdale depende directamente de si solo necesitas editar material ya grabado o producir una pieza comercial completa con rodaje en locación. Para la edición de video corto como Reels de Instagram, TikTok o YouTube Shorts a partir de clips propios, las tarifas iniciales verificadas en South Florida van habitualmente de unos ${usd(SHORT_FORM.perVideoFrom)} a $250 por video terminado. Esteban Moreno Media publica un punto de entrada claro desde ${usd(SHORT_FORM.perVideoFrom)} por video para la edición Arranque de clips grabados por el cliente; Ball Media Innovations publica edición desde $250, una tarifa general de edición cuyo alcance es distinto al de un paquete por reel, así que compara qué incluye cada precio antes de decidir.`,
+            `El costo de contratar un editor de video en Fort Lauderdale depende directamente de si solo necesitas editar material ya grabado o producir una pieza comercial completa con rodaje en locación. Para la edición de video corto como Reels de Instagram, TikTok o YouTube Shorts a partir de clips propios, las tarifas iniciales verificadas en South Florida comienzan habitualmente entre $150 y $250 por video terminado. Esteban Moreno Media publica un punto de entrada claro desde ${usd(SHORT_FORM.perVideoFrom)} por video para la edición Arranque de clips grabados por el cliente; Ball Media Innovations publica edición desde $250, una tarifa general de edición cuyo alcance es distinto al de un paquete por reel, así que compara qué incluye cada precio antes de decidir.`,
             "Cuando el proyecto requiere grabación en locación o equipo técnico en Broward County, los paquetes de producción oscilan entre $1,200 y $2,500 en adelante según el equipamiento y horas de rodaje. La mayoría de productoras locales, como Zip In Media, Digital Cut o C&I Studios, no publican tarifas fijas y cotizan a la medida. Para comparar presupuestos con claridad, confirma siempre si el precio incluye derechos de música, subtítulos optimizados y rondas de cambios.",
           ],
         },
@@ -3470,18 +3470,18 @@ const guidePairs: readonly GuidePair[] = [
     en: {
       slug: "best-caption-styles-for-instagram-reels",
       // 2026-10-28: 124 impressions at position 8.6 in the 28-day brief, 0 clicks.
-      metadataTitle: "Style Captions for Readable Reels",
+      metadataTitle: "Style Captions for Reel Readability",
       title: "Best Instagram Reel caption styles for readable subtitles",
       // Round 7 (2026-10-14): top gainer in GSC this week (26 impressions at
       // 8.8, was 11; 0 clicks) with a description that answered nothing. Meta
       // only; the copy below is unchanged.
       metaDescription:
-        "Style Instagram Reel captions with high-contrast type in the central safe area. Use full sentences for spoken clips; use emphasis words when visuals lead.",
+        "Style Instagram Reel captions for better readability: bold sans-serif, two short lines, high contrast, in the safe area. Sample included.",
       description:
         "Explore word-by-word highlighted captions, safe zone margins, and typographic styles for maximum social video engagement.",
       eyebrow: "Subtitles / Social Reels",
       answer:
-        "For Instagram Reels, use high-contrast subtitles in the central safe area. Choose full-sentence captions for spoken explanations and short emphasis captions when the footage carries most of the message.",
+        "To style captions for better readability on Instagram Reels, use a heavy sans-serif in white with a dark outline or card, keep each caption to two short lines, and place it in the central safe area, clear of the buttons and account name. Use full sentences when someone is speaking and one or two emphasis words when the footage carries the message.",
       proof: {
         href: "/portfolio/bar-door-monkey",
         title: "Bar Door Monkey Miami",
@@ -3489,6 +3489,13 @@ const guidePairs: readonly GuidePair[] = [
           "Approved portfolio credits include published caption video formatting. Linked as a public sample; not published as evidence of identical deliverables in every engagement.",
       },
       sections: [
+        {
+          heading: "How do you style captions for better readability on Instagram Reels?",
+          paragraphs: [
+            "Use a heavy sans-serif in white, add a dark outline or a soft dark card behind the words, and keep each caption to two short lines of a few words. Put the block in the central safe area so the like and comment buttons, the account name and the caption bar never cover it. The result is a Reel a viewer can read on a bright phone, at arm's length, with the sound off.",
+            "A sample for a restaurant Reel: the spoken line is \"We open at five, and Thursday is half-price oysters.\" Show it as two lines, \"We open at five\" and then \"Thursday: half-price oysters\", and highlight only \"half-price\" when it is said. Each line appears with the words and leaves before the next one. Preview the finished cut on a phone before you publish, then compare it with the checklist below.",
+          ],
+        },
         {
           heading: "How do you keep captions inside the safe zone?",
           paragraphs: [
@@ -3500,7 +3507,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "How do you choose a caption style for the viewing context?",
           paragraphs: [
             "Reels, Shorts, and TikTok clips are often watched without sound, but the right subtitle treatment depends on how much the viewer needs to understand. Talking-head clips usually need clean sentence captions so the viewer can follow a complete idea. Food, product, and event reels often work better with short emphasis words that support the visuals instead of repeating every frame.",
-            "For a business account, keep one recognizable type style for recurring content, then adjust weight, placement, and animation speed by format. A menu reel, founder tip, customer walkthrough, and service explanation can share a brand look without using the same caption rhythm.",
+            "For a business account, keep one recognizable type style for recurring content, then adjust weight, placement, and animation speed by format. A menu reel, founder tip, customer walkthrough, and service explanation can share a brand look without using the same caption rhythm. When that recurring work needs a publishing calendar alongside editing, the [Growth monthly social plan](/pricing/growth) explains the monthly setup.",
           ],
           bullets: [
             "Use full sentence captions when spoken information carries the message",
@@ -4407,7 +4414,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "How much does a freelance video editor charge?",
           paragraphs: [
-            `It depends on how the editor bills: per video, per hour or per project. Esteban Moreno Media, an independent editor based in Fort Lauderdale, edits one Reel, TikTok or Short from your own clips for ${usd(SHORT_FORM.perVideoFrom)} per video (Starter), so the price is fixed before the edit starts. Agencies more often bill by the hour: Clutch's video production pricing guide says most agencies charge $100 to $149 an hour. Before you compare quotes, ask each editor the same three questions: how many rounds of changes are included, who keeps the project files, and whether captions and extra sizes such as 9:16 and 1:1 cost more. A per-video price and an hourly rate only compare once you know how many hours a video takes. The [local editor vs Fiverr vs agency guide](/guides/local-editor-vs-fiverr-vs-agency-miami) has the full figures and their sources.`,
+            `It depends on how the editor bills: per video, per hour or per project. Esteban Moreno Media, a small, AI-first studio in Fort Lauderdale where Esteban edits personally, edits one Reel, TikTok or Short from your own clips for ${usd(SHORT_FORM.perVideoFrom)} per video (Starter), so the price is fixed before the edit starts. Agencies more often bill by the hour: Clutch's video production pricing guide says most agencies charge $100 to $149 an hour. Before you compare quotes, ask each editor the same three questions: how many rounds of changes are included, who keeps the project files, and whether captions and extra sizes such as 9:16 and 1:1 cost more. A per-video price and an hourly rate only compare once you know how many hours a video takes. The [local editor vs Fiverr vs agency guide](/guides/local-editor-vs-fiverr-vs-agency-miami) has the full figures and their sources.`,
           ],
         },
         {
@@ -4452,7 +4459,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           heading: "¿Cuánto cobra un editor de video freelance?",
           paragraphs: [
-            `Depende de cómo cobra: por video, por hora o por proyecto. Esteban Moreno Media, un editor independiente con base en Fort Lauderdale, edita un Reel, TikTok o Short con tus propios clips por ${usd(SHORT_FORM.perVideoFrom)} por video (paquete Arranque), así que el precio queda fijo antes de empezar la edición. Las agencias cobran más a menudo por hora: la guía de precios de producción de video de Clutch dice que la mayoría cobra entre $100 y $149 por hora. Antes de comparar cotizaciones, hazle a cada editor las mismas tres preguntas: cuántas rondas de cambios incluye, quién se queda con los archivos del proyecto y si los subtítulos y los formatos extra, como 9:16 y 1:1, cuestan más. Un precio por video y una tarifa por hora solo se pueden comparar cuando sabes cuántas horas toma un video. La [guía de editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) tiene las cifras completas y sus fuentes.`,
+            `Depende de cómo cobra: por video, por hora o por proyecto. Esteban Moreno Media, un pequeño estudio enfocado en IA en Fort Lauderdale donde Esteban edita personalmente, edita un Reel, TikTok o Short con tus propios clips por ${usd(SHORT_FORM.perVideoFrom)} por video (paquete Arranque), así que el precio queda fijo antes de empezar la edición. Las agencias cobran más a menudo por hora: la guía de precios de producción de video de Clutch dice que la mayoría cobra entre $100 y $149 por hora. Antes de comparar cotizaciones, hazle a cada editor las mismas tres preguntas: cuántas rondas de cambios incluye, quién se queda con los archivos del proyecto y si los subtítulos y los formatos extra, como 9:16 y 1:1, cuestan más. Un precio por video y una tarifa por hora solo se pueden comparar cuando sabes cuántas horas toma un video. La [guía de editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) tiene las cifras completas y sus fuentes.`,
           ],
         },
         {
@@ -4676,7 +4683,7 @@ const guidePairs: readonly GuidePair[] = [
         "Effective 5-question interview framework to elicit authentic, story-driven customer video testimonials.",
       eyebrow: "Testimonials / Script Template",
       answer:
-        "Ask client about their situation before working with you, their hesitation, the turning point, and specific measurable results achieved.",
+        "A client testimonial video script is a list of questions, not lines to read. Ask the customer, in the order the story happened, about their situation before working with you, what made them hesitate, the moment they decided, what changed afterwards and who they would recommend you to, then ask them to repeat each question inside their answer so every clip stands alone. Below you will find a copy-and-paste opening to read aloud, twelve interview questions with follow-ups, a one-sentence permission line and a cut order for a one to two minute website version. Nothing in it is written for the customer: the words are theirs, and the edit builds the story from their answers.",
       proof: {
         href: "/portfolio/healthy-smile",
         title: "Healthy Smile Miami",
@@ -4707,6 +4714,41 @@ const guidePairs: readonly GuidePair[] = [
             "The decision (15 to 20 seconds): \"What made you decide, and what did you notice first?\"",
             "After (20 to 30 seconds): \"What is different now?\" Numbers only if the customer has them.",
             "The recommendation (about 10 seconds): \"Who would you tell to do the same, and what would you tell them?\"",
+          ],
+        },
+        {
+          heading: "What can I read to the customer before the camera rolls?",
+          paragraphs: [
+            "Copy this opening, fill in the brackets and read it aloud, so every customer hears the same ground rules and answers in a usable way:",
+            "\"Thanks for doing this, [name]. There are no wrong answers, and we can redo any answer as many times as you like. Please start every answer by repeating the question in your own words, for example, 'Before I hired [business], I...'. Speak to me, not to the camera. Take a breath before you answer. We will only publish this with your written permission, and you can watch the cut before it goes live. Ready? Tell me your name, your business, and what you do.\"",
+            "Close the same way each time: \"Is there anything we did not ask that you want people to know?\" That last answer is often the best clip, because the customer says it without a prompt.",
+          ],
+        },
+        {
+          heading: "Which testimonial interview questions can I copy as they are?",
+          paragraphs: [
+            "Ask these in order, one at a time, and pause two seconds after each answer so the editor has a clean cut. Follow-ups go in brackets; use one only if the first answer is short or vague. Skip a question the customer already answered, and never reword one to hint at the answer you want: a leading question produces a stiff answer, and the viewer hears it. If the customer gives a number, ask them to say what it was measured against. If they stumble, say nothing and let them restart; the pause is cut out later. Twelve questions fill about 15 to 20 minutes of recording.",
+          ],
+          bullets: [
+            "What does your business do, and who do you serve?",
+            "What was the problem you needed solved? [How long had it been going on?]",
+            "What had you already tried? [What did not work?]",
+            "How did you find [business]?",
+            "What almost stopped you from hiring us? [What worried you?]",
+            "What made you say yes?",
+            "What was the first thing you noticed after we started?",
+            "What is different in your day or your business now? [A number, a date, a before-and-after.]",
+            "What was it like to work with us? [Describe one moment.]",
+            "What would you say to someone who is unsure?",
+            "Who is this a good fit for, and who is it not?",
+            "Is there anything we did not ask that you want people to know?",
+          ],
+        },
+        {
+          heading: "What should a testimonial video permission line say?",
+          paragraphs: [
+            "Get consent in writing before filming and again before publishing. A plain sentence you can adapt: \"I, [full name], agree that [business] may record me and publish the video, my name, my job title and my words on its website, social media accounts and advertising. I understand I may ask to see the final cut before it is published.\" Add the platforms, the start date and an end date if the customer wants one, and have them sign and date it.",
+            "Keep the signed file with the footage. This is a working template, not legal advice: if a testimonial mentions health, money or results, have your own lawyer review it, and never write the customer's words for them or publish lines they did not say.",
           ],
         },
         {

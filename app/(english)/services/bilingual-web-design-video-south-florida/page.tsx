@@ -24,6 +24,7 @@ import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { AssistantsSection } from "@/components/assistants-section";
 
 export const metadata = buildPageMetadata({
   title: "Bilingual Web Design & Video South Florida",
@@ -299,6 +300,7 @@ export default function BilingualWebDesignVideoSouthFloridaPage() {
       </section>
       <EventSeasonLinks locale="en" path="/services/bilingual-web-design-video-south-florida" />
       <NicheAnswers path="/services/bilingual-web-design-video-south-florida" fact={String(metadata.description ?? "")} />
+      <AssistantsSection locale="en" source="bilingual_web_design" />
     </main>
   );
 }

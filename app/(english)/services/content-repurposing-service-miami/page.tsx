@@ -12,6 +12,7 @@ import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "Content Repurposing Service Miami",
@@ -220,6 +221,7 @@ export default function ContentRepurposingPage() {
         sectionId="ported-faq"
       />
       <NicheAnswers path="/services/content-repurposing-service-miami" fact={String(metadata.description ?? "")} />
+      <RetainerAddOns locale="en" focus="social" source="content_repurposing_service_miami" />
     </main>
   );
 }

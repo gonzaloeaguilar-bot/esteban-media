@@ -21,6 +21,7 @@ import { Container } from "@/components/ui/container";
 import { ServiceLandingDirectory } from "@/components/service-landing-directory";
 import { VideoBriefBuilder } from "@/components/video-brief-builder";
 import { entityIds } from "@/lib/entity-schema";
+import { FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import {
   absoluteUrl,
@@ -30,9 +31,8 @@ import {
 } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
-  title: "Video Editing, Production & Websites for South Florida Businesses",
-  description:
-    "Choose video editing, South Florida production, or a website and follow-up system based on the footage, business goal, and next inquiry you need.",
+  title: `Video Editing & Production Fort Lauderdale | From ${usd(SHORT_FORM.perVideoFrom)}`,
+  description: `Short-form video editing from ${usd(SHORT_FORM.perVideoFrom)}, on-location filming from ${usd(FILMING_RATES.halfDay)}, and websites in Fort Lauderdale & Miami. Bilingual EN/ES studio. See services.`,
   path: "/services",
   locale: "en",
 });
@@ -231,10 +231,22 @@ export default function ServicesPage() {
                     "Aerials flown by an FAA Part 107 licensed pilot partner, planned, combined with ground footage and edited by Esteban.",
                 },
                 {
-                  href: "/services/reels-editor-fort-lauderdale",
-                  title: "Edit Fort Lauderdale Reels",
+                  href: "/services/social-media-management-fort-lauderdale-miami",
+                  title: "Have your social media managed every month",
                   detail:
-                    "Short-form editing for local business footage, captions, safe zones, and clear next steps.",
+                    "Posts planned, written, edited and published on 7 platforms, whether you film on your phone or we film.",
+                },
+                {
+                  href: "/services/monthly-video-partner-south-florida",
+                  title: "Hire an ongoing video partner for your company",
+                  detail:
+                    "One team that films, edits and delivers every month under a written agreement set in your quote.",
+                },
+                {
+                  href: "/services/reels-editor-fort-lauderdale",
+                  title: "Short-form video editor in Fort Lauderdale",
+                  detail:
+                    "Reel editor for Fort Lauderdale business footage: captions, safe zones, and clear next steps. Also in Spanish: editor de Reels en Fort Lauderdale.",
                 },
                 {
                   href: "/services/reels-editor-miami",

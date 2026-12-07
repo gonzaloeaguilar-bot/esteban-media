@@ -121,10 +121,6 @@ function libModules(dir = join(ROOT, "lib"), out: string[] = []): string[] {
 // reason. Every entry must still match a live sentence (no silent leftovers):
 // delete it in the PR that fixes the copy.
 const KNOWN_PENDING: { match: RegExp; reason: string }[] = [
-  {
-    match: /like Esteban Moreno Media offer focused vertical video editing from \$150 per video/,
-    reason: "lib/guides.ts ~line 186 sits inside open PR #888's hunk; correct it to usd(SHORT_FORM.perVideoFrom) once #888 merges",
-  },
 ];
 
 // Modules that carry the self-referential price copy; each must import.

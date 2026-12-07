@@ -30,7 +30,7 @@ describe("US-Spanish money pages & contextual linking", () => {
     expect(ftl.lead).toContain("videos cortos");
 
     expect(miami.description).toContain("Edición");
-    expect(miami.lead).toContain("rápida");
+    expect(miami.lead).toContain("subtitulados");
     expect(miami.bestFor.join(" ")).toContain("bilingües");
 
     // Sections

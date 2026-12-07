@@ -2348,9 +2348,14 @@ export const PORTED_SERVICE_FAQS: Readonly<Record<string, readonly ServiceFaq[]>
   ],
   "/services/contractor-video-marketing-florida": [
     {
-      question: "How do you capture roofing and solar installations safely without interfering with crews?",
+      question: "What does HVAC video production in Florida include?",
       answer:
-        "Filming uses ground cinema cameras and extended elevated mast mounts to capture high-angle roof progress without stepping into active safety harness zones.",
+        "HVAC video starts with one of two paths: edit the jobsite footage your crew already shoots, or book on-location filming. Filming and editing are priced separately and quoted in writing before work begins; the published rates are on the pricing page. Typical HVAC subjects are an install walkthrough, a before-and-after replacement, a tech introduction, and a short explainer on a common service call.",
+    },
+    {
+      question: "How do you capture roofing and solar installations without interfering with crews?",
+      answer:
+        "Filming is planned around the crew's schedule and the company's own jobsite safety rules, and the camera stays on the ground or in areas the crew clears. Anything that needs work at height is agreed with the contractor beforehand rather than assumed.",
     },
     {
       question: "Can you film emergency AC replacements or post-storm roof repairs on short notice?",

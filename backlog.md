@@ -1,3 +1,8 @@
+## 2026-12-04 — Remote editor content-depth refinement
+
+- [x] Prepare `/es/contratar-editor-de-video-remoto` for the existing remote-editor intent: outcome-specific metadata and H1, two-sentence answer-first opening, a server-rendered remote-editing-vs-new-filming decision section, practical quote-handoff FAQ, two existing Spanish guide links, and an updated page-date ledger. Local gates passed: `npm run typecheck --silent`, `npm test`, `pnpm rail-adoption:check`, `pnpm build`, and raw production-build HTML inspection.
+- [ ] `cto-qa-lead`: independently review the local diff. After authorized release, verify canonical production raw HTML; `cto-seo-lead` compares the same query/page row after an adequate observation window. Search clicks and inquiries remain unmeasured.
+
 ## 2026-11-26 — Commercial-intent package
 
 - [x] Money wall, ES videographer price page, hire wording, quinceañera 301 consolidation, "Need someone this week?" block, proof links, contact_click lead_type + landing_page (branch geo/commercial-intent-package).

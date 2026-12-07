@@ -13,6 +13,7 @@ import {
 import { SOCIAL_BATCHING_DEPTH } from "@/lib/service-depth-content";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
+import { RetainerAddOns } from "@/components/retainer-add-ons";
 
 export const metadata = buildPageMetadata({
   title: "Social Media Video Batching Miami",
@@ -160,6 +161,7 @@ export default function SocialMediaVideoBatchingMiamiPage() {
         }}
       />
       <ServiceRelated heading={SOCIAL_BATCHING_DEPTH.relatedHeading} services={SOCIAL_BATCHING_DEPTH.related} />
+      <RetainerAddOns locale="en" focus="social" source="social_media_video_batching_miami" />
     </main>
   );
 }

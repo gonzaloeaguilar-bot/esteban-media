@@ -1,5 +1,7 @@
 import { readFileSync } from "node:fs";
-import { AI_COMMERCIAL, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, usd } from "@/lib/pricing";
+import { retainerAddOnRows, retainerAnswer, retainerPlanRows, retainerTermsLines } from "@/lib/retainer-copy";
+import { aiCoachingAnswer, aiCoachingTerms, assistantRows, assistantsAnswer, assistantTermsLines } from "@/lib/assistants-copy";
+import { AI_COMMERCIAL, DICTATED_PRICES_2026_12_03, conversionWebsitePriceText, leadCapturePriceText, localSeoPriceText, priceRulesText, turnkeyAndExtrasText, WEDDING_PACKAGES, CHATBOT_PRICE, FILMING_RATES, LANDING_PAGE_PRICE, PACKAGE_PRICES, usd } from "@/lib/pricing";
 import { join } from "node:path";
 
 import sitemap from "@/app/sitemap";
@@ -40,6 +42,8 @@ const PRICE_TOKENS: Record<string, string> = {
   CRECIMIENTO_FROM: usd(fromAmount(PACKAGE_PRICES.crecimiento)),
   PRESENCIA_LOCAL_FROM: usd(fromAmount(PACKAGE_PRICES["presencia-local"])),
   CHATBOT_FROM: usd(CHATBOT_PRICE.from),
+  WEDDING_HALF_FROM: usd(WEDDING_PACKAGES.halfDayFrom),
+  WEDDING_FULL_FROM: usd(WEDDING_PACKAGES.fullDayFrom),
   LANDING_FROM: usd(LANDING_PAGE_PRICE.from),
   LANDING_UPPER: usd(LANDING_PAGE_PRICE.typicalUpper),
   FILMING_HALF_DAY: usd(FILMING_RATES.halfDay),
@@ -48,8 +52,42 @@ const PRICE_TOKENS: Record<string, string> = {
   AI_COMMERCIAL_FROM: usd(AI_COMMERCIAL.from),
   AI_COMMERCIAL_LENGTH: AI_COMMERCIAL.lengthSeconds,
 };
+/** Monthly plans, add-ons, AI assistants and coaching, written from lib/pricing.ts via the copy helpers. */
+function monthlyAndAiBlock(): string {
+  const lines: string[] = [];
+  lines.push(retainerAnswer("en"));
+  for (const r of retainerPlanRows("en")) lines.push(`- ${r.name} (${r.price}): ${r.what}`);
+  for (const t of retainerTermsLines("en")) lines.push(`- ${t}`);
+  lines.push("", "Add-ons to a monthly plan:");
+  for (const r of retainerAddOnRows("all", "en")) lines.push(`- ${r.name} (${r.price}): ${r.what}`);
+  lines.push("", assistantsAnswer("en"));
+  for (const r of assistantRows("en")) lines.push(`- ${r.name} (${r.price}): ${r.what}`);
+  for (const t of assistantTermsLines("en")) lines.push(`- ${t}`);
+  lines.push("", aiCoachingAnswer("en"));
+  for (const t of aiCoachingTerms("en")) lines.push(`- ${t}`);
+  lines.push(
+    "",
+    "Other published starting prices:",
+    `- Professional headshots: from ${usd(DICTATED_PRICES_2026_12_03.portraitFrom)} per person.`,
+    `- AI real estate photo enhancement: from ${usd(DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.perPhotoFrom)} per photo, ${DICTATED_PRICES_2026_12_03.aiPhotoEnhancement.minimumPhotos}-photo minimum.`,
+    `- ${conversionWebsitePriceText("en")}`,
+    `- ${localSeoPriceText("en")}`,
+    `- ${leadCapturePriceText("en")}`,
+    `- ${priceRulesText("en")}`,
+    `- ${turnkeyAndExtrasText("en")}`,
+  );
+  lines.push(
+    "",
+    "Pages: https://estebanmorenomedia.com/pricing · https://estebanmorenomedia.com/es/precios · https://estebanmorenomedia.com/services/ai-coaching · https://estebanmorenomedia.com/es/coaching-de-ia",
+    "These prices are published starting points; each project still gets a written quote.",
+  );
+  return lines.join("\n");
+}
+
 export function fillPrices(text: string): string {
-  return text.replace(/\{\{([A-Z_]+)\}\}/g, (whole, key: string) => PRICE_TOKENS[key] ?? whole);
+  return text
+    .replace("{{MONTHLY_AND_AI_BLOCK}}", () => monthlyAndAiBlock())
+    .replace(/\{\{([A-Z_]+)\}\}/g, (whole, key: string) => PRICE_TOKENS[key] ?? whole);
 }
 
 const CORE_LABELS: Record<string, string> = {

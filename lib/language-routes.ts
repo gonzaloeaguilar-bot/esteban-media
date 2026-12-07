@@ -22,6 +22,7 @@ export const pairedLanguageRoutes: Record<string, string> = {
   "/services/website-design-fort-lauderdale": "/es/diseno-web-fort-lauderdale",
   "/services/ai-chatbot-for-small-business": "/es/chatbot-con-ia-para-negocios",
   "/services/landing-page-design": "/es/landing-page-para-negocios",
+  "/services/ai-coaching": "/es/coaching-de-ia",
   "/services/corporate-event-videographer-fort-lauderdale":
     "/es/videografo-para-eventos-corporativos-fort-lauderdale",
   "/services/networking-event-videographer-miami":
@@ -96,6 +97,10 @@ export const pairedLanguageRoutes: Record<string, string> = {
     "/es/videografo-para-fiestas-privadas-sur-de-florida",
   "/services/drone-videography-fort-lauderdale":
     "/es/videografia-con-dron-fort-lauderdale",
+  "/services/social-media-management-fort-lauderdale-miami":
+    "/es/manejo-de-redes-sociales-fort-lauderdale-miami",
+  "/services/monthly-video-partner-south-florida":
+    "/es/socio-de-video-mensual-sur-de-florida",
   "/services/sportfishing-videographer-miami":
     "/es/videografo-de-pesca-deportiva-miami",
   "/services/hair-restoration-video-miami":

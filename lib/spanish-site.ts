@@ -12,6 +12,7 @@ import { isConsolidatedPath } from "@/lib/consolidation";
 import { eventLanguageAlternates } from "@/lib/events";
 import { packageRoutes } from "@/lib/package-routes";
 import type { LucideIcon } from "lucide-react";
+import { miamiEditorAnswer } from "@/lib/miami-editor-answers";
 import { AI_COMMERCIAL, aiCommercialPriceText, ARRANQUE_WEEKLY_OPTIONS, ARRANQUE_WEEKLY_TERMS, RAW_FILMING_RATES, CELEBRATION_FILM_BUNDLES, CREW_RECORDING_RATES, EXPANSION_SERVICES, FILMING_RATES, PACKAGE_PRICES, PRICING_BANDS, RESTAURANT_PROMO, SHORT_FORM, WEDDING_PACKAGES, filmingPriceText, priceTermsText, shortFormPriceText, shortFormWeeklyText, turnaroundFor, usd, DERIVED_PRICES } from "@/lib/pricing";
 import {
   Anchor,
@@ -67,6 +68,7 @@ import {
 } from "lucide-react";
 
 import { absoluteUrl } from "@/lib/site";
+import { googleReviewSnapshot } from "@/lib/client-reviews";
 import { growthSystems } from "@/lib/growth-systems";
 import { SHORT_FORM_SECTIONS_ES, shortFormServiceJsonLd } from "@/lib/short-form-recs";
 import {
@@ -468,6 +470,7 @@ export type SpanishNicheSection = {
 // Prune follow-up survivors (2026-11-26) read the filming phrase through its own
 // import, kept away from the shared pricing import so an edit there cannot drop it.
 import { filmingHourlyText as survivorFilmingText } from "@/lib/pricing";
+import { RETAINER_ADD_ONS, RETAINER_TERMS, SOCIAL_RETAINERS } from "@/lib/pricing";
 
 export type SpanishNichePage = {
   slug: string;
@@ -1055,6 +1058,8 @@ const nicheWave8Pages: SpanishNichePage[] = [
     h1: "El video de la quinceañera: la película de la noche y los clips para redes.",
     lead:
       "Esteban Moreno Media edita el material del videógrafo, del fotógrafo o de los invitados en una película de momentos destacados y clips verticales que la familia aprueba. También puede grabar la fiesta en persona en Hialeah, Doral, Kendall y el resto de Miami-Dade, y en Broward.",
+    answerFirst: buyerQuestion("quinceanera-hialeah-instagram", "es").answer,
+    answerQuestion: buyerQuestion("quinceanera-hialeah-instagram", "es").question,
     keyword: "video para quinceañeras",
     location: "Miami-Dade / Broward",
     availability: "confirmed",
@@ -1251,7 +1256,103 @@ const nicheWave8Pages: SpanishNichePage[] = [
   },
 ];
 
+
+// Manejo de redes sociales (2026-12-06, ordenado por el dueño). Google AI Mode
+// no nombró a Esteban para "cuánto cuesta el manejo de redes sociales con
+// videos en Miami" aunque los dos planes mensuales ya estaban publicados.
+// Todas las cifras salen de lib/pricing.ts.
+const ES_SOCIAL_YOU = usd(SOCIAL_RETAINERS.youFilm.usd);
+const ES_SOCIAL_WE = usd(SOCIAL_RETAINERS.weFilm.usd);
+const ES_SOCIAL_POSTS = SOCIAL_RETAINERS.youFilm.postsPerMonth.replace("-", " a ");
+const ES_SOCIAL_PLATFORMS = SOCIAL_RETAINERS.youFilm.platforms;
+const ES_SOCIAL_SESSION = SOCIAL_RETAINERS.weFilm.filmingSessionHours;
+const ES_SOCIAL_ADS = usd(RETAINER_ADD_ONS["ad-management"].usd);
+const ES_SOCIAL_INBOX = usd(RETAINER_ADD_ONS["inbox-management"].usd);
+const ES_SOCIAL_EXTRA_ROUND = usd(RETAINER_ADD_ONS["extra-revision-round"].usd);
+const ES_SOCIAL_T = RETAINER_TERMS;
+
+const socialMediaManagementEs: SpanishNichePage = {
+  slug: "manejo-de-redes-sociales-fort-lauderdale-miami",
+  title: "Manejo de redes sociales en Fort Lauderdale y Miami",
+  metadataTitle: "Manejo de Redes Sociales Miami",
+  description: `Manejo de redes sociales para negocios en Fort Lauderdale y Miami, en español: ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas, desde ${ES_SOCIAL_YOU} al mes si grabas tú o desde ${ES_SOCIAL_WE} al mes si grabamos nosotros.`,
+  metaDescription: `Manejo de redes sociales en Fort Lauderdale y Miami: ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas, desde ${ES_SOCIAL_YOU}/mes (grabas tú) o ${ES_SOCIAL_WE}/mes (grabamos).`,
+  eyebrow: "Redes sociales / Fort Lauderdale y Miami",
+  h1: `Manejo de redes sociales en Fort Lauderdale y Miami, desde ${ES_SOCIAL_YOU} al mes.`,
+  lead: `Esteban Moreno Media planea, escribe, edita y publica las redes de tu negocio en español primero, con inglés fluido: ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas. Grabas tú con el teléfono o graba Esteban una vez al mes en tu negocio.`,
+  answerQuestion: "¿Quién maneja las redes sociales de un negocio en Fort Lauderdale o Miami, y cuánto cuesta?",
+  answerFirst: `Esteban Moreno Media maneja las redes sociales de negocios en Fort Lauderdale y Miami desde ${ES_SOCIAL_YOU} al mes si grabas tú, o desde ${ES_SOCIAL_WE} al mes si grabamos nosotros: ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas, escritas, editadas y publicadas por nosotros. Con el plan de ${ES_SOCIAL_YOU} grabas 1 a 2 horas al mes con tu teléfono y nosotros hacemos el resto. Con el plan desde ${ES_SOCIAL_WE}, Esteban graba una sesión al mes de hasta ${ES_SOCIAL_SESSION} horas en hasta 2 lugares de Broward o Miami-Dade. Ambos empiezan con el ${ES_SOCIAL_T.depositPercentOfFirstMonth}% del primer mes por adelantado, duran ${ES_SOCIAL_T.startMonths} meses y luego siguen mes a mes con ${ES_SOCIAL_T.cancelNoticeDays} días de aviso, e incluyen una ronda de cambios por pieza y un reporte mensual. Todo se trabaja en español primero, con inglés fluido.`,
+  keyword: "manejo de redes sociales en Fort Lauderdale y Miami",
+  location: "Fort Lauderdale / Broward / Miami-Dade",
+  availability: "confirmed",
+  icon: Megaphone,
+  bestFor: [
+    "Negocios hispanos que quieren publicar en español sin escribir ni editar ellos mismos.",
+    "Dueños que pueden grabar con el teléfono pero no tienen tiempo de editar ni publicar.",
+    "Negocios que necesitan que alguien grabe en el local una vez al mes.",
+    "Agentes inmobiliarios, restaurantes y servicios locales en Broward y Miami-Dade.",
+  ],
+  scopingQuestions: [
+    "¿En qué plataformas publicas hoy y cuál importa más?",
+    "¿Puedes grabar 1 a 2 horas al mes con tu teléfono, o necesitas que grabemos?",
+    "¿Tus clientes leen en español, en inglés o en ambos?",
+    "¿Quieres sumar anuncios pagados o el manejo completo de mensajes?",
+  ],
+  projectFit:
+    "Para ver trabajo real, revisa el [caso de DuPont International Realty](/es/casos-de-estudio/dupont-ai-commercial), una inmobiliaria del sur de Florida cuyas redes maneja Esteban, y las campañas de redes de [Portosole](/es/casos-de-estudio/portosole) y [Juanchis Burguer](/es/casos-de-estudio/juanchis-burguer). Si solo necesitas la edición de tus clips, mira el [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale). La versión en inglés está en [Social Media Management Fort Lauderdale & Miami](/services/social-media-management-fort-lauderdale-miami).",
+  sections: [
+    {
+      heading: "¿Cuál es la diferencia entre los dos planes mensuales?",
+      paragraphs: [
+        `Quién graba. Con el plan de ${ES_SOCIAL_YOU} al mes grabas 1 a 2 horas al mes con tu teléfono, y Esteban Moreno Media escribe, edita y publica. Con el plan desde ${ES_SOCIAL_WE} al mes, Esteban va a tu negocio para una sesión de grabación al mes, de hasta ${ES_SOCIAL_SESSION} horas y hasta 2 lugares en Broward o Miami-Dade. Ambos entregan ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas.`,
+        `Si solo quieres el plan, el calendario y los videos editados para publicarlos tú, el paquete Crecimiento parte desde ${esGrowthFrom} al mes y no incluye la publicación.`,
+      ],
+    },
+    {
+      heading: "¿Qué no está incluido y cuánto cuesta sumarlo?",
+      paragraphs: [
+        `Los anuncios pagados y el manejo completo de mensajes son extras. La gestión de anuncios de Facebook e Instagram cuesta ${ES_SOCIAL_ADS} al mes, y el presupuesto de anuncios se paga a Meta, no a nosotros. El manejo completo de mensajes, que responde comentarios y mensajes en todas las plataformas de lunes a viernes en 1 día hábil, cuesta ${ES_SOCIAL_INBOX} al mes. Lo que no esté escrito en el plan se cotiza antes de empezar.`,
+      ],
+    },
+    {
+      heading: "¿Cómo se empieza?",
+      paragraphs: [
+        `Con una llamada de descubrimiento de ${ES_SOCIAL_T.discoveryCallMinutes} minutos, sin costo, y luego una cotización escrita. Para empezar se paga el ${ES_SOCIAL_T.depositPercentOfFirstMonth}% del primer mes por adelantado, que forma parte del mes uno. Los planes empiezan con ${ES_SOCIAL_T.startMonths} meses y después siguen mes a mes, con ${ES_SOCIAL_T.cancelNoticeDays} días de aviso para terminar.`,
+      ],
+    },
+    {
+      heading: "¿A quién le maneja las redes Esteban Moreno Media?",
+      paragraphs: [
+        `DuPont International Realty, una inmobiliaria del sur de Florida, es un cliente cuyas redes maneja Esteban; su Reel del jet ski hecho con IA tuvo 3,157 vistas en Instagram, 2,071 cuentas alcanzadas y 25 compartidos en la cuenta de DuPont (Metricool, leído el 26 de noviembre de 2026). El perfil público de Google Business tiene ${googleReviewSnapshot.reviewCount} reseñas con ${String(googleReviewSnapshot.rating).replace(".", ",")} de calificación.`,
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "¿Cuánto cuesta el manejo de redes sociales en Miami?",
+      answer: `Con Esteban Moreno Media, desde ${ES_SOCIAL_YOU} al mes si grabas tú con el teléfono, o desde ${ES_SOCIAL_WE} al mes si Esteban graba una sesión al mes. Ambos incluyen ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas.`,
+    },
+    {
+      question: "¿Graban en mi negocio?",
+      answer: `Sí, con el plan desde ${ES_SOCIAL_WE} al mes: una sesión al mes, de hasta ${ES_SOCIAL_SESSION} horas y hasta 2 lugares en Broward o Miami-Dade.`,
+    },
+    {
+      question: "¿Hay contrato?",
+      answer: `Los planes empiezan con ${ES_SOCIAL_T.startMonths} meses y luego siguen mes a mes con ${ES_SOCIAL_T.cancelNoticeDays} días de aviso. Se paga el ${ES_SOCIAL_T.depositPercentOfFirstMonth}% del primer mes por adelantado, que forma parte del mes uno.`,
+    },
+    {
+      question: "¿Cuántas rondas de cambios incluye?",
+      answer: `Una ronda de cambios por video y publicación. Envía todos los cambios juntos en una lista; una ronda extra cuesta ${ES_SOCIAL_EXTRA_ROUND}.`,
+    },
+    {
+      question: "¿También manejan anuncios pagados?",
+      answer: `Como extra: la gestión de anuncios de Facebook e Instagram cuesta ${ES_SOCIAL_ADS} al mes, y el presupuesto se paga directamente a Meta.`,
+    },
+  ],
+};
+
 export const spanishNichePages: SpanishNichePage[] = [
+  socialMediaManagementEs,
   {
     slug: "edicion-de-video-para-creadores-de-comida-y-lugares-miami",
     title: "Creadores de comida y lugares",
@@ -2328,14 +2429,14 @@ export const spanishNichePages: SpanishNichePage[] = [
     slug: "editor-de-video-corto-para-redes-miami",
     title: "Editor de video corto para redes en Miami",
     metadataTitle: `Editor de Videos Cortos Miami | ${usd(SHORT_FORM.perVideoFrom)}`,
-    description: `Editor de videos cortos en Miami-Dade para Reels, TikTok y Shorts con tus propios clips. Atención en español y subtítulos legibles, desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+    description: `Editor de videos cortos en Miami: envías tus clips y recibes Reels, TikToks y Shorts con subtítulos legibles, en español. Edición remota desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     eyebrow: "Video Corto / Reels",
     updated: "2026-10-08",
     sectionsDisclosure: "Videos cortos, YouTube y anuncios UGC: costo, grabar con el celular y contacto",
     sectionsDestinations: "Formato y zonas seguras, edición remota, YouTube largo, anuncios UGC, estudio vs freelance, grabar con el celular, precios en Miami y cómo contactar a Esteban",
-    h1: "Edición de Reels, TikToks y YouTube Shorts.",
+    h1: "Editor de videos cortos en Miami para Reels, TikToks y YouTube Shorts.",
     lead:
-      "Editamos videos verticales en formato 9:16 con cortes dinámicos, subtítulos legibles y ritmos que mantienen la retención de audiencia.",
+      `Si ya tienes clips, envíalos para convertirlos en Reels, TikToks o YouTube Shorts con subtítulos legibles y una meta clara. La edición remota en español empieza desde ${usd(SHORT_FORM.perVideoFrom)} por video; la grabación nueva se cotiza por separado cuando hace falta.`,
     keyword: "editor de video corto",
     location: "Miami-Dade / Broward / Remote",
     availability: "confirmed",
@@ -2435,6 +2536,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     lead:
       "Esteban edita video de forma remota para negocios y marcas de Miami-Dade. Su idioma principal de trabajo es el español, con inglés fluido para proyectos bilingües. Puedes enviar material existente o consultar producción en locación de forma selectiva.",
     keyword: "editor de video Miami",
+    answerQuestion: miamiEditorAnswer("editor-de-video-miami").question,
+    answerFirst: miamiEditorAnswer("editor-de-video-miami").answer,
     location: "Miami-Dade / Remoto",
     availability: "confirmed",
     icon: Scissors,
@@ -2471,7 +2574,7 @@ export const spanishNichePages: SpanishNichePage[] = [
         heading: "¿Qué tipos de video edita Esteban para negocios de Miami?",
         paragraphs: [
           "La oferta de postproducción cubre los principales formatos que utilizan los negocios para promocionarse y vender. Para redes sociales verticales, editamos contenido corto como [editor de reels Miami](/es/editor-de-reels-miami), opciones en Broward como [editor de reels Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) y el servicio general de [editor de video corto para redes en Miami](/es/editor-de-video-corto-para-redes-miami).",
-          "Para canales horizontales y plataformas de contenido largo, ofrecemos edición de video para YouTube y creativos publicitarios tipo [editor de video UGC](/es/editor-de-video-ugc-para-ecommerce). Cada tipo de video se edita con el ritmo, formato y llamadas a la acción adecuados para su canal.",
+          "Para canales horizontales y plataformas de contenido largo, ofrecemos edición de video para YouTube (consulta al [editor de YouTube en Miami](/es/servicio-de-edicion-de-video-para-youtube-miami)) y creativos publicitarios tipo [editor de video UGC](/es/editor-de-video-ugc-para-ecommerce). Cada tipo de video se edita con el ritmo, formato y llamadas a la acción adecuados para su canal.",
         ],
       },
       {
@@ -2593,7 +2696,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     h1: "Producción de video y contenido comercial en Doral.",
     lead:
       "Ofrecemos servicios de producción, videografía corporativa y edición remota para distribuidores, agencias de logística y marcas comerciales en Doral, dentro de nuestras [áreas de servicio de edición y producción de video](/es/areas).",
-    answerFirst: `La producción de video B2B en Doral cubre presentaciones comerciales, recorridos de instalaciones y videos de producto para distribuidores, logística y marcas. Esteban Moreno Media tiene base en Fort Lauderdale y atiende Doral y Miami-Dade como negocio de área de servicio, sin estudio abierto al público. La grabación se realiza en tu instalación de Doral cuando el proyecto necesita imágenes nuevas; los días completos de producción parten desde ${esLocalFrom}. Si ya existe material útil, la edición se hace a distancia desde Fort Lauderdale y parte desde ${esStarterFrom} por video con el paquete Arranque. Antes de grabar, se confirma por escrito la ubicación, el acceso, las versiones finales y cualquier traslado. La atención es en español primero, con inglés fluido disponible.`,
+    answerFirst: buyerQuestion("doral-spanish-videographer", "es").answer,
+    answerQuestion: buyerQuestion("doral-spanish-videographer", "es").question,
     keyword: "producción de video en Doral",
     location: "Doral / Miami-Dade",
     availability: "confirmed",
@@ -6012,10 +6116,12 @@ export const spanishNichePages: SpanishNichePage[] = [
     metadataTitle: `Editor de YouTube en Miami | ${usd(PRICING_BANDS.youtube.baseMin)}`,
     description: `Editor de YouTube en Miami para videos largos: entrevistas, tutoriales y podcasts con capítulos y sonido limpio. Desde ${usd(PRICING_BANDS.youtube.baseMin)} por video, en español.`,
     eyebrow: "YouTube / Creadores y Marcas",
-    h1: "Edición de video profesional para canales de YouTube.",
+    h1: "Editor de YouTube en Miami: edición de video profesional para tu canal.",
     lead:
       "Si buscas un editor de YouTube en Miami, aumenta la retención de tus espectadores con cortes dinámicos, superposiciones gráficas y capítulos marcados.",
     keyword: "servicio de edición de video para YouTube en Miami",
+    answerQuestion: miamiEditorAnswer("editor-de-youtube-miami").question,
+    answerFirst: miamiEditorAnswer("editor-de-youtube-miami").answer,
     location: "Miami-Dade / Broward",
     availability: "confirmed",
     icon: Video,
@@ -6028,7 +6134,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       "¿Cuentas con gráficos de miniatura o deseas su diseño?",
     ],
     projectFit:
-      "Optimización de ritmo para maximizar el tiempo de visualización.",
+      "Optimización de ritmo para maximizar el tiempo de visualización. Si lo que necesitas son clips verticales, mira el [editor de Reels en Miami](/es/editor-de-reels-miami); para otros formatos, el [editor de video en Miami](/es/editor-de-video-miami) cubre Reels, anuncios y comerciales.",
     faqs: [
       {
         question: "¿Incluyen diseño de capítulos y pantalla final de YouTube?",
@@ -6479,14 +6585,18 @@ export const spanishNichePages: SpanishNichePage[] = [
     // 2026-11-24: la consulta "editor de reels fort lauderdale" tiene 40 impresiones
     // en móvil (posición 75 en ES vs 8.9 en EN). El metadataTitle nombra la ciudad
     // directamente como "Editor de Reels en Fort Lauderdale" para captar esa demanda.
+    // 2026-12-03: GSC 11-03..12-01 -- "editor de video fort lauderdale" (38 impr, pos 9.6)
+    // was answered by the homepage and by no Spanish Fort Lauderdale page. This page
+    // is now its owner too: the title is capped at 60 chars with the brand, so
+    // "editor de video" lives in the description, lead, answer block and H2.
     metadataTitle: "Editor de Reels en Fort Lauderdale",
     description:
-      `Edición de videos cortos y Reels en Fort Lauderdale con tus clips: subtítulos legibles para TikTok, Shorts e Instagram. Desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+      `Edición de video y Reels en Fort Lauderdale: editor de videos cortos con tus clips, subtítulos legibles para TikTok, Shorts e Instagram. Desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     eyebrow: "Video y Reels / TikTok / Shorts",
     h1: "Editor de Reels y videos cortos en Fort Lauderdale para convertir tus clips en videos claros.",
     lead:
       "Si buscas un editor de Reels, un editor de videos cortos o un editor de video en Fort Lauderdale y ya tienes clips, empieza con tres cosas: archivos originales, una idea por video y la red donde vas a publicar. En esta página están los pasos para editar videos cortos a distancia desde Broward en español primero; la grabación local se cotiza por proyecto cuando hace falta material nuevo.",
-    answerFirst: `Esteban Moreno Media ofrece edición de Instagram Reels para negocios en Fort Lauderdale. Si buscas un editor de videos cortos en Fort Lauderdale, Esteban edita con los archivos originales que ya tienes, una idea por video y la red donde vas a publicar; los convierte en Reels, TikToks o Shorts con subtítulos dentro de las zonas seguras y una acción clara al final. La edición es remota y la conversación es en español primero, con inglés fluido disponible. El paquete Arranque parte desde ${esStarterFrom} por video y cada proyecto recibe una cotización escrita. Cuando los clips todavía no muestran la oferta, una grabación local en South Florida se define y cotiza por separado; no se asume dentro de la edición. Así el alcance, las versiones y la fecha de entrega quedan claros antes de empezar.`,
+    answerFirst: `Esteban Moreno Media ofrece edición de Instagram Reels para negocios en Fort Lauderdale. Como editor de video en Fort Lauderdale, trabaja con tus clips y no con material de archivo. Si buscas un editor de videos cortos en Fort Lauderdale, Esteban edita con los archivos originales que ya tienes, una idea por video y la red donde vas a publicar; los convierte en Reels, TikToks o Shorts con subtítulos dentro de las zonas seguras y una acción clara al final. La edición es remota y la conversación es en español primero, con inglés fluido disponible. El paquete Arranque parte desde ${esStarterFrom} por video y cada proyecto recibe una cotización escrita. Cuando los clips todavía no muestran la oferta, una grabación local en South Florida se define y cotiza por separado; no se asume dentro de la edición. Así el alcance, las versiones y la fecha de entrega quedan claros antes de empezar.`,
     keyword: "editor de video en Fort Lauderdale",
     location: "Fort Lauderdale / Broward County",
     availability: "confirmed",
@@ -6513,6 +6623,14 @@ export const spanishNichePages: SpanishNichePage[] = [
         paragraphs: [
           `Esteban Moreno Media es un editor de Reels en Fort Lauderdale: tiene aquí su base y atiende en español primero, con inglés fluido para proyectos bilingües. Si buscas un editor de Reels cerca de mí desde Broward, la distancia importa menos de lo que parece, porque la edición es remota: envías los clips del teléfono por un enlace y recibes el Reel con subtítulos, ritmo y formato 9:16, sin visita. La edición de Reels parte del paquete Arranque, ${esShortForm}.`,
           `La cercanía sí cuenta cuando hace falta grabar en tu negocio. La grabación en locación es un servicio pagado, ${filmingPriceText("es")}, con alcance y cotización por proyecto, y un día de producción completo en tu negocio va ${priceSentence("es", "presencia-local").toLowerCase()}. Si tu negocio está en Miami-Dade, el [editor de Reels en Miami](/es/editor-de-reels-miami) explica lo mismo para esa zona.`,
+        ],
+      },
+      {
+        // 2026-12-03: owner of "editor de video fort lauderdale" (38 impr, pos 9.6,
+        // 0 clicks, served by the homepage) and "editor de reels fort lauderdale".
+        heading: "¿Quién es un buen editor de video en Fort Lauderdale?",
+        paragraphs: [
+          `Esteban Moreno Media es un editor de video y de Reels en Fort Lauderdale: un estudio pequeño enfocado en IA que dirige Esteban Moreno desde Fort Lauderdale, con atención en español primero e inglés fluido. Si buscas un editor de video en Fort Lauderdale para el material que ya grabaste, envías los clips y Esteban los edita en Reels, TikToks y Shorts con subtítulos legibles, una idea por video y una sola acción al final. La edición parte del paquete Arranque desde ${esStarterFrom} por video, con cotización escrita antes de empezar, y es remota: no hace falta agendar una visita. La grabación en Broward se cotiza aparte, solo cuando todavía no existe el material. El perfil público de Google Business tiene ${googleReviewSnapshot.reviewCount} reseñas con ${String(googleReviewSnapshot.rating).replace(".", ",")} de calificación, que puedes leer antes de escribir y que aparecen más abajo en esta página.`,
         ],
       },
       {
@@ -6584,13 +6702,13 @@ export const spanishNichePages: SpanishNichePage[] = [
   {
     slug: "editor-de-reels-miami",
     title: "Editor de Reels en Miami",
-    metadataTitle: "Editor de Reels Miami: clips claros",
+    metadataTitle: `Editor de Reels Miami | desde ${usd(SHORT_FORM.perVideoFrom)}`,
     description:
-      "Edición de Reels, TikTok y Shorts para negocios de Miami-Dade que necesitan piezas claras, subtituladas y listas para publicar.",
+      `Edición de Reels en Miami, en español: envías tus clips y recibes Reels subtitulados, listos para publicar. Edición remota para Miami-Dade desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     eyebrow: "Miami / video corto",
-    h1: "Editor de Reels en Miami para convertir tus clips en videos claros.",
+    h1: "Editor de Reels Miami: tus clips, editados y subtitulados.",
     lead:
-      "Un editor de Reels en Miami convierte tus clips originales en videos cortos, claros y subtitulados para publicar o dar una respuesta rápida en redes. Esteban edita material existente de forma remota; si necesitas grabación en Miami-Dade, ese alcance se revisa proyecto por proyecto.",
+      `Esteban Moreno Media es un editor de Reels en Miami que trabaja en español: envías tus clips originales y recibes Reels subtitulados, en formato vertical 9:16, desde ${usd(SHORT_FORM.perVideoFrom)} por video. La edición es remota; si necesitas grabación en Miami-Dade, ese alcance se revisa proyecto por proyecto.`,
     keyword: "editor de reels Miami",
     location: "Miami-Dade / Remote",
     availability: "confirmed",
@@ -6610,6 +6728,12 @@ export const spanishNichePages: SpanishNichePage[] = [
     projectFit:
       "Esta página complementa [Reels para negocios en Miami](/es/reels-para-negocios-miami) y la ruta en inglés [Reels Editor Miami](/services/reels-editor-miami).",
     sections: [
+      {
+        heading: "¿Dónde encuentro un editor de Reels en Miami que trabaje en español?",
+        paragraphs: [
+          `Esteban Moreno Media edita Reels para negocios de Miami-Dade en español, con inglés fluido para proyectos bilingües. El proceso es simple: compartes los clips originales en una carpeta, escribes una línea sobre la oferta de cada video y la plataforma donde se publicará, y recibes un Reel vertical con cortes limpios, subtítulos dentro de la zona segura y un cierre con una sola acción, como escribir por WhatsApp o reservar. El paquete Arranque cuesta desde ${usd(SHORT_FORM.perVideoFrom)} por video; si publicas cada semana, el plan es ${esWeekly}. Antes de editar recibes una cotización por escrito con la ronda de cambios incluida. Si tu proyecto incluye TikTok, Shorts o YouTube, la página de [editor de videos cortos en Miami](/es/editor-de-video-corto-para-redes-miami) compara las opciones.`,
+        ],
+      },
       {
         heading: "¿Qué diferencia un Reel de Miami de un video genérico?",
         paragraphs: [
@@ -6850,13 +6974,14 @@ export const spanishNichePages: SpanishNichePage[] = [
     // gl=us) "contratar editor de videos", "contratar editor de videos para
     // instagram", "contratar editor de videos online", "editor de video remoto".
     slug: "contratar-editor-de-video-remoto",
-    title: "Contratar un editor de video remoto",
-    metadataTitle: "Contratar a Quien Edite mis Videos",
+    title: "Contratar un editor remoto para videos listos para publicar",
+    metadataTitle: "Editor Remoto: Videos Listos",
     description:
-      "¿Buscas contratar a alguien que edite mis videos? Esteban Moreno Media edita a distancia Reels, YouTube, anuncios y video bilingüe desde el sur de Florida.",
+      "¿Buscas contratar a alguien que edite mis videos? Envía tus archivos originales y recibe Reels, YouTube, anuncios o clips listos para publicar.",
     eyebrow: "Edición de video remota",
-    h1: "Contrata un editor de video remoto para Reels, YouTube, anuncios y videos de tu negocio.",
-    lead: buyerQuestion("remote-bilingual-editing", "es").lead,
+    h1: "Contrata un editor de video remoto y recibe tus videos listos para publicar.",
+    lead:
+      "Si tu negocio ya grabó el material, puedes enviarlo a Esteban Moreno Media y recibir por enlace Reels, Shorts, videos de YouTube, anuncios o clips para tu sitio listos para publicar. Subes los archivos originales y los materiales de marca a Google Drive o Dropbox; la edición se coordina en español primero, con inglés fluido.",
     keyword: "contratar editor de video remoto",
     location: "Remoto / sur de Florida",
     availability: "confirmed",
@@ -6897,12 +7022,24 @@ export const spanishNichePages: SpanishNichePage[] = [
           "Revisa en un solo lugar",
         ],
       },
+      {
+        heading: "¿Edición remota o grabación nueva?",
+        paragraphs: [
+          "La edición remota encaja cuando ya tienes clips de teléfono o cámara y necesitas ordenarlos para la plataforma donde se van a publicar. En ese caso, comparte los archivos originales, indica qué tomas no pueden faltar y define el objetivo antes de pedir una cotización. La [guía de entrega para edición remota](/es/guias/entrega-para-edicion-remota-de-video) explica cómo preparar ese traspaso.",
+          "Si el material que tienes no muestra lo que necesitas comunicar, la pregunta ya no es solo de edición: puede requerir una grabación definida por separado. La [guía de editor de video vs. videógrafo](/es/guias/editor-de-video-vs-videografo) ayuda a distinguir cuándo aprovechar archivos existentes y cuándo planear una captura nueva.",
+        ],
+        bullets: [
+          "Edición remota: ya tienes archivos originales y una meta clara para el video",
+          "Grabación nueva: faltan las tomas necesarias para comunicar esa meta",
+          "En ambos casos: confirma entregables, formatos, revisión y fecha antes de empezar",
+        ],
+      },
     ],
     faqs: [
       {
-        question: "¿Cuál es el mejor editor de video remoto para creadores?",
+        question: "¿Qué necesito enviar para recibir una cotización de edición remota?",
         answer:
-          `Para creadores que graban con su celular o cámara y necesitan publicar constantemente sin perder horas editando, el mejor editor de video remoto es un profesional independiente que entienda ritmo, ganchos visuales, subtítulos en zonas seguras y formatos verticales. Esteban Moreno Media ofrece edición remota directa para creadores desde ${usd(SHORT_FORM.perVideoFrom)} por video con el paquete Arranque, o planes semanales con entregas en 24 a 48 horas.`,
+          "Envía la meta del video, la plataforma donde se publicará, una carpeta con los archivos originales, los clips que no pueden faltar, las referencias o materiales de marca, la fecha ideal y una persona responsable de los comentarios. Con esa información se puede definir el alcance por escrito antes de editar.",
       },
       {
         question: "¿Qué material puede editar Esteban a distancia?",
@@ -7561,6 +7698,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     h1: "Cobertura de video para Art Basel y Miami Art Week.",
     lead:
       "Cinematografía sobria y fiel al color para galerías de arte, activaciones de marcas de lujo, charlas de artistas y recepciones privadas en Miami.",
+    answerFirst: buyerQuestion("art-basel-brand-content", "es").answer,
+    answerQuestion: buyerQuestion("art-basel-brand-content", "es").question,
     keyword: "cobertura de video Art Basel Miami Art Week",
     location: "Miami Beach / Wynwood / Miami Design District",
     availability: "confirmed",
@@ -9307,6 +9446,7 @@ const webAiServiceHreflang = Object.fromEntries(
     [
       ["/services/ai-chatbot-for-small-business", "/es/chatbot-con-ia-para-negocios"],
       ["/services/landing-page-design", "/es/landing-page-para-negocios"],
+      ["/services/ai-coaching", "/es/coaching-de-ia"],
     ] as const
   ).flatMap(([en, es]) =>
     [en, es].map((path) => [path, { "en-US": en, "es-US": es, "x-default": en }] as const),
@@ -10177,6 +10317,16 @@ const DRONE_FTL_EN = "/services/drone-videography-fort-lauderdale";
 const DRONE_FTL_ES = "/es/videografia-con-dron-fort-lauderdale";
 languageAlternatesRaw[DRONE_FTL_EN] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
 languageAlternatesRaw[DRONE_FTL_ES] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
+
+const SOCIAL_EN = "/services/social-media-management-fort-lauderdale-miami";
+const SOCIAL_ES = "/es/manejo-de-redes-sociales-fort-lauderdale-miami";
+languageAlternatesRaw[SOCIAL_EN] = { "en-US": SOCIAL_EN, "es-US": SOCIAL_ES, "x-default": SOCIAL_EN };
+languageAlternatesRaw[SOCIAL_ES] = { "en-US": SOCIAL_EN, "es-US": SOCIAL_ES, "x-default": SOCIAL_EN };
+
+const PARTNER_EN = "/services/monthly-video-partner-south-florida";
+const PARTNER_ES = "/es/socio-de-video-mensual-sur-de-florida";
+languageAlternatesRaw[PARTNER_EN] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, "x-default": PARTNER_EN };
+languageAlternatesRaw[PARTNER_ES] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, "x-default": PARTNER_EN };
 
 export const languageAlternates: Record<string, Record<string, string>> =
   Object.fromEntries(

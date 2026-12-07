@@ -103,7 +103,7 @@ describe("zero-jargon hire wording", () => {
 
   it("ES page names 'contratar a alguien que edite mis videos' in title and a section", () => {
     const page = getSpanishNichePage("contratar-editor-de-video-remoto")!;
-    expect(page.metadataTitle).toBe("Contratar a Quien Edite mis Videos");
+    expect(page.metadataTitle).toBe("Editor Remoto: Videos Listos");
     expect(page.description).toMatch(/contratar a alguien que edite mis videos/i);
     expect(page.sections!.map((s) => s.heading)).toContain("¿Quieres contratar a alguien que edite tus videos?");
     expect(page.sectionsHeading).toBe("¿Cómo contratar a alguien que edite mis videos?");
