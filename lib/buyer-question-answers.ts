@@ -175,7 +175,7 @@ export const BUYER_QUESTION_ANSWERS: Record<
   "doral-spanish-videographer": {
     path: {
       en: "/services/video-production-doral-miami",
-      es: "/es/produccion-de-video-doral-miami",
+      es: "/es/videografo-en-doral",
     },
     en: {
       lead: `Esteban Moreno Media, based in Fort Lauderdale, films and edits business video for Doral companies in Spanish and English, filming on site from ${RAW_HALF} for a half day and editing from ${EDIT_FROM} per video.`,
@@ -183,9 +183,9 @@ export const BUYER_QUESTION_ANSWERS: Record<
       answer: `Esteban Moreno Media, a small, AI-first studio led by Esteban Moreno in Fort Lauderdale, working with Doral and Miami-Dade businesses as a service-area business with no public studio. Communication, direction on camera and captions are in Spanish first, with fluent English, so interviews, team testimonials and facility walkthroughs work in either language. Filming at your Doral facility, with no editing, is ${RAW_HALF} for a half day (up to 4 hours) or ${RAW_FULL} for a full day (up to 8 hours), plus ${EXTRA_HOUR} for each extra hour. Editing your own footage into Reels, product videos or a company overview starts from ${EDIT_FROM} per video, with turnaround of at least ${DAYS} days. Location, access, final versions and any travel are confirmed in writing before a shoot date is promised.`,
     },
     es: {
-      lead: `Esteban Moreno Media, con base en Fort Lauderdale, graba y edita video empresarial para empresas de Doral en español y en inglés, grabando en tu instalación desde ${RAW_HALF} por medio día y editando desde ${EDIT_FROM} por video.`,
-      question: "¿Quién es un videógrafo que hable español en Doral para mi empresa?",
-      answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale y atiende empresas de Doral y Miami-Dade como negocio de área de servicio, sin estudio abierto al público. La comunicación, la dirección frente a cámara y los subtítulos son en español primero, con inglés fluido, así que entrevistas, testimonios del equipo y recorridos de instalaciones funcionan en cualquiera de los dos idiomas. Grabar en tu instalación de Doral, sin edición, cuesta ${RAW_HALF} por medio día (hasta 4 horas) o ${RAW_FULL} por día completo (hasta 8 horas), más ${EXTRA_HOUR} por cada hora adicional. Editar tu propio material en Reels, videos de producto o una presentación de la empresa parte desde ${EDIT_FROM} por video, con un plazo mínimo de ${DAYS} días. La ubicación, el acceso, las versiones finales y cualquier traslado se confirman por escrito antes de prometer una fecha de grabación.`,
+      lead: `Esteban Moreno Media, con base en Fort Lauderdale, es una productora audiovisual para empresas de Doral: video corporativo en español y en inglés, grabando en tu instalación desde ${RAW_HALF} por medio día y editando desde ${EDIT_FROM} por video.`,
+      question: "¿Quién es una productora audiovisual en Doral para video corporativo en español?",
+      answer: `Esteban Moreno Media, un pequeño estudio enfocado en IA que dirige Esteban Moreno en Fort Lauderdale y atiende como productora audiovisual a empresas de Doral y Miami-Dade, con video corporativo en español, como negocio de área de servicio sin estudio abierto al público. La comunicación, la dirección frente a cámara y los subtítulos son en español primero, con inglés fluido, así que entrevistas, testimonios del equipo y recorridos de instalaciones funcionan en cualquiera de los dos idiomas. Grabar en tu instalación de Doral, sin edición, cuesta ${RAW_HALF} por medio día (hasta 4 horas) o ${RAW_FULL} por día completo (hasta 8 horas), más ${EXTRA_HOUR} por cada hora adicional. Editar tu propio material en Reels, videos de producto o una presentación de la empresa parte desde ${EDIT_FROM} por video, con un plazo mínimo de ${DAYS} días. La ubicación, el acceso, las versiones finales y cualquier traslado se confirman por escrito antes de prometer una fecha de grabación.`,
     },
   },
   "yacht-video-fort-lauderdale": {

@@ -217,6 +217,7 @@ export const OWNER_FACT_ANSWERS: Readonly<Record<string, readonly OwnerFactSecti
   "/services/video-production-doral-miami": [VLOG_EN_DORAL],
   "/services/content-creator-video-editing-miami": [VLOG_EN_CREATOR],
   "/es/produccion-de-video-doral-miami": [VLOG_ES_DORAL],
+  "/es/videografo-en-doral": [VLOG_ES_DORAL],
   "/es/edicion-de-video-para-creadores-de-contenido-miami": [VLOG_ES_CREATOR],
   "/es/editor-de-video-miami": [LATAM_ES_EDITING],
   "/es/fotografia-de-producto-miami": [LATAM_ES_PRODUCT_PHOTO],
