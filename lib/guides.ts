@@ -5344,6 +5344,24 @@ const supportLinks: Record<GuideLocale, readonly GuideSupportLink[]> = {
       description:
         "Ask about a video-editing project and what information is needed to evaluate it.",
     },
+    {
+      href: "/how-many-words-is-a-10-minute-video",
+      label: "Words per minute calculator",
+      description:
+        "Free tool: turn a video length into a script word count, or a script into a running time.",
+    },
+    {
+      href: "/youtube-thumbnail-size",
+      label: "YouTube thumbnail size",
+      description:
+        "Free answer page with the thumbnail size, file limit and format YouTube Help lists.",
+    },
+    {
+      href: "/video-file-size-and-upload-time-calculator",
+      label: "File size and upload time calculator",
+      description:
+        "Free tool: estimate how big an export will be and how long the upload will take.",
+    },
   ],
   es: [
     {
@@ -5381,6 +5399,24 @@ const supportLinks: Record<GuideLocale, readonly GuideSupportLink[]> = {
       label: "Compartir el brief de un proyecto",
       description:
         "Pregunta por un proyecto de edición y qué información se necesita para evaluarlo en español.",
+    },
+    {
+      href: "/es/cuantas-palabras-son-10-minutos-de-video",
+      label: "Calculadora de palabras por minuto",
+      description:
+        "Herramienta gratis: convierte la duración de un video en palabras de guion, o un guion en minutos.",
+    },
+    {
+      href: "/es/tamano-de-miniatura-de-youtube",
+      label: "Tamaño de miniatura de YouTube",
+      description:
+        "Página gratis con el tamaño, el peso máximo y el formato que indica la Ayuda de YouTube.",
+    },
+    {
+      href: "/es/calculadora-de-tamano-y-tiempo-de-subida-de-video",
+      label: "Calculadora de tamaño y tiempo de subida",
+      description:
+        "Herramienta gratis: estima cuánto pesará tu exportación y cuánto tardará en subir.",
     },
   ],
 };
