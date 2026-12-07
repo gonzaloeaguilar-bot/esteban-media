@@ -81,6 +81,15 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/edicion-podcast-video",
   "https://estebanmorenomedia.com/es/edicion-video-iglesias",
   "https://estebanmorenomedia.com/es/video-resumen-de-conferencias",
+  // Small-business lane pages (2026-12-07); recheck 2027-01-06.
+  "https://estebanmorenomedia.com/services/monthly-video-content-small-business-south-florida",
+  "https://estebanmorenomedia.com/services/ai-video-content-small-business-miami",
+  "https://estebanmorenomedia.com/services/real-footage-and-ai-video-prices",
+  "https://estebanmorenomedia.com/services/edit-my-phone-videos-and-what-to-film-next",
+  "https://estebanmorenomedia.com/es/contenido-de-video-mensual-para-negocios-sur-de-florida",
+  "https://estebanmorenomedia.com/es/contenido-de-video-con-ia-para-negocios-miami",
+  "https://estebanmorenomedia.com/es/video-real-y-con-ia-precios",
+  "https://estebanmorenomedia.com/es/editar-mis-videos-del-celular-que-grabar",
   // Social media management owner pair (2026-12-06); recheck 2027-01-06.
   "https://estebanmorenomedia.com/services/social-media-management-fort-lauderdale-miami",
   "https://estebanmorenomedia.com/es/manejo-de-redes-sociales-fort-lauderdale-miami",

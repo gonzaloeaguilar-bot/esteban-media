@@ -1,0 +1,108 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+
+import sitemap from "@/app/sitemap";
+import {
+  SMB_FIGURES as S,
+  SMB_LANE_EN_PATHS,
+  SMB_LANE_ES_PATHS,
+  SMB_LANE_PAIRS,
+  smbEnPages,
+  smbEsPages,
+} from "@/lib/smb-lane-pages";
+import { languageAlternates, spanishNichePages } from "@/lib/spanish-site";
+
+/**
+ * Small-business lane pages (2026-12-07). Answer first, prices only from
+ * lib/pricing.ts, citable sections of 100-180 words, depth folded in the
+ * served HTML, no forbidden wording.
+ */
+const words = (t: string) => t.trim().split(/\s+/).length;
+const all = JSON.stringify([smbEnPages, smbEsPages]);
+
+describe("small-business lane pages", () => {
+  it("are in the sitemap once each, paired EN and ES, with hreflang", () => {
+    const urls = sitemap().map((e) => e.url);
+    for (const p of [...SMB_LANE_EN_PATHS, ...SMB_LANE_ES_PATHS]) {
+      expect(urls.filter((u) => u.endsWith(p)), p).toHaveLength(1);
+    }
+    expect(SMB_LANE_EN_PATHS).toHaveLength(4);
+    for (const [en, es] of Object.entries(SMB_LANE_PAIRS)) {
+      expect(languageAlternates[en]).toMatchObject({ "en-US": en, "es-US": es });
+      expect(languageAlternates[es]).toMatchObject({ "en-US": en, "es-US": es });
+    }
+  });
+
+  it("registers every Spanish page as a niche page", () => {
+    for (const p of smbEsPages) expect(spanishNichePages.find((n) => n.slug === p.slug), p.slug).toBeDefined();
+  });
+
+  it("opens with the answer and a price (EN and ES)", () => {
+    for (const p of smbEnPages) {
+      expect(p.answerQuestion.endsWith("?"), p.path).toBe(true);
+      expect(p.answerFirst, p.path).toContain("$");
+      expect(words(p.answerFirst), p.path).toBeLessThanOrEqual(130);
+      expect(p.h1, p.path).toContain("$");
+    }
+    for (const p of smbEsPages) {
+      expect(p.answerFirst, p.slug).toContain("$");
+      expect(words(p.answerFirst), p.slug).toBeLessThanOrEqual(130);
+    }
+  });
+
+  it("keeps every citable section between 100 and 180 words, one question each", () => {
+    for (const p of smbEnPages) {
+      for (const s of p.depth) {
+        expect(s.question.endsWith("?"), s.question).toBe(true);
+        const n = words(s.body);
+        expect(n, `${p.path} :: ${s.question}`).toBeGreaterThanOrEqual(100);
+        expect(n, `${p.path} :: ${s.question}`).toBeLessThanOrEqual(180);
+      }
+    }
+    for (const p of smbEsPages) {
+      for (const s of p.sections) {
+        expect(s.heading.startsWith("¿") && s.heading.endsWith("?"), s.heading).toBe(true);
+        const n = words(s.paragraphs.join(" "));
+        expect(n, `${p.slug} :: ${s.heading}`).toBeGreaterThanOrEqual(100);
+        expect(n, `${p.slug} :: ${s.heading}`).toBeLessThanOrEqual(180);
+      }
+    }
+  });
+
+  it("never hard-codes a price: every dollar figure comes from lib/pricing.ts", () => {
+    const src = readFileSync("lib/smb-lane-pages.ts", "utf8");
+    expect(src.match(/\$\d/g) ?? [], "literal $<digit> in source").toEqual([]);
+    expect(S.from).toBe("$100");
+    expect(S.growth).toBe("$950");
+    expect(S.youFilm).toBe("$1,000");
+    expect(S.weFilm).toBe("$1,600");
+    expect(S.aiFrom).toBe("$350");
+  });
+
+  it("avoids forbidden wording and unbackable claims", () => {
+    const en = JSON.stringify(smbEnPages);
+    const es = JSON.stringify(smbEsPages);
+    expect(en).not.toMatch(/\bsolo\b|one-person|one person|freelancer|spanish first/i);
+    expect(es).not.toMatch(/un solo (hombre|editor)|una sola persona|freelance|español primero/i);
+    expect(all).not.toMatch(/drone|dron\b/i);
+    expect(all).not.toMatch(/guarantee|garantiz|#1\b|best in/i);
+  });
+
+  it("serves folded depth and a visible Updated date through the shared component", () => {
+    for (const p of smbEnPages) expect(p.dive.sections.length, p.path).toBeGreaterThanOrEqual(2);
+    for (const p of smbEsPages) expect(p.dive.sections.length, p.slug).toBeGreaterThanOrEqual(2);
+    const comp = readFileSync("components/creator-lane-page.tsx", "utf8");
+    expect(comp).toContain("ServiceDeepDive");
+    expect(comp).toContain("PageUpdated");
+    for (const p of smbEnPages) {
+      expect(readFileSync(`app/(english)${p.path}/page.tsx`, "utf8")).toContain("CreatorDiveBlock");
+    }
+  });
+
+  it("is linked from the English and Spanish services hubs", () => {
+    const en = readFileSync("app/(english)/services/page.tsx", "utf8");
+    for (const p of SMB_LANE_EN_PATHS) expect(en, p).toContain(p);
+    const es = readFileSync("app/(spanish)/es/servicios/page.tsx", "utf8");
+    for (const p of SMB_LANE_ES_PATHS) expect(es, p).toContain(p);
+  });
+});

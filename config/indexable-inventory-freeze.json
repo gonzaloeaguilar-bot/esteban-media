@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 549,
-  "approvedSitemapUrlSetSha256": "f8c3489d168ccb4b2a4005d1e8c639daaf4b320557b63b2f3eba5f78de30c485",
+  "approvedSitemapUrlCount": 557,
+  "approvedSitemapUrlSetSha256": "86b1ddae2778c6593bbe9912aeea90fb9b8825936ac7a1607da1aeb9097df50e",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1015,6 +1015,25 @@
       "followUpDate": "2027-01-06",
       "followUp": "GSC query+page and URL Inspection for the 11 URLs; re-ask the creator prompts in ChatGPT and Gemini (baseline ChatGPT named Esteban on 4 of 16 creator prompts). Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
       "note": "11 URLs (5 bilingual pairs plus one English-only page), above the default 4-URL allowance: the spec asks for the whole lane in one release; the owner can trim by removing pairs."
+    },
+    {
+          "on": "2026-12-07",
+          "url": [
+                "/services/monthly-video-content-small-business-south-florida",
+                "/services/ai-video-content-small-business-miami",
+                "/services/real-footage-and-ai-video-prices",
+                "/services/edit-my-phone-videos-and-what-to-film-next",
+                "/es/contenido-de-video-mensual-para-negocios-sur-de-florida",
+                "/es/contenido-de-video-con-ia-para-negocios-miami",
+                "/es/video-real-y-con-ia-precios",
+                "/es/editar-mis-videos-del-celular-que-grabar"
+          ],
+          "orderedBy": "Coordinating session task feat/smb-lane-pages (build the small-business lane pages from the vault clean read); not a direct owner message. Reversible by removing the routes and sitemap entries.",
+          "kind": "new small-business lane pages (monthly video content, AI-made video for owners who do not want to film, real footage plus AI with simple prices, phone-video editing with a plan for what to film next)",
+          "demandEvidence": "Search Console, live API, 2026-09-06 to 2026-12-05 (portfolio-ops scripts/gsc_query.py --site esteban --source live-api, read 2026-12-07): 145 queries, 1,377 impressions, 9 clicks; 65 content/editor/reel/production-type queries earned 846 impressions and 0 clicks, and no query uses the monthly-content, AI-for-small-business, mixed-price or phone-footage phrasing, so for these four pages the demand is an intent gap, not a Search Console signal. Intent evidence: clean ChatGPT read of 8 small-business prompts on 2026-12-07 (vault client-esteban-media wiki/esteban-smb-lane-read-2026-12-07.md, data esteban-smb-clean-read-2026-12-07.json): Esteban named on 2 of 7 clean prompts and absent on monthly content, edit-my-phone-footage and AI plus real footage in English and Spanish, while the cited winners (Moonstone, BTO Creative House, Gisteo and others) put a flat monthly price in the first screen. Every figure on the pages is read from lib/pricing.ts.",
+          "followUpDate": "2027-01-06",
+          "followUp": "GSC query+page and URL Inspection for the 8 URLs; re-ask the four small-business prompts (EN and ES) in the ChatGPT clean lane. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
+          "note": "8 URLs (4 bilingual pairs), above the default 4-URL allowance: the spec asks for the whole lane in one release; the owner can trim by removing pairs."
     }
   ],
   "pruneExecuted20261126": {

@@ -473,6 +473,7 @@ import { filmingHourlyText as survivorFilmingText } from "@/lib/pricing";
 import { SUBTITLING_PRICES } from "@/lib/pricing";
 import { RETAINER_ADD_ONS, RETAINER_TERMS, SOCIAL_RETAINERS } from "@/lib/pricing";
 import { CREATOR_LANE_PAIRS, creatorEsPages } from "@/lib/creator-lane-pages";
+import { SMB_LANE_PAIRS, smbEsPages } from "@/lib/smb-lane-pages";
 
 export type SpanishNichePage = {
   slug: string;
@@ -1357,7 +1358,7 @@ const socialMediaManagementEs: SpanishNichePage = {
 };
 
 // Creator-lane pages (2026-12-07): content lives in lib/creator-lane-pages.ts.
-const creatorLaneEs: SpanishNichePage[] = creatorEsPages.map(({ dive: _dive, ...page }) => ({
+const creatorLaneEs: SpanishNichePage[] = [...creatorEsPages, ...smbEsPages].map(({ dive: _dive, ...page }) => ({
   ...page,
   location: "Fort Lauderdale / Broward / Miami-Dade / Remoto",
   availability: "confirmed" as const,
@@ -10389,7 +10390,7 @@ languageAlternatesRaw[PARTNER_EN] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, 
 languageAlternatesRaw[PARTNER_ES] = { "en-US": PARTNER_EN, "es-US": PARTNER_ES, "x-default": PARTNER_EN };
 
 // Creator-lane pairs (2026-12-07), from lib/creator-lane-pages.ts.
-for (const [en, es] of Object.entries(CREATOR_LANE_PAIRS)) {
+for (const [en, es] of Object.entries({ ...CREATOR_LANE_PAIRS, ...SMB_LANE_PAIRS })) {
   languageAlternatesRaw[en] = { "en-US": en, "es-US": es, "x-default": en };
   languageAlternatesRaw[es] = { "en-US": en, "es-US": es, "x-default": en };
 }

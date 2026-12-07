@@ -258,6 +258,26 @@ export default function ServicesPage() {
                   detail: "Filming, a highlight recap and speaker clips for a South Florida event.",
                 },
                 {
+                  href: "/services/monthly-video-content-small-business-south-florida",
+                  title: "Get monthly video content for a small business",
+                  detail: "Flat monthly plans with the price up front. Also: AI-made video, real footage plus AI, and who edits phone videos.",
+                },
+                {
+                  href: "/services/ai-video-content-small-business-miami",
+                  title: "Get AI-made video if you do not want to film",
+                  detail: "AI commercials with no footage needed, with AI use disclosed.",
+                },
+                {
+                  href: "/services/real-footage-and-ai-video-prices",
+                  title: "See prices for real footage plus AI",
+                  detail: "One list: edits, AI add-ons, filming and monthly plans.",
+                },
+                {
+                  href: "/services/edit-my-phone-videos-and-what-to-film-next",
+                  title: "Get your phone videos edited",
+                  detail: "Edits from a short video, and a plan for what to film next.",
+                },
+                {
                   href: "/services/monthly-video-partner-south-florida",
                   title: "Hire an ongoing video partner for your company",
                   detail:
