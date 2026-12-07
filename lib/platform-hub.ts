@@ -207,7 +207,7 @@ const logGuide: PlatformGuideCopy = {
           ["Facebook", "The same Meta page says unlabelled realistic AI content can be ineligible for recommendations on Instagram and Facebook; disclose or request review.", "Confirmed", `[Meta](${META_AI_LABELS})`],
           ["TikTok", "Realistic AI-generated or significantly edited content must be labelled; unlabelled content may be removed, restricted or labelled.", "Confirmed", `[TikTok Community Guidelines](${TT_GUIDELINES})`],
           ["YouTube", "Realistic altered or synthetic content must be disclosed in YouTube Studio; repeated non-disclosure can bring removal or Partner Program suspension.", "Confirmed", `[YouTube Help](${YT_SYNTHETIC})`],
-          ["LinkedIn", "AI disclosure is recommended, not required.", "Confirmed", `[LinkedIn Help](${LI_AI})`],
+          ["LinkedIn", "LinkedIn recommends telling others if you relied heavily on AI.", "Confirmed", `[LinkedIn Help](${LI_AI})`],
         ],
       },
     },
