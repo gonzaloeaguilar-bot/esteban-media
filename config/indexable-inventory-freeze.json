@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 537,
-  "approvedSitemapUrlSetSha256": "60baab413ece8f70f9fc85d730b8b3c0168fee8640cee21f0fee7674110f080d",
+  "approvedSitemapUrlCount": 538,
+  "approvedSitemapUrlSetSha256": "590e48c390d47baa045d6c0d9c51550f170af560ca3c51b091d067acaa7833fd",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -977,10 +977,22 @@
       ],
       "orderedBy": "Gonzalo (2026-12-06: yes to building the social media management pages in English and Spanish as a draft PR)",
       "kind": "new service pair (social media management owner page)",
-      "demandEvidence": "AI-answer intent gap, not a Search Console signal: on 2026-12-06 Google AI Mode listed Esteban 7th as 'custom quote' for 'social media manager that films and edits video for small businesses in Fort Lauderdale' and did not name him for '\u00bfCu\u00e1nto cuesta el manejo de redes sociales con videos para un negocio en Miami?', citing competitor cost pages, while both monthly plans were only published in a block repeated on 44 pages with no owner page (vault-free evidence: /mnt/project-files/esteban-media/geo-question-gaps-2026-12-06.md). No GSC query rows are claimed. Every figure is read from lib/pricing.ts.",
+      "demandEvidence": "AI-answer intent gap, not a Search Console signal: on 2026-12-06 Google AI Mode listed Esteban 7th as 'custom quote' for 'social media manager that films and edits video for small businesses in Fort Lauderdale' and did not name him for '¿Cuánto cuesta el manejo de redes sociales con videos para un negocio en Miami?', citing competitor cost pages, while both monthly plans were only published in a block repeated on 44 pages with no owner page (vault-free evidence: /mnt/project-files/esteban-media/geo-question-gaps-2026-12-06.md). No GSC query rows are claimed. Every figure is read from lib/pricing.ts.",
       "followUpDate": "2027-01-06",
       "followUp": "GSC query+page and URL Inspection for both URLs; re-ask the two AI Mode questions. Zero impressions on 2027-01-06: keep (owner service) and link from more pages rather than adding URLs.",
       "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-07",
+      "url": [
+        "/es/videografo-en-doral"
+      ],
+      "orderedBy": "Coordinating session task growth/missing-questions-20261207 (instruction to create ONE Spanish Doral videographer page); not a direct owner message. Reversible via the cohort redirect.",
+      "kind": "replacement Spanish page for a pruned URL (/es/produccion-de-video-doral-miami was 301'd to /es/videografo-en-miami on 2026-11-26 and cannot answer the buyer question)",
+      "demandEvidence": "AI-answer intent gap, not a Search Console signal: the real-engine daily question es-videografo-doral ('Necesito un videografo en Doral que hable espanol para mi empresa') returned 'absent' on 2026-12-03 (esteban-geo-daily real-full-2026-12-03.json), and the English and Spanish Doral pages that held the buyer answer both 301 (verified by curl on the local build). No GSC query rows are claimed. Every figure is read from lib/pricing.ts.",
+      "followUpDate": "2027-01-06",
+      "followUp": "GSC query+page and URL Inspection for /es/videografo-en-doral; re-ask es-videografo-doral in the real engine. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
+      "note": "One URL, Spanish only (no English pair: the English Doral page is consolidated into /areas), within the 4-URL demand gate allowance."
     }
   ],
   "pruneExecuted20261126": {

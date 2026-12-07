@@ -470,6 +470,7 @@ export type SpanishNicheSection = {
 // Prune follow-up survivors (2026-11-26) read the filming phrase through its own
 // import, kept away from the shared pricing import so an edit there cannot drop it.
 import { filmingHourlyText as survivorFilmingText } from "@/lib/pricing";
+import { SUBTITLING_PRICES } from "@/lib/pricing";
 import { RETAINER_ADD_ONS, RETAINER_TERMS, SOCIAL_RETAINERS } from "@/lib/pricing";
 
 export type SpanishNichePage = {
@@ -518,6 +519,9 @@ export type SpanishNichePage = {
 const esFrom = (price: (typeof PACKAGE_PRICES)[keyof typeof PACKAGE_PRICES]) =>
   price.kind === "from" ? usd(price.amount) : "una cotización a medida";
 const esStarterFrom = esFrom(PACKAGE_PRICES.arranque);
+// Meta-description prices (2026-12-07): read from lib/pricing.ts only.
+const esMetaFilmHalf = usd(RAW_FILMING_RATES.halfDay);
+const esMetaEditFrom = usd(SHORT_FORM.perVideoFrom);
 const esGrowthFrom = esFrom(PACKAGE_PRICES.crecimiento);
 const esLocalFrom = esFrom(PACKAGE_PRICES["presencia-local"]);
 const esShortForm = shortFormPriceText("es");
@@ -1053,7 +1057,7 @@ const nicheWave8Pages: SpanishNichePage[] = [
     description:
       "Película de momentos destacados y clips para redes de tu quinceañera en Miami, Hialeah y Fort Lauderdale. Edición de tu material y grabación en el lugar como servicio adicional.",
     metaDescription:
-      "Video de momentos destacados y clips para redes de tu quinceañera en Miami, Hialeah y Fort Lauderdale. Esteban edita tu material; grabar en el lugar es un adicional.",
+      `Película y clips para Instagram de tu quinceañera en Hialeah, Miami y Fort Lauderdale. Edición de tu material desde ${esMetaEditFrom} por video; grabar en el lugar es adicional.`,
     eyebrow: "Quinceañeras / Familias / Celebraciones",
     h1: "El video de la quinceañera: la película de la noche y los clips para redes.",
     lead:
@@ -1548,7 +1552,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     eyebrow: "Miami-Dade / atención en español",
     h1: "Video en Miami-Dade, definido proyecto por proyecto.",
     lead:
-      "Esteban tiene proyectos publicados y verificables realizados en Miami. Para una nueva idea en locación, la disponibilidad y el alcance se conversan de forma individual según [Fort Lauderdale como base, tres condados como área de servicio](/es/areas); la atención es principalmente en español y también habla inglés con fluidez.",
+      "Esteban tiene proyectos publicados y verificables realizados en Miami. Para una nueva idea en locación, la disponibilidad y el alcance se conversan de forma individual según [Fort Lauderdale como base, tres condados como área de servicio](/es/areas); la atención es principalmente en español y también habla inglés con fluidez. Si tu empresa está en Doral, mira la [productora audiovisual en Doral](/es/videografo-en-doral).",
     keyword: "videógrafo en Miami",
     location: "Miami-Dade",
     availability: "confirmed",
@@ -2160,6 +2164,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     metadataTitle: "Video Marketing Abogados Miami",
     description:
       "Edición de video profesional y contenido para firmas legales, abogados y despachos de abogados en Miami y Fort Lauderdale.",
+    metaDescription:
+      `Videos en español para abogados y firmas legales en Miami y Fort Lauderdale. Esteban Moreno Media edita desde ${esMetaEditFrom} por video; grabar en tu oficina desde ${esMetaFilmHalf}.`,
     eyebrow: "Servicios Legales / Firmas",
     h1: "Video marketing y Reels educativos para abogados y firmas legales.",
     lead:
@@ -2699,6 +2705,42 @@ export const spanishNichePages: SpanishNichePage[] = [
     answerFirst: buyerQuestion("doral-spanish-videographer", "es").answer,
     answerQuestion: buyerQuestion("doral-spanish-videographer", "es").question,
     keyword: "producción de video en Doral",
+    location: "Doral / Miami-Dade",
+    availability: "confirmed",
+    icon: Video,
+    bestFor: [
+      "Empresas de logística, importación y distribuidores en Doral.",
+      "Marcas B2B que necesitan videos de producto y corporativos.",
+    ],
+    scopingQuestions: [
+      "¿El video se filmará en almacén/oficina en Doral o es edición de material existente?",
+      "¿En qué idiomas se distribuirá el video?",
+    ],
+    projectFit:
+      "Atención directa y bilingüe para empresas en la zona comercial de Doral.",
+    faqs: [
+      {
+        question: "¿Atienden proyectos corporativos en Doral?",
+        answer:
+          "Sí. Contamos con cobertura de grabación en sitio y edición remota para empresas en Doral y el oeste de Miami-Dade.",
+      },
+    ],
+  },
+  {
+    slug: "videografo-en-doral",
+    title: "Productora audiovisual en Doral: video corporativo en español",
+    metadataTitle: "Productora Audiovisual en Doral",
+    description:
+      "Productora audiovisual para empresas de Doral: video corporativo en español, filmación en tu instalación y edición para distribuidores, logística y marcas comerciales.",
+    metaDescription:
+      `Productora audiovisual en Doral para video corporativo en español: grabación desde ${esMetaFilmHalf} por medio día, edición desde ${esMetaEditFrom} por video.`,
+    eyebrow: "Doral / B2B Commercial",
+    h1: "Productora audiovisual en Doral para video corporativo en español.",
+    lead:
+      `Productora audiovisual en Doral para video corporativo en español, con grabación en tu instalación desde ${esMetaFilmHalf} por medio día y edición desde ${esMetaEditFrom} por video. Videógrafo que habla español para distribuidores, agencias de logística y marcas comerciales en Doral, dentro de nuestras [áreas de servicio de edición y producción de video](/es/areas).`,
+    answerFirst: buyerQuestion("doral-spanish-videographer", "es").answer,
+    answerQuestion: buyerQuestion("doral-spanish-videographer", "es").question,
+    keyword: "productora audiovisual en Doral",
     location: "Doral / Miami-Dade",
     availability: "confirmed",
     icon: Video,
@@ -3605,6 +3647,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     metadataTitle: "Subtitulado Bilingüe de Video",
     description:
       "Subtitulado bilingüe profesional en inglés y español para videos corporativos, conferencias, cursos online y redes sociales.",
+    metaDescription:
+      `Subtítulos en español e inglés para videos de negocio en Miami, revisados línea por línea. Desde ${usd(SUBTITLING_PRICES.perShortVideo)} por video corto, con SRT o incrustados.`,
     eyebrow: "Subtítulos Bilingües / EN y ES",
     h1: "Subtitulado bilingüe profesional en inglés y español para video.",
     lead:
@@ -3668,6 +3712,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     metadataTitle: "Video para Ferias Comerciales",
     description:
       "Videografía profesional para stands de exhibición, ferias comerciales y convenciones en Fort Lauderdale y Miami con equipo estabilizado 4K.",
+    metaDescription:
+      `¿Quién graba tu stand en una feria de Fort Lauderdale o Miami? Esteban Moreno Media: desde ${esMetaFilmHalf} por medio día, material original por enlace.`,
     eyebrow: "Ferias Comerciales / Stands B2B",
     h1: "Videógrafo para ferias comerciales y stands de exhibición en Fort Lauderdale.",
     lead: buyerQuestion("trade-show-raw-files", "es").lead,
@@ -5622,6 +5668,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     metadataTitle: "Editor Video Productos E-Commerce",
     description:
       "Edición de video de producto para tiendas Shopify, fichas de Amazon y anuncios de marcas e-commerce.",
+    metaDescription:
+      `Edición de video de producto para tiendas Shopify, Amazon y marcas e-commerce en Miami. Desde ${esMetaEditFrom} por video; grabación de producto desde ${esMetaFilmHalf}.`,
     eyebrow: "E-Commerce / Video de Producto",
     h1: "Edición de video de productos para tiendas e-commerce.",
     lead:
@@ -7694,6 +7742,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     metadataTitle: "Video Art Basel Miami Art Week",
     description:
       "Cobertura de video para Art Basel y Miami Art Week: exposiciones en ferias de arte, perfiles de artistas, activaciones de marcas y vernissages en Miami.",
+    metaDescription:
+      `Contenido de marca durante Art Basel Miami Beach y Miami Art Week: grabación desde ${esMetaFilmHalf} por medio día y edición de tu material desde ${esMetaEditFrom} por video.`,
     eyebrow: "Arte y Cultura / Ferias de Arte",
     h1: "Cobertura de video para Art Basel y Miami Art Week.",
     lead:

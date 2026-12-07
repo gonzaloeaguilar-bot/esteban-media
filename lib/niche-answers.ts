@@ -205,6 +205,7 @@ const ES_ROWS: Row[] = [
   ["/es/editor-de-video-miami", "un editor de video", "Miami", "social", false],
   ["/es/produccion-de-video-palm-beach-county", "la producción de video", "Palm Beach", "local"],
   ["/es/produccion-de-video-doral-miami", "la producción de video", "Doral", "local"],
+  ["/es/videografo-en-doral", "el video corporativo", "Doral", "local"],
   ["/es/video-inmobiliario-coral-gables", "el video inmobiliario", "Coral Gables", "realestate"],
   ["/es/video-para-yates-y-hospitalidad-fort-lauderdale", "el video para yates y hospitalidad", "Fort Lauderdale", "social"],
   ["/es/video-corporativo-distrito-financiero-miami", "el video corporativo", "Brickell", "corporate"],

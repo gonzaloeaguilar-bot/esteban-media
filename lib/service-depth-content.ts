@@ -3097,6 +3097,7 @@ const RAW_SPANISH_SIBLING_CLUSTERS: readonly (readonly string[])[] = [
   [
     "edicion-de-video-miami-beach",
     "produccion-de-video-doral-miami",
+    "videografo-en-doral",
     "video-para-pequenos-negocios-pembroke-pines",
     "video-creativo-wynwood-miami",
     "produccion-de-video-fort-lauderdale",

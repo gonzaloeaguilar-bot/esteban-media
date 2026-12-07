@@ -21,7 +21,7 @@ import { withNicheService } from "@/lib/niche-answers";
 export const metadata = buildPageMetadata({
   title: "Bilingual Video Subtitling Service",
   description:
-    "Professional English and Spanish bilingual video subtitling and closed captioning for corporate training, webinars, social media reels, and client interviews.",
+    `Spanish and English subtitles for business videos in Miami, checked line by line. From ${usd(SUBTITLING_PRICES.perShortVideo)} per short video; burned-in captions or SRT file.`,
   path: "/services/bilingual-video-subtitling-service",
   locale: "en",
 });

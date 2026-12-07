@@ -67,6 +67,8 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/services/ai-coaching",
   "https://estebanmorenomedia.com/es/coaching-de-ia",
   "https://estebanmorenomedia.com/es/videografia-con-dron-fort-lauderdale",
+  // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
+  "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Social media management owner pair (2026-12-06); recheck 2027-01-06.
   "https://estebanmorenomedia.com/services/social-media-management-fort-lauderdale-miami",
   "https://estebanmorenomedia.com/es/manejo-de-redes-sociales-fort-lauderdale-miami",

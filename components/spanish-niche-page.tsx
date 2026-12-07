@@ -590,6 +590,19 @@ const nicheLinkContext: Record<string, NicheLinkContext> = {
       },
     ],
   },
+  "videografo-en-doral": {
+    areaHref: "/es/areas#miami-dade",
+    areaLabel: "Ver cobertura en Miami-Dade y Broward",
+    note: "Servicios de grabación y edición para zona comercial de Doral.",
+    serviceIds: ["videografia", "edicion"],
+    projects: [
+      {
+        href: "/es/portafolio/bar-door-monkey",
+        title: "Bar Door Monkey Miami",
+        detail: "Producción comercial y edición.",
+      },
+    ],
+  },
   "video-inmobiliario-coral-gables": {
     areaHref: "/es/areas#miami-dade",
     areaLabel: "Ver cobertura en Miami-Dade y Broward",
