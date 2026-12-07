@@ -54,7 +54,7 @@ const proofShorts = {
     "Two vertical videos, 31 and 36 seconds, edited by Esteban Moreno Media and published on a public YouTube channel. They show the format; nothing published confirms an audience result.",
 };
 const proofShortsEs = {
-  href: "/portfolio/gains-from-geebs-shorts",
+  href: "/es/portafolio/gains-from-geebs-shorts",
   title: "Dos Shorts publicados",
   description:
     "Dos videos verticales de 31 y 36 segundos, editados por Esteban Moreno Media y publicados en un canal público de YouTube. Muestran el formato; nada publicado confirma un resultado de audiencia.",
@@ -66,7 +66,7 @@ const proofCaptions = {
     "Approved portfolio credits include published caption video formatting. Linked as a public sample, not as evidence of identical deliverables in every project.",
 };
 const proofCaptionsEs = {
-  href: "/portfolio/bar-door-monkey",
+  href: "/es/portafolio/bar-door-monkey",
   title: "Bar Door Monkey Miami",
   description:
     "Los créditos aprobados del portafolio incluyen formato de video con subtítulos publicado. Se enlaza como muestra pública, no como prueba de entregables idénticos en cada proyecto.",
@@ -143,7 +143,7 @@ export const guideCreatorPairs: readonly GuidePair[] = [
         { question: "How many hours does it take to edit a 10-minute YouTube video?", answer: "There is no honest single figure. The time depends on how much raw footage you recorded, the sound quality, the extras you add and your experience with the software. Time one minute of your own edit to get a planning number." },
         { question: "Is editing time based on the finished length or the raw footage?", answer: `The raw footage drives the hours, but Esteban Moreno Media prices by finished length: ${F.yt2} for ${F.yt2Min} minutes and ${F.yt3} for ${F.yt3Min} minutes.` },
         { question: "What does a 10-minute video edit cost?", answer: `${F.yt2} for a finished video of ${F.yt2Min} minutes and ${F.yt3} for ${F.yt3Min} minutes. Anything over ${F.ytMaxMinutes} minutes is quoted in writing before work starts.` },
-        { question: "Does a longer video always cost more to edit?", answer: "Usually the price rises with finished length, but a short video from messy footage can need more work than a longer clean one. That is why the quote is confirmed after seeing a sample of your footage." },
+        { question: "Does a longer video always cost more to edit?", answer: "Usually the price rises with finished length, but a short video from messy footage can need more work than a longer clean one. That is why the quote is written after you send a link to one finished video or a few clips." },
       ],
     },
     es: {
@@ -213,7 +213,7 @@ export const guideCreatorPairs: readonly GuidePair[] = [
         { question: "¿Cuántas horas toma editar un video de YouTube de 10 minutos?", answer: "No hay una cifra honesta única. El tiempo depende de cuánto material grabaste, la calidad del sonido, los extras que agregas y tu experiencia con el programa. Mide un minuto de tu propia edición para tener un número de planificación." },
         { question: "¿El tiempo de edición depende de la duración final o del material grabado?", answer: `El material grabado marca las horas, pero Esteban Moreno Media cobra por duración final: ${F.yt2} por ${F.yt2MinEs} minutos y ${F.yt3} por ${F.yt3MinEs} minutos.` },
         { question: "¿Cuánto cuesta editar un video de 10 minutos?", answer: `${F.yt2} por un video terminado de ${F.yt2MinEs} minutos y ${F.yt3} por uno de ${F.yt3MinEs} minutos. Lo que pase de ${F.ytMaxMinutes} minutos se cotiza por escrito antes de empezar.` },
-        { question: "¿Un video más largo siempre cuesta más editarlo?", answer: "Normalmente el precio sube con la duración final, pero un video corto con material desordenado puede dar más trabajo que uno largo y limpio. Por eso la cotización se confirma después de ver una muestra de tu material." },
+        { question: "¿Un video más largo siempre cuesta más editarlo?", answer: "Normalmente el precio sube con la duración final, pero un video corto con material desordenado puede dar más trabajo que uno largo y limpio. Por eso la cotización se confirma después de que envíes un enlace a un video terminado o unos clips." },
       ],
     },
   },
@@ -357,13 +357,13 @@ export const guideCreatorPairs: readonly GuidePair[] = [
       description:
         "Compression, a low-quality original, the viewer's connection and upload settings all change how a video looks on YouTube. What to check, with YouTube Help sources.",
       eyebrow: "Creator guide / Upload quality",
-      answer: `Usually one of four things: the file you recorded was low quality, your export settings differ from what YouTube recommends, the viewer's connection or player picked a lower quality, or YouTube is still processing the upload. YouTube recommends MP4 with H.264 video, and 8 Mbps for a 1080p video at standard frame rates ([YouTube Help](${YT_UPLOAD})).`,
+      answer: `Usually one of four things: the file you recorded was low quality, your export settings differ from what YouTube recommends, the viewer's connection or player picked a lower quality, or the file is not the one you meant to upload. YouTube recommends MP4 with H.264 video, and 8 Mbps for a 1080p video at standard frame rates ([YouTube Help](${YT_UPLOAD})).`,
       proof: proofShorts,
       sections: [
         {
           heading: "Why does my video look bad on YouTube when it looked fine on my computer?",
           paragraphs: [
-            `YouTube re-encodes every upload and then plays it back at a quality it chooses for each viewer. Its help page says playback quality changes with the speed of the internet connection, the player and screen size, the quality of the original upload, and the browser ([YouTube Help](${YT_QUALITY})). So a video can look sharp in your editor and soft on a phone with a weak signal.`,
+            `YouTube plays each upload back at a quality it chooses for each viewer. Its help page says playback quality changes with the speed of the internet connection, the player and screen size, the quality of the original upload, and the browser ([YouTube Help](${YT_QUALITY})). So a video can look sharp in your editor and soft on a phone with a weak signal.`,
             "Check the quality setting in the player first. On the settings menu, choose a higher resolution manually instead of Auto, and compare. If it looks fine at 1080p but poor in Auto, the cause is the viewer's conditions, not your file. If it looks soft at every setting, look at how you recorded and exported it.",
           ],
         },
@@ -398,8 +398,8 @@ export const guideCreatorPairs: readonly GuidePair[] = [
       faqs: [
         { question: "Why does my 1080p video look bad on YouTube?", answer: "Common causes are a low export bitrate, a soft original recording, padding added to the file, or a viewer connection that makes the player choose a lower quality. Compare the original file with the uploaded video and set the player quality manually." },
         { question: "What bitrate should I export for YouTube?", answer: "For 1080p at 24, 25 or 30 frames per second, YouTube's recommended video bitrate for standard dynamic range uploads is 8 Mbps. For 4K at those frame rates it is 35 to 45 Mbps." },
-        { question: "Does YouTube lower the quality of my video?", answer: "YouTube re-encodes uploads and changes the playback quality for each viewer based on their connection, screen, browser and the quality of the original upload." },
-        { question: "Why does my video look blurry right after I upload it?", answer: "Higher resolutions can take longer to finish processing than the lowest ones. Wait until processing is complete and check the quality again before changing anything." },
+        { question: "Does YouTube lower the quality of my video?", answer: "YouTube changes the playback quality for each viewer based on their connection, screen, browser and the quality of the original upload." },
+        { question: "Why does my video look blurry right after I upload it?", answer: "Check the quality setting in the player first: it may be on a lower option than your upload. If a setting you expected is missing, compare your file with YouTube's upload recommendations before changing anything." },
       ],
     },
     es: {
@@ -415,7 +415,7 @@ export const guideCreatorPairs: readonly GuidePair[] = [
         {
           heading: "¿Por qué mi video se ve mal en YouTube si se veía bien en mi computadora?",
           paragraphs: [
-            `YouTube vuelve a codificar cada subida y luego la reproduce con la calidad que elige para cada espectador. Su página de ayuda dice que la calidad de reproducción cambia con la velocidad de la conexión, el reproductor y el tamaño de pantalla, la calidad del video original subido y el navegador ([Ayuda de YouTube](${YT_QUALITY})). Por eso un video puede verse nítido en tu editor y suave en un teléfono con poca señal.`,
+            `YouTube reproduce cada subida con la calidad que elige para cada espectador. Su página de ayuda dice que la calidad de reproducción cambia con la velocidad de la conexión, el reproductor y el tamaño de pantalla, la calidad del video original subido y el navegador ([Ayuda de YouTube](${YT_QUALITY})). Por eso un video puede verse nítido en tu editor y suave en un teléfono con poca señal.`,
             "Revisa primero la configuración de calidad del reproductor. En el menú de ajustes, elige manualmente una resolución más alta en lugar de Automática y compara. Si se ve bien en 1080p pero mal en Automática, la causa son las condiciones del espectador, no tu archivo. Si se ve suave en todas las opciones, revisa cómo lo grabaste y exportaste.",
           ],
         },
@@ -436,12 +436,12 @@ export const guideCreatorPairs: readonly GuidePair[] = [
         {
           heading: "¿Lo arreglas tú o se lo pides a un editor?",
           paragraphs: [
-            `Arréglalo tú cuando la causa sea un ajuste: elige el preajuste de YouTube, exporta con la tasa de bits recomendada y conserva la forma original. Pide ayuda a un editor cuando el problema sea el material, como poca luz, tomas movidas o sonido poco claro, o cuando no sepas qué ajuste falla. Esteban Moreno Media edita y exporta un video suelto desde ${F.from}; mira la [página para creadores](/es/cuanto-cuesta-un-editor-de-youtube) y la [guía para grabar con el teléfono](/es/guias/grabar-video-con-iphone-para-edicion-profesional) para mejorar el material de origen.`,
+            `Arréglalo tú cuando la causa sea un ajuste: elige el preajuste de YouTube, exporta con la tasa de bits recomendada y conserva la forma original. Pide ayuda a un editor cuando el problema sea el material, como poca luz, tomas movidas o sonido poco claro, o cuando no sepas qué ajuste falla. Esteban Moreno Media edita y exporta un video suelto desde ${F.from}; mira la [cuánto cuesta un editor de YouTube](/es/cuanto-cuesta-un-editor-de-youtube) y la [guía para grabar con el teléfono](/es/guias/grabar-video-con-iphone-para-edicion-profesional) para mejorar el material de origen.`,
           ],
           fold: {
             summary: "Una prueba rápida para encontrar la causa",
             paragraphs: [
-              "Sube el mismo video como No listado y espera a que YouTube termine de procesarlo antes de juzgarlo. Ábrelo en una laptop y luego en un teléfono, y fija la calidad manualmente en la opción más alta cada vez.",
+              "Sube el mismo video como No listado y revísalo antes de juzgarlo. Ábrelo en una laptop y luego en un teléfono, y fija la calidad manualmente en la opción más alta cada vez.",
               "Si en la laptop se ve nítido y en el teléfono no, la causa probablemente es la conexión o la pantalla. Si en ambos se ve suave, compara tu archivo original con el video subido. Si el original ya es suave, la solución está en cómo se grabó, no en la subida.",
             ],
           },
@@ -450,8 +450,8 @@ export const guideCreatorPairs: readonly GuidePair[] = [
       faqs: [
         { question: "¿Por qué mi video de 1080p se ve mal en YouTube?", answer: "Las causas comunes son una tasa de bits de exportación baja, una grabación original suave, márgenes agregados al archivo o una conexión del espectador que hace que el reproductor elija menor calidad. Compara el archivo original con el video subido y fija la calidad del reproductor manualmente." },
         { question: "¿Qué tasa de bits debo exportar para YouTube?", answer: "Para 1080p a 24, 25 o 30 cuadros por segundo, la tasa de bits de video recomendada por YouTube para subidas de rango dinámico estándar es 8 Mbps. Para 4K a esas velocidades es de 35 a 45 Mbps." },
-        { question: "¿YouTube baja la calidad de mi video?", answer: "YouTube vuelve a codificar las subidas y cambia la calidad de reproducción para cada espectador según su conexión, su pantalla, su navegador y la calidad del original subido." },
-        { question: "¿Por qué mi video se ve borroso justo después de subirlo?", answer: "Las resoluciones más altas pueden tardar más en terminar de procesarse que las más bajas. Espera a que termine el procesamiento y revisa la calidad otra vez antes de cambiar algo." },
+        { question: "¿YouTube baja la calidad de mi video?", answer: "YouTube cambia la calidad de reproducción para cada espectador según su conexión, su pantalla, su navegador y la calidad del original subido." },
+        { question: "¿Por qué mi video se ve borroso justo después de subirlo?", answer: "Revisa primero la calidad en el reproductor: puede estar en una opción más baja que tu archivo. Si falta una opción que esperabas, compara tu archivo con las recomendaciones de subida de YouTube antes de cambiar algo." },
       ],
     },
   },
