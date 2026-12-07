@@ -244,6 +244,12 @@ const logGuide: PlatformGuideCopy = {
       ],
     },
     {
+      heading: "What changed in December 2026?",
+      paragraphs: [
+        `Monthly digest, updated ${PLATFORM_CHECKED}. This section repeats only rows already in the log above, with the same links and labels, and adds no new claim. Two items in the log are dated December 2026, both on 2 December and both about Instagram and AI labels. First, confirmed: Meta's AI-labelling page, which shows an update on 2 December 2026, says unlabelled realistic AI content can be ineligible for recommendations and that creators can add a disclosure or ask for review ([Meta, AI labelling](${META_AI_LABELS})). Second, reported and not confirmed: TechCrunch described a pre-publish warning for files with AI signals, with no disclosure needed for cartoons, digital art or minor AI edits, but the article names no Instagram post ([TechCrunch](${TC_IG_AI})). The log holds no December 2026 entry for TikTok, YouTube or LinkedIn. That is a statement about what we have sourced, not proof that nothing else changed. The edit decision is the one already in the log: keep a list of which shots are AI-made so the disclosure at upload is accurate.`,
+      ],
+    },
+    {
       heading: "What should you change in the edit whatever the algorithm does?",
       paragraphs: [
         `Four edit decisions show up across the confirmed rows: open on the strongest frame, add something of your own to anything reused, export clean from the project file, and label AI shots honestly. None needs a rumour about a new algorithm. Esteban Moreno Media edits Reels, TikToks and Shorts from your own clips, from ${F.from} per video; see [Reels editing in Miami](/services/reels-editor-miami), [content creator editing](/services/content-creator-video-editing-miami) or the [Reels cost calculator](/reels-editing-cost-calculator). Each platform page below follows the same order: how it chooses what to show, what it does not publish, what its own policy says reduces reach, and then the edit. Platform pages: [Instagram](/guides/instagram-reels-reach-what-instagram-says), [TikTok](/guides/tiktok-reach-what-tiktok-says), [YouTube Shorts](/guides/youtube-shorts-reach-what-youtube-says), and [LinkedIn video](/guides/b2b-video-marketing-funnel-strategy).`,
