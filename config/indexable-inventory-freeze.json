@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 592,
-  "approvedSitemapUrlSetSha256": "a9bdcfde30cc76736993ceda0edf8c64a621dd1ba7756345542369b08838bd78",
+  "approvedSitemapUrlCount": 596,
+  "approvedSitemapUrlSetSha256": "9be6608041a40e1afb0a8577dc1fb456650d5eda8441a6a9c05ba3851b4177e7",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -968,6 +968,21 @@
       "followUpDate": "2027-01-04",
       "followUp": "GSC query+page and URL Inspection for both URLs; check that /services/monthly-video-repurposing-retainer and /services/white-label-video-editing-for-agencies did not lose impressions to the new page. Zero impressions on 2027-01-04: keep and add links rather than adding URLs.",
       "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-07",
+      "url": [
+        "/es/guias/cambios-de-plataformas-confirmados-vs-reportados",
+        "/es/guias/alcance-reels-instagram-lo-que-dice-instagram",
+        "/es/guias/alcance-tiktok-lo-que-dice-tiktok",
+        "/es/guias/alcance-youtube-shorts-lo-que-dice-youtube"
+      ],
+      "orderedBy": "Gonzalo (dispatch 2026-12-07: Spanish twins of the four platform reach guides, with reciprocal hreflang to the English pages)",
+      "kind": "four new Spanish guides, faithful translations of the English platform reach hub, plus a Spanish LinkedIn video section added to /es/guias/estrategia-de-embudo-de-video-marketing-b2b (no new URL)",
+      "demandEvidence": "Intent gap, not a Search Console signal: Spanish growth queries such as como conseguir mas vistas en Instagram Reels or TikTok 2026 are answered by vendor blogs (Metricool, Shopify, Smash Balloon, Skedsocial, Predis, Tagembed) that mix official and unverified claims, and AI engines did not name this site for the Spanish creator prompts (6 of 6 prompts lost on Perplexity on 2026-12-07, including the es-creator-* prompts). Every claim, label, date and official link is the same as on the English pages; sources are recorded in docs/platform-hub-sources-2026-12-07.md. No GSC query rows are claimed.",
+      "followUpDate": "2027-01-07",
+      "followUp": "GSC query+page and URL Inspection for the four Spanish URLs and their English twins; confirm Google reads the en-US/es-US pairs as alternates; re-ask the Spanish creator prompts on Perplexity and record whether the site is named. Zero impressions on 2027-01-07: keep and add links rather than adding URLs.",
+      "note": "Four Spanish URLs, equal to the per-wave allowance of 4 (allowedNewIndexableUrls). The English guides shipped earlier the same day (PR 969); this wave pairs them with hreflang."
     },
     {
       "on": "2026-12-07",

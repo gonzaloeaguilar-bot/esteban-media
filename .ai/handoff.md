@@ -1,3 +1,11 @@
+## 2026-12-07 — Platform reach hub: Spanish twins (branch feat/platform-hub-es, stacked on feat/platform-changes-playbooks / PR #969)
+
+- New, Spanish: `/es/guias/cambios-de-plataformas-confirmados-vs-reportados`, `/es/guias/alcance-reels-instagram-lo-que-dice-instagram`, `/es/guias/alcance-tiktok-lo-que-dice-tiktok`, `/es/guias/alcance-youtube-shorts-lo-que-dice-youtube`. Copy in `lib/platform-hub-es.ts` (faithful translations of `lib/platform-hub.ts`: same status labels confirmado / reportado, same official links, same dates, no new facts), routes under `app/(spanish)/es/guias/<slug>/`, rendered by the existing `GuideDetailPage`.
+- Reciprocal hreflang (en-US, es-US, x-default = English) through `PLATFORM_GUIDE_ES_SLUGS` + `platformGuideAlternates` (page metadata) and `platformHubHreflang` in `lib/spanish-site.ts` (sitemap alternates). `Guide.companionPath` drives the "Leer en español" / "Read in English" link both ways. The Spanish LinkedIn video section was added to `/es/guias/estrategia-de-embudo-de-video-marketing-b2b` (translation of the English section) and a Spanish answer to the `/es/guias` hub.
+- Evidence for the intent gap: Spanish growth queries are owned by vendor blogs; AI engines did not name the site for the Spanish creator prompts (6 of 6 lost on Perplexity 2026-12-07). No GSC rows claimed.
+- Sitemap 592 -> 596, freeze count/sha + approvedAdditions entry, GSC watch set +4. Follow-up 2027-01-07. Guard: `app/__tests__/platform-hub-es.test.ts` (mirrors the English structure, same URLs, no new numbers, reciprocal hreflang).
+
+
 ## 2026-12-07 — Money-page SERP rewrite + review link (branch feat/money-page-serp-rewrite, local)
 
 - Titles/descriptions rewritten for EN+ES Fort Lauderdale Reels, EN+ES Miami Reels, EN Miami short-form, ES Miami short-form (description unchanged there, pinned by its CTR test). No new URL, sitemap/freeze untouched. ES FTL title stays the exact query: adding the price makes title+brand 70 chars (cap 60 in lib/__tests__/site.test.ts); price is in the description.

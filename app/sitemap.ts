@@ -85,6 +85,10 @@ export const sitemapRoutes = [
   { path: "/guides/instagram-reels-reach-what-instagram-says", priority: 0.7 },
   { path: "/guides/tiktok-reach-what-tiktok-says", priority: 0.7 },
   { path: "/guides/youtube-shorts-reach-what-youtube-says", priority: 0.7 },
+  { path: "/es/guias/cambios-de-plataformas-confirmados-vs-reportados", priority: 0.7 },
+  { path: "/es/guias/alcance-reels-instagram-lo-que-dice-instagram", priority: 0.7 },
+  { path: "/es/guias/alcance-tiktok-lo-que-dice-tiktok", priority: 0.7 },
+  { path: "/es/guias/alcance-youtube-shorts-lo-que-dice-youtube", priority: 0.7 },
   { path: "/es/guias/edicion-remota-central-florida", priority: 0.7 },
   // Original data study (2026-10-14); the ES twin ships through spanishRoutes.
   { path: restaurantIgStudyPaths.en, priority: 0.8 },

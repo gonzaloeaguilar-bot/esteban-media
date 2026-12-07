@@ -730,9 +730,9 @@ export function GuideDetailPage({ guide }: { guide: Guide }) {
                 <summary className="cursor-pointer font-medium text-[#252a2d]">{locale === "es" ? "Antes de empezar un proyecto" : "Before starting a project"}</summary>
                 <p className="mt-3">{guidePolicyNotes[locale]}</p>
               </details>
-              {companion ? (
+              {companion || guide.companionPath ? (
                 <Link
-                  href={getGuidePath(companion)}
+                  href={guide.companionPath ?? getGuidePath(companion!)}
                   className="mt-7 inline-flex min-h-11 items-center gap-2 font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4"
                 >
                   <Languages className="size-4" aria-hidden="true" />

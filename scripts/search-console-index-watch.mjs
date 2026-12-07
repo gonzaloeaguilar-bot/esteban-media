@@ -110,6 +110,11 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/guides/instagram-reels-reach-what-instagram-says",
   "https://estebanmorenomedia.com/guides/tiktok-reach-what-tiktok-says",
   "https://estebanmorenomedia.com/guides/youtube-shorts-reach-what-youtube-says",
+  // Spanish twins of the platform-reach guides (2026-12-07); recheck 2027-01-07.
+  "https://estebanmorenomedia.com/es/guias/cambios-de-plataformas-confirmados-vs-reportados",
+  "https://estebanmorenomedia.com/es/guias/alcance-reels-instagram-lo-que-dice-instagram",
+  "https://estebanmorenomedia.com/es/guias/alcance-tiktok-lo-que-dice-tiktok",
+  "https://estebanmorenomedia.com/es/guias/alcance-youtube-shorts-lo-que-dice-youtube",
   // Owner-requested bilingual private-celebration answer (2026-10-28).
   "https://estebanmorenomedia.com/services/private-party-videographer-south-florida",
   "https://estebanmorenomedia.com/es/videografo-para-fiestas-privadas-sur-de-florida",

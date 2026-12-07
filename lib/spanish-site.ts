@@ -9519,8 +9519,23 @@ const webAiServiceHreflang = Object.fromEntries(
   ),
 );
 
+/** 2026-12-07: platform reach hub, English guides and their Spanish twins (lib/platform-hub.ts, lib/platform-hub-es.ts). */
+const platformHubHreflang = Object.fromEntries(
+  (
+    [
+      ["/guides/platform-changes-confirmed-vs-reported", "/es/guias/cambios-de-plataformas-confirmados-vs-reportados"],
+      ["/guides/instagram-reels-reach-what-instagram-says", "/es/guias/alcance-reels-instagram-lo-que-dice-instagram"],
+      ["/guides/tiktok-reach-what-tiktok-says", "/es/guias/alcance-tiktok-lo-que-dice-tiktok"],
+      ["/guides/youtube-shorts-reach-what-youtube-says", "/es/guias/alcance-youtube-shorts-lo-que-dice-youtube"],
+    ] as const
+  ).flatMap(([en, es]) =>
+    [en, es].map((path) => [path, { "en-US": en, "es-US": es, "x-default": en }] as const),
+  ),
+);
+
 const languageAlternatesRaw: Record<string, Record<string, string>> = {
   ...inventoryAdditions20261010Hreflang,
+  ...platformHubHreflang,
   ...webAiServiceHreflang,
   ...reelsCostCalculatorHreflang,
   // Original-data study, 2026-10-14 (lib/restaurant-ig-study.ts).
