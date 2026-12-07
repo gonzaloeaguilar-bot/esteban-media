@@ -189,6 +189,7 @@ export const sitemapRoutes = [
   { path: "/services/start-on-youtube-instagram-tiktok-spanish-speaking-south-florida", priority: 0.85 },
   { path: "/services/video-editor-for-colombian-creators-paid-in-usd", priority: 0.85 },
   { path: "/es/socio-de-video-mensual-sur-de-florida", priority: 0.8 },
+  { path: "/es/video-para-marcas-colombianas-que-entran-a-estados-unidos", priority: 0.8 },
   { path: "/services/sportfishing-videographer-miami", priority: 0.85 },
   { path: "/services/hair-restoration-video-miami", priority: 0.85 },
   { path: "/services/chiropractic-video-marketing-miami", priority: 0.85 },

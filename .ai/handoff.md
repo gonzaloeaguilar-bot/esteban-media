@@ -1,3 +1,9 @@
+## 2026-12-07 — Spanish page for LatAm brands entering the US (branch feat/latam-brand-us-entry-es)
+
+- New: `/es/video-para-marcas-colombianas-que-entran-a-estados-unidos` (Spanish only, no English twin; component `components/latam-us-entry-page.tsx`, copy `lib/latam-us-entry-content.ts`). Buyer prompt: ChatGPT answered "Somos una marca de Colombia que entra al mercado de Estados Unidos..." without naming us. No GSC signal claimed.
+- Every claim is reused from published pages: prices from `lib/pricing.ts`, the only proof is the owner-approved FITCE booking in `lib/verified-bookings.ts`, drone is partner-flown. Guard: `app/__tests__/latam-us-entry.test.ts`.
+- Sitemap 587 -> 588, freeze count/sha + approvedAdditions, GSC watch set. Follow-up 2027-01-07. Inbound links: ES trade-show page, ES remote editing Colombia page, /es/areas.
+
 ## 2026-12-04 — Remote editor content-depth refinement (growth starvation, local-only)
 
 - Existing route `/es/contratar-editor-de-video-remoto` now leads with the concrete outcome: material the visitor already recorded becomes publishable Reels, Shorts, YouTube videos, ads, or site clips. The compact branded search title is `Editor Remoto: Videos Listos`; the visible H1 retains the fuller outcome without exceeding the title-length guard.
