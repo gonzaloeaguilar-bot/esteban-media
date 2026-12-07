@@ -60,6 +60,9 @@ const YT_COPYRIGHT = "https://support.google.com/youtube/answer/6013276";
 
 const LI_VIDEO = "https://www.linkedin.com/help/linkedin/answer/a6290168";
 const LI_FEED = "https://news.linkedin.com/2026/ImprovingTheFeed";
+const LI_AI = "https://www.linkedin.com/help/linkedin/answer/a1481496";
+const YT_RECS_HELP = "https://support.google.com/youtube/answer/16089387";
+const YT_SHORTS_PRESS = "https://www.searchenginejournal.com/youtube-explains-how-shorts-algorithm-works/494953/";
 const LI_AUTHENTIC = "https://news.linkedin.com/2026/authentic-content-and-conversations";
 
 const proofShorts = {
@@ -190,6 +193,25 @@ const logGuide: PlatformGuideCopy = {
       },
     },
     {
+      heading: "Do I have to label AI-made video?",
+      paragraphs: [
+        "TikTok and YouTube require a label or disclosure for realistic content, Meta says unlabelled realistic AI content can lose recommendations on Instagram and Facebook, and LinkedIn only recommends disclosure. The table gives the rule in each platform's own pages, with the one Instagram detail that only the press has reported kept apart. Disclosure rules are narrow: they cover realistic people, places or events, not filters, captions or audio clean-up.",
+        `Esteban Moreno Media says on its AI video page that the delivery note for each AI project names what was generated and what was filmed, so the label you add at upload is accurate; see [AI video for small businesses](/services/ai-video-content-small-business-miami).`,
+      ],
+      table: {
+        caption: "AI labelling rules by platform, pages read 2026-12-07",
+        headers: ["Platform", "What the platform says", "Status", "Official source"],
+        rows: [
+          ["Instagram", "Unlabelled realistic AI content can be ineligible for recommendations; a profile featuring an AI-generated person without the AI-generated profile label can have reach limited.", "Confirmed", `[Meta](${META_AI_LABELS}), [Instagram creators](${IG_AI_PROFILE})`],
+          ["Instagram, 2 December 2026 detail", "A warning before publishing when a file carries AI signals; cartoons and minor edits exempt.", "Reported (press only, no Instagram post found)", `[TechCrunch](${TC_IG_AI})`],
+          ["Facebook", "The same Meta page says unlabelled realistic AI content can be ineligible for recommendations on Instagram and Facebook; disclose or request review.", "Confirmed", `[Meta](${META_AI_LABELS})`],
+          ["TikTok", "Realistic AI-generated or significantly edited content must be labelled; unlabelled content may be removed, restricted or labelled.", "Confirmed", `[TikTok Community Guidelines](${TT_GUIDELINES})`],
+          ["YouTube", "Realistic altered or synthetic content must be disclosed in YouTube Studio; repeated non-disclosure can bring removal or Partner Program suspension.", "Confirmed", `[YouTube Help](${YT_SYNTHETIC})`],
+          ["LinkedIn", "AI disclosure is recommended, not required.", "Confirmed", `[LinkedIn Help](${LI_AI})`],
+        ],
+      },
+    },
+    {
       heading: "Which claims could we not confirm, and why?",
       paragraphs: [
         "These are claims you will see on vendor blogs or in AI answers. Each is listed with the reason we did not publish it as fact, because a page that would not load is a gap in our reading, not evidence either way.",
@@ -201,7 +223,7 @@ const logGuide: PlatformGuideCopy = {
         "LinkedIn first-hour windows and dwell-time weighting: vendor blogs state them; none of the LinkedIn pages we read does. LinkedIn's 2022 feed myth-busting post now redirects and could not be read.",
         "Instagram's Recommendation Guidelines and AI-label help pages, TikTok's For You help article, and TikTok's AI-content help page: they returned an empty shell or a not-found page to our reader, so they are unread, not absent.",
         "Instagram engagement bait: the only Meta page we read on the topic names Facebook only, so we make no Instagram-specific claim.",
-        "Anything Shorts-specific about ranking: YouTube's recommendation pages we read do not mention Shorts.",
+        "Anything Shorts-specific about ranking: YouTube's recommendation pages we read do not mention Shorts. A 2023 Shorts-lead Q&A is reported by Search Engine Journal only.",
       ],
     },
     {
@@ -212,6 +234,7 @@ const logGuide: PlatformGuideCopy = {
     },
   ],
   faqs: [
+    { question: "Do I have to label AI-made video on Instagram, TikTok, YouTube, LinkedIn or Facebook?", answer: "TikTok and YouTube require labels or disclosure for realistic AI content, Meta says unlabelled realistic AI content can be ineligible for recommendations on Instagram and Facebook, and LinkedIn recommends disclosure without requiring it. Instagram's December 2026 pre-publish warning is reported by TechCrunch only." },
     { question: "Did TikTok retrain its US algorithm in April 2026?", answer: "We could not confirm it. TikTok's own 23 January 2026 statement says the US joint venture will retrain, test and update the recommendation algorithm on US user data and gives no schedule. Claims of an April retrain come from third-party blogs." },
     { question: "What counts as confirmed in this log?", answer: "A change the platform's own page states, which we opened on 7 December 2026. Anything from a news outlet is labelled reported, and anything we found only on vendor blogs is listed as a claim we could not confirm." },
     { question: "Does a confirmed change mean my reach will change?", answer: "No. The pages say what changed, not how much reach moved, and none of them publishes an effect size." },
@@ -375,8 +398,15 @@ const youtubeGuide: PlatformGuideCopy = {
       heading: "Does YouTube say how Shorts are ranked?",
       paragraphs: [
         `Not in the pages we read. YouTube's recommendation page lists viewing behaviour, likes, dislikes, subscriptions, feedback and satisfaction surveys as signals, and says channel reputation and quality affect how and to whom content is surfaced; it does not mention Shorts ([YouTube](${YT_RECS})).`,
-        `The YouTube Help FAQ says the system looks at what viewers watch and do not watch, what they search for, likes and dislikes and Not Interested feedback, and that one under-performing video does not hurt a channel by itself ([YouTube Help](${YT_FAQ})). It has no Shorts section. We therefore make no Shorts-specific ranking claim.`,
+        `The YouTube Help FAQ says the system looks at what viewers watch and do not watch, what they search for, likes and dislikes and Not Interested feedback, and that one under-performing video does not hurt a channel by itself ([YouTube Help](${YT_FAQ})). It has no Shorts section. We therefore make no Shorts-specific ranking claim about weights or order.`,
+        `One YouTube Help page does describe the Shorts player: it shows a Shorts Feed that is "personalized to reflect what we think you want to see next", and the page adds that different YouTube features rely on certain recommendation signals more than others ([YouTube Help](${YT_RECS_HELP})). It does not say Shorts and long-form videos run on separate systems.`,
       ],
+      fold: {
+        summary: "Reported: what a 2023 YouTube Q&A is said to have covered",
+        paragraphs: [
+          `REPORTED, not confirmed by a YouTube page we read. Search Engine Journal wrote on 28 August 2023 that YouTube's Shorts product lead Todd Sherman answered creator questions and said both formats share one aim, getting videos to people they value, while Shorts differ because viewers often swipe through a feed and long-form viewers choose what to watch ([Search Engine Journal](${YT_SHORTS_PRESS})). Other outlets describe separate Shorts and long-form recommendation systems and a small test audience that widens or narrows; we did not find that wording on any YouTube page, so we do not state it as fact. The article is three years old and the view-count definition changed in 2026.`,
+        ],
+      },
     },
     {
       heading: "What does YouTube's own policy say can limit earnings or reach?",
