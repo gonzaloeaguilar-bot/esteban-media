@@ -178,8 +178,9 @@ describe("complete page metadata", () => {
       absolute: "Brand Video Production Miami | From $500",
     });
     expect(metadata.description).toBe(
-      "Brand story videos, founder interviews, and company films in Miami. Filming from $500 half day, editing from $100. Bilingual EN/ES production studio.",
+      "Brand story videos, founder interviews, and company films in Miami. Filming on location from $500 half day, editing from $100. Bilingual EN/ES.",
     );
+    expect(metadata.description?.toLowerCase()).not.toContain("studio");
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);
     expect(metadata.alternates?.canonical).toBe(

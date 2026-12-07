@@ -19,7 +19,7 @@ import { FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 
 export const metadata = buildPageMetadata({
   title: `Brand Video Production Miami | From ${usd(FILMING_RATES.halfDay)}`,
-  description: `Brand story videos, founder interviews, and company films in Miami. Filming from ${usd(FILMING_RATES.halfDay)} half day, editing from ${usd(SHORT_FORM.perVideoFrom)}. Bilingual EN/ES production studio.`,
+  description: `Brand story videos, founder interviews, and company films in Miami. Filming on location from ${usd(FILMING_RATES.halfDay)} half day, editing from ${usd(SHORT_FORM.perVideoFrom)}. Bilingual EN/ES.`,
   path: "/services/brand-video-production-miami",
   locale: "en",
 });
@@ -32,7 +32,7 @@ export default function BrandVideoProductionMiamiPage() {
       ...buildServicePageNodes({
         path: "/services/brand-video-production-miami",
         name: `Brand Video Production Miami | From ${usd(FILMING_RATES.halfDay)}`,
-        description: `Brand story videos, founder interviews, and company films in Miami. Filming from ${usd(FILMING_RATES.halfDay)} half day, editing from ${usd(SHORT_FORM.perVideoFrom)}. Bilingual EN/ES production studio.`,
+        description: `Brand story videos, founder interviews, and company films in Miami. Filming on location from ${usd(FILMING_RATES.halfDay)} half day, editing from ${usd(SHORT_FORM.perVideoFrom)}. Bilingual EN/ES.`,
         crumb: "Brand Video Production",
       }),
       {
