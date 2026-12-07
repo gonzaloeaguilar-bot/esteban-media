@@ -288,7 +288,7 @@ export const sfEnPages: CreatorEnPage[] = [
       },
       {
         question: "Has Esteban worked in Colombia before?",
-        body: `Esteban is Colombian, and in 2021 he worked in Colombia for the Medellín agency Jungelbox on a corporate video for Banacol, a banana and plantain exporter in Urabá, Antioquia. The case study states his role exactly as he described it and claims no client result; read it for the details instead of relying on a summary here. That is past agency work in Colombia. It is not a promise about your project, and it is the only Colombian client work published on this site. For your own project, the best proof is a small first edit: send one clip, get a written price, and judge the result before you commit to a weekly plan. Nothing here promises views, followers or sales.`,
+        body: `Esteban is Colombian, and in 2021 he worked in Colombia for the Medellín agency Jungelbox on a corporate video for Banacol, a banana and plantain exporter in Urabá, Antioquia. His role was the aerial footage; the agency produced and edited the video. The case study states his role exactly as he described it and claims no client result; read it for the details instead of relying on a summary here. That is past agency work in Colombia. It is not a promise about your project, and it is the only Colombian client work published on this site. For your own project, the best proof is a small first edit: send one clip, get a written price, and judge the result before you commit to a weekly plan. Nothing here promises views, followers or sales.`,
       },
     ],
     faqHeading: "Questions from Colombia before hiring.",
@@ -308,7 +308,7 @@ export const sfEnPages: CreatorEnPage[] = [
     ],
     proof: {
       title: "Past agency work in Colombia",
-      text: "In 2021 Esteban worked in Colombia for the Medellín agency Jungelbox on a corporate video for Banacol. The case study states his role exactly and claims no client result.",
+      text: "In 2021 Esteban delivered the aerial footage in Colombia for the Medellín agency Jungelbox's corporate video for Banacol; the agency edited the video. The case study states his role exactly and claims no client result.",
       href: "/case-studies/banacol",
       label: "Read the Banacol case study",
     },
@@ -537,7 +537,7 @@ export const sfEsPages: CreatorEsPage[] = [
       {
         heading: "¿Esteban ya trabajó en Colombia?",
         paragraphs: [
-          `Esteban es colombiano, y en 2021 trabajó en Colombia para la agencia Jungelbox, de Medellín, en un video corporativo para Banacol, una exportadora de banano y plátano en Urabá, Antioquia. El caso de estudio indica su función tal como él la describió y no afirma ningún resultado de cliente; léelo para ver los detalles en lugar de confiar en un resumen aquí. Es trabajo pasado para una agencia en Colombia. No es una promesa sobre tu proyecto, y es el único trabajo para clientes en Colombia publicado en este sitio. Para tu propio proyecto, la mejor prueba es una primera edición pequeña: envía un clip, recibe un precio por escrito y juzga el resultado antes de comprometerte con un plan semanal. Nada aquí promete vistas, seguidores ni ventas.`,
+          `Esteban es colombiano, y en 2021 trabajó en Colombia para la agencia Jungelbox, de Medellín, en un video corporativo para Banacol, una exportadora de banano y plátano en Urabá, Antioquia. Su función fue la de las tomas aéreas; la agencia produjo y editó el video. El caso de estudio indica su función tal como él la describió y no afirma ningún resultado de cliente; léelo para ver los detalles en lugar de confiar en un resumen aquí. Es trabajo pasado para una agencia en Colombia. No es una promesa sobre tu proyecto, y es el único trabajo para clientes en Colombia publicado en este sitio. Para tu propio proyecto, la mejor prueba es una primera edición pequeña: envía un clip, recibe un precio por escrito y juzga el resultado antes de comprometerte con un plan semanal. Nada aquí promete vistas, seguidores ni ventas.`,
         ],
       },
     ],
