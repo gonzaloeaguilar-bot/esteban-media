@@ -791,6 +791,37 @@ export function GuideDetailPage({ guide }: { guide: Guide }) {
                     <p key={paragraph}>{renderFormattedText(paragraph)}</p>
                   ))}
                 </div>
+                {section.table ? (
+                  <div className="mt-6 overflow-x-auto rounded-xl border border-[#ddd4c8] bg-[#fbf6ef]">
+                    <table className="w-full min-w-[32rem] border-collapse text-left text-sm leading-6 text-[#252a2d] sm:text-base">
+                      <caption className="px-4 pt-4 text-left text-xs font-medium uppercase tracking-[0.14em] text-[#5a6066]">
+                        {section.table.caption}
+                      </caption>
+                      <thead>
+                        <tr>
+                          {section.table.headers.map((header) => (
+                            <th key={header} scope="col" className="border-b border-[#ddd4c8] px-4 py-3 font-medium">
+                              {header}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row.join("|")}>
+                            {row.map((cell, cellIndex) => (
+                              cellIndex === 0 ? (
+                                <th key={cell} scope="row" className="border-b border-[#ddd4c8] px-4 py-3 align-top font-medium">{cell}</th>
+                              ) : (
+                                <td key={cell} className="border-b border-[#ddd4c8] px-4 py-3 align-top">{renderFormattedText(cell)}</td>
+                              )
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : null}
                 {section.bullets ? (
                   <ul className="mt-6 space-y-3 rounded-xl border border-[#ddd4c8] bg-[#fbf6ef] p-5 sm:p-6">
                     {section.bullets.map((item) => (
@@ -803,6 +834,16 @@ export function GuideDetailPage({ guide }: { guide: Guide }) {
                       </li>
                     ))}
                   </ul>
+                ) : null}
+                {section.fold ? (
+                  <details className="mt-6 rounded-xl border border-[#ddd4c8] bg-[#fbf6ef] p-5">
+                    <summary className="cursor-pointer font-medium text-[#252a2d]">{section.fold.summary}</summary>
+                    <div className="mt-4 space-y-4 text-base leading-7 text-[#252a2d]">
+                      {section.fold.paragraphs.map((paragraph) => (
+                        <p key={paragraph}>{renderFormattedText(paragraph)}</p>
+                      ))}
+                    </div>
+                  </details>
                 ) : null}
               </section>
             ))}

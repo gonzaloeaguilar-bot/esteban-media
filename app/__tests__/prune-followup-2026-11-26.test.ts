@@ -96,7 +96,7 @@ describe("prune follow-up 2026-11-26", () => {
   it("drops the merged pages from the sitemap and keeps survivors and held pages in it", () => {
     const paths = sitemapPaths();
     // 557 after #851 (case studies), minus the 24 follow-up merges.
-    expect(paths.size).toBe(563); // +6 Spanish-first lane pages 2026-12-07; +8 small-business lane pages 2026-12-07; +11 creator-lane pages 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; +2 monthly video partner pair 2026-12-03; +2 AI coaching pair 2026-12-02; 533 after this prune; 4 offer pages merged 2026-11-29; +2 drone videography pair 2026-11-30
+    expect(paths.size).toBe(579); // +16 creator-pain guides 2026-12-07; +6 Spanish-first lane pages 2026-12-07; +8 small-business lane pages 2026-12-07; +11 creator-lane pages 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; +2 monthly video partner pair 2026-12-03; +2 AI coaching pair 2026-12-02; 533 after this prune; 4 offer pages merged 2026-11-29; +2 drone videography pair 2026-11-30
     for (const [from, to] of Object.entries(FOLLOWUP)) {
       expect(paths.has(from), from).toBe(false);
       expect(paths.has(to), to).toBe(true);

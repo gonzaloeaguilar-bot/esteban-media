@@ -21,7 +21,7 @@ import sitemap, { inventoryAdditions20261010Paths } from "../sitemap";
 describe("portfolio sitemap entries", () => {
   const entries = sitemap();
 
-  it("publishes the exact 579-URL consolidated inventory, each URL once", () => {
+  it("publishes the exact 573-URL consolidated inventory, each URL once", () => {
     const urls = entries.map((entry) => entry.url);
 
     // 279 = 243 consolidated + /desk-recommendations (owner-ordered
@@ -81,8 +81,8 @@ describe("portfolio sitemap entries", () => {
     // +2 = owner-ordered DuPont AI commercial case-study pair (2026-11-26).
     // -24 = prune follow-up (2026-11-26): one survivor per zero-signal cluster
     // (config/cohort-consolidation.json#prune20261126Followup).
-    expect(entries).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6); // +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
-    expect(new Set(urls)).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6); // +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
+    expect(entries).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6 + 16); // +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
+    expect(new Set(urls)).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6 + 16); // +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
   });
 
   it("pairs real product photography pages with reciprocal language alternatives", () => {
