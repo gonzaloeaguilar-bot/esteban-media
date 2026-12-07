@@ -1,4 +1,24 @@
 import { isEventDeliveryPreference, isFoundVia, type LeadPayload } from "@/lib/lead-responder";
+import { formatFirstTouch, sanitizeFirstTouch } from "@/lib/first-touch";
+
+/** Slugs the production found_via CHECK constraint already allows (20261109_lead_outcomes.sql). */
+const DB_FOUND_VIA = new Set([
+  "chatgpt", "muse", "grok", "gemini", "perplexity", "claude", "other_ai",
+  "google_search", "google_maps", "instagram", "tiktok", "referral", "other",
+]);
+
+/**
+ * One short provenance line placed FIRST in the stored notes. It needs no new
+ * column, so it works today, and the lead-notify text (which prints the first
+ * 140 characters of notes) shows it without any change to the notifier.
+ */
+export function sourceTag(payload: LeadPayload): string {
+  const parts: string[] = [];
+  if (isFoundVia(payload.foundVia)) parts.push(`said: ${payload.foundVia}`);
+  const touch = formatFirstTouch(sanitizeFirstTouch(payload.firstTouch));
+  if (touch) parts.push(`first touch: ${touch}`);
+  return parts.length ? `[${parts.join(" | ")}]` : "";
+}
 
 interface StoreOptions {
   fetchImpl?: typeof fetch;
@@ -31,7 +51,7 @@ export function buildLeadRow(
     format_needs: text(payload.formatNeeds),
     price_range: text(payload.priceRange),
     score: Number.isInteger(payload.score) ? payload.score : null,
-    notes: text(payload.notes),
+    notes: text([sourceTag(payload), typeof payload.notes === "string" ? payload.notes.trim() : ""].filter(Boolean).join(" ")),
     user_agent: text(meta.userAgent, 200),
     is_test: meta.isTest,
   };
@@ -40,7 +60,11 @@ export function buildLeadRow(
   // migration turn a valid public inquiry into a failed insert. Operators turn
   // this on only after migrations/20261109_lead_outcomes.sql is applied.
   if (meta.outcomeSchemaV1) {
-    row.found_via = isFoundVia(payload.foundVia) ? payload.foundVia : null;
+    // linkedin/directory are newer than the column's CHECK constraint; they are
+    // stored as "other" here and keep their exact slug in the notes tag.
+    row.found_via = isFoundVia(payload.foundVia)
+      ? (DB_FOUND_VIA.has(payload.foundVia) ? payload.foundVia : "other")
+      : null;
     row.event_delivery_preference = isEventDeliveryPreference(payload.eventDeliveryPreference)
       ? payload.eventDeliveryPreference
       : null;

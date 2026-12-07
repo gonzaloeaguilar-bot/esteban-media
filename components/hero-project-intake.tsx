@@ -102,7 +102,9 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
         google_search: "Búsqueda en Google",
         google_maps: "Google Maps",
         instagram: "Instagram",
+        linkedin: "LinkedIn",
         tiktok: "TikTok",
+        directory: "Directorio (Yelp, Clutch, Thumbtack)",
         referral: "Me lo recomendaron",
         other: "Otro",
       }
@@ -117,7 +119,9 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
         google_search: "Google search",
         google_maps: "Google Maps",
         instagram: "Instagram",
+        linkedin: "LinkedIn",
         tiktok: "TikTok",
+        directory: "A directory (Yelp, Clutch, Thumbtack)",
         referral: "Someone recommended you",
         other: "Something else",
       };
