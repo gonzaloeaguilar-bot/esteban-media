@@ -109,9 +109,9 @@ describe("Google Business Profile entity link", () => {
   });
 
   it("lists Esteban's LinkedIn on the person only, never the business", () => {
-    // curl_cffi impersonate=chrome returned 999 (LinkedIn's bot wall) on 2026-10-14.
+    // The duplicate profile (a95290377) was closed 2026-12-07; this one is kept.
     expect(site.linkedin).toBe(
-      "https://www.linkedin.com/in/esteban-moreno-l%C3%B3pez-a95290377/",
+      "https://www.linkedin.com/in/esteban-moreno-lopez/",
     );
     expect(personEntityJsonLd.sameAs).toContain(site.linkedin);
     expect(localBusinessEntityJsonLd.sameAs).not.toContain(site.linkedin);
