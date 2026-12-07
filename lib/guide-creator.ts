@@ -259,7 +259,7 @@ export const guideCreatorPairs: readonly GuidePair[] = [
           heading: "What can editing change, and what can it not?",
           paragraphs: [
             "Editing can tighten a slow opening, remove dead air, fix quiet or noisy sound, add captions and match the first seconds to what the title promised. Those are the parts of a video an editor controls, and they can help viewers keep watching once they arrive.",
-            "Editing cannot choose a topic people want, write a title they search for, or make a channel with few uploads look active. It also cannot promise a result: Esteban Moreno Media does not guarantee views, subscribers or growth for any video. If a retention graph shows the edit is the problem, an editor is worth hiring; if it does not, spend the money on a clearer topic and thumbnail first.",
+            "Editing cannot choose a topic people want, write a title they search for, or make a channel with few uploads look active. It also cannot promise a result: Esteban Moreno Media does not guarantee views, subscribers or growth for any video. If a retention graph shows the edit is the problem, an editor is worth hiring; if it does not, spend the money on a clearer topic and thumbnail first. YouTube's own statements on Shorts views are in [YouTube Shorts reach: what YouTube says](/guides/youtube-shorts-reach-what-youtube-says).",
           ],
         },
         {

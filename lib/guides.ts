@@ -2686,7 +2686,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "How can a local business cross-post one video without it looking recycled?",
           paragraphs: [
             "Edit one master with clean audio and captions burned into the safe area, then export it without any platform's watermark. Uploading a file downloaded from one app to another carries that app's logo across, which looks second-hand and gives viewers a reason to scroll past.",
-            "Write the caption separately for each platform even when the video is identical. A TikTok caption tends to be short and conversational, an Instagram caption can carry the address and the booking line, and a YouTube Shorts title is searched, so it should name the thing people would type. Add the location and the business name in each one; a local viewer deciding where to eat or whom to call needs both. Keep a simple sheet of what was posted where and when, so that a video that does well on one app can be scheduled for the others.",
+            "Write the caption separately for each platform even when the video is identical. A TikTok caption tends to be short and conversational, an Instagram caption can carry the address and the booking line, and a YouTube Shorts title is searched, so it should name the thing people would type. Add the location and the business name in each one; a local viewer deciding where to eat or whom to call needs both. Keep a simple sheet of what was posted where and when, so that a video that does well on one app can be scheduled for the others. What each platform has actually said about reach is in the [dated platform changes log](/guides/platform-changes-confirmed-vs-reported).",
           ],
         },
       ],
@@ -4589,6 +4589,19 @@ const guidePairs: readonly GuidePair[] = [
             "Host the deeper videos on your own website pages, next to the text that explains the offer, so the person who arrives from a social clip finds the full answer in one place. Use the same names, colours and opening style across the series, so a viewer recognises your company from one video to the next. Then measure each stage separately: views and watch time at the top, clicks to the next piece in the middle, and enquiries at the end. A gap in that chain shows exactly which video to make next.",
           ],
         },
+        {
+          heading: "What does LinkedIn say about how video reaches people?",
+          paragraphs: [
+            "LinkedIn's help page says you cannot post straight to the full-screen vertical video feed on mobile: you post a video normally, and it may become eligible for the video tab or carousel based on relevance and performance. It also says taller ratios may be cropped and wider ones fitted to the screen, and that the tab is not available on desktop ([LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a6290168), read 7 December 2026).",
+            "On 12 March 2026 LinkedIn said it is reducing engagement bait, including comment-to-agree prompts and videos that do not match their text ([LinkedIn news](https://news.linkedin.com/2026/ImprovingTheFeed)). A day later it said engagement pods and automated comments are not allowed and that it limits the reach of inauthentic activity ([LinkedIn news](https://news.linkedin.com/2026/authentic-content-and-conversations)). In the edit: frame for both crops, add captions, and make the post text describe the video exactly. Vendor claims about first-hour windows are not on these pages; see the [platform change log](/guides/platform-changes-confirmed-vs-reported).",
+          ],
+          fold: {
+            summary: "What LinkedIn says it avoids recommending",
+            paragraphs: [
+              "LinkedIn's content recommendations page lists posts that only promote products or events without useful insight, explicit asks for likes or shares, and copying others' content without adding your own insight, as content it avoids or limits. It shows no date, only a 2026 footer ([LinkedIn](https://www.linkedin.com/blog/content-recommendations-avoid), read 7 December 2026). Its AI guidance recommends, but does not require, telling readers when AI heavily shaped a post ([LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a1481496)).",
+            ],
+          },
+        },
       ],
     },
     es: {
@@ -5257,6 +5270,12 @@ export const guidesIndexCopy = {
         question: "Which guide should you read first?",
         paragraphs: [
           "Pick the guide that matches the decision in front of you. Before filming, read [how to prepare footage for an editor](/guides/prepare-footage-for-video-editing) and [how to record on an iPhone for professional editing](/guides/record-video-with-iphone-for-professional-editing), so the clips you send are usable. Before hiring, read [how to write a video brief](/guides/write-a-useful-video-brief), [how a local editor compares with Fiverr and an agency](/guides/local-editor-vs-fiverr-vs-agency-miami), and the cost guides for [Fort Lauderdale](/guides/video-production-cost-fort-lauderdale) and [Miami](/guides/corporate-video-production-cost-miami). Before publishing, read the [safe-zone guide for vertical and horizontal exports](/guides/vertical-horizontal-video-exports-and-safe-zones) and the [caption styles guide](/guides/best-caption-styles-for-instagram-reels). Restaurants and real estate agents each have their own idea lists below. Every guide is free and written by Esteban Moreno Media in Fort Lauderdale, and none of them asks you to hire anyone.",
+        ],
+      },
+      {
+        question: "Where can you see what Instagram, TikTok, YouTube and LinkedIn have actually said about reach?",
+        paragraphs: [
+          "Vendor blogs disagree about how each platform ranks video, so these pages separate what the platform says on its own pages from what only third parties claim, with the official link beside every statement. Start with the [dated log of platform changes, confirmed versus reported](/guides/platform-changes-confirmed-vs-reported), then read [Instagram Reels reach](/guides/instagram-reels-reach-what-instagram-says), [TikTok reach](/guides/tiktok-reach-what-tiktok-says), [YouTube Shorts reach](/guides/youtube-shorts-reach-what-youtube-says) and the [LinkedIn video section](/guides/b2b-video-marketing-funnel-strategy). Each ends on what to change in the edit, not on a posting trick, and none promises a result.",
         ],
       },
       {
