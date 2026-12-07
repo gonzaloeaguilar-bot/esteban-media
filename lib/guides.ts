@@ -2897,7 +2897,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "¿Un editor profesional también usa IA?",
           paragraphs: [
             "Sí. Esteban Moreno Media es un estudio pequeño enfocado en IA: Esteban usa un asistente de IA para ordenar las tomas, elegir el gancho y planear los cortes antes de abrir el editor, y luego toma él mismo las decisiones de edición. El [caso de ese paso de planificación](/es/casos-de-estudio/ai-edit-prep-reel) muestra el método en uno de sus propios Reels.",
-            "Para comparar más opciones, lee [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami). El [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) explica la edición de tus clips, la página de [manejo de redes sociales](/es/manejo-de-redes-sociales-fort-lauderdale-miami) cubre los planes mensuales, y los agentes pueden empezar por la página de [bienes raíces](/es/bienes-raices).",
+            "Para comparar más opciones, lee [editor local vs Fiverr vs agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) y [editor de video vs videógrafo](/es/guias/editor-de-video-vs-videografo). El [editor de Reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) compara contratar a un editor con editar en CapCut, la página de [manejo de redes sociales](/es/manejo-de-redes-sociales-fort-lauderdale-miami) cubre los planes mensuales, y los agentes pueden empezar por la página de [bienes raíces](/es/bienes-raices).",
           ],
         },
       ],

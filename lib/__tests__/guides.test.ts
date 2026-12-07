@@ -533,6 +533,8 @@ describe("bilingual practical guides", () => {
 
     expect(esProse).toContain("¿Cuándo basta con hacerlo tú mismo?");
     expect(esProse).toContain("¿Cuándo conviene contratar a alguien?");
+    expect(esProse).toContain("/es/guias/editor-de-video-vs-videografo");
+    expect(esProse).toContain("/es/guias/editor-local-vs-fiverr-vs-agencia-miami");
     expect(esProse).toContain("/es/casos-de-estudio/ai-edit-prep-reel");
     expect(esProse).toContain("/es/guias/editor-local-vs-fiverr-vs-agencia-miami");
     expect(esProse).toContain("/es/editor-de-reels-fort-lauderdale");
