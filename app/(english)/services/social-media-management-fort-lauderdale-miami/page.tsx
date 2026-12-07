@@ -126,6 +126,11 @@ const content: GeoServicePageContent = {
       href: "/services/reels-editor-fort-lauderdale",
     },
     {
+      title: "Monthly video content for small business",
+      detail: "The three monthly plans side by side, with who films.",
+      href: "/services/monthly-video-content-small-business-south-florida",
+    },
+    {
       title: "Monthly video partner",
       detail: "A recurring video agreement for a company, set in a written quote.",
       href: "/services/monthly-video-partner-south-florida",

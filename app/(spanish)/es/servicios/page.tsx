@@ -187,6 +187,14 @@ export default function SpanishServicesPage() {
             <Link href="/es/videografia-con-dron-fort-lauderdale" data-cta="servicios_drone_ftl" className="font-medium text-[#9f3c27] underline underline-offset-4">videografía con dron en Fort Lauderdale</Link>.
           </p>
 
+          <p className="mt-3 text-sm leading-6 text-[#252a2d]" data-section="smb-lane-hub-link">
+            ¿Tienes un negocio pequeño?{" "}
+            <Link href="/es/contenido-de-video-mensual-para-negocios-sur-de-florida" data-cta="servicios_smb_monthly" className="font-medium text-[#9f3c27] underline underline-offset-4">Contenido de video mensual</Link>,{" "}
+            <Link href="/es/contenido-de-video-con-ia-para-negocios-miami" data-cta="servicios_smb_ai" className="font-medium text-[#9f3c27] underline underline-offset-4">video hecho con IA</Link>,{" "}
+            <Link href="/es/video-real-y-con-ia-precios" data-cta="servicios_smb_mix" className="font-medium text-[#9f3c27] underline underline-offset-4">video real y con IA: precios</Link> y{" "}
+            <Link href="/es/editar-mis-videos-del-celular-que-grabar" data-cta="servicios_smb_phone" className="font-medium text-[#9f3c27] underline underline-offset-4">editar tus videos del celular</Link>.
+          </p>
+
           <p className="mt-3 text-sm leading-6 text-[#252a2d]" data-section="creator-lane-hub-link">
             ¿Eres creador, tienes un podcast o una iglesia?{" "}
             <Link href="/es/cuanto-cuesta-un-editor-de-youtube" data-cta="servicios_creator_cost" className="font-medium text-[#9f3c27] underline underline-offset-4">Cuánto cuesta un editor de YouTube</Link>,{" "}

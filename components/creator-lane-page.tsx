@@ -3,10 +3,11 @@ import { PageUpdated } from "@/components/page-updated";
 import { Container } from "@/components/ui/container";
 import { ServiceDeepDive } from "@/components/service-depth";
 import { creatorEnPages, type CreatorDive, type CreatorEnPage } from "@/lib/creator-lane-pages";
+import { smbEnPages } from "@/lib/smb-lane-pages";
 import { buildPageMetadata } from "@/lib/site-metadata";
 
 export function creatorPage(path: string): CreatorEnPage {
-  const page = creatorEnPages.find((p) => p.path === path);
+  const page = [...creatorEnPages, ...smbEnPages].find((p) => p.path === path);
   if (!page) throw new Error(`creator lane page not found: ${path}`);
   return page;
 }
