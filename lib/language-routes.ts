@@ -2,6 +2,7 @@ import { resolveMergedPath } from "@/lib/consolidation";
 import { eventLanguageAlternates } from "@/lib/events";
 import { packageRoutes } from "@/lib/package-routes";
 import { CREATOR_LANE_PAIRS } from "@/lib/creator-lane-pages";
+import { TOOL_PAGE_PAIRS } from "@/lib/tool-answer-pages";
 import { SMB_LANE_PAIRS } from "@/lib/smb-lane-pages";
 import { SF_LANE_PAIRS } from "@/lib/spanish-first-lane-pages";
 
@@ -14,6 +15,7 @@ export const pairedLanguageRoutes: Record<string, string> = {
       .map(([path, langs]) => [path, langs["es-US"]]),
   ),
   ...CREATOR_LANE_PAIRS,
+  ...TOOL_PAGE_PAIRS,
   ...SMB_LANE_PAIRS,
   ...SF_LANE_PAIRS,
   "/": "/es",

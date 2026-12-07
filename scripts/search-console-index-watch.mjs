@@ -652,6 +652,15 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/guias/como-hacer-un-video-para-una-beca",
   "https://estebanmorenomedia.com/guides/what-camera-for-a-beginner-youtuber",
   "https://estebanmorenomedia.com/es/guias/que-camara-para-youtuber-principiante",
+  // Added 2026-12-07: tool-answer pages (4 EN + 4 ES).
+  "https://estebanmorenomedia.com/how-many-words-is-a-10-minute-video",
+  "https://estebanmorenomedia.com/es/cuantas-palabras-son-10-minutos-de-video",
+  "https://estebanmorenomedia.com/instagram-tiktok-youtube-shorts-safe-zone-template",
+  "https://estebanmorenomedia.com/es/plantilla-zona-segura-instagram-tiktok-youtube-shorts",
+  "https://estebanmorenomedia.com/video-file-size-and-upload-time-calculator",
+  "https://estebanmorenomedia.com/es/calculadora-de-tamano-y-tiempo-de-subida-de-video",
+  "https://estebanmorenomedia.com/youtube-thumbnail-size",
+  "https://estebanmorenomedia.com/es/tamano-de-miniatura-de-youtube",
 ];
 
 const WATCH_SET_EXPANSION_SCHEMA =

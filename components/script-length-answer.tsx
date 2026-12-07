@@ -1,4 +1,6 @@
 import { Container } from "@/components/ui/container";
+import { ToolLinks } from "@/components/tool-answer-page";
+import { toolPages } from "@/lib/tool-answer-pages";
 import {
   SCRIPT_LENGTHS,
   SCRIPT_PACES,
@@ -53,6 +55,10 @@ export function ScriptLengthAnswer({ path }: { path: string }) {
               </table>
             </div>
           </details>
+          <ToolLinks
+            links={[{ en: { href: toolPages[0].en.path, label: toolPages[0].en.h1 }, es: { href: toolPages[0].es.path, label: toolPages[0].es.h1 } }]}
+            locale={entry.locale}
+          />
         </article>
       </Container>
     </section>

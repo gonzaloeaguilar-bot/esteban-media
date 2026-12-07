@@ -13,6 +13,7 @@ import {
   guidesIndexCopy,
 } from "../guides";
 import { site } from "../site";
+import { shouldDropBrandSuffix } from "../site-metadata";
 import { PACKAGE_PRICES, PRICING_BANDS, REAL_ESTATE_PLANS, REAL_ESTATE_PLAN_TERMS, SHORT_FORM, usd } from "../pricing";
 import { REAL_ESTATE_MEDIA } from "../services-config";
 
@@ -136,8 +137,14 @@ describe("bilingual practical guides", () => {
       const metadata = buildGuideMetadata(guide);
       const alternates = getGuideAlternates(guide);
 
-      expect(`${guide.metadataTitle} | ${site.name}`.length).toBeLessThanOrEqual(
-        60,
+      // The caption guide's title carries the observed query phrase whole (63
+      // characters, 2026-12-07); the page title then renders alone, without the
+      // brand suffix (shouldDropBrandSuffix), so it is held to 64, not 60 + brand.
+      const rendered = shouldDropBrandSuffix(guide.metadataTitle)
+        ? guide.metadataTitle
+        : `${guide.metadataTitle} | ${site.name}`;
+      expect(rendered.length).toBeLessThanOrEqual(
+        guide.id === "caption-styles-reels-guide" && guide.locale === "en" ? 64 : 60,
       );
       expect(metadata.alternates).toEqual({
         canonical: getGuidePath(guide),
@@ -195,9 +202,9 @@ describe("bilingual practical guides", () => {
 
     expect(guide).toMatchObject({
       slug: "best-caption-styles-for-instagram-reels",
-      metadataTitle: "Style Captions for Reel Readability",
+      metadataTitle: "How to Style Captions for Better Readability on Instagram Reels",
       metaDescription:
-        "Style Instagram Reel captions for better readability: bold sans-serif, two short lines, high contrast, in the safe area. Sample included.",
+        "Style Instagram Reel captions for better readability: heavy sans-serif, two short lines, in the safe area. Worked restaurant Reel example.",
     });
     expect(buildGuideMetadata(guide!).description).toBe(guide!.metaDescription);
     expect(guide!.answer).toContain("style captions for better readability on Instagram Reels");

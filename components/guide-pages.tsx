@@ -20,6 +20,8 @@ import { VideoStrategyAssessment } from "@/components/video-strategy-assessment"
 import { FootageHandoffChecklist } from "@/components/footage-handoff-checklist";
 import { CaptionGuideOffer } from "@/components/caption-guide-offer";
 import { CaptionGuideNextStep } from "@/components/caption-guide-next-step";
+import { ToolLinks } from "@/components/tool-answer-page";
+import { TOOL_LINKS_BY_GUIDE_ID } from "@/lib/tool-answer-pages";
 import { GuideNextStep } from "@/components/guide-next-step";
 import { CaptionSafeZoneDiagnostic } from "@/components/caption-safe-zone-diagnostic";
 import { CaptionTypographyPresets } from "@/components/caption-typography-presets";
@@ -707,6 +709,7 @@ export function GuideDetailPage({ guide }: { guide: Guide }) {
                   briefSource={guide.id === "transfer-large-video-files-guide" ? "large-files-guide" : undefined}
                 />
               )}
+              <ToolLinks links={TOOL_LINKS_BY_GUIDE_ID[guide.id] ?? []} locale={locale} />
               {guide.heroProof ? (
                 <div className="mt-8 max-w-2xl">
                   <PublishedProjectProof
