@@ -13,7 +13,6 @@ import { packagesJsonLd, priceSentence } from "@/lib/packages";
 import { pageLastModified } from "@/lib/page-lastmod";
 import { absoluteUrl } from "@/lib/site";
 import { buildPageMetadata } from "@/lib/site-metadata";
-import { SubQuestions } from "@/components/sub-questions";
 import { AssistantsSection } from "@/components/assistants-section";
 
 const PATH = "/pricing";
@@ -130,7 +129,6 @@ export default function PricingPage() {
 
       <PackagesSection locale="en" />
       <PricingAnswer locale="en" />
-      <SubQuestions page="pricing" locale="en" />
       <RetainerAddOns locale="en" focus="all" source="pricing_hub" />
       <AssistantsSection locale="en" source="pricing_hub" />
       <ClientReviews locale="en" compact />

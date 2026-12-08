@@ -21,7 +21,6 @@ import {
   SOCIAL_RETAINERS,
   filmingPriceText,
   turnaroundFor,
-  REVISION_ROUNDS,
   TURNKEY_PRODUCTION_BUNDLES,
 } from "@/lib/pricing";
 import { REAL_ESTATE_MEDIA } from "@/lib/services-config";
@@ -228,19 +227,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "How to check an editor before paying?",
           paragraphs: [
             "Before committing funds or hiring any video editor in Fort Lauderdale, conduct a straightforward verification of their recent work and contractual terms. Start by examining their published portfolio to ensure they have delivered vertical videos, client testimonials, or commercial pieces in your specific industry. Confirm what source files they require from you, such as 4K phone recordings or raw camera clips, and clarify their preferred file transfer system.",
-            "Next, clarify turnaround time and exact revision policies in writing. Ask each editor for the earliest delivery date for your clip and how many rounds of feedback are included. Ensure the agreement clearly covers audio licensing, subtitling safe zones for mobile interfaces, and full ownership of final exports. Avoid providers who cannot show verifiable client proof or refuse to give transparent pricing parameters before beginning work.",
-          ],
-        },
-        {
-          heading: "What should I send an editor first, and how long does the first cut take?",
-          paragraphs: [
-            `Send the original files in one folder, the platform each video is for and the one action a viewer should take, because those three answers decide the cut. For a single short video, Esteban Moreno Media's turnaround is at least ${turnaroundFor("arranque").minimumDays} days on supplied footage, a floor and not a promised date, while weekly plans return each video in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours. Ask every editor on this page for the same three things in writing: the earliest delivery date for your clip, the number of included rounds of changes, and the price of an extra round. Esteban's answer is one included round and ${usd(REVISION_ROUNDS.shortVideo)} for each extra round on a short video. If a provider quotes only after a call, ask for the written scope before sending files. The [remote editing handoff guide](/guides/remote-video-editing-handoff) lists what to put in the folder.`,
-          ],
-        },
-        {
-          heading: "Who owns the finished video, and when does a larger agency make sense?",
-          paragraphs: [
-            `On Esteban Moreno Media's weekly plan the finished videos are yours to post wherever you want; for any other work, ask every editor on this list to write ownership of the final exports and the music rights into the quote before you pay a deposit. A small studio fits recurring short-form work from footage you already have, and a larger agency fits work that needs several specialists at once, such as a crew on location with colour, sound and motion design in parallel. Clutch reports that "Most agencies charge between $100–$149 per hour" (pricing guide dated September 2026), so compare an hourly quote with a per-video one by asking how many hours your video takes. The [freelance editor vs post-production agency guide](/guides/freelance-video-editor-vs-post-agency) sets out when each one wins.`,
+            "Next, clarify turnaround time and exact revision policies in writing. Professional editors typically deliver initial cuts within two to three business days and specify how many rounds of structural feedback are included. Ensure the agreement clearly covers audio licensing, subtitling safe zones for mobile interfaces, and full ownership of final exports. Avoid providers who cannot show verifiable client proof or refuse to give transparent pricing parameters before beginning work.",
           ],
         },
       ],
@@ -300,18 +287,6 @@ const guidePairs: readonly GuidePair[] = [
           paragraphs: [
             "Antes de pagar un anticipo a un editor o estudio de video en Fort Lauderdale, realiza una revisión objetiva de su portafolio reciente y sus condiciones de servicio. Comienza por revisar ejemplos reales de proyectos similares a lo que necesitas, ya sean videos verticales para redes sociales, testimonios de clientes o comerciales para tu sector. Confirma qué archivos de origen necesita recibir y cuál es la vía acordada para compartirlos sin perder calidad.",
             "Solicita por escrito los tiempos de entrega de la primera versión y cuántas rondas de cambios están incluidas en el alcance acordado. Un editor profesional define con claridad los formatos finales de entrega, el respeto a las zonas seguras de las plataformas y la licencia de los recursos sonoros. Evita contratar proveedores que no muestren muestras reales de trabajo terminado o que no puedan detallar los entregables exactos antes de comenzar la producción.",
-          ],
-        },
-        {
-          heading: "¿Qué debo enviarle primero a un editor y cuánto tarda el primer corte?",
-          paragraphs: [
-            `Envía los archivos originales en una carpeta, la plataforma de cada video y la acción que debe hacer quien lo ve, porque esas tres respuestas deciden el corte. Para un video corto suelto, el plazo de Esteban Moreno Media es de al menos ${turnaroundFor("arranque").minimumDays} días con material que tú envías, un mínimo y no una fecha prometida, mientras que los planes semanales devuelven cada video en ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} a ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} horas. Pide a cada editor de esta página las mismas tres cosas por escrito: la fecha de entrega más temprana para tu clip, la cantidad de rondas de cambios incluidas y el precio de una ronda extra. La respuesta de Esteban es una ronda incluida y ${usd(REVISION_ROUNDS.shortVideo)} por cada ronda extra en un video corto. Si un proveedor cotiza solo después de una llamada, pide el alcance por escrito antes de enviar archivos. La [guía de entrega para edición remota](/es/guias/entrega-para-edicion-remota-de-video) lista qué poner en la carpeta.`,
-          ],
-        },
-        {
-          heading: "¿De quién es el video final y cuándo conviene una agencia más grande?",
-          paragraphs: [
-            `En el plan semanal de Esteban Moreno Media los videos finales son tuyos y los publicas donde quieras; para cualquier otro trabajo, pide a cada editor de esta lista que la propiedad de los archivos finales y los derechos de la música queden por escrito en la cotización antes de pagar un anticipo. Un estudio pequeño encaja con contenido corto recurrente a partir de material que ya tienes, y una agencia grande encaja cuando hacen falta varios especialistas a la vez, como un equipo en locación con color, sonido y animación en paralelo. Clutch informa que la mayoría de las agencias cobra entre $100 y $149 por hora (guía de precios de septiembre de 2026), así que compara una cotización por hora con una por video preguntando cuántas horas toma tu video. La [guía de editor freelance vs agencia de postproducción](/es/guias/editor-de-video-freelance-vs-agencia-de-postproduccion) explica cuándo gana cada uno.`,
           ],
         },
       ],
@@ -1937,22 +1912,6 @@ const guidePairs: readonly GuidePair[] = [
             "A hybrid approach combines both. Photograph the product carefully in a studio, including the shots that need real interaction, then use AI tools to place those clean photos into additional settings for advertising and social media. Keep the studio images for the product page, where accuracy matters most, and use the AI-assisted variations where atmosphere matters more than exactness. Label which is which in your files.",
           ],
         },
-        {
-          heading: "AI-assisted images or a studio shoot: which wins for which job?",
-          paragraphs: [
-            "AI-assisted images win when you need many settings for the same product, and a studio shoot wins when the picture depends on something physically happening. The table matches each job to its better route, using the boundaries above.",
-          ],
-          table: {
-            caption: "AI-assisted product images compared with studio photography",
-            headers: ["", "AI-assisted images", "Studio shoot"],
-            rows: [
-              ["Wins when", "You need seasonal scenes, several backdrops or campaign variations of one product", "Hands, liquids, fabric or texture have to be recorded for real"],
-              ["Where the effort goes", "After a single, simpler shoot of the real product", "Up front: set, lighting, people and props"],
-              ["Accuracy", "Only when anchored to real photos of the product", "The camera records what is physically there"],
-              ["Best use", "Extra settings for advertising and social media", "The product page, where accuracy matters most"],
-            ],
-          },
-        },
       ],
     },
     es: {
@@ -1989,22 +1948,6 @@ const guidePairs: readonly GuidePair[] = [
             "Cuando la imagen depende de algo que ocurre físicamente. Manos usando el producto, un líquido que salpica, una tela que cae, comida que se corta, una textura que debe sentirse a través de la pantalla: en esas interacciones es donde las imágenes generadas suelen verse mal, y donde la cámara simplemente registra lo real. Lo mismo pasa con productos cuyo valor está en el detalle fino, como la joyería, donde cualquier reflejo o borde inventado se nota.",
             "El enfoque híbrido combina ambos. Fotografía el producto con cuidado en estudio, incluidas las tomas que necesitan interacción real, y luego usa la IA para colocar esas fotos limpias en otros entornos para publicidad y redes. Reserva las imágenes de estudio para la página del producto, donde la exactitud importa más, y marca en tus archivos cuál es cuál.",
           ],
-        },
-        {
-          heading: "¿Imágenes con IA o sesión de estudio: cuál gana en cada trabajo?",
-          paragraphs: [
-            "Las imágenes con IA ganan cuando necesitas muchos entornos para el mismo producto, y la sesión de estudio gana cuando la imagen depende de algo que ocurre físicamente. La tabla asigna cada trabajo a su mejor ruta, con los límites descritos arriba.",
-          ],
-          table: {
-            caption: "Imágenes de producto con IA comparadas con fotografía de estudio",
-            headers: ["", "Imágenes con IA", "Sesión de estudio"],
-            rows: [
-              ["Gana cuando", "Necesitas escenas de temporada, varios fondos o variaciones de campaña de un producto", "Manos, líquidos, telas o texturas deben grabarse de verdad"],
-              ["Dónde va el esfuerzo", "Después de una sola sesión más simple del producto real", "Al principio: set, iluminación, personas y utilería"],
-              ["Precisión", "Solo cuando parte de fotos reales del producto", "La cámara registra lo que está físicamente ahí"],
-              ["Mejor uso", "Entornos adicionales para publicidad y redes", "La página del producto, donde la precisión importa más"],
-            ],
-          },
         },
       ],
     },
@@ -4576,33 +4519,11 @@ const guidePairs: readonly GuidePair[] = [
           ],
         },
         {
-          heading: "Is an in-house editor or an outside editor the better hire?",
-          paragraphs: [
-            `An in-house editor wins when you publish video every working day and need someone inside the team, and an outside editor wins when your volume is steady but smaller. The US Bureau of Labor Statistics reports that "The median annual wage for film and video editors was $75,420 in May 2025" ([BLS Occupational Outlook Handbook](https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm), page updated August 2026). That is wages only, before benefits, software and equipment, and it covers every kind of video editor, not short-form specialists. As plain arithmetic and not a forecast, that wage would pay for about ${Math.floor(75420 / SHORT_FORM.perVideoFrom)} single videos at ${usd(SHORT_FORM.perVideoFrom)}, roughly ${Math.floor(75420 / SHORT_FORM.perVideoFrom / 52)} a week for a year. If you need fewer than that, outsourcing costs less; if you need many more, or need editing in the room, an employee fits better.`,
-          ],
-        },
-        {
           heading: "How much does a video editor charge per hour?",
           paragraphs: [
             `Many editors and agencies bill editing by the hour, but Esteban Moreno Media does not. Editing is priced per video, from ${usd(SHORT_FORM.perVideoFrom)} on the Starter package, not by the hour, so you know the price before work starts; only filming is billed by time, ${filmingPriceText("en")}. With an hourly rate the total stays open until the end: it depends on how many hours the edit took, and a slow session or an extra round of changes adds to the bill. With a per-video price, what you pay for one finished video is fixed before the edit begins, and the written quote says how many rounds of changes are included.`,
             "To compare an hourly quote with a per-video one, ask the hourly editor how many hours a video like yours usually takes, multiply by the rate, and then add the same extras to both: captions, extra sizes and revision rounds. That gives you two numbers for the same finished video.",
           ],
-        },
-        {
-          heading: "Freelance editor or agency: which one wins for which job?",
-          paragraphs: [
-            "A freelance editor wins for recurring short-form work that needs one consistent hand, and an agency wins when several specialists must work in parallel on the same campaign. The table puts the two side by side using the boundaries above, so you can match your own project to a column before asking for quotes.",
-          ],
-          table: {
-            caption: "Freelance video editor compared with a post-production agency",
-            headers: ["", "Freelance editor", "Post-production agency"],
-            rows: [
-              ["Wins when", "You need one consistent hand and direct conversation, such as recurring social content", "The work needs several specialists at once or a volume one person cannot carry"],
-              ["Communication", "The person who reads your notes makes the change", "Notes usually travel through a producer"],
-              ["Capacity", "One editor has a finite calendar", "A team absorbs holidays and sick days in parallel"],
-              ["What to compare", "Per-video or per-hour pricing, included rounds of changes", "What each quote includes: editing, colour, sound, graphics, revisions, file formats"],
-            ],
-          },
         },
       ],
     },
@@ -4643,33 +4564,11 @@ const guidePairs: readonly GuidePair[] = [
           ],
         },
         {
-          heading: "¿Conviene más un editor interno o uno externo?",
-          paragraphs: [
-            `Un editor interno gana cuando publicas video todos los días laborales y necesitas a alguien dentro del equipo, y un editor externo gana cuando tu volumen es constante pero menor. La Oficina de Estadísticas Laborales de EE. UU. (BLS) informa que el salario anual mediano de los editores de cine y video fue de $75,420 en mayo de 2025 ([BLS Occupational Outlook Handbook](https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm), página actualizada en agosto de 2026). Es solo salario, antes de beneficios, software y equipo, y abarca todo tipo de editores de video, no solo especialistas en video corto. Como aritmética simple y no un pronóstico, ese salario pagaría unos ${Math.floor(75420 / SHORT_FORM.perVideoFrom)} videos sueltos a ${usd(SHORT_FORM.perVideoFrom)}, aproximadamente ${Math.floor(75420 / SHORT_FORM.perVideoFrom / 52)} por semana durante un año. Si necesitas menos que eso, externalizar cuesta menos; si necesitas muchos más, o edición dentro de la oficina, un empleado encaja mejor.`,
-          ],
-        },
-        {
           heading: "¿Cuánto cobra un editor de video por hora?",
           paragraphs: [
             `Muchos editores y agencias cobran la edición por hora, pero Esteban Moreno Media no. La edición se cobra por video, desde ${usd(SHORT_FORM.perVideoFrom)} con el paquete Arranque, no por hora, así que sabes el precio antes de que empiece el trabajo; solo la grabación se cobra por tiempo, ${filmingPriceText("es")}. Con una tarifa por hora el total queda abierto hasta el final: depende de cuántas horas tomó la edición, y una sesión lenta o una ronda extra de cambios suben la cuenta. Con un precio por video, lo que pagas por un video terminado queda fijo antes de editar, y la cotización por escrito dice cuántas rondas de cambios incluye.`,
             "Para comparar una cotización por hora con una por video, pregúntale al editor que cobra por hora cuántas horas suele tomar un video como el tuyo, multiplícalo por su tarifa y suma a los dos los mismos extras: subtítulos, formatos adicionales y rondas de cambios. Si estás en Latinoamérica, Esteban trabaja a distancia y en español, con precios en dólares estadounidenses (USD).",
           ],
-        },
-        {
-          heading: "¿Editor freelance o agencia: cuál gana en cada trabajo?",
-          paragraphs: [
-            "Un editor freelance gana en trabajo corto y recurrente que necesita una sola mano constante, y una agencia gana cuando varios especialistas deben trabajar en paralelo en la misma campaña. La tabla pone ambas opciones lado a lado con los límites descritos arriba, para que ubiques tu proyecto en una columna antes de pedir cotizaciones.",
-          ],
-          table: {
-            caption: "Editor de video freelance comparado con una agencia de postproducción",
-            headers: ["", "Editor freelance", "Agencia de postproducción"],
-            rows: [
-              ["Gana cuando", "Necesitas una sola mano constante y conversación directa, como en contenido social recurrente", "El trabajo requiere varios especialistas a la vez o un volumen que una persona no puede llevar"],
-              ["Comunicación", "Quien lee tus notas es quien hace el cambio", "Las notas suelen pasar por un productor"],
-              ["Capacidad", "Un editor tiene un calendario finito", "Un equipo absorbe vacaciones y ausencias en paralelo"],
-              ["Qué comparar", "Precio por video o por hora, rondas de cambios incluidas", "Qué incluye cada cotización: edición, color, sonido, gráficos, revisiones, formatos de archivo"],
-            ],
-          },
         },
       ],
     },
