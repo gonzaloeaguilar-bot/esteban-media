@@ -1,3 +1,9 @@
+## 2026-12-07 — Money-page SERP rewrite + review link (branch feat/money-page-serp-rewrite, local)
+
+- Titles/descriptions rewritten for EN+ES Fort Lauderdale Reels, EN+ES Miami Reels, EN Miami short-form, ES Miami short-form (description unchanged there, pinned by its CTR test). No new URL, sitemap/freeze untouched. ES FTL title stays the exact query: adding the price makes title+brand 70 chars (cap 60 in lib/__tests__/site.test.ts); price is in the description.
+- Diagnosis: ES FTL page is technically sound (reciprocal hreflang, exact-query title/H1, 21 inbound link files); pos 75 predates the 2026-11-24 retitle. Re-check GSC after 2027-01-07.
+- `ReviewRequestLink` (Google write-review text link, outbound_click) on /about only via `askForReview`; off by default.
+
 ## 2026-12-07 — Spanish page for LatAm brands entering the US (branch feat/latam-brand-us-entry-es)
 
 - New: `/es/video-para-marcas-colombianas-que-entran-a-estados-unidos` (Spanish only, no English twin; component `components/latam-us-entry-page.tsx`, copy `lib/latam-us-entry-content.ts`). Buyer prompt: ChatGPT answered "Somos una marca de Colombia que entra al mercado de Estados Unidos..." without naming us. No GSC signal claimed.
