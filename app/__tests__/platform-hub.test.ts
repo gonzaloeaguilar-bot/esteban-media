@@ -66,3 +66,35 @@ describe("platform hub guides (English)", () => {
     });
   }
 });
+
+describe("platform changes log: monthly digest", () => {
+  const log = getPlatformGuides().find((g) => g.slug === "platform-changes-confirmed-vs-reported")!;
+  const digest = log.sections.find((s) => s.heading === "What changed in December 2026?");
+  const digestText = (digest?.paragraphs ?? []).join(" ");
+
+  it("is a section of the existing log page, server-rendered, with no new indexable URL", () => {
+    expect(digest).toBeDefined();
+    expect(digest?.fold).toBeUndefined();
+    expect(PLATFORM_GUIDE_SLUGS).toHaveLength(4);
+    expect(digestText).toMatch(/Monthly digest, updated 2026-12-07/);
+  });
+
+  it("covers every December 2026 log row, using only log links", () => {
+    const rows = log.sections.filter((s) => s !== digest).flatMap((s) => s.table?.rows ?? []);
+    const december = rows.filter((r) => r[0].startsWith("2026-12"));
+    expect(december.length).toBeGreaterThan(0);
+    for (const row of december) {
+      const url = row[4].match(/\]\((https:[^)]+)\)/)?.[1];
+      expect(url, row[0]).toBeTruthy();
+      expect(digestText, url).toContain(url!);
+      expect(sources, url).toContain(url!);
+    }
+    const logText = JSON.stringify(rows);
+    for (const url of digestText.match(/https:\/\/[^\s)]+/g) ?? []) expect(logText, url).toContain(url);
+  });
+
+  it("keeps the reported item labelled reported and invents no percentage", () => {
+    expect(digestText).toMatch(/reported and not confirmed/i);
+    expect(digestText).not.toMatch(/\d+(?:[.,]\d+)?\s?%/);
+  });
+});
