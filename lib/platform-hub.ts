@@ -20,10 +20,11 @@
 //     figures come from lib/pricing.ts through F. Esteban Moreno Media is a
 //     small AI-first studio; nothing here says solo or one-person.
 //
-// These guides are English only this wave. They are served by static route
-// files under app/(english)/guides/<slug>/ rather than the localized GuidePair
-// list in lib/guides.ts, so the Spanish sitemap and hreflang pairing stay
-// untouched until the Spanish twins ship.
+// The English guides are served by static route files under
+// app/(english)/guides/<slug>/ rather than the localized GuidePair list in
+// lib/guides.ts. Their Spanish twins (lib/platform-hub-es.ts, served from
+// app/(spanish)/es/guias/<slug>/) pair with them through
+// PLATFORM_GUIDE_ES_SLUGS, and both sides carry reciprocal hreflang.
 
 import type { Metadata } from "next";
 
@@ -34,36 +35,36 @@ import type { Guide, GuideId } from "@/lib/guides";
 export const PLATFORM_CHECKED = "2026-12-07";
 
 // ---- official pages, all read 2026-12-07 ---------------------------------
-const IG_RANKING = "https://about.instagram.com/blog/announcements/instagram-ranking-explained";
-const IG_REELS_AI = "https://transparency.meta.com/features/explaining-ranking/ig-reels-chaining/";
-const IG_ORIGINAL = "https://creators.instagram.com/original-content-guidelines/";
-const IG_ORIG_2024 = "https://creators.instagram.com/blog/recommendations-and-originality";
-const IG_ORIG_2026 = "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram";
-const IG_ELIGIBILITY = "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators";
-const IG_AI_PROFILE = "https://creators.instagram.com/blog/ai-generated-profile-label";
-const META_AI_LABELS = "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/";
-const TC_IG_AI = "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/";
+export const IG_RANKING = "https://about.instagram.com/blog/announcements/instagram-ranking-explained";
+export const IG_REELS_AI = "https://transparency.meta.com/features/explaining-ranking/ig-reels-chaining/";
+export const IG_ORIGINAL = "https://creators.instagram.com/original-content-guidelines/";
+export const IG_ORIG_2024 = "https://creators.instagram.com/blog/recommendations-and-originality";
+export const IG_ORIG_2026 = "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram";
+export const IG_ELIGIBILITY = "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators";
+export const IG_AI_PROFILE = "https://creators.instagram.com/blog/ai-generated-profile-label";
+export const META_AI_LABELS = "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/";
+export const TC_IG_AI = "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/";
 
-const TT_SYSTEM = "https://www.tiktok.com/transparency/en-us/recommendation-system/";
-const TT_GUIDELINES = "https://www.tiktok.com/community-guidelines/en/integrity-authenticity";
-const TT_JV = "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en";
+export const TT_SYSTEM = "https://www.tiktok.com/transparency/en-us/recommendation-system/";
+export const TT_GUIDELINES = "https://www.tiktok.com/community-guidelines/en/integrity-authenticity";
+export const TT_JV = "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en";
 
-const YT_VIEWS_BLOG = "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/";
-const YT_COUNTED = "https://support.google.com/youtube/answer/2991785";
-const YT_SHORTS = "https://support.google.com/youtube/answer/10059070";
-const YT_SYNTHETIC = "https://support.google.com/youtube/answer/14328491";
-const YT_INAUTHENTIC = "https://support.google.com/youtube/answer/1311392";
-const YT_SPAM = "https://support.google.com/youtube/answer/2801973";
-const YT_RECS = "https://www.youtube.com/howyoutubeworks/product-features/recommendations/";
-const YT_FAQ = "https://support.google.com/youtube/answer/141805";
-const YT_COPYRIGHT = "https://support.google.com/youtube/answer/6013276";
+export const YT_VIEWS_BLOG = "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/";
+export const YT_COUNTED = "https://support.google.com/youtube/answer/2991785";
+export const YT_SHORTS = "https://support.google.com/youtube/answer/10059070";
+export const YT_SYNTHETIC = "https://support.google.com/youtube/answer/14328491";
+export const YT_INAUTHENTIC = "https://support.google.com/youtube/answer/1311392";
+export const YT_SPAM = "https://support.google.com/youtube/answer/2801973";
+export const YT_RECS = "https://www.youtube.com/howyoutubeworks/product-features/recommendations/";
+export const YT_FAQ = "https://support.google.com/youtube/answer/141805";
+export const YT_COPYRIGHT = "https://support.google.com/youtube/answer/6013276";
 
-const LI_VIDEO = "https://www.linkedin.com/help/linkedin/answer/a6290168";
-const LI_FEED = "https://news.linkedin.com/2026/ImprovingTheFeed";
-const LI_AI = "https://www.linkedin.com/help/linkedin/answer/a1481496";
-const YT_RECS_HELP = "https://support.google.com/youtube/answer/16089387";
-const YT_SHORTS_PRESS = "https://www.searchenginejournal.com/youtube-explains-how-shorts-algorithm-works/494953/";
-const LI_AUTHENTIC = "https://news.linkedin.com/2026/authentic-content-and-conversations";
+export const LI_VIDEO = "https://www.linkedin.com/help/linkedin/answer/a6290168";
+export const LI_FEED = "https://news.linkedin.com/2026/ImprovingTheFeed";
+export const LI_AI = "https://www.linkedin.com/help/linkedin/answer/a1481496";
+export const YT_RECS_HELP = "https://support.google.com/youtube/answer/16089387";
+export const YT_SHORTS_PRESS = "https://www.searchenginejournal.com/youtube-explains-how-shorts-algorithm-works/494953/";
+export const LI_AUTHENTIC = "https://news.linkedin.com/2026/authentic-content-and-conversations";
 
 const proofShorts = {
   href: "/portfolio/gains-from-geebs-shorts",
@@ -84,6 +85,22 @@ export const PLATFORM_GUIDE_SLUGS = [
   "tiktok-reach-what-tiktok-says",
   "youtube-shorts-reach-what-youtube-says",
 ] as const;
+
+/** English slug -> Spanish twin slug under /es/guias/ (2026-12-07 Spanish wave). */
+export const PLATFORM_GUIDE_ES_SLUGS = {
+  "platform-changes-confirmed-vs-reported": "cambios-de-plataformas-confirmados-vs-reportados",
+  "instagram-reels-reach-what-instagram-says": "alcance-reels-instagram-lo-que-dice-instagram",
+  "tiktok-reach-what-tiktok-says": "alcance-tiktok-lo-que-dice-tiktok",
+  "youtube-shorts-reach-what-youtube-says": "alcance-youtube-shorts-lo-que-dice-youtube",
+} as const satisfies Record<(typeof PLATFORM_GUIDE_SLUGS)[number], string>;
+
+export function platformGuideAlternates(slug: (typeof PLATFORM_GUIDE_SLUGS)[number]) {
+  return {
+    "en-US": `/guides/${slug}`,
+    "es-US": `/es/guias/${PLATFORM_GUIDE_ES_SLUGS[slug]}`,
+    "x-default": `/guides/${slug}`,
+  };
+}
 
 type PlatformGuideCopy = Omit<Guide, "id" | "locale">;
 
@@ -447,7 +464,12 @@ const guideById: Record<string, PlatformGuideCopy> = Object.fromEntries(
 export function getPlatformGuide(slug: (typeof PLATFORM_GUIDE_SLUGS)[number]): Guide {
   const copy = guideById[slug];
   if (!copy) throw new Error(`Unknown platform guide ${slug}`);
-  return { ...copy, id: `platform-${slug}` as unknown as GuideId, locale: "en" };
+  return {
+    ...copy,
+    id: `platform-${slug}` as unknown as GuideId,
+    locale: "en",
+    companionPath: `/es/guias/${PLATFORM_GUIDE_ES_SLUGS[slug]}`,
+  };
 }
 
 export function getPlatformGuides(): Guide[] {
@@ -461,9 +483,6 @@ export function buildPlatformGuideMetadata(slug: (typeof PLATFORM_GUIDE_SLUGS)[n
     description: guide.metaDescription ?? guide.description,
     path: `/guides/${guide.slug}`,
     locale: "en",
-    languages: {
-      "en-US": `/guides/${guide.slug}`,
-      "x-default": `/guides/${guide.slug}`,
-    },
+    languages: platformGuideAlternates(slug),
   });
 }

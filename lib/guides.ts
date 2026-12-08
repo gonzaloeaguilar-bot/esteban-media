@@ -129,6 +129,8 @@ export type GuidePair = {
 export type Guide = GuideCopy & {
   id: GuideId;
   locale: GuideLocale;
+  /** Path of the other-language twin for a guide served outside guidePairs (platform hub). */
+  companionPath?: string;
 };
 
 export type GuideSupportLink = {
@@ -4711,6 +4713,19 @@ const guidePairs: readonly GuidePair[] = [
             "Publica los videos más profundos en páginas de tu propio sitio, junto al texto que explica la oferta, para que quien llega desde un clip en redes encuentre la respuesta completa en un solo lugar. Usa los mismos nombres, colores y estilo de apertura en toda la serie, para que se reconozca tu empresa de un video a otro. Luego mide cada etapa por separado: reproducciones y tiempo de visualización arriba, clics a la siguiente pieza en el medio y solicitudes al final. Un hueco en esa cadena indica qué video hacer después.",
           ],
         },
+        {
+          heading: "¿Qué dice LinkedIn sobre cómo llega el video a las personas?",
+          paragraphs: [
+            "La página de ayuda de LinkedIn dice que no puedes publicar directamente en el feed vertical de video a pantalla completa en el móvil: publicas un video de la forma normal, y puede volverse apto para la pestaña o el carrusel de video según su relevancia y su rendimiento. También dice que las proporciones más altas pueden recortarse y las más anchas ajustarse a la pantalla, y que la pestaña no está disponible en escritorio ([Ayuda de LinkedIn](https://www.linkedin.com/help/linkedin/answer/a6290168), leída el 7 de diciembre de 2026).",
+            "El 12 de marzo de 2026 LinkedIn dijo que reduce el anzuelo de interacción, incluidas las peticiones de comentar para estar de acuerdo y los videos que no coinciden con su texto ([noticias de LinkedIn](https://news.linkedin.com/2026/ImprovingTheFeed)). Un día después dijo que los grupos de engagement (pods) y los comentarios automatizados no están permitidos y que limita el alcance de la actividad no auténtica ([noticias de LinkedIn](https://news.linkedin.com/2026/authentic-content-and-conversations)). En la edición: encuadra para ambos recortes, añade subtítulos y haz que el texto de la publicación describa el video con exactitud. Las afirmaciones de proveedores sobre ventanas de la primera hora no están en estas páginas; mira el [registro de cambios de plataforma](/es/guias/cambios-de-plataformas-confirmados-vs-reportados).",
+          ],
+          fold: {
+            summary: "Lo que LinkedIn dice que evita recomendar",
+            paragraphs: [
+              "La página de recomendaciones de contenido de LinkedIn lista como contenido que evita o limita las publicaciones que solo promocionan productos o eventos sin una idea útil, los pedidos explícitos de me gusta o de compartir, y copiar el contenido de otros sin aportar una idea propia. No muestra fecha, solo un pie de página de 2026 ([LinkedIn](https://www.linkedin.com/blog/content-recommendations-avoid), leída el 7 de diciembre de 2026). Su guía sobre IA recomienda, pero no exige, avisar a los lectores cuando la IA dio forma en gran medida a una publicación ([Ayuda de LinkedIn](https://www.linkedin.com/help/linkedin/answer/a1481496)).",
+            ],
+          },
+        },
       ],
     },
   },
@@ -5390,6 +5405,12 @@ export const guidesIndexCopy = {
         question: "¿Qué guía conviene leer primero?",
         paragraphs: [
           "Elige la guía que corresponde a la decisión que tienes pendiente. Antes de grabar, lee [cómo preparar el material para un editor](/es/guias/preparar-material-para-edicion-de-video) y [cómo grabar con iPhone para una edición profesional](/es/guias/grabar-video-con-iphone-para-edicion-profesional), para que los clips que envíes sirvan. Antes de contratar, lee [cómo escribir un brief de video](/es/guias/como-escribir-un-brief-util-de-video), [en qué se diferencia un editor local de Fiverr y de una agencia](/es/guias/editor-local-vs-fiverr-vs-agencia-miami) y las guías de costos de [Fort Lauderdale](/es/guias/cuanto-cuesta-la-produccion-de-video-en-fort-lauderdale) y [Miami](/es/guias/cuanto-cuesta-la-produccion-de-video-corporativo-miami). Antes de publicar, lee la [guía de zonas seguras para video vertical y horizontal](/es/guias/video-vertical-horizontal-y-zonas-seguras) y la de [estilos de subtítulos](/es/guias/mejores-estilos-de-subtitulos-para-reels). Restaurantes y agentes inmobiliarios tienen sus propias listas de ideas más abajo. Todas las guías son gratis, están escritas por Esteban Moreno Media en Fort Lauderdale y ninguna te pide contratar a nadie.",
+        ],
+      },
+      {
+        question: "¿Dónde puedes ver lo que Instagram, TikTok, YouTube y LinkedIn han dicho de verdad sobre el alcance?",
+        paragraphs: [
+          "Los blogs de proveedores no se ponen de acuerdo sobre cómo cada plataforma clasifica el video, así que estas páginas separan lo que la plataforma dice en sus propias páginas de lo que solo afirman terceros, con el enlace oficial junto a cada afirmación. Empieza por el [registro con fechas de los cambios de plataforma, confirmados vs reportados](/es/guias/cambios-de-plataformas-confirmados-vs-reportados) y luego lee el [alcance de los Reels en Instagram](/es/guias/alcance-reels-instagram-lo-que-dice-instagram), el [alcance en TikTok](/es/guias/alcance-tiktok-lo-que-dice-tiktok), el [alcance de los YouTube Shorts](/es/guias/alcance-youtube-shorts-lo-que-dice-youtube) y la [sección sobre video en LinkedIn](/es/guias/estrategia-de-embudo-de-video-marketing-b2b). Cada una termina en qué cambiar en la edición, no en un truco de publicación, y ninguna promete un resultado.",
         ],
       },
       {

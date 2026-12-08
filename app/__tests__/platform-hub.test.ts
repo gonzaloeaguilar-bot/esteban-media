@@ -11,10 +11,10 @@ const words = (text: string) =>
 
 const sources = readFileSync(new URL("../../docs/platform-hub-sources-2026-12-07.md", import.meta.url), "utf8");
 
-describe("platform hub guides (English only)", () => {
+describe("platform hub guides (English)", () => {
   const guides = getPlatformGuides();
 
-  it("ships four English URLs in the sitemap and no Spanish twin", () => {
+  it("ships four English URLs in the sitemap (Spanish twins are tested in platform-hub-es.test.ts)", () => {
     const urls = sitemap().map((e) => e.url);
     for (const slug of PLATFORM_GUIDE_SLUGS) {
       expect(urls).toContain(`https://estebanmorenomedia.com/guides/${slug}`);
@@ -53,6 +53,11 @@ describe("platform hub guides (English only)", () => {
       it("builds canonical metadata and FAQ schema matching visible FAQs", () => {
         const metadata = buildPlatformGuideMetadata(guide.slug as (typeof PLATFORM_GUIDE_SLUGS)[number]);
         expect(metadata.alternates?.canonical).toBe(`/guides/${guide.slug}`);
+        expect(metadata.alternates?.languages).toMatchObject({
+          "en-US": `/guides/${guide.slug}`,
+          "es-US": expect.stringMatching(/^\/es\/guias\//),
+          "x-default": `/guides/${guide.slug}`,
+        });
         const graph = buildGuideStructuredData(guide)["@graph"] as { "@type": string; mainEntity?: { name: string }[] }[];
         const faq = graph.find((n) => n["@type"] === "FAQPage");
         expect(faq?.mainEntity?.map((q) => q.name)).toEqual(guide.faqs?.map((q) => q.question));
