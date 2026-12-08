@@ -240,9 +240,12 @@ export const metadata = buildPageMetadata({
   // 2026-11-30: GSC 11-02..11-28 "editor de reels fort lauderdale" 35 impr, pos 9.3,
   // 0 clicks on THIS English page (Google serves en-US to English-set browsers)
   // while /es/editor-de-reels-fort-lauderdale sits at pos 75. Say it in Spanish too.
-  title: "Reels Editor in Fort Lauderdale · Editor de Reels en español",
+  // 2026-12-07: same GSC window, 0 clicks at pos 7-9 on 3 queries; title now carries
+  // the published starting price (lib/pricing.ts) and the description leads with
+  // "short-form video editor" (22 impr, pos 11.5) plus the written-quote promise.
+  title: `Reels Editor in Fort Lauderdale from ${usd(SHORT_FORM.perVideoFrom)} · Editor de Reels`,
   description:
-    `Fort Lauderdale Reels editor for clips you already filmed: Reels, TikTok and Shorts with readable captions. From ${usd(SHORT_FORM.perVideoFrom)} a video. Editor de Reels en español.`,
+    `Fort Lauderdale Reels editor and short-form video editor: send your clips, get captioned Reels, TikToks and Shorts. From ${usd(SHORT_FORM.perVideoFrom)} a video, written quote first. En español.`,
   path: content.path,
   locale: "en",
 });

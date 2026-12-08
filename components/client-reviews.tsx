@@ -3,6 +3,7 @@ import { ExternalLink, Star } from "lucide-react";
 import { ReviewsBand } from "@/components/reviews-band";
 import { REELS_IN_DISPLAY_ORDER } from "@/lib/real-estate-reels";
 import { ReviewCarousel } from "@/components/review-carousel";
+import { ReviewRequestLink } from "@/components/review-request-link";
 import { Container } from "@/components/ui/container";
 import {
   googleReviews,
@@ -51,7 +52,20 @@ function BigStars() {
   );
 }
 
-export function ClientReviews({ locale = "en", compact = false }: { locale?: "en" | "es"; compact?: boolean }) {
+/**
+ * `askForReview` is opt-in and off by default: most pages that render reviews are
+ * read by prospects. Turn it on only where past clients are the likely reader
+ * (the About page). Never on a contact, thank-you or form-confirmation page.
+ */
+export function ClientReviews({
+  locale = "en",
+  compact = false,
+  askForReview = false,
+}: {
+  locale?: "en" | "es";
+  compact?: boolean;
+  askForReview?: boolean;
+}) {
   if (googleReviews.length === 0) {
     return null;
   }
@@ -182,6 +196,11 @@ export function ClientReviews({ locale = "en", compact = false }: { locale?: "en
             ? (locale === "es" ? "Lee todas las reseñas verificadas en Google." : "Read every verified review on Google.")
             : t.summaryNote(googleReviews.length, reviewCount)}
         </p>
+        {askForReview && !compact && (
+          <p className="mt-1">
+            <ReviewRequestLink locale={locale} />
+          </p>
+        )}
       </Container>
     </section>
   );

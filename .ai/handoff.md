@@ -1,8 +1,8 @@
-## 2026-12-07 — Platform reach hub: 4 English guides + LinkedIn section (branch feat/platform-changes-playbooks)
+## 2026-12-07 — Money-page SERP rewrite + review link (branch feat/money-page-serp-rewrite, local)
 
-- New, English only: `/guides/platform-changes-confirmed-vs-reported` (dated log: confirmed / reported / unverified, official URL and check date per row, what to change in the edit), `/guides/instagram-reels-reach-what-instagram-says`, `/guides/tiktok-reach-what-tiktok-says`, `/guides/youtube-shorts-reach-what-youtube-says`. Copy in `lib/platform-hub.ts`, rendered by the existing `GuideDetailPage` through four static route files (not the localized GuidePair list, so no Spanish URLs appear until the twins ship). Deepened `/guides/b2b-video-marketing-funnel-strategy` with a sourced LinkedIn video section.
-- Every platform claim was read on its official page 2026-12-07; URLs, quotes and dates in `docs/platform-hub-sources-2026-12-07.md`. The brief's "April US TikTok retrain on Oracle" could NOT be confirmed: TikTok's 2026-01-23 statement says the joint venture "will retrain" and gives no schedule, so it is listed as unverified. Instagram and TikTok help-centre pages (Recommendation Guidelines, AI label, For You help) returned empty shells and are listed as unread.
-- Sitemap 588 -> 592, freeze count/sha + approvedAdditions entry, GSC watch set +4. Follow-up 2026-12-21. Guard: `app/__tests__/platform-hub.test.ts` (every cited URL must be in the sources file). Spanish twins next wave. Inbound links: /guides index answer, content-creator service related list (CREATOR_DEPTH now 5), reels-vs-tiktok-vs-shorts and no-views guides.
+- Titles/descriptions rewritten for EN+ES Fort Lauderdale Reels, EN+ES Miami Reels, EN Miami short-form, ES Miami short-form (description unchanged there, pinned by its CTR test). No new URL, sitemap/freeze untouched. ES FTL title stays the exact query: adding the price makes title+brand 70 chars (cap 60 in lib/__tests__/site.test.ts); price is in the description.
+- Diagnosis: ES FTL page is technically sound (reciprocal hreflang, exact-query title/H1, 21 inbound link files); pos 75 predates the 2026-11-24 retitle. Re-check GSC after 2027-01-07.
+- `ReviewRequestLink` (Google write-review text link, outbound_click) on /about only via `askForReview`; off by default.
 
 ## 2026-12-07 — Spanish page for LatAm brands entering the US (branch feat/latam-brand-us-entry-es)
 

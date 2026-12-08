@@ -27,7 +27,7 @@ import { absoluteUrl, site } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Short-Form Video Editor Miami | TikTok & YouTube Shorts",
-  description: `Send raw clips for remote editing into TikToks and YouTube Shorts, with Reels versions on request, for creators and businesses in Miami-Dade. Spanish-first. From ${usd(SHORT_FORM.perVideoFrom)} per video.`,
+  description: `Short-form video editor in Miami: send raw clips, get Reels, TikToks and YouTube Shorts with readable captions. Remote and Spanish-first, from ${usd(SHORT_FORM.perVideoFrom)} per video.`,
   path: "/services/short-form-video-editor-miami",
   locale: "en",
 });

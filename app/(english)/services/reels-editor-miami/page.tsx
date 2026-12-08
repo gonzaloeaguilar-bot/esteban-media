@@ -177,7 +177,7 @@ const content: GeoServicePageContent = {
 export const metadata = buildPageMetadata({
   title: `Reels Editor Miami | Instagram Reel Editor from ${usd(SHORT_FORM.perVideoFrom)}`,
   description:
-    `Reel editor in Miami: send your clips and get Instagram Reels back with captions and a clear hook, from ${usd(SHORT_FORM.perVideoFrom)} per video. Spanish-first, remote editing.`,
+    `Reel editor in Miami: send your clips, get captioned Instagram Reels back with a clear hook. From ${usd(SHORT_FORM.perVideoFrom)} per video, written quote first. Spanish-first, remote.`,
   path: content.path,
   locale: "en",
 });

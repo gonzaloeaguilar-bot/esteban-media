@@ -141,7 +141,7 @@ export default function AboutPage() {
           </div>
         </Container>
       </section>
-      <ClientReviews locale="en" />
+      <ClientReviews locale="en" askForReview />
       <AboutWhoIs locale="en" path="/about" />
       <AboutStudioProof locale="en" />
       {/* The directory and Spanish-hub links that used to open this page, kept
