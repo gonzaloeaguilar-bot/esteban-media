@@ -61,9 +61,9 @@ export const YT_COPYRIGHT = "https://support.google.com/youtube/answer/6013276";
 
 export const LI_VIDEO = "https://www.linkedin.com/help/linkedin/answer/a6290168";
 export const LI_FEED = "https://news.linkedin.com/2026/ImprovingTheFeed";
-const LI_AI = "https://www.linkedin.com/help/linkedin/answer/a1481496";
-const YT_RECS_HELP = "https://support.google.com/youtube/answer/16089387";
-const YT_SHORTS_PRESS = "https://www.searchenginejournal.com/youtube-explains-how-shorts-algorithm-works/494953/";
+export const LI_AI = "https://www.linkedin.com/help/linkedin/answer/a1481496";
+export const YT_RECS_HELP = "https://support.google.com/youtube/answer/16089387";
+export const YT_SHORTS_PRESS = "https://www.searchenginejournal.com/youtube-explains-how-shorts-algorithm-works/494953/";
 export const LI_AUTHENTIC = "https://news.linkedin.com/2026/authentic-content-and-conversations";
 
 const proofShorts = {

@@ -61,8 +61,10 @@ describe("platform hub guides (Spanish twins)", () => {
           section.table?.rows.forEach((row, r) => {
             const enRow = t.table!.rows[r];
             expect(row[0].slice(0, 7)).toBe(enRow[0].slice(0, 7));
-            const status = enRow[3].startsWith("Confirmed") ? labels.Confirmed : labels.Reported;
-            expect(row[3].startsWith(status), `${section.heading} row ${r}`).toBe(true);
+            // The status cell is not always column 3 (the AI-label table puts it in column 2).
+            const col = Math.max(0, enRow.findIndex((cell) => /^(Confirmed|Reported)/.test(cell)));
+            const status = enRow[col].startsWith("Confirmed") ? labels.Confirmed : labels.Reported;
+            expect(row[col].startsWith(status), `${section.heading} row ${r}`).toBe(true);
             expect(urlsOf(row)).toEqual(urlsOf(enRow));
           });
         });

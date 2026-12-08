@@ -29,6 +29,7 @@ import {
   IG_RANKING,
   IG_REELS_AI,
   LI_AUTHENTIC,
+  LI_AI,
   LI_FEED,
   META_AI_LABELS,
   PLATFORM_CHECKED,
@@ -43,7 +44,9 @@ import {
   YT_FAQ,
   YT_INAUTHENTIC,
   YT_RECS,
+  YT_RECS_HELP,
   YT_SHORTS,
+  YT_SHORTS_PRESS,
   YT_SPAM,
   YT_SYNTHETIC,
   YT_VIEWS_BLOG,
@@ -181,18 +184,37 @@ const logGuide: PlatformGuideCopy = {
       },
     },
     {
+      heading: "¿Tengo que etiquetar el video hecho con IA?",
+      paragraphs: [
+        "TikTok y YouTube exigen una etiqueta o declaración para el contenido realista, Meta dice que el contenido realista de IA sin etiqueta puede perder recomendaciones en Instagram y Facebook, y LinkedIn solo recomienda declararlo. La tabla da la regla según las páginas de cada plataforma, con el detalle de Instagram que solo ha reportado la prensa mantenido aparte. Las reglas de declaración son estrechas: cubren personas, lugares o eventos realistas, no filtros, subtítulos ni limpieza de audio.",
+        `Esteban Moreno Media dice en su página de video con IA que la nota de entrega de cada proyecto de IA nombra qué se generó y qué se filmó, para que la etiqueta que añadas al subir sea exacta; mira [video con IA para pequeños negocios](/services/ai-video-content-small-business-miami) (página en inglés).`,
+      ],
+      table: {
+        caption: "Reglas de etiquetado de IA por plataforma, páginas leídas el 2026-12-07",
+        headers: ["Plataforma", "Qué dice la plataforma", "Estado", "Fuente oficial"],
+        rows: [
+          ["Instagram", "El contenido realista de IA sin etiqueta puede quedar no apto para recomendaciones; un perfil con una persona generada por IA y sin la etiqueta de perfil generado por IA puede ver limitado su alcance.", "Confirmado", `[Meta](${META_AI_LABELS}), [Instagram para creadores](${IG_AI_PROFILE})`],
+          ["Instagram, detalle del 2 de diciembre de 2026", "Un aviso antes de publicar cuando un archivo trae señales de IA; las caricaturas y las ediciones menores quedan exentas.", "Reportado (solo prensa, sin publicación de Instagram hallada)", `[TechCrunch](${TC_IG_AI})`],
+          ["Facebook", "La misma página de Meta dice que el contenido realista de IA sin etiqueta puede quedar no apto para recomendaciones en Instagram y Facebook; declara o pide revisión.", "Confirmado", `[Meta](${META_AI_LABELS})`],
+          ["TikTok", "El contenido realista generado por IA o muy editado debe etiquetarse; el contenido sin etiqueta puede eliminarse, restringirse o etiquetarse.", "Confirmado", `[Normas de la comunidad de TikTok](${TT_GUIDELINES})`],
+          ["YouTube", "El contenido realista alterado o sintético debe declararse en YouTube Studio; no declarar de forma repetida puede llevar a la eliminación o a la suspensión del Programa de socios.", "Confirmado", `[Ayuda de YouTube](${YT_SYNTHETIC})`],
+          ["LinkedIn", "LinkedIn recomienda decir a los demás si dependiste mucho de la IA.", "Confirmado", `[Ayuda de LinkedIn](${LI_AI})`],
+        ],
+      },
+    },
+    {
       heading: "¿Qué afirmaciones no pudimos confirmar, y por qué?",
       paragraphs: [
-        "Son afirmaciones de blogs de proveedores o de respuestas de IA, cada una con el motivo por el que no la publicamos como hecho. Una página que no cargó es un hueco en nuestra lectura, no una prueba.",
+        "Son afirmaciones de blogs de proveedores o de respuestas de IA, cada una con el motivo por el que no la publicamos como hecho. Una página que no cargó es un hueco en nuestra lectura.",
       ],
       bullets: [
-        "Un reentrenamiento del feed de EE. UU. de TikTok en abril de 2026 en sistemas de Oracle: solo lo dicen blogs de terceros; la declaración del 23 de enero dice que reentrenará, sin calendario, y no hallamos ninguna página oficial que anuncie que terminó.",
-        "Pesos exactos de ranking, como que los envíos valgan más que los me gusta: las páginas que leímos listan señales, no pesos.",
-        "Que Instagram deje ajustar los temas en Reels (función de finales de 2025): visto solo en una guía de terceros; sin página oficial leída.",
-        "Ventanas de la primera hora y peso del tiempo de permanencia en LinkedIn: los blogs de proveedores los afirman; ninguna página de LinkedIn que leímos lo hace. Su publicación de 2022 sobre mitos del feed ahora redirige y no se pudo leer.",
+        "Reentrenamiento del feed de EE. UU. de TikTok en abril de 2026 en sistemas de Oracle: solo blogs de terceros; la declaración del 23 de enero no da calendario y no hallamos página oficial que anuncie que terminó.",
+        "Pesos exactos de ranking, como envíos que valen más que los me gusta: las páginas que leímos listan señales, no pesos.",
+        "Ajustar temas en Reels de Instagram (función de finales de 2025): solo en una guía de terceros; sin página oficial leída.",
+        "Ventanas de la primera hora y peso del tiempo de permanencia en LinkedIn: los blogs de proveedores los afirman; ninguna página de LinkedIn que leímos. Su publicación de 2022 sobre mitos del feed redirige y no se pudo leer.",
         "Las ayudas de Instagram (Pautas de recomendación y etiquetado de IA) y de TikTok (Para ti y contenido de IA): devolvieron una carcasa vacía o una página no encontrada, así que están sin leer, no ausentes.",
-        "Anzuelo de interacción en Instagram: la única página de Meta que leímos nombra solo a Facebook, así que no afirmamos nada específico de Instagram.",
-        "Todo lo específico de Shorts sobre el ranking: las páginas de recomendaciones de YouTube que leímos no mencionan los Shorts.",
+        "Anzuelo de interacción en Instagram: la única página de Meta que leímos nombra solo a Facebook, así que no afirmamos nada de Instagram.",
+        "Todo lo específico de Shorts sobre el ranking: las páginas de YouTube que leímos no mencionan los Shorts. Unas preguntas y respuestas de 2023 con el responsable de Shorts las reporta solo Search Engine Journal.",
       ],
     },
     {
@@ -203,6 +225,7 @@ const logGuide: PlatformGuideCopy = {
     },
   ],
   faqs: [
+    { question: "¿Tengo que etiquetar el video hecho con IA en Instagram, TikTok, YouTube, LinkedIn o Facebook?", answer: "TikTok y YouTube exigen etiquetas o declaración para el contenido realista de IA, Meta dice que el contenido realista de IA sin etiqueta puede quedar no apto para recomendaciones en Instagram y Facebook, y LinkedIn recomienda declararlo sin exigirlo. El aviso previo a publicar de Instagram de diciembre de 2026 lo reporta solo TechCrunch." },
     { question: "¿TikTok reentrenó su algoritmo de EE. UU. en abril de 2026?", answer: "No pudimos confirmarlo. La declaración de TikTok del 23 de enero de 2026 dice que la empresa conjunta de EE. UU. reentrenará, probará y actualizará el algoritmo de recomendación con datos de EE. UU. y no da calendario. Las afirmaciones de un reentrenamiento en abril vienen de blogs de terceros." },
     { question: "¿Qué cuenta como confirmado en este registro?", answer: "Un cambio que la propia página de la plataforma afirma y que abrimos el 7 de diciembre de 2026. Lo que viene de un medio se marca como reportado, y lo que hallamos solo en blogs de proveedores aparece como una afirmación que no pudimos confirmar." },
     { question: "¿Un cambio confirmado significa que mi alcance va a cambiar?", answer: "No. Las páginas dicen qué cambió, no cuánto se movió el alcance, y ninguna publica un tamaño de efecto." },
@@ -367,7 +390,14 @@ const youtubeGuide: PlatformGuideCopy = {
       paragraphs: [
         `No en las páginas que leímos. La página de recomendaciones de YouTube lista como señales el comportamiento de visualización, los me gusta, los no me gusta, las suscripciones, los comentarios y las encuestas de satisfacción, y dice que la reputación y la calidad del canal afectan cómo y a quién se muestra el contenido; no menciona los Shorts ([YouTube](${YT_RECS})).`,
         `Las preguntas frecuentes de la Ayuda de YouTube dicen que el sistema mira lo que los espectadores ven y no ven, lo que buscan, los me gusta y no me gusta, y los comentarios de No me interesa, y que un video con bajo rendimiento no perjudica por sí mismo a un canal ([Ayuda de YouTube](${YT_FAQ})). No tiene una sección sobre Shorts. Por eso no hacemos ninguna afirmación de ranking específica de Shorts.`,
+        `Una página de Ayuda de YouTube sí describe el reproductor de Shorts: muestra un feed de Shorts personalizado según lo que YouTube cree que querrás ver después (paráfrasis; la página está en inglés), y añade que distintas funciones de YouTube se apoyan más en ciertas señales de recomendación que en otras ([Ayuda de YouTube](${YT_RECS_HELP})). No dice que los Shorts y los videos largos funcionen con sistemas separados.`,
       ],
+      fold: {
+        summary: "Reportado: lo que se dice que cubrió una sesión de preguntas y respuestas de YouTube de 2023",
+        paragraphs: [
+          `REPORTADO, no confirmado por una página de YouTube que leímos. Search Engine Journal escribió el 28 de agosto de 2023 que el responsable del producto Shorts de YouTube, Todd Sherman, respondió preguntas de creadores y dijo que ambos formatos comparten un objetivo, llevar los videos a las personas a quienes les importan, mientras que los Shorts se distinguen porque los espectadores suelen deslizar por un feed y los de formato largo eligen qué ver ([Search Engine Journal](${YT_SHORTS_PRESS})). Otros medios describen sistemas de recomendación separados para Shorts y formato largo y una pequeña audiencia de prueba que se amplía o se reduce; no encontramos esa redacción en ninguna página de YouTube, así que no la afirmamos como hecho. El artículo tiene tres años y la definición de vista cambió en 2026.`,
+        ],
+      },
     },
     {
       heading: "¿Qué dice la política de YouTube que puede limitar los ingresos o el alcance?",
