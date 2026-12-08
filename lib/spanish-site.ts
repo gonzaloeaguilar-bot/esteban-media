@@ -2448,7 +2448,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     slug: "editor-de-video-corto-para-redes-miami",
     title: "Editor de video corto para redes en Miami",
     metadataTitle: `Editor de Videos Cortos Miami | ${usd(SHORT_FORM.perVideoFrom)}`,
-    description: `Editor de videos cortos en Miami: envías tus clips y recibes Reels, TikToks y Shorts con subtítulos legibles, en español. Edición remota desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+    // 2026-12-07 (wave 3): resultado primero: envías clips, recibes los videos terminados.
+    description: `Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts terminados, con subtítulos legibles. Remoto, desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     eyebrow: "Video Corto / Reels",
     updated: "2026-10-08",
     sectionsDisclosure: "Videos cortos, YouTube y anuncios UGC: costo, grabar con el celular y contacto",
@@ -6768,7 +6769,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     title: "Editor de Reels en Miami",
     metadataTitle: `Editor de Reels Miami | desde ${usd(SHORT_FORM.perVideoFrom)}`,
     description:
-      `Editor de Reels en Miami en español e inglés: envías tus clips y recibes Reels subtitulados. Edición remota desde ${usd(SHORT_FORM.perVideoFrom)} por video, con cotización escrita.`,
+      `Envía tus clips a un editor de Reels en Miami y recibe Reels subtitulados, en español e inglés. Edición remota desde ${usd(SHORT_FORM.perVideoFrom)} por video, con cotización escrita.`,
     eyebrow: "Miami / video corto",
     h1: "Editor de Reels Miami: tus clips, editados y subtitulados.",
     lead:

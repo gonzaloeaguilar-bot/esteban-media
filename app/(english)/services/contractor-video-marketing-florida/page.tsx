@@ -12,6 +12,7 @@ import {
 } from "@/components/service-depth";
 import { ClientReviews } from "@/components/client-reviews";
 import { CONTRACTOR_VIDEO_MARKETING_DEEP_DIVE } from "@/lib/service-deep-dive-content";
+import { SHORT_FORM, usd } from "@/lib/pricing";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
@@ -133,6 +134,32 @@ export default function Page() {
         service="contractor video marketing"
         answerOverride="Esteban Moreno Media provides jobsite video production and marketing for Florida HVAC, roofing, and specialty trade contractors. From compressor changeouts and duct installations to emergency storm repairs, filming captures real field craftsmanship, jobsite safety rules, and homeowner reviews across South and Central Florida. Production starts with existing jobsite footage or scheduled on-location filming, with written quotes and scope confirmed before work begins."
       />
+
+      <section
+        className="border-b border-[#ddd4c8] py-10 sm:py-12"
+        aria-labelledby="home-service-heading"
+        data-section="contractor_home_service_edit"
+      >
+        <Container size="xl">
+          <div className="max-w-3xl">
+            <h2 id="home-service-heading" className="font-serif text-3xl leading-tight sm:text-4xl">
+              Can an HVAC or home-service company get its jobsite clips edited into Reels?
+            </h2>
+            <p className="mt-4 text-base leading-7 text-[#252a2d]">
+              Yes. If your technicians or office already film the work on a phone, Esteban Moreno Media edits those clips remotely into captioned Reels, TikToks and Shorts. Send the original files, one idea per video, such as a before and after, an install or a maintenance tip, and the platform it will run on. You get a vertical cut with captions inside the safe zones and one closing action, like a call or a message. Editing starts from {usd(SHORT_FORM.perVideoFrom)} a video, and every project gets a written quote first. Filming on site is scoped separately, only when the footage does not exist yet. Ask the homeowner before you show a face, a street number or the inside of a home.
+            </p>
+            <p className="mt-4 text-sm leading-6 text-[#252a2d]">
+              <Link href="/resources/remote-editing-handoff-checklist" className="underline decoration-[#e85d3e] underline-offset-4">
+                What to send with your clips
+              </Link>
+              {" · "}
+              <Link href="/services/reels-editor-fort-lauderdale" className="underline decoration-[#e85d3e] underline-offset-4">
+                How Reels editing works in Fort Lauderdale
+              </Link>
+            </p>
+          </div>
+        </Container>
+      </section>
 
       <ClientReviews locale="en" compact />
 

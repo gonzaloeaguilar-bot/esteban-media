@@ -202,13 +202,15 @@ describe("bilingual practical guides", () => {
 
     expect(guide).toMatchObject({
       slug: "best-caption-styles-for-instagram-reels",
-      metadataTitle: "How to Style Captions for Better Readability on Instagram Reels",
+      metadataTitle: "How Do You Style Captions for Better Readability on Reels?",
       metaDescription:
-        "Style Instagram Reel captions for better readability: heavy sans-serif, two short lines, in the safe area. Worked restaurant Reel example.",
+        "Style Instagram Reel captions for better readability: heavy sans-serif, two short lines, in the safe area. Free safe-zone template and a restaurant example.",
     });
     expect(buildGuideMetadata(guide!).description).toBe(guide!.metaDescription);
     expect(guide!.answer).toContain("style captions for better readability on Instagram Reels");
     expect(guide!.answer).toContain("full sentences");
+    const body = guide!.sections.flatMap(({ paragraphs }) => paragraphs).join(" ");
+    expect(body).toContain("(/instagram-tiktok-youtube-shorts-safe-zone-template)");
   });
 
   it("hands event buyers from the Miami cost guide to the existing corporate-event service", () => {

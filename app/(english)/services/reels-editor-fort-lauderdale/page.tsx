@@ -243,9 +243,13 @@ export const metadata = buildPageMetadata({
   // 2026-12-07: same GSC window, 0 clicks at pos 7-9 on 3 queries; title now carries
   // the published starting price (lib/pricing.ts) and the description leads with
   // "short-form video editor" (22 impr, pos 11.5) plus the written-quote promise.
-  title: `Reels Editor in Fort Lauderdale from ${usd(SHORT_FORM.perVideoFrom)} · Editor de Reels`,
+  // 2026-12-07 (wave 3): answer-first outcome wording. The title keeps the exact query
+  // and names what comes back (captioned Reels) with the published starting price;
+  // the snippet says what the visitor sends and what they get. No new claim: price,
+  // remote editing, written quote and Spanish are all published on this page.
+  title: `Reels Editor in Fort Lauderdale: Captioned Reels from ${usd(SHORT_FORM.perVideoFrom)}`,
   description:
-    `Fort Lauderdale Reels editor and short-form video editor: send your clips, get captioned Reels, TikToks and Shorts. From ${usd(SHORT_FORM.perVideoFrom)} a video, written quote first. En español.`,
+    `Send your clips to a Fort Lauderdale Reels editor and get captioned Reels, TikToks and Shorts back. Remote, from ${usd(SHORT_FORM.perVideoFrom)} a video, written quote first. En español.`,
   path: content.path,
   locale: "en",
 });

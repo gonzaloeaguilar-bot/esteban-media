@@ -74,6 +74,9 @@ export default function ContactPage() {
             </a>
             <p>Choose a time that works for you. Google Meet details arrive after you book.</p>
           </div>
+          <p className="mt-4 max-w-2xl text-sm leading-6 text-[#3f4548]" data-section="contact_what_to_send">
+            <span className="font-medium">What to send:</span> a link to your footage (a shared Google Drive, Dropbox, MASV or Frame.io folder), where the video will run, your goal and deadline, and any wording that must appear. Text the link on WhatsApp or email it.
+          </p>
           <p className="mt-3 text-sm text-[#5a6066]">Or call <a href={site.phone.href} className="inline-flex min-h-11 items-center underline underline-offset-4">{site.phone.display}</a>.</p>
           <section className="mt-6 max-w-2xl border-l-2 border-[#c84a2c] pl-4" aria-labelledby="local-project-heading">
             <h2 id="local-project-heading" className="font-serif text-xl">Need filming in South Florida?</h2>

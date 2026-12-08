@@ -458,6 +458,33 @@ export function PortfolioWatchPage({ item, locale }: PortfolioWatchPageProps) {
         </Container>
       </section>
 
+      {copy.brandAnswer ? (
+        <section
+          className="border-t border-[#d6ccc0] py-10 sm:py-12"
+          aria-labelledby="portfolio-brand-answer-heading"
+          data-section="portfolio-brand-answer"
+        >
+          <Container size="xl">
+            <div className="max-w-3xl">
+              <h2 id="portfolio-brand-answer-heading" className="font-serif text-2xl leading-tight sm:text-3xl">
+                {copy.brandAnswer.heading}
+              </h2>
+              <p className="mt-3 text-base leading-7 text-[#252a2d]">{copy.brandAnswer.text}</p>
+              {CASE_STUDY_IDS.includes(item.id as CaseStudyId) ? (
+                <Link
+                  href={getCaseStudyPath(item.id as CaseStudyId, locale)}
+                  data-cta="portfolio_brand_answer_case_study"
+                  className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-[var(--em-accent-ink)] underline underline-offset-4"
+                >
+                  {copy.brandAnswer.cta}
+                  <ArrowRight className="size-4" aria-hidden="true" />
+                </Link>
+              ) : null}
+            </div>
+          </Container>
+        </section>
+      ) : null}
+
       {copy.depth ? (
         <section
           className="border-t border-[#d6ccc0] bg-[#fbf6ef] py-12 sm:py-16"

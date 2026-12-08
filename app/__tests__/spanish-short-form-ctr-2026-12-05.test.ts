@@ -14,7 +14,7 @@ describe("Spanish short-form Miami CTR answer (2026-12-05)", () => {
       `Editor de Videos Cortos Miami | ${usd(SHORT_FORM.perVideoFrom)}`,
     );
     expect(metadata.description).toBe(
-      `Editor de videos cortos en Miami: envías tus clips y recibes Reels, TikToks y Shorts con subtítulos legibles, en español. Edición remota desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+      `Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts terminados, con subtítulos legibles. Remoto, desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
     );
     expect(metadata.description?.length).toBeLessThanOrEqual(160);
     expect(metadata.alternates?.canonical).toBe(
