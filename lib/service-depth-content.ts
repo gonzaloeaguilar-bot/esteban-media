@@ -1113,6 +1113,11 @@ export const CREATOR_DEPTH: Depth = {
       detail: "Long-form and short-form edits from supplied footage, handed off remotely.",
       href: "/services/hire-remote-video-editor",
     },
+    {
+      title: "Platform Changes: Confirmed vs Reported",
+      detail: "What Instagram, TikTok, YouTube and LinkedIn have said on their own pages, dated, and what to change in the edit.",
+      href: "/guides/platform-changes-confirmed-vs-reported",
+    },
   ],
 };
 

@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 588,
-  "approvedSitemapUrlSetSha256": "0ab2defaa68ec24a17d16ac465092b4ddeb0a549c6f7c112f41009846cb2cc90",
+  "approvedSitemapUrlCount": 592,
+  "approvedSitemapUrlSetSha256": "a9bdcfde30cc76736993ceda0edf8c64a621dd1ba7756345542369b08838bd78",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -968,6 +968,21 @@
       "followUpDate": "2027-01-04",
       "followUp": "GSC query+page and URL Inspection for both URLs; check that /services/monthly-video-repurposing-retainer and /services/white-label-video-editing-for-agencies did not lose impressions to the new page. Zero impressions on 2027-01-04: keep and add links rather than adding URLs.",
       "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-07",
+      "url": [
+        "/guides/platform-changes-confirmed-vs-reported",
+        "/guides/instagram-reels-reach-what-instagram-says",
+        "/guides/tiktok-reach-what-tiktok-says",
+        "/guides/youtube-shorts-reach-what-youtube-says"
+      ],
+      "orderedBy": "Gonzalo (dispatch 2026-12-07: creator-facing platform reach guides that separate what each platform has said from what third parties claim)",
+      "kind": "four new English guides (platform changes log plus Instagram, TikTok and YouTube reach), plus a sourced LinkedIn video section added to /guides/b2b-video-marketing-funnel-strategy (no new URL)",
+      "demandEvidence": "Intent gap, not a Search Console signal: Search Console showed 0 impressions for creator growth queries on 2026-12-07 because no page exists, and AI-engine answers to how to get more reach on each platform name vendor blogs (Later, Hootsuite, Sprout, SocialPilot, Metricool), not this site. Every platform statement is read from the platform's own page on 2026-12-07 and recorded in docs/platform-hub-sources-2026-12-07.md; third-party claims appear only as reported or unverified. No GSC query rows are claimed.",
+      "followUpDate": "2026-12-21",
+      "followUp": "GSC query+page and URL Inspection for all four URLs; re-ask the AI-engine prompts about growing on each platform and record whether the site is named. Zero impressions on 2026-12-21: keep and add links rather than adding URLs; Spanish twins only after this check.",
+      "note": "Four English-only URLs, equal to the per-wave allowance of 4 (allowedNewIndexableUrls); no Spanish twins this wave."
     },
     {
       "on": "2026-12-07",

@@ -81,6 +81,10 @@ export const sitemapRoutes = [
   { path: "/resources/remote-editing-handoff-checklist", priority: 0.85 },
   // Central Florida supplied-footage experiment: remote editing only, not a local-filming claim.
   { path: "/guides/central-florida-footage-editing", priority: 0.7 },
+  { path: "/guides/platform-changes-confirmed-vs-reported", priority: 0.7 },
+  { path: "/guides/instagram-reels-reach-what-instagram-says", priority: 0.7 },
+  { path: "/guides/tiktok-reach-what-tiktok-says", priority: 0.7 },
+  { path: "/guides/youtube-shorts-reach-what-youtube-says", priority: 0.7 },
   { path: "/es/guias/edicion-remota-central-florida", priority: 0.7 },
   // Original data study (2026-10-14); the ES twin ships through spanishRoutes.
   { path: restaurantIgStudyPaths.en, priority: 0.8 },

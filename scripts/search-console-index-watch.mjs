@@ -105,6 +105,11 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/socio-de-video-mensual-sur-de-florida",
   // Spanish page for Latin American brands entering the US (2026-12-07); recheck 2027-01-07.
   "https://estebanmorenomedia.com/es/video-para-marcas-colombianas-que-entran-a-estados-unidos",
+  // English platform-reach guides (2026-12-07); recheck 2026-12-21.
+  "https://estebanmorenomedia.com/guides/platform-changes-confirmed-vs-reported",
+  "https://estebanmorenomedia.com/guides/instagram-reels-reach-what-instagram-says",
+  "https://estebanmorenomedia.com/guides/tiktok-reach-what-tiktok-says",
+  "https://estebanmorenomedia.com/guides/youtube-shorts-reach-what-youtube-says",
   // Owner-requested bilingual private-celebration answer (2026-10-28).
   "https://estebanmorenomedia.com/services/private-party-videographer-south-florida",
   "https://estebanmorenomedia.com/es/videografo-para-fiestas-privadas-sur-de-florida",
