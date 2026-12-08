@@ -608,16 +608,16 @@
   "hash": "8a4f7adaae4bcd77"
  },
  "/es/guias/edicion-remota-central-florida": {
-  "date": "2026-11-29",
-  "hash": "551deb819396c974"
+  "date": "2026-12-08",
+  "hash": "87dbbc772d5370ee"
  },
  "/es/guias/edicion-remota-vs-estudio-local": {
   "date": "2026-10-07",
   "hash": "69412978bc73d23b"
  },
  "/es/guias/editor-de-video-freelance-vs-agencia-de-postproduccion": {
-  "date": "2026-12-07",
-  "hash": "5905a8400944242b"
+  "date": "2026-12-08",
+  "hash": "4bb1a8c3f897ead7"
  },
  "/es/guias/editor-de-video-vs-videografo": {
   "date": "2026-12-07",
@@ -1340,8 +1340,8 @@
   "hash": "ca218abab005605d"
  },
  "/guides/central-florida-footage-editing": {
-  "date": "2026-11-29",
-  "hash": "e0aea1dfff0231fd"
+  "date": "2026-12-08",
+  "hash": "98a21a2926b9c14e"
  },
  "/guides/color-grading-vs-color-correction-guide": {
   "date": "2026-10-07",
@@ -1368,8 +1368,8 @@
   "hash": "a212cad0cec8a875"
  },
  "/guides/freelance-video-editor-vs-post-agency": {
-  "date": "2026-12-07",
-  "hash": "2bb60d2b99e1626c"
+  "date": "2026-12-08",
+  "hash": "1bee3a3406720ab2"
  },
  "/guides/how-long-does-it-take-to-edit-a-10-minute-video": {
   "date": "2026-12-07",
@@ -1668,8 +1668,8 @@
   "hash": "3209108159aa0b98"
  },
  "/portfolio/my-dler": {
-  "date": "2026-12-07",
-  "hash": "8e679b93ec9fed93"
+  "date": "2026-12-08",
+  "hash": "57d7358279db4e53"
  },
  "/portfolio/portosole": {
   "date": "2026-10-29",
@@ -1706,10 +1706,6 @@
  "/pricing/starter": {
   "date": "2026-11-26",
   "hash": "fcdcd50c04e7e71e"
- },
- "/pt/guias/editor-de-video-freelance-vs-agencia-de-pos-producao": {
-  "date": "2026-12-07",
-  "hash": "ef452902ec185464"
  },
  "/real-estate": {
   "date": "2026-12-04",

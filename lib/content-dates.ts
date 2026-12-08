@@ -46,13 +46,11 @@ export function isoDay(date: string): string {
 const MONTHS = {
   en: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
   es: ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
-  pt: ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
 } as const;
 
 /** "Updated October 14, 2026" / "Actualizado el 14 de octubre de 2026". */
-export function updatedLabel(date: string, locale: "en" | "es" | "pt"): string {
+export function updatedLabel(date: string, locale: "en" | "es"): string {
   const [year, month, day] = isoDay(date).split("-").map(Number);
-  if (locale === "pt") return `Atualizado em ${day} de ${MONTHS.pt[month - 1]} de ${year}`;
   return locale === "es"
     ? `Actualizado el ${day} de ${MONTHS.es[month - 1]} de ${year}`
     : `Updated ${MONTHS.en[month - 1]} ${day}, ${year}`;

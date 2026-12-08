@@ -12,7 +12,7 @@ export function PageUpdated({
   className = "mt-6 text-xs text-[#5a6066]",
 }: {
   path: string;
-  locale: "en" | "es" | "pt";
+  locale: "en" | "es";
   className?: string;
 }) {
   const date = pageLastModified(path);

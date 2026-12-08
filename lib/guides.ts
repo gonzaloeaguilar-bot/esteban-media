@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 
 import { buildPageMetadata } from "@/lib/site-metadata";
-import { PT_FREELANCE_GUIDE_PATH } from "@/lib/pt-freelance-guide";
 import { pageLastModified } from "@/lib/page-lastmod";
 import { absoluteUrl, socialImage } from "@/lib/site";
 
@@ -4523,7 +4522,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "How much does a video editor charge per hour?",
           paragraphs: [
             `Many editors and agencies bill editing by the hour, but Esteban Moreno Media does not. Editing is priced per video, from ${usd(SHORT_FORM.perVideoFrom)} on the Starter package, not by the hour, so you know the price before work starts; only filming is billed by time, ${filmingPriceText("en")}. With an hourly rate the total stays open until the end: it depends on how many hours the edit took, and a slow session or an extra round of changes adds to the bill. With a per-video price, what you pay for one finished video is fixed before the edit begins, and the written quote says how many rounds of changes are included.`,
-            "To compare an hourly quote with a per-video one, ask the hourly editor how many hours a video like yours usually takes, multiply by the rate, and then add the same extras to both: captions, extra sizes and revision rounds. That gives you two numbers for the same finished video. This guide is also available in [Brazilian Portuguese](/pt/guias/editor-de-video-freelance-vs-agencia-de-pos-producao), written for editors and business owners who search in Portuguese; the work itself is done in English or Spanish.",
+            "To compare an hourly quote with a per-video one, ask the hourly editor how many hours a video like yours usually takes, multiply by the rate, and then add the same extras to both: captions, extra sizes and revision rounds. That gives you two numbers for the same finished video.",
           ],
         },
       ],
@@ -4568,7 +4567,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "¿Cuánto cobra un editor de video por hora?",
           paragraphs: [
             `Muchos editores y agencias cobran la edición por hora, pero Esteban Moreno Media no. La edición se cobra por video, desde ${usd(SHORT_FORM.perVideoFrom)} con el paquete Arranque, no por hora, así que sabes el precio antes de que empiece el trabajo; solo la grabación se cobra por tiempo, ${filmingPriceText("es")}. Con una tarifa por hora el total queda abierto hasta el final: depende de cuántas horas tomó la edición, y una sesión lenta o una ronda extra de cambios suben la cuenta. Con un precio por video, lo que pagas por un video terminado queda fijo antes de editar, y la cotización por escrito dice cuántas rondas de cambios incluye.`,
-            "Para comparar una cotización por hora con una por video, pregúntale al editor que cobra por hora cuántas horas suele tomar un video como el tuyo, multiplícalo por su tarifa y suma a los dos los mismos extras: subtítulos, formatos adicionales y rondas de cambios. Si estás en Latinoamérica, Esteban trabaja a distancia y en español, con precios en dólares estadounidenses (USD). Esta guía también está en [portugués de Brasil](/pt/guias/editor-de-video-freelance-vs-agencia-de-pos-producao) para quien busca en portugués; el trabajo se hace en español o en inglés.",
+            "Para comparar una cotización por hora con una por video, pregúntale al editor que cobra por hora cuántas horas suele tomar un video como el tuyo, multiplícalo por su tarifa y suma a los dos los mismos extras: subtítulos, formatos adicionales y rondas de cambios. Si estás en Latinoamérica, Esteban trabaja a distancia y en español, con precios en dólares estadounidenses (USD).",
           ],
         },
       ],
@@ -5571,7 +5570,7 @@ export function getGuideCompanion(guide: Guide) {
   return getGuideById(guide.locale === "en" ? "es" : "en", guide.id);
 }
 
-export function getGuideAlternates(guide: Guide): Record<string, string> {
+export function getGuideAlternates(guide: Guide) {
   const englishGuide = getGuideById("en", guide.id);
   const spanishGuide = getGuideById("es", guide.id);
 
@@ -5581,17 +5580,6 @@ export function getGuideAlternates(guide: Guide): Record<string, string> {
 
   const englishPath = getGuidePath(englishGuide);
   const spanishPath = getGuidePath(spanishGuide);
-
-  // The freelance-vs-agency guide has a Portuguese (pt-BR) twin (2026-12-07);
-  // both sides declare it so the three pages are reciprocal.
-  if (guide.id === "freelance-vs-post-agency-guide") {
-    return {
-      "en-US": englishPath,
-      "es-US": spanishPath,
-      "pt-BR": PT_FREELANCE_GUIDE_PATH,
-      "x-default": englishPath,
-    };
-  }
 
   return {
     "en-US": englishPath,
