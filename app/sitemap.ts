@@ -26,6 +26,7 @@ import { contentDateFor } from "@/lib/content-dates";
 import { absoluteUrl } from "@/lib/site";
 import { restaurantIgStudyPaths } from "@/lib/restaurant-ig-study";
 import { TOOL_EN_PATHS, TOOL_ES_PATHS } from "@/lib/tool-answer-pages";
+import { PT_FREELANCE_GUIDE_PATH } from "@/lib/pt-freelance-guide";
 
 /**
  * The 2026-10-10 inventory additions, both languages: six growth-system pairs,
@@ -442,6 +443,19 @@ function allSitemapEntries(): MetadataRoute.Sitemap {
         alternates: guideSitemapAlternates(locale, guide.slug),
       })),
     ),
+    // Portuguese (pt-BR) twin of the freelance-vs-agency guide (2026-12-07).
+    // Alternates come from the same function as the English and Spanish pages,
+    // so all three declare one identical set.
+    (() => {
+      const english = getGuides("en").find((guide) => guide.id === "freelance-vs-post-agency-guide");
+      if (!english) throw new Error("Missing English freelance-vs-agency guide for the pt-BR sitemap entry");
+      return {
+        url: absoluteUrl(PT_FREELANCE_GUIDE_PATH),
+        changeFrequency: "monthly" as const,
+        priority: 0.65,
+        alternates: guideSitemapAlternates("en", english.slug),
+      };
+    })(),
   ];
   return entries.map(dated);
 }

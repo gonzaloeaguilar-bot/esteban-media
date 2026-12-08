@@ -15,7 +15,7 @@ type PageMetadataOptions = {
   title: string;
   description: string;
   path: string;
-  locale: "en" | "es";
+  locale: "en" | "es" | "pt";
   languages?: Record<string, string>;
   type?: "website" | "profile";
   images?: SocialMetadataImage[];
@@ -111,7 +111,7 @@ export function buildPageMetadata({
       siteName: site.name,
       title: socialTitle,
       description: metaDescription,
-      locale: locale === "es" ? "es_US" : "en_US",
+      locale: locale === "es" ? "es_US" : locale === "pt" ? "pt_BR" : "en_US",
       images,
     },
     twitter: {
@@ -187,3 +187,11 @@ function buildRootMetadata(locale: "en" | "es"): Metadata {
 
 export const englishRootMetadata = buildRootMetadata("en");
 export const spanishRootMetadata = buildRootMetadata("es");
+
+// Portuguese (pt-BR) root: the site's shared icons, verification and robots,
+// with no inherited canonical or hreflang (each /pt page declares its own).
+export const portugueseRootMetadata: Metadata = {
+  ...englishRootMetadata,
+  alternates: undefined,
+  openGraph: { ...englishRootMetadata.openGraph, locale: "pt_BR" },
+};

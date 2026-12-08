@@ -38,12 +38,16 @@ describe("losing-query answer blocks", () => {
     expect(html).not.toContain("$725");
   });
 
-  it("yacht page renders yacht prices and the query phrase in title and answer", () => {
+  it("yacht party page renders yacht prices and answers the party intent, linking the charter page for generic yacht video", () => {
     const html = text(React.createElement(YachtPage));
     expect(html).toContain(usd(YACHT_PRODUCTION.halfDaySolo));
     expect(html).toContain(usd(TURNKEY_PRODUCTION_BUNDLES.yachtFullDay));
     expect(html).toContain("Part 107");
-    expect(JSON.stringify(yachtMetadata.title)).toContain("Yacht Videography");
+    // 2026-12-07: the party page owns the party intent; generic "yacht videography"
+    // belongs to the charter page, so the party title must not target it.
+    expect(JSON.stringify(yachtMetadata.title)).toContain("Yacht Party Videographer");
+    expect(JSON.stringify(yachtMetadata.title)).not.toMatch(/Yacht Videography/i);
+    expect(html).toContain("yacht charter video production");
     expect(String(yachtMetadata.description)).toContain(usd(YACHT_PRODUCTION.halfDaySolo));
     expect(html).not.toMatch(/single-operator/i);
   });

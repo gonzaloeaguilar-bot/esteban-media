@@ -20,8 +20,8 @@ import { YACHT_PRODUCTION, usd } from "@/lib/pricing";
 import { LOSING_QUERY_ANSWERS } from "@/lib/losing-query-answers";
 
 export const metadata = buildPageMetadata({
-  title: "Miami Yacht Videography | Yacht Party Videographer",
-  description: `Miami yacht videography for charters and parties, from ${usd(YACHT_PRODUCTION.halfDaySolo)} a half day: stabilized on-water footage, sunset skyline shots and social recap reels.`,
+  title: "Yacht Party Videographer Miami | Birthday & Bachelorette",
+  description: `Yacht party videographer in Miami for birthday cruises, private parties and bachelorette charters, from ${usd(YACHT_PRODUCTION.halfDaySolo)} a half day: stabilized on-water footage, sunset skyline shots and recap reels.`,
   path: "/services/yacht-party-videographer-miami",
   locale: "en",
 });
@@ -95,7 +95,7 @@ export default function YachtPartyVideographerMiamiPage() {
                 Biscayne Bay &amp; Miami Beach / Private Yacht Party Cinematography
               </p>
               <h1 className="mt-4 max-w-4xl font-serif em-display">
-                Yacht Party Videographer.
+                Yacht Party Videographer for Miami Celebrations.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
                 Three-axis gimbal stabilized camera work, sunset champagne toasts against the Downtown skyline, deck dancing, and rapid social media highlight recaps.
@@ -115,13 +115,14 @@ export default function YachtPartyVideographerMiamiPage() {
               <Anchor className="size-8 text-[#e85d3e]" aria-hidden="true" />
               <h2 className="mt-5 font-serif text-3xl">What on-water event proof is available?</h2>
               <p className="mt-4 text-sm leading-6 text-[#252a2d]">
-                Explore private boat celebrations and luxury marine event coverage across South Florida. Review our guide on <Link href="/services/yacht-charter-video-production-fort-lauderdale" className="underline decoration-[#e85d3e] underline-offset-4">yacht charter video production in Miami and Fort Lauderdale</Link>.
+                This page is for parties and celebrations on the water. If you need yacht video for a charter company, a boat you are marketing or general yacht footage, read <Link href="/services/yacht-charter-video-production-fort-lauderdale" className="underline decoration-[#e85d3e] underline-offset-4">yacht videography for charters in Miami and Fort Lauderdale</Link>.
               </p>
               <Link
                 href="/services/yacht-charter-video-production-fort-lauderdale"
+                data-cta="yacht_party_to_charter"
                 className="group mt-6 inline-flex items-center gap-2 text-sm font-medium text-[#9f3c27]"
               >
-                Explore Yacht Video Production
+                See yacht charter video production
                 <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
             </div>
