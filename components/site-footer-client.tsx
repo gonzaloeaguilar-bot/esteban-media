@@ -149,7 +149,7 @@ export function SiteFooterClient(props: FooterProps) {
   }));
 
   return (
-    <footer className="bg-[#101214] text-[#f6f1ea]">
+    <footer className="em-site-footer bg-[#101214] text-[#f6f1ea]">
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:px-8">
         <div>
           <p className="max-w-sm font-serif text-4xl leading-none">
@@ -226,8 +226,8 @@ export function SiteFooterClient(props: FooterProps) {
           <FooterList key={group.title} title={group.title} items={group.items} />
         ))}
       </div>
-      <div className="border-t border-white/10 px-4 py-5 text-xs text-[#c9c1b8] sm:px-6 lg:px-8">
-        <div className="mx-auto flex max-w-7xl flex-wrap justify-between gap-3">
+      <div className="border-t border-white/10 py-5 text-xs text-[#c9c1b8]">
+        <div className="mx-auto flex max-w-7xl flex-wrap justify-between gap-3 px-4 sm:px-6 lg:px-8">
           <span>
             © 2026 {props.name}. {props.location}.
           </span>
@@ -245,15 +245,19 @@ function FooterList({
   title: string;
   items: { href: string; label: string }[];
 }) {
+  // A long list (the site index has 18 links) runs in columns and spans the
+  // footer; one column of 18 links was two phone screens tall on a phone and
+  // left two thirds of a desktop footer empty.
+  const long = items.length > 8;
   return (
-    <div>
+    <div className={long ? "lg:col-span-4 lg:border-t lg:border-white/10 lg:pt-8" : undefined}>
       <h2 className="text-xs font-medium uppercase text-[#9f978e]">{title}</h2>
-      <ul className="mt-4 space-y-2 text-sm">
+      <ul className={long ? "mt-4 grid grid-cols-2 gap-x-4 text-sm sm:gap-x-6 lg:grid-cols-4" : "mt-4 space-y-2 text-sm"}>
         {items.map((item) => (
           <li key={`${item.label}|${item.href}`}>
             <Link
               href={item.href}
-              className="-ml-2 inline-flex min-h-10 items-center rounded-md px-2 text-[#f6f1ea] hover:text-[#ffb49e]"
+              className="-ml-2 inline-flex min-h-11 items-center rounded-md px-2 text-[#f6f1ea] hover:text-[#ffb49e]"
             >
               {item.label}
             </Link>

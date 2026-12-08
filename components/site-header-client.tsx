@@ -59,7 +59,7 @@ export function SiteHeaderClient({ shortName }: { shortName: string }) {
   return (
     <header className="sticky top-0 z-40 border-b border-[#ddd4c8] bg-[#f6f1ea]/92 backdrop-blur">
       <div className="mx-auto flex min-h-16 w-full max-w-7xl items-center justify-between gap-2 px-3 sm:px-6 lg:px-8">
-        <Link href={isSpanish ? "/es" : "/"} className="flex min-w-0 items-center gap-2">
+        <Link href={isSpanish ? "/es" : "/"} className="flex min-h-11 min-w-0 items-center gap-2">
           <span className="grid size-8 shrink-0 place-items-center rounded-md bg-[var(--em-accent-ink)] font-serif text-lg italic text-white">
             e
           </span>
@@ -124,7 +124,7 @@ export function SiteHeaderClient({ shortName }: { shortName: string }) {
             rel="noopener noreferrer"
             data-cta="header_whatsapp"
             data-section="header"
-            className="hidden items-center justify-center gap-2 rounded-full border border-[var(--em-accent-ink)] bg-transparent px-4 py-2.5 text-sm font-medium text-[var(--em-accent-ink)] transition-colors hover:bg-[var(--em-accent-ink)] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--em-accent-ink)] sm:inline-flex"
+            className="hidden items-center justify-center gap-2 rounded-full border border-[var(--em-accent-ink)] bg-transparent px-4 py-3 text-sm font-medium text-[var(--em-accent-ink)] transition-colors hover:bg-[var(--em-accent-ink)] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--em-accent-ink)] sm:inline-flex"
           >
             <MessageCircle className="size-4" aria-hidden="true" />
             {quoteCtaLabel(isSpanish ? "es" : "en")}
