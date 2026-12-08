@@ -23,7 +23,38 @@ function normalizeOrigin(value) {
   return url.origin;
 }
 
+// The sitemap now lists ~600 pages and several checks fetch all of them with
+// Promise.all. Unbounded, that put ~600 requests in flight at once; the 10 s
+// per-request timeout then fired on healthy pages (measured 2026-12-08: max
+// 596 in flight, timeouts at 8-9 s). Cap concurrency; the timeout is unchanged.
+const maxConcurrentFetches = 12;
+let activeFetches = 0;
+const fetchWaiters = [];
+
+async function acquireFetchSlot() {
+  if (activeFetches < maxConcurrentFetches) {
+    activeFetches += 1;
+    return;
+  }
+  await new Promise((resolve) => fetchWaiters.push(resolve));
+}
+
+function releaseFetchSlot() {
+  const next = fetchWaiters.shift();
+  if (next) next();
+  else activeFetches -= 1;
+}
+
 async function fetchResponse(pathname) {
+  await acquireFetchSlot();
+  try {
+    return await fetchResponseUnbounded(pathname);
+  } finally {
+    releaseFetchSlot();
+  }
+}
+
+async function fetchResponseUnbounded(pathname) {
   let lastError;
 
   for (let attempt = 1; attempt <= fetchAttempts; attempt += 1) {
