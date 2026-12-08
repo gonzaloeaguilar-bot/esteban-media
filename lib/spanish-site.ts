@@ -6650,9 +6650,12 @@ export const spanishNichePages: SpanishNichePage[] = [
     // was answered by the homepage and by no Spanish Fort Lauderdale page. This page
     // is now its owner too: the title is capped at 60 chars with the brand, so
     // "editor de video" lives in the description, lead, answer block and H2.
+    // 2026-12-07: kept at the exact query. Adding the price pushes title + brand to
+    // 70 characters (lib/__tests__/site.test.ts caps every Spanish title at 60), so
+    // the price rides in the description instead.
     metadataTitle: "Editor de Reels en Fort Lauderdale",
     description:
-      `Edición de video y Reels en Fort Lauderdale: editor de videos cortos con tus clips, subtítulos legibles para TikTok, Shorts e Instagram. Desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+      `Edición de video y Reels en Fort Lauderdale: editor de videos cortos con tus clips, subtitulados en español. Remota, desde ${usd(SHORT_FORM.perVideoFrom)} por video, con cotización escrita.`,
     eyebrow: "Video y Reels / TikTok / Shorts",
     h1: "Editor de Reels y videos cortos en Fort Lauderdale para convertir tus clips en videos claros.",
     lead:
@@ -6765,7 +6768,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     title: "Editor de Reels en Miami",
     metadataTitle: `Editor de Reels Miami | desde ${usd(SHORT_FORM.perVideoFrom)}`,
     description:
-      `Edición de Instagram Reels en Miami (español e inglés): envías tus clips y recibes Reels subtitulados para publicar. Edición remota desde ${usd(SHORT_FORM.perVideoFrom)}.`,
+      `Editor de Reels en Miami en español e inglés: envías tus clips y recibes Reels subtitulados. Edición remota desde ${usd(SHORT_FORM.perVideoFrom)} por video, con cotización escrita.`,
     eyebrow: "Miami / video corto",
     h1: "Editor de Reels Miami: tus clips, editados y subtitulados.",
     lead:

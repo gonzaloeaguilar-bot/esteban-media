@@ -8,6 +8,8 @@ describe("About page conversion proof and Google profile connection", () => {
   it("renders verified Google client reviews on /about", () => {
     const text = source("app/(english)/about/page.tsx");
     expect(text).toContain('import { ClientReviews } from "@/components/client-reviews";');
-    expect(text).toContain('<ClientReviews locale="en" />');
+    // 2026-12-07: /about is the one reviews surface read by past clients, so it
+    // also carries the small "leave a Google review" text link (askForReview).
+    expect(text).toContain('<ClientReviews locale="en" askForReview />');
   });
 });
