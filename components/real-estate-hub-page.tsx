@@ -303,8 +303,9 @@ export function buildRealEstateHubMetadata(locale: Locale): Metadata {
     path: c.canonicalPath,
     locale,
     languages: {
-      en: "/real-estate",
-      es: "/es/bienes-raices",
+      "en-US": "/real-estate",
+      "es-US": "/es/bienes-raices",
+      "x-default": "/real-estate",
     },
   });
 }

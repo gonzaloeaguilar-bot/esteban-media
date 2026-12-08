@@ -130,6 +130,18 @@ const legacyRedirects = [
     destination: "/es/video-para-quinceaneras-miami",
     statusCode: 301,
   },
+  // Portuguese (pt-BR) guide removed 2026-12-08 (no Portuguese reader on the
+  // team); the query it targeted was served by the Spanish twin before it existed.
+  {
+    source: "/pt/guias/editor-de-video-freelance-vs-agencia-de-pos-producao",
+    destination: "/es/guias/editor-de-video-freelance-vs-agencia-de-postproduccion",
+    statusCode: 301,
+  },
+  {
+    source: "/pt/guias/editor-de-video-freelance-vs-agencia-de-pos-producao/",
+    destination: "/es/guias/editor-de-video-freelance-vs-agencia-de-postproduccion",
+    statusCode: 301,
+  },
 ];
 
 const nextConfig: NextConfig = {

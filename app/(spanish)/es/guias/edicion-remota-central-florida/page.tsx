@@ -62,9 +62,20 @@ export default function EdicionRemotaCentralFloridaPage() {
     ],
   };
 
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Inicio", item: absoluteUrl("/es") },
+      { "@type": "ListItem", position: 2, name: "Guías", item: absoluteUrl("/es/guias") },
+      { "@type": "ListItem", position: 3, name: "Edición remota para material de Florida Central", item: absoluteUrl("/es/guias/edicion-remota-central-florida") },
+    ],
+  };
+
   return (
     <main className="bg-[#f6f1ea] text-[#101214]">
       <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       <section className="border-b border-[#ddd4c8] py-12 sm:py-16 lg:py-20">
         <Container size="xl">
           <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">Edición con material propio</p>

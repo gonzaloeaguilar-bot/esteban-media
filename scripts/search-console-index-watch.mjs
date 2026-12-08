@@ -67,8 +67,6 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/services/ai-coaching",
   "https://estebanmorenomedia.com/es/coaching-de-ia",
   "https://estebanmorenomedia.com/es/videografia-con-dron-fort-lauderdale",
-  // Portuguese (pt-BR) freelance-vs-agency guide (2026-12-08); recheck 2027-01-07. Query "editora vídeo freelance", 16 impressions, position 47.6.
-  "https://estebanmorenomedia.com/pt/guias/editor-de-video-freelance-vs-agencia-de-pos-producao",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.

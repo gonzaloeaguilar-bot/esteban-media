@@ -10385,6 +10385,14 @@ for (const id of ["real-estate-reels-davie", "ai-edit-prep-reel", "dupont-ai-com
   languageAlternatesRaw[es] = { "en-US": en, "es-US": es, "x-default": en };
 }
 
+// Central Florida remote-editing guide pair: both pages are indexable and in the
+// sitemap, so each declares the same en-US / es-US / x-default set (the technical
+// SEO verifier requires every guide URL to carry all three in /sitemap.xml).
+const CENTRAL_FLORIDA_GUIDE_EN = "/guides/central-florida-footage-editing";
+const CENTRAL_FLORIDA_GUIDE_ES = "/es/guias/edicion-remota-central-florida";
+languageAlternatesRaw[CENTRAL_FLORIDA_GUIDE_EN] = { "en-US": CENTRAL_FLORIDA_GUIDE_EN, "es-US": CENTRAL_FLORIDA_GUIDE_ES, "x-default": CENTRAL_FLORIDA_GUIDE_EN };
+languageAlternatesRaw[CENTRAL_FLORIDA_GUIDE_ES] = { "en-US": CENTRAL_FLORIDA_GUIDE_EN, "es-US": CENTRAL_FLORIDA_GUIDE_ES, "x-default": CENTRAL_FLORIDA_GUIDE_EN };
+
 const WEDDING_PACKAGES_EN = "/services/wedding-packages";
 const WEDDING_PACKAGES_ES = "/es/paquetes-de-boda";
 languageAlternatesRaw[WEDDING_PACKAGES_EN] = { "en-US": WEDDING_PACKAGES_EN, "es-US": WEDDING_PACKAGES_ES, "x-default": WEDDING_PACKAGES_EN };

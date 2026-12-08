@@ -61,9 +61,20 @@ export default function CentralFloridaFootageEditingGuide() {
     ],
   };
 
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+      { "@type": "ListItem", position: 2, name: "Guides", item: absoluteUrl("/guides") },
+      { "@type": "ListItem", position: 3, name: "Remote video editing for Central Florida footage", item: absoluteUrl("/guides/central-florida-footage-editing") },
+    ],
+  };
+
   return (
     <main className="bg-[#f6f1ea] text-[#101214]">
       <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       <section className="border-b border-[#ddd4c8] py-12 sm:py-16 lg:py-20">
         <Container size="xl">
           <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">Supplied-footage editing</p>

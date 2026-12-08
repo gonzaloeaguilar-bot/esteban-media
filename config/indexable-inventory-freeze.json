@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 597,
-  "approvedSitemapUrlSetSha256": "bc88a49905b67278d17c388a767946d4ae207408267a328562b1f95a36c58ae6",
+  "approvedSitemapUrlCount": 596,
+  "approvedSitemapUrlSetSha256": "9be6608041a40e1afb0a8577dc1fb456650d5eda8441a6a9c05ba3851b4177e7",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1139,18 +1139,6 @@
       "followUpDate": "2027-01-06",
       "followUp": "GSC query+page and URL Inspection for the 8 URLs, and downloads of the three PNGs (cta_click data-cta=download-safe-zone-*) in GA4; compare the caption guide EN and ES CTR (255 impressions at position 8.4 with 3 clicks, and 42 at 7.5 with 0) after the title and description rewrite. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
       "note": "8 URLs (4 bilingual pairs), above the default 4-URL allowance of allowedNewIndexableUrls: the task asks for the whole set in one release; the owner can trim by removing pairs. The allowance IS exceeded and this entry says so on purpose."
-    },
-    {
-      "on": "2026-12-07",
-      "url": [
-        "/pt/guias/editor-de-video-freelance-vs-agencia-de-pos-producao"
-      ],
-      "orderedBy": "Gonzalo (24h roadmap 2026-12-07, item 12: one Portuguese twin page for the query 'editora v\u00eddeo freelance'; dispatched as wave-4)",
-      "kind": "new Portuguese (pt-BR) guide, twin of the Spanish and English freelance-vs-agency guides",
-      "demandEvidence": "Search Console, live API, read 2026-12-07 (vault client-esteban-media wiki/esteban-56-lateral-opportunities-and-24h-roadmap-2026-12-07.md, item 12): query 'editora v\u00eddeo freelance', 16 impressions, average position 47.6, date 2026-12-07, currently served by the Spanish page /es/guias/editor-de-video-freelance-vs-agencia-de-postproduccion because no Portuguese page exists. Every price and figure is read from lib/pricing.ts or the Clutch range already cited in lib/guide-comparisons.ts; the page states that the work is done in Spanish or English and claims no Portuguese service.",
-      "followUpDate": "2027-01-07",
-      "followUp": "GSC query+page and URL Inspection for the URL; read impressions and position for 'editora v\u00eddeo freelance' and check the query now lands on the /pt page, not the Spanish guide. Zero impressions on 2027-01-07: keep and link from more pages rather than adding URLs.",
-      "note": "One URL, within the default 4-URL demand gate allowance. First /pt route: own root layout (lang pt-BR), hreflang en-US, es-US, pt-BR and x-default declared identically on the English, Spanish and Portuguese pages and in the sitemap."
     }
   ],
   "pruneExecuted20261126": {

@@ -47,7 +47,6 @@ function routeDirs(root, path) {
   const candidates = [
     join(root, "app", "(english)", rel),
     join(root, "app", "(spanish)", rel),
-    join(root, "app", "(portuguese)", rel),
     join(root, "app", rel),
   ];
   return candidates.filter((dir) => existsSync(join(dir, "page.tsx")));
