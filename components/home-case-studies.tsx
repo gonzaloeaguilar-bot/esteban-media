@@ -1,0 +1,141 @@
+import { CaseStudyCardRail } from "@/components/em-rails";
+
+/**
+ * Three featured case studies on the homepage (EN and ES).
+ *
+ * Why here: GA4 (60 days to 2026-11-26) shows every lead starts on the home
+ * page, the portfolio, About or a case study, yet the homepage only had a nav
+ * link to them. Owner request, 2026-12-08.
+ *
+ * Wording rule: each card states the job and, only where the case study page
+ * itself states one, a result copied from that page. Two of the three pages
+ * say outright that no client result is claimed, so those cards state the job
+ * only. Nothing here is rounded or invented; the posters are the stills each
+ * case study already uses. The DuPont AI commercial is not repeated: it is
+ * already featured in the AI section above.
+ *
+ * Source pages (lib/case-studies-reels.ts, lib/case-studies.ts):
+ *   real-estate-reels-davie: deliverables "52 seconds ... 23 and 22 seconds"
+ *   ai-edit-prep-reel:       "1,202 Instagram views ... Metricool, November 26, 2026"
+ *   healthy-smile:           deliverable "18-second" promo, on assignment with 300 Bees
+ */
+type Locale = "en" | "es";
+
+const copy = {
+  en: {
+    id: "home-case-studies-en",
+    eyebrow: "Case studies",
+    heading: "Work you can read about.",
+    lead: "Three jobs, what was done on each, and what the page can honestly say about it.",
+    cta: "Read the case study",
+    cards: [
+      {
+        id: "real_estate_reels_davie",
+        href: "/case-studies/real-estate-reels-davie",
+        title: "Real-estate Reels for South Florida agents",
+        detail:
+          "Three Reels edited for agents: a 52-second Spanish home tour in Davie and two seller explainers of 23 and 22 seconds.",
+        image: {
+          src: "/real-estate-reels/reel-08.jpg",
+          alt: "Frame from the Davie home tour Reel: the agent at the front door of a two-story house",
+        },
+      },
+      {
+        id: "ai_edit_prep_reel",
+        href: "/case-studies/ai-edit-prep-reel",
+        title: "Before CapCut: how Esteban plans an edit with AI",
+        detail:
+          "His own 33-second Spanish Reel on the method reached 1,202 Instagram views (read in Metricool on November 26, 2026).",
+        image: {
+          src: "/case-studies/ai-edit-prep-reel.jpg",
+          alt: "Frame from Esteban's own Reel about planning an edit with an AI assistant",
+        },
+      },
+      {
+        id: "healthy_smile",
+        href: "/case-studies/healthy-smile",
+        title: "Healthy Smile Miami: a dental clinic promo",
+        detail:
+          "On-location filming, direct sound and editing of an 18-second promo for a Miami dental clinic, on assignment with 300 Bees.",
+        image: {
+          src: "/portfolio/healthy-smile.jpg",
+          alt: "Frame from the Healthy Smile Miami promo filmed inside the dental clinic",
+        },
+      },
+    ],
+  },
+  es: {
+    id: "home-case-studies-es",
+    eyebrow: "Casos de estudio",
+    heading: "Trabajo del que puedes leer.",
+    lead: "Tres trabajos, qué se hizo en cada uno y lo que cada página puede decir con honestidad.",
+    cta: "Leer el caso",
+    cards: [
+      {
+        id: "real_estate_reels_davie",
+        href: "/es/casos-de-estudio/real-estate-reels-davie",
+        title: "Reels inmobiliarios para agentes del sur de Florida",
+        detail:
+          "Tres Reels editados para agentes: un recorrido en español de 52 segundos por una casa en Davie y dos explicaciones para vendedores de 23 y 22 segundos.",
+        image: {
+          src: "/real-estate-reels/reel-08.jpg",
+          alt: "Fotograma del Reel del recorrido en Davie: la agente en la puerta de una casa de dos pisos",
+        },
+      },
+      {
+        id: "ai_edit_prep_reel",
+        href: "/es/casos-de-estudio/ai-edit-prep-reel",
+        title: "Antes de CapCut: cómo Esteban planea una edición con IA",
+        detail:
+          "Su propio Reel en español de 33 segundos sobre el método alcanzó 1,202 vistas en Instagram (leídas en Metricool el 26 de noviembre de 2026).",
+        image: {
+          src: "/case-studies/ai-edit-prep-reel.jpg",
+          alt: "Fotograma del Reel propio de Esteban sobre cómo planear una edición con un asistente de IA",
+        },
+      },
+      {
+        id: "healthy_smile",
+        href: "/es/casos-de-estudio/healthy-smile",
+        title: "Healthy Smile Miami: promo para una clínica dental",
+        detail:
+          "Filmación en locación, sonido directo y edición de un promo de 18 segundos para una clínica odontológica de Miami, por encargo de 300 Bees.",
+        image: {
+          src: "/portfolio/healthy-smile.jpg",
+          alt: "Fotograma del promo de Healthy Smile Miami filmado dentro de la clínica dental",
+        },
+      },
+    ],
+  },
+} as const;
+
+export function HomeCaseStudies({ locale }: { locale: Locale }) {
+  const c = copy[locale];
+  return (
+    <section
+      className="border-b border-[#ddd4c8] bg-[#fbf6ef] py-12 text-[#101214] sm:py-16"
+      aria-labelledby={c.id}
+      data-section="home_case_studies"
+    >
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="max-w-2xl">
+          <p className="em-eyebrow">{c.eyebrow}</p>
+          <h2 id={c.id} className="mt-3 em-h2">
+            {c.heading}
+          </h2>
+          <p className="mt-4 text-base leading-7 text-[#4a4540]">{c.lead}</p>
+        </div>
+        {/* The poster rail pads the description a second time inside the card
+            body, so it sat 18px right of its own title; pulling it back to the
+            title edge keeps one left edge per card. */}
+        <div className="mt-8 [&_[class*=description]]:px-0!">
+          <CaseStudyCardRail
+            cards={c.cards.map((card) => ({ ...card, image: { ...card.image } }))}
+            source="home_case_studies"
+            locale={locale}
+            cta={c.cta}
+          />
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -12,6 +12,7 @@ import { SignalIntro } from "@/components/signal-intro";
 import { PackagesSection, ClosingCredits } from "@/components/packages-section";
 import { KeepReading } from "@/components/keep-reading";
 import { HomeAiWork } from "@/components/home-ai-work";
+import { HomeCaseStudies } from "@/components/home-case-studies";
 import { PortfolioTeaser } from "@/components/portfolio-teaser";
 import { Container } from "@/components/ui/container";
 import {
@@ -55,6 +56,7 @@ export default function SpanishHomePage() {
       <HeroVideo locale="es" />
       <PortfolioTeaser locale="es" />
       <HomeAiWork locale="es" />
+      <HomeCaseStudies locale="es" />
       <HomeProjectPath locale="es" />
       <PersonalCraftExperience locale="es" />
       {/* La prueba y el contacto van JUNTOS justo en la decisión, no una
