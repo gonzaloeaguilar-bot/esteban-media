@@ -115,13 +115,13 @@ export default function YachtPartyVideographerMiamiPage() {
               <Anchor className="size-8 text-[#e85d3e]" aria-hidden="true" />
               <h2 className="mt-5 font-serif text-3xl">What on-water event proof is available?</h2>
               <p className="mt-4 text-sm leading-6 text-[#252a2d]">
-                Explore private boat celebrations and luxury marine event coverage across South Florida. Review our guide on <Link href="/services/yacht-event-videographer-miami" className="underline decoration-[#e85d3e] underline-offset-4">yacht event videographer Miami</Link>.
+                Explore private boat celebrations and luxury marine event coverage across South Florida. Review our guide on <Link href="/services/yacht-charter-video-production-fort-lauderdale" className="underline decoration-[#e85d3e] underline-offset-4">yacht charter video production in Miami and Fort Lauderdale</Link>.
               </p>
               <Link
-                href="/services/yacht-event-videographer-miami"
+                href="/services/yacht-charter-video-production-fort-lauderdale"
                 className="group mt-6 inline-flex items-center gap-2 text-sm font-medium text-[#9f3c27]"
               >
-                Explore Yacht Event Guide
+                Explore Yacht Video Production
                 <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
             </div>

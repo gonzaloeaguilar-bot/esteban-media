@@ -309,7 +309,7 @@ const flibs: EventCopyBuilder = (event) => ({
     ],
     related: [
       { title: "Yacht hospitality video", detail: "Editing for yacht charters, marine brokers and hospitality operators in Fort Lauderdale.", href: "/services/yacht-hospitality-video-fort-lauderdale" },
-      { title: "Yacht charter video marketing", detail: "Charter promos, deck walkthroughs and open-water edits for Miami and Broward.", href: "/services/yacht-charter-video-marketing-miami" },
+      { title: "Yacht charter video production", detail: "Charter promos, deck walkthroughs and open-water edits for Miami and Broward.", href: "/services/yacht-charter-video-production-fort-lauderdale" },
       hubLink("en"),
     ],
     inquiry: {
@@ -651,7 +651,7 @@ const miamiBoatShow: EventCopyBuilder = (event) => ({
     ],
     related: [
       { title: "Fort Lauderdale boat show content", detail: "The same before, during and after plan for the fall show.", href: "/events/fort-lauderdale-boat-show-video" },
-      { title: "Yacht charter video marketing", detail: "Charter promos, deck walkthroughs and open-water edits for Miami and Broward.", href: "/services/yacht-charter-video-marketing-miami" },
+      { title: "Yacht charter video production", detail: "Charter promos, deck walkthroughs and open-water edits for Miami and Broward.", href: "/services/yacht-charter-video-production-fort-lauderdale" },
       hubLink("en"),
     ],
     inquiry: {

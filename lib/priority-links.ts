@@ -64,13 +64,17 @@ export const PRIORITY_LINKS: Record<string, readonly PriorityLink[]> = {
   "/es/editor-de-reels-fort-lauderdale": [ES.reelsMiami, ES.videoMiami, ES.reelsCosto, ES.precios],
   "/es/editor-de-reels-miami": [ES.reelsCosto, ES.precios, ES.videoMiami, ES.reelsFtl],
   "/es/edicion-de-variaciones-de-anuncios-ugc": [ES.reelsMiami, ES.reelsCosto, ES.precios, ES.videoMiami],
-  "/es/guias/mejores-estilos-de-subtitulos-para-reels": [ES.reelsMiami, ES.reelsCosto, ES.precios, ES.comida],
-  "/es/guias/editor-de-video-vs-videografo": [ES.videoMiami, ES.precios, ES.reelsMiami, ES.restaurantes],
-  "/es/calculadora-de-ritmo-de-video": [ES.reelsCosto, ES.precios, ES.reelsMiami, ES.podcast],
+  "/es/guias/mejores-estilos-de-subtitulos-para-reels": [ES.reelsFtl, ES.reelsMiami, ES.reelsCosto, ES.precios, ES.comida],
+  "/es/guias/editor-de-video-vs-videografo": [ES.videoMiami, ES.reelsFtl, ES.precios, ES.reelsMiami, ES.restaurantes],
+  "/es/calculadora-de-ritmo-de-video": [ES.reelsCosto, ES.precios, ES.reelsFtl, ES.reelsMiami, ES.podcast],
   "/es/video-para-restaurantes-miami": [ES.estudio, ES.restaurantes, ES.comida, ES.reelsMiami, ES.precios],
   "/services/restaurant-promo-video-editing-miami": [EN.study, EN.reelsMiami, EN.reelsCost, EN.pricing],
   "/es/edicion-de-video-promocional-para-restaurantes-miami": [ES.estudio, ES.reelsMiami, ES.comida, ES.precios],
   "/es/editor-de-video-corto-para-redes-miami": [ES.reelsMiami, ES.reelsFtl, ES.videoMiami, ES.reelsCosto, ES.miamiBeach],
+  // Wave 3 (2026-12-07): "editor de reels fort lauderdale" (62 impr) and "editor de videos
+  // cortos fort lauderdale" (42 impr, pos 36) were split over 7-8 URLs. One Spanish owner,
+  // /es/editor-de-reels-fort-lauderdale, gets a plain link from the Broward-side Spanish pages.
+  "/es/editor-de-reels-boca-raton": [ES.reelsFtl, ES.reelsMiami, ES.reelsCosto, ES.precios],
 };
 
 export function priorityLinksFor(path: string): readonly PriorityLink[] {

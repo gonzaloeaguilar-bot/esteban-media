@@ -163,9 +163,9 @@ export const YACHT_DEPTH: Depth = {
   relatedHeading: "Related services for marine and hospitality video.",
   related: [
     {
-      title: "Yacht & Hospitality Video",
-      detail: "Video production for yacht and hospitality brands in Fort Lauderdale.",
-      href: "/services/yacht-hospitality-video-fort-lauderdale",
+      title: "Yacht Charter Video Production",
+      detail: "Yacht videography for Miami and Fort Lauderdale charters: remote reels and half-day shoots.",
+      href: "/services/yacht-charter-video-production-fort-lauderdale",
     },
     {
       title: "Hotel & Hospitality Video",
@@ -230,9 +230,9 @@ export const YACHT_HOSPITALITY_DEPTH: Depth = {
   relatedHeading: "Related services and guides for yacht and hospitality media.",
   related: [
     {
-      title: "Yacht Charter Video Marketing",
-      detail: "Marine charter promos, deck walkthroughs, and open-water lifestyle edits.",
-      href: "/services/yacht-charter-video-marketing-miami",
+      title: "Yacht Charter Video Production",
+      detail: "Yacht videography for Miami and Fort Lauderdale charters: remote reels and half-day shoots.",
+      href: "/services/yacht-charter-video-production-fort-lauderdale",
     },
     {
       title: "Drone Video Editing",
@@ -258,11 +258,6 @@ export const YACHT_HOSPITALITY_DEPTH: Depth = {
       title: "Restaurant Promo Video Editing",
       detail: "Package hospitality footage into polished cuts for dining and venue promotion.",
       href: "/services/restaurant-promo-video-editing-miami",
-    },
-    {
-      title: "Yacht Charter Video Production",
-      detail: "Charter films, dockside capture, and booking Reels for Fort Lauderdale yacht brokers.",
-      href: "/services/yacht-charter-video-production-fort-lauderdale",
     },
   ],
 };

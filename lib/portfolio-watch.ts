@@ -24,6 +24,8 @@ type PortfolioItemCopy = {
   /** Search snippet when the summary runs past ~155 characters (loop round 3). */
   metaDescription?: string;
   credits: string;
+  /** Short answer-first block for brand-name searches (wave 3): who made the work, and where the case study is. */
+  brandAnswer?: { heading: string; text: string; cta: string };
   /** Optional project-specific context kept in the initial HTML. */
   depth?: {
     eyebrow: string;

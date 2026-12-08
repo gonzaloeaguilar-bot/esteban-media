@@ -33,9 +33,11 @@ import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
 
 export const metadata = buildPageMetadata({
-  title: "Yacht Charter Video Production Fort Lauderdale",
+  // 2026-12-07 (wave 3): this page is the single yacht winner. Title and snippet now carry
+  // "yacht videography" and Miami (Esteban films in Broward and Miami-Dade, scoped per project).
+  title: "Yacht Videography Miami & Fort Lauderdale | Charter Video",
   description:
-    `Yacht charter video production in Fort Lauderdale: remote charter reels from ${usd(SHORT_FORM.perVideoFrom)} per video, half-day shoots from ${usd(YACHT_PRODUCTION.halfDaySolo)} raw or ${usd(TURNKEY_PRODUCTION_BUNDLES.yachtHalfDay)} turnkey.`,
+    `Yacht videography and charter video for Miami and Fort Lauderdale: remote charter reels from ${usd(SHORT_FORM.perVideoFrom)} per video, half-day shoots from ${usd(YACHT_PRODUCTION.halfDaySolo)} raw or ${usd(TURNKEY_PRODUCTION_BUNDLES.yachtHalfDay)} turnkey.`,
   path: "/services/yacht-charter-video-production-fort-lauderdale",
   locale: "en",
 });
