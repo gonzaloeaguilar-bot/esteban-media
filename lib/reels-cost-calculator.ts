@@ -131,7 +131,7 @@ export type CalcCopy = {
 const T = ARRANQUE_WEEKLY_TERMS;
 
 /** Visible "updated" date; change it when a figure on the page changes. */
-export const REELS_COST_CALCULATOR_UPDATED = "2026-10-30";
+export const REELS_COST_CALCULATOR_UPDATED = "2026-12-08";
 
 export const reelsCostCalculatorCopy: Record<CalcLocale, CalcCopy> = {
   en: {

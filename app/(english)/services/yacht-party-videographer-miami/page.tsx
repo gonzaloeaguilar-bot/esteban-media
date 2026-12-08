@@ -17,6 +17,8 @@ import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
 import { YACHT_PRODUCTION, usd } from "@/lib/pricing";
+import { SubQuestions } from "@/components/sub-questions";
+import { PageUpdated } from "@/components/page-updated";
 import { LOSING_QUERY_ANSWERS } from "@/lib/losing-query-answers";
 
 export const metadata = buildPageMetadata({
@@ -136,6 +138,8 @@ export default function YachtPartyVideographerMiamiPage() {
         answerOverride={LOSING_QUERY_ANSWERS["yacht-videography-miami"].answer}
       />
 
+      <SubQuestions page="yacht-party" locale="en" />
+
       <ServiceDeepDive
         id={YACHT_PARTY_DEEP_DIVE.id}
         title={YACHT_PARTY_DEEP_DIVE.title}
@@ -186,6 +190,9 @@ export default function YachtPartyVideographerMiamiPage() {
       />
       <EventSeasonLinks locale="en" path="/services/yacht-party-videographer-miami" />
       <NicheAnswers path="/services/yacht-party-videographer-miami" fact={String(metadata.description ?? "")} />
+      <Container size="xl">
+        <PageUpdated path="/services/yacht-party-videographer-miami" locale="en" className="pb-10 text-xs text-[#5a6066]" />
+      </Container>
     </main>
   );
 }

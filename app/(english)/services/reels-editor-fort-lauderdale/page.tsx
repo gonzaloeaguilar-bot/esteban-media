@@ -1,3 +1,4 @@
+import { SubQuestions } from "@/components/sub-questions";
 import { GeoServicePage, type GeoServicePageContent } from "@/components/geo-service-page";
 import { FoodCreatorChoice } from "@/components/food-creator-choice";
 import { ClientReviews } from "@/components/client-reviews";
@@ -263,6 +264,7 @@ export default function ReelsEditorFortLauderdalePage() {
           <>
             <FoodCreatorChoice locale="en" sourcePage="fort-lauderdale-reels" />
             <ReelsCapCutComparison />
+            <SubQuestions page="reels-fort-lauderdale" locale="en" />
             <CaseStudyRail ids={["ai-edit-prep-reel"]} locale="en" source="reels_ftl_service_case" />
           </>
         }

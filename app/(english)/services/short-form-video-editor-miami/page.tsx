@@ -7,6 +7,7 @@ import { PriorityLinks } from "@/components/priority-links";
 import { ClientReviews } from "@/components/client-reviews";
 import { DefinitionAnswer } from "@/components/definition-answer";
 import { FoodCreatorChoice } from "@/components/food-creator-choice";
+import { SubQuestions } from "@/components/sub-questions";
 import { PageUpdated } from "@/components/page-updated";
 import {
   ServiceAnswerFirst,
@@ -212,6 +213,7 @@ export default function ShortFormVideoEditorPage() {
       </section>
 
       <ServiceAnswerFirst service="short-form video editing" />
+      <SubQuestions page="short-form-miami" locale="en" />
 
       <section className="border-b border-[#ddd4c8] py-10" data-section="phone_footage_decision_boundary" aria-labelledby="phone-footage-boundary-heading">
         <Container size="xl">
