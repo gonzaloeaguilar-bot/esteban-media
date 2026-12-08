@@ -11,6 +11,7 @@ import { PersonalCraftExperience } from "@/components/personal-craft-experience"
 import { SignalIntro } from "@/components/signal-intro";
 import { ClosingCredits, PackagesSection } from "@/components/packages-section";
 import { KeepReading } from "@/components/keep-reading";
+import { HomeAiWork } from "@/components/home-ai-work";
 import { PortfolioTeaser } from "@/components/portfolio-teaser";
 import { FILMING_RATES, SHORT_FORM } from "@/lib/pricing";
 import { englishRootMetadata } from "@/lib/site-metadata";
@@ -79,6 +80,7 @@ export default function Home() {
       <SignalIntro locale="en" />
       <HeroVideo />
       <PortfolioTeaser locale="en" />
+      <HomeAiWork locale="en" />
       <HomeProjectPath locale="en" />
       <PersonalCraftExperience locale="en" />
       {/* Proof and contact now sit TOGETHER right at the decision, not one
