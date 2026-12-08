@@ -48,6 +48,21 @@ Every URL below was fetched with WebFetch on 2026-12-07. "Quote" is a phrase of 
 | https://www.linkedin.com/blog/content-recommendations-avoid | Promotional-only posts, explicit engagement asks and unoriginal reposts avoided or limited | summary only | none shown (footer 2026) | 2026-12-07 |
 | https://www.linkedin.com/help/linkedin/answer/a1481496 | AI disclosure recommended, not required; "AI slop" guidance | "AI might be a tool, but it is not a magic wand." | none shown ("Last updated: 1 month ago") | 2026-12-07 |
 
+## Added in the deepen pass (fetched 2026-12-07)
+
+| URL | What it supports | Quote | Date on page |
+|---|---|---|---|
+| https://support.google.com/youtube/answer/16089387 | Shorts player shows a Shorts Feed; "Different YouTube features rely on certain recommendation signals more than others". Does NOT say Shorts and long-form use separate systems | "personalized to reflect what we think you want to see next" | none shown (footer 2026) |
+| https://www.searchenginejournal.com/youtube-explains-how-shorts-algorithm-works/494953/ | REPORTED only: Todd Sherman, Shorts product lead, 2023 Q&A; shared aim for both formats; swipe vs choose. "Separate systems" wording came only from search-result summaries of other outlets, not a page we opened | "both in long form and short form" | 2023-08-28 |
+| https://transparency.meta.com/features/explaining-ranking/fb-reels/ | Facebook Reels ranking in four steps; about 10 to 100 candidates; signals behind each prediction listed (e.g. completions by others); NOTE: page does not mention original content (checked in browser 2026-12-07); models change frequently | "calculates a relevance score for each reel" | updated 2026-06-19 |
+| https://transparency.meta.com/features/explaining-ranking/fb-feed/ | Feed page: integrity processes reduce distribution; no mention of original or reposted content | summary only | updated 2026-12-04 |
+| https://transparency.meta.com/features/approach-to-ranking/types-of-content-we-demote | Demoted types: clickbait links, engagement bait, fact-checked misinformation, likely Community Standards violations; no unoriginal content | summary only | updated 2025-07-02 |
+| https://creators.facebook.com/blog/combating-unoriginal-content | Facebook unoriginal content: repeated reuse without credit loses monetization and reduces distribution of everything shared; duplicates reduced; Support home screen and post insights to check | "reuses or repurposes another creator's content repeatedly without crediting them" | 2025-07-14 |
+| https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/ (re-read) | Applies to Facebook, Instagram and Threads; unlabelled realistic AI content can be ineligible for recommendations on Instagram and Facebook | "ineligible to appear in recommendations on Instagram and Facebook" | updated 2026-12-02 |
+| https://www.linkedin.com/help/linkedin/answer/a548372 | LinkedIn video limits: 15 minutes, aspect ratio 1:2.4 to 2.4:1, 5 GB, 256x144 to 4096x2304 | "Maximum video duration: 15 minutes." | "Last updated: 2 years ago" |
+| https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators (re-read) | Reels "9 x 16 vertical videos with no borders"; "3 minutes or less" to be recommended | "3 minutes or less" | updated 2023-04-25 |
+| https://support.google.com/youtube/answer/10059070 (re-read) | Shorts vertical, up to 3 minutes | "up to 3 minutes long" | none shown |
+
 ## Pages we could not read (listed on the change-log page as unconfirmed)
 
 | URL | Result |
@@ -59,3 +74,8 @@ Every URL below was fetched with WebFetch on 2026-12-07. "Quote" is a phrase of 
 | tiktok.com/community-guidelines/en/ai-generated-content | 404 page. |
 | blog.linkedin.com 2022 "Mythbusting the feed" | 301 redirect to a blog index; not read. |
 | transparency.meta.com engagement-bait page | Read, but names Facebook only; no Instagram claim made. |
+| transparency.meta.com/features/approach-to-ranking/ and /policies/recommendation-guidelines/ | 404. |
+| facebook.com/business/help (video specs, content protection, two numeric article IDs) | 404; no official Facebook Reels aspect ratio or length confirmed. |
+| tiktok.com/creator-academy video requirements; support.tiktok.com upload article | Navigation shell only; no TikTok spec confirmed. |
+| mediapost.com Meta original-content article | 403, not used. |
+| Third-party spec charts (Facebook 90 s vs no limit, TikTok 10 vs 60 minutes) | Conflict with each other; not used. |

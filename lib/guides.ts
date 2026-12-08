@@ -166,6 +166,30 @@ if (listingPhotoStart.amount === null || !listingTour.note) {
 }
 const listingPhotoStartingPrice = usd(listingPhotoStart.amount);
 
+// Official platform pages read on 2026-12-07; see docs/platform-hub-sources-2026-12-07.md.
+const PLAT_CHECKED = "2026-12-07";
+const SRC = {
+  fbReels: "https://transparency.meta.com/features/explaining-ranking/fb-reels/",
+  fbFeed: "https://transparency.meta.com/features/explaining-ranking/fb-feed/",
+  fbDemote: "https://transparency.meta.com/features/approach-to-ranking/types-of-content-we-demote",
+  fbUnoriginal: "https://creators.facebook.com/blog/combating-unoriginal-content",
+  metaAi: "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+  igOriginal: "https://creators.instagram.com/original-content-guidelines/",
+  igEligibility: "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators",
+  igAiProfile: "https://creators.instagram.com/blog/ai-generated-profile-label",
+  ttGuidelines: "https://www.tiktok.com/community-guidelines/en/integrity-authenticity",
+  ytInauthentic: "https://support.google.com/youtube/answer/1311392",
+  ytSpam: "https://support.google.com/youtube/answer/2801973",
+  ytSynthetic: "https://support.google.com/youtube/answer/14328491",
+  ytCopyright: "https://support.google.com/youtube/answer/6013276",
+  ytShorts: "https://support.google.com/youtube/answer/10059070",
+  liAuthentic: "https://news.linkedin.com/2026/authentic-content-and-conversations",
+  liAvoid: "https://www.linkedin.com/blog/content-recommendations-avoid",
+  liAi: "https://www.linkedin.com/help/linkedin/answer/a1481496",
+  liSpecs: "https://www.linkedin.com/help/linkedin/answer/a548372",
+  liVertical: "https://www.linkedin.com/help/linkedin/answer/a6290168",
+} as const;
+
 const guidePairs: readonly GuidePair[] = [
   {
     id: "fort-lauderdale-video-editors-compared-guide",
@@ -2689,6 +2713,36 @@ const guidePairs: readonly GuidePair[] = [
             "Write the caption separately for each platform even when the video is identical. A TikTok caption tends to be short and conversational, an Instagram caption can carry the address and the booking line, and a YouTube Shorts title is searched, so it should name the thing people would type. Add the location and the business name in each one; a local viewer deciding where to eat or whom to call needs both. Keep a simple sheet of what was posted where and when, so that a video that does well on one app can be scheduled for the others. What each platform has actually said about reach is in the [dated platform changes log](/guides/platform-changes-confirmed-vs-reported).",
           ],
         },
+        {
+          heading: "What has Facebook said about Facebook Reels reach?",
+          paragraphs: [
+            `Meta's Facebook Reels page, updated 19 June 2026, says an AI system gathers candidate reels, narrows them to about 10 to 100 with a lightweight model, predicts what you will find relevant, then ranks by score. The page lists the signals behind each prediction (for example how often a reel has been watched to completion by others) ([Meta transparency](${SRC.fbReels})). It publishes no weights, and it says the models and their signals change frequently.`,
+            `On originality, Meta's creators blog of 14 July 2025 says accounts that repeatedly reuse others' videos, photos or text without crediting them can lose Facebook monetization for a period and get reduced distribution on everything they share, and that copies of duplicate videos get reduced distribution ([Meta creators](${SRC.fbUnoriginal})). Meta's list of demoted content names clickbait links, engagement bait, fact-checked misinformation and content likely to break Community Standards; it does not mention unoriginal content ([Meta transparency](${SRC.fbDemote}), updated 2 July 2025).`,
+          ],
+          fold: {
+            summary: "What we could not confirm about Facebook, and how we checked",
+            paragraphs: [
+              `We read Meta's Facebook Feed ranking page (updated 4 December 2026), which says integrity processes reduce distribution of problematic content but does not address original content or reposts ([Meta transparency](${SRC.fbFeed})). We could not open a Facebook Page content-protection or Recommendation Guidelines help page: the addresses we tried returned not found. We found no Meta-published 2026 Reels guidance written for small businesses, and several vendor blogs describe Facebook reach rules that no Meta page we read repeats, so we do not repeat them. Facebook's own music and copyright rules and its video size and length limits were not confirmed either. Checked ${PLAT_CHECKED}.`,
+            ],
+          },
+        },
+        {
+          heading: "What does each platform's own guidance say can reduce reach?",
+          paragraphs: [
+            "The table fills each cell only from a platform page we opened on 7 December 2026. A cell that says not stated means the pages we could read are silent, not that the platform has no rule; several help pages returned an empty shell, and they are listed in the [platform changes log](/guides/platform-changes-confirmed-vs-reported).",
+          ],
+          table: {
+            caption: "What each platform's own guidelines say can reduce reach, pages read 2026-12-07",
+            headers: ["Platform", "Unoriginal or reposted content", "Fake engagement", "AI labelling", "Music and copyright"],
+            rows: [
+              ["Instagram", `May be ineligible for recommendations to non-followers; borders, watermarks and credit do not count as edits ([Instagram](${SRC.igOriginal}))`, "Not stated in the pages we could read", `Unlabelled realistic AI content can be ineligible for recommendations; profiles featuring an AI-generated person that skip the label can have reach limited ([Meta](${SRC.metaAi}), [Instagram](${SRC.igAiProfile}))`, "Not stated in the pages we could read"],
+              ["TikTok", `Unoriginal or reused material is ineligible for For You ([TikTok](${SRC.ttGuidelines}))`, `Trading services and automation tools that inflate signals are prohibited ([TikTok](${SRC.ttGuidelines}))`, `Realistic AI or significantly edited content must be labelled ([TikTok](${SRC.ttGuidelines}))`, "Only says to post what you have the right to share; music pages not read"],
+              ["YouTube", `Reused content without commentary is not eligible to earn ([YouTube Help](${SRC.ytInauthentic}))`, `Fake engagement and malicious clickbait are prohibited ([YouTube Help](${SRC.ytSpam}))`, `Realistic altered or synthetic content must be disclosed ([YouTube Help](${SRC.ytSynthetic}))`, `Content ID claims can block, monetize or track a video ([YouTube Help](${SRC.ytCopyright}))`],
+              ["LinkedIn", `Unoriginal reposts are among content it says it avoids or limits ([LinkedIn](${SRC.liAvoid}))`, `Engagement pods and automated comments are not allowed ([LinkedIn](${SRC.liAuthentic}))`, `Disclosure is recommended when you relied heavily on AI ([LinkedIn Help](${SRC.liAi}))`, "Not stated in the pages we could read"],
+              ["Facebook", `Repeat reuse can cost monetization and reduce distribution of everything the account shares ([Meta creators](${SRC.fbUnoriginal}))`, `Engagement bait is a demoted type ([Meta](${SRC.fbDemote})); fake engagement not stated in the pages we could read`, `Unlabelled realistic AI content can be ineligible for recommendations on Instagram and Facebook ([Meta](${SRC.metaAi}))`, "Not stated in the pages we could read"],
+            ],
+          },
+        },
       ],
     },
     es: {
@@ -3950,6 +4004,29 @@ const guidePairs: readonly GuidePair[] = [
             "Start from where the video will be watched. Full-screen vertical feeds — Reels, TikTok, YouTube Shorts and Stories — use 9:16, commonly exported at 1080x1920. A YouTube video, a website header or a presentation uses horizontal 16:9, commonly 1920x1080. Feed posts that sit between other posts often work better at 4:5, which takes up more of a phone screen than a square without being cropped.",
             "Exporting to the native shape matters because the platform otherwise decides for you: it crops a horizontal video into a vertical frame, or surrounds it with black or blurred bars, and either way the composition you approved is not what people see. If one shoot has to serve several destinations, list them before filming so the camera operator leaves room around the subject, and name each export with its ratio so the right file goes to the right place.",
           ],
+        },
+        {
+          heading: "What video length and shape does each platform state?",
+          paragraphs: [
+            "The table lists only figures printed on a platform's own help or creator page that we opened on 7 December 2026. Where a platform's page did not load or carried no number, the cell says not confirmed. Third-party spec charts disagree on TikTok and Facebook limits, so we do not copy them. Use the [safe-zone template](/instagram-tiktok-youtube-shorts-safe-zone-template) to keep text clear of each app's overlays.",
+          ],
+          table: {
+            caption: "Platform video specs from official pages, read 2026-12-07",
+            headers: ["Platform", "Aspect ratio", "Maximum length", "Source"],
+            rows: [
+              ["Instagram Reels", "9 x 16 vertical, no borders", "3 minutes or less to be recommended (a recommendation rule, not an upload cap)", `[Instagram creators](${SRC.igEligibility}), updated April 2023`],
+              ["YouTube Shorts", "Vertical", "Up to 3 minutes", `[YouTube Help](${SRC.ytShorts})`],
+              ["TikTok", "Not confirmed", "Not confirmed", "TikTok help pages returned an empty shell to our reader"],
+              ["LinkedIn", "1:2.4 to 2.4:1 allowed; larger ratios may be cropped", "15 minutes", `[LinkedIn Help](${SRC.liSpecs}), last updated 2 years ago; [vertical feed](${SRC.liVertical})`],
+              ["Facebook Reels", "Not confirmed", "Not confirmed", "Meta help pages returned not found; Meta's ranking pages state no limits"],
+            ],
+          },
+          fold: {
+            summary: "Why some cells say not confirmed",
+            paragraphs: [
+              "TikTok's Creator Academy and Help Center addresses we opened showed only navigation text with no specification. For Facebook Reels, the Meta Business Help addresses we tried returned not found, and a web search surfaced only third-party charts that disagree with each other on maximum length. Those charts may be right, but a vendor chart is not a platform statement, so the cell stays open until an official page can be read. Instagram's 3 minute figure comes from a 2023 recommendations page, so confirm it in the app before a long upload.",
+            ],
+          },
         },
         {
           heading: "What is a safe zone, and how much of the frame should stay clear?",
