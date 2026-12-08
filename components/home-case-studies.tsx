@@ -17,7 +17,7 @@ import { CaseStudyCardRail } from "@/components/em-rails";
  * Source pages (lib/case-studies-reels.ts, lib/case-studies.ts):
  *   real-estate-reels-davie: deliverables "52 seconds ... 23 and 22 seconds"
  *   ai-edit-prep-reel:       "1,202 Instagram views ... Metricool, November 26, 2026"
- *   healthy-smile:           deliverable "18-second" promo, on assignment with 300 Bees
+ *   homeowners:              "23 seconds", "supplied footage ... He did no filming" (300 Bees); replaced Healthy Smile whose poster frame shows an on-screen typo
  */
 type Locale = "en" | "es";
 
@@ -52,14 +52,14 @@ const copy = {
         },
       },
       {
-        id: "healthy_smile",
-        href: "/case-studies/healthy-smile",
-        title: "Healthy Smile Miami: a dental clinic promo",
+        id: "homeowners",
+        href: "/case-studies/homeowners",
+        title: "Homeowners: a real-estate promo edit",
         detail:
-          "On-location filming, direct sound and editing of an 18-second promo for a Miami dental clinic, on assignment with 300 Bees.",
+          "Remote editing of a 23-second 16:9 real-estate promo, built only from footage the 300 Bees agency supplied. No filming.",
         image: {
-          src: "/portfolio/healthy-smile.jpg",
-          alt: "Frame from the Healthy Smile Miami promo filmed inside the dental clinic",
+          src: "/portfolio/homeowners.jpg",
+          alt: "Frame from the Homeowners real-estate promo: a presenter smiling in a modern kitchen",
         },
       },
     ],
@@ -94,14 +94,14 @@ const copy = {
         },
       },
       {
-        id: "healthy_smile",
-        href: "/es/casos-de-estudio/healthy-smile",
-        title: "Healthy Smile Miami: promo para una clínica dental",
+        id: "homeowners",
+        href: "/es/casos-de-estudio/homeowners",
+        title: "Homeowners: edición de un promo inmobiliario",
         detail:
-          "Filmación en locación, sonido directo y edición de un promo de 18 segundos para una clínica odontológica de Miami, por encargo de 300 Bees.",
+          "Edición remota de un promo inmobiliario de 23 segundos en 16:9, armado solo con material entregado por la agencia 300 Bees. Sin filmación.",
         image: {
-          src: "/portfolio/healthy-smile.jpg",
-          alt: "Fotograma del promo de Healthy Smile Miami filmado dentro de la clínica dental",
+          src: "/portfolio/homeowners.jpg",
+          alt: "Fotograma del promo de Homeowners: una presentadora sonriendo en una cocina moderna",
         },
       },
     ],
@@ -127,12 +127,13 @@ export function HomeCaseStudies({ locale }: { locale: Locale }) {
         {/* The poster rail pads the description a second time inside the card
             body, so it sat 18px right of its own title; pulling it back to the
             title edge keeps one left edge per card. */}
-        <div className="mt-8 [&_[class*=description]]:px-0!">
+        <div className="em-home-cases mt-8">
           <CaseStudyCardRail
             cards={c.cards.map((card) => ({ ...card, image: { ...card.image } }))}
             source="home_case_studies"
             locale={locale}
             cta={c.cta}
+            controls={false}
           />
         </div>
       </div>

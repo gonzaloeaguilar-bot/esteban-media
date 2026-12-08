@@ -181,11 +181,14 @@ export function CaseStudyCardRail({
   source,
   cta,
   locale,
+  controls = true,
 }: {
   cards: CaseStudyCard[];
   source: string;
   cta: string;
   locale: "en" | "es";
+  /** Arrows and the "1 of 3" counter. Off for a short row that already shows every card. */
+  controls?: boolean;
 }) {
   const items: RailItem[] = cards.map((card) => ({
     kind: "media" as const,
@@ -207,7 +210,7 @@ export function CaseStudyCardRail({
       titleAs="h3"
       cta="link"
       labels={locale === "es" ? RAIL_LABELS_ES : RAIL_LABELS_EN}
-      showControls
+      showControls={controls}
     />
   );
 }

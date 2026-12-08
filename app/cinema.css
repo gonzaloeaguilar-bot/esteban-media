@@ -409,6 +409,21 @@ html.rail-anim:not([data-brand-moment]) .em-cine__eyebrow {
   .em-cine__stage { min-height: calc(100svh - 64px - 78px - env(safe-area-inset-bottom, 0px)); }
 }
 
+/* Phone held sideways (844x390): the three-line 18vw wordmark was taller than
+   the whole usable screen (only "ESTEBAN" showed, the button sat two screens
+   down). One line sized by HEIGHT keeps wordmark, credit and button together. */
+@media (orientation: landscape) and (max-height: 520px) and (max-width: 1023px) {
+  .em-cine__brand { font-size: clamp(2.4rem, 12vh, 4rem); line-height: 0.95; }
+  .em-cine__brand-line { display: inline-block; margin-right: 0.28em; padding-bottom: 0.06em; }
+  .em-cine__what { margin-top: 10px; padding-top: 10px; }
+  .em-cine__tagline { font-size: 1.3rem; margin-top: 8px; }
+  .em-cine__actions { margin-top: 14px; }
+  .em-cine__credit { padding-top: 56px; padding-bottom: 24px; }
+  .em-cine__eyebrow { margin-bottom: 8px; }
+  /* the REC tag sat behind the wordmark at this height */
+  .em-cine__rec { display: none; }
+}
+
 /* Short phones: the credit gives up air before it gives up the button. */
 @media (max-height: 700px) and (max-width: 767px) {
   .em-cine__brand { font-size: clamp(3rem, 15.5vw, 5rem); }
@@ -2038,6 +2053,10 @@ header .rail-finder__trigger {
    behind it. */
 @media (max-width: 1023px) {
   body { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  /* The reserve lives INSIDE the dark footer: on the body it painted a white
+     strip under the footer, with the bar floating on it. */
+  body:has(.em-site-footer) { padding-bottom: 0; }
+  .em-site-footer { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
 }
 
 /* ----------------------------------------------------------------- motion --
