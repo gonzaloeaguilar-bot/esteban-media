@@ -1,3 +1,10 @@
+## 2026-12-07 — Wave 4: pt-BR freelance guide + yacht party/charter split (branch feat/wave4-pt-yacht, local)
+
+- New (1 of 4 URL slots): `/pt/guias/editor-de-video-freelance-vs-agencia-de-pos-producao`, twin of the ES/EN freelance-vs-agency guide for GSC query "editora vídeo freelance" (16 impressions, position 47.6, read 2026-12-07). First /pt route: root layout `app/(portuguese)/layout.tsx` (`lang="pt-BR"`), copy `lib/pt-freelance-guide.ts`, renderer `components/pt-freelance-guide-page.tsx`. Chrome (header/footer) stays English; the page says the work is done in Spanish or English and claims no Portuguese service.
+- hreflang en-US, es-US, pt-BR, x-default (English) declared identically on all three pages and in the sitemap through `getGuideAlternates`. Links added from the ES and EN guides. Sitemap 596 -> 597, freeze count/sha + approvedAdditions entry, GSC watch set, follow-up 2027-01-07. Guard: `app/__tests__/pt-freelance-guide.test.ts`.
+- Yacht conflict: `/services/yacht-party-videographer-miami` keeps the party intent only (title, H1, answer block, description reworded; no longer targets generic "yacht videography") and links to the charter page, the winner, for generic yacht video. No deletions, no new URL. Re-read GSC for "miami yacht videography" after 2027-01-07.
+- `pnpm text-parity` was already failing on main before this branch (baseline from 2026-12-06 predates the fluent-English fix); not touched here.
+
 ## 2026-12-07 — Platform reach hub: Spanish twins (branch feat/platform-hub-es, stacked on feat/platform-changes-playbooks / PR #969)
 
 - New, Spanish: `/es/guias/cambios-de-plataformas-confirmados-vs-reportados`, `/es/guias/alcance-reels-instagram-lo-que-dice-instagram`, `/es/guias/alcance-tiktok-lo-que-dice-tiktok`, `/es/guias/alcance-youtube-shorts-lo-que-dice-youtube`. Copy in `lib/platform-hub-es.ts` (faithful translations of `lib/platform-hub.ts`: same status labels confirmado / reportado, same official links, same dates, no new facts), routes under `app/(spanish)/es/guias/<slug>/`, rendered by the existing `GuideDetailPage`.
