@@ -11,6 +11,7 @@ import { PersonalCraftExperience } from "@/components/personal-craft-experience"
 import { SignalIntro } from "@/components/signal-intro";
 import { PackagesSection, ClosingCredits } from "@/components/packages-section";
 import { KeepReading } from "@/components/keep-reading";
+import { HomeAiWork } from "@/components/home-ai-work";
 import { PortfolioTeaser } from "@/components/portfolio-teaser";
 import { Container } from "@/components/ui/container";
 import {
@@ -53,6 +54,7 @@ export default function SpanishHomePage() {
       <SignalIntro locale="es" />
       <HeroVideo locale="es" />
       <PortfolioTeaser locale="es" />
+      <HomeAiWork locale="es" />
       <HomeProjectPath locale="es" />
       <PersonalCraftExperience locale="es" />
       {/* La prueba y el contacto van JUNTOS justo en la decisión, no una
