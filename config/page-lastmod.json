@@ -12,8 +12,8 @@
   "hash": "376b12d70fce73d6"
  },
  "/areas/palm-beach-county": {
-  "date": "2026-11-29",
-  "hash": "4dbf226d559def84"
+  "date": "2026-12-08",
+  "hash": "6dd45557ca692d05"
  },
  "/assessment": {
   "date": "2026-10-11",
@@ -132,8 +132,8 @@
   "hash": "211e6429aac40081"
  },
  "/es/areas/palm-beach-county": {
-  "date": "2026-11-29",
-  "hash": "e6c5b57bbec9f93c"
+  "date": "2026-12-08",
+  "hash": "7e9bfdd738274904"
  },
  "/es/bienes-raices": {
   "date": "2026-12-04",
@@ -917,7 +917,7 @@
  },
  "/es/precios": {
   "date": "2026-12-08",
-  "hash": "32322abe36ac64c8"
+  "hash": "26fd026b9d8b6289"
  },
  "/es/precios/arranque": {
   "date": "2026-11-26",
@@ -1248,8 +1248,8 @@
   "hash": "e7a66f325e7d6c7b"
  },
  "/es/videografo-para-fiestas-privadas-sur-de-florida": {
-  "date": "2026-12-03",
-  "hash": "6b08a922debb3424"
+  "date": "2026-12-08",
+  "hash": "bf800a666f794a4b"
  },
  "/es/videografo-para-masterminds-miami": {
   "date": "2026-10-18",
@@ -1260,8 +1260,8 @@
   "hash": "8f5efdf05c0897ad"
  },
  "/es/videografo-para-retiros-ejecutivos-florida-keys": {
-  "date": "2026-10-19",
-  "hash": "1c5660ee8ab46493"
+  "date": "2026-12-08",
+  "hash": "7e45498c7e0b9791"
  },
  "/es/videografo-para-vlogs-miami": {
   "date": "2026-11-26",
@@ -1685,7 +1685,7 @@
  },
  "/pricing": {
   "date": "2026-12-08",
-  "hash": "9281b805d80235c5"
+  "hash": "d4cb6d24639d5be8"
  },
  "/pricing/all-in": {
   "date": "2026-09-29",
@@ -1976,8 +1976,8 @@
   "hash": "2fad3fd5ffc49794"
  },
  "/services/executive-retreat-videographer-florida-keys": {
-  "date": "2026-11-24",
-  "hash": "8c3efc212da12be1"
+  "date": "2026-12-08",
+  "hash": "9b1365421bd640a2"
  },
  "/services/executive-video-bio-production-miami": {
   "date": "2026-10-18",
@@ -2140,8 +2140,8 @@
   "hash": "3b24c084b962dcea"
  },
  "/services/private-party-videographer-south-florida": {
-  "date": "2026-12-03",
-  "hash": "51b5057c4975f4e6"
+  "date": "2026-12-08",
+  "hash": "a6307f99e8a5299a"
  },
  "/services/private-school-admissions-video-miami": {
   "date": "2026-10-19",

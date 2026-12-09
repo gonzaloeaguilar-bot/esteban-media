@@ -1,3 +1,4 @@
+import { TravelFeeNote } from "@/components/travel-fee";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -291,6 +292,7 @@ export default function PalmBeachCountyPage() {
           </div>
         </Container>
       </section>
+    <TravelFeeNote locale="en" />
     </main>
   );
 }
