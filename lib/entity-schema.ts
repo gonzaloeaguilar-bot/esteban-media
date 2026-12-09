@@ -46,7 +46,7 @@ export const personEntityJsonLd = {
   // Upwork, Contra and Fiverr are marketplace profiles in Esteban's own name;
   // the owner asked (2026-12-01) for them on the business too, so they appear
   // in both sameAs lists.
-  sameAs: [site.instagram, site.linkedin, site.upwork, site.contra, site.fiverr],
+  sameAs: [site.linkedin, site.upwork, site.contra, site.fiverr],
   jobTitle: "Video editor and content creator",
   worksFor: {
     "@id": entityIds.business,
@@ -131,7 +131,6 @@ export const localBusinessEntityJsonLd = {
   },
   areaServed: entityServiceAreas,
   sameAs: [
-    site.instagram,
     site.googleBusinessProfile,
     site.bingPlaces,
     site.yelp,
