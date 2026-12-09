@@ -10393,6 +10393,12 @@ const CENTRAL_FLORIDA_GUIDE_ES = "/es/guias/edicion-remota-central-florida";
 languageAlternatesRaw[CENTRAL_FLORIDA_GUIDE_EN] = { "en-US": CENTRAL_FLORIDA_GUIDE_EN, "es-US": CENTRAL_FLORIDA_GUIDE_ES, "x-default": CENTRAL_FLORIDA_GUIDE_EN };
 languageAlternatesRaw[CENTRAL_FLORIDA_GUIDE_ES] = { "en-US": CENTRAL_FLORIDA_GUIDE_EN, "es-US": CENTRAL_FLORIDA_GUIDE_ES, "x-default": CENTRAL_FLORIDA_GUIDE_EN };
 
+// Videographer price guide pair (2026-12-09): English guide paired with the existing Spanish page.
+const VIDEOGRAPHER_COST_GUIDE_EN = "/guides/how-much-does-a-videographer-cost-in-miami";
+const VIDEOGRAPHER_COST_GUIDE_ES = "/es/cuanto-cobra-un-videografo-en-miami";
+languageAlternatesRaw[VIDEOGRAPHER_COST_GUIDE_EN] = { "en-US": VIDEOGRAPHER_COST_GUIDE_EN, "es-US": VIDEOGRAPHER_COST_GUIDE_ES, "x-default": VIDEOGRAPHER_COST_GUIDE_EN };
+languageAlternatesRaw[VIDEOGRAPHER_COST_GUIDE_ES] = { "en-US": VIDEOGRAPHER_COST_GUIDE_EN, "es-US": VIDEOGRAPHER_COST_GUIDE_ES, "x-default": VIDEOGRAPHER_COST_GUIDE_EN };
+
 const WEDDING_PACKAGES_EN = "/services/wedding-packages";
 const WEDDING_PACKAGES_ES = "/es/paquetes-de-boda";
 languageAlternatesRaw[WEDDING_PACKAGES_EN] = { "en-US": WEDDING_PACKAGES_EN, "es-US": WEDDING_PACKAGES_ES, "x-default": WEDDING_PACKAGES_EN };

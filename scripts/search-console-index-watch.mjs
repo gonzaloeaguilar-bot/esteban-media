@@ -48,6 +48,8 @@ export const WATCH_URLS = [
   // Central Florida supplied-footage editing guide pair (2026-11-08). These
   // routes describe remote post-production only; they do not assert local
   // production coverage or regulated-industry credentials.
+  // Videographer price guide pair (2026-12-09).
+  "https://estebanmorenomedia.com/guides/how-much-does-a-videographer-cost-in-miami",
   "https://estebanmorenomedia.com/guides/central-florida-footage-editing",
   "https://estebanmorenomedia.com/es/guias/edicion-remota-central-florida",
   // Fort Lauderdale editors comparison guide pair (2026-11-04).

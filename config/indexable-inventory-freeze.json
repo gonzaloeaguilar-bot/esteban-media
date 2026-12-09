@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 596,
-  "approvedSitemapUrlSetSha256": "9be6608041a40e1afb0a8577dc1fb456650d5eda8441a6a9c05ba3851b4177e7",
+  "approvedSitemapUrlCount": 597,
+  "approvedSitemapUrlSetSha256": "f4f81b7caeb0de147e8d2b27bdd87b7b2f6ef0d9a9445f4273c45f1592b3739f",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -930,6 +930,18 @@
     }
   ],
   "approvedAdditions": [
+    {
+      "on": "2026-12-09",
+      "url": [
+        "/guides/how-much-does-a-videographer-cost-in-miami"
+      ],
+      "orderedBy": "Gonzalo (dispatch 2026-12-09: English twin of /es/cuanto-cobra-un-videografo-en-miami, hreflang paired)",
+      "kind": "new English price guide paired with the existing Spanish videographer price page",
+      "demandEvidence": "AI-answer intent gap, not a Search Console signal: in the 2026-12-08 baseline (geo-citations.jsonl, brand esteban, status ok) the prompts how much does video production cost in Fort Lauderdale (esteban-q17) and how much does it cost to film a private party in South Florida (esteban-q32) did not name Esteban Moreno Media; the sources cited instead were studio price pages such as larsmillermedia.com/videographer-prices. No English page answered how much a videographer costs in Miami and South Florida from the site's own filming prices.",
+      "followUpDate": "2027-01-09",
+      "followUp": "GSC query+page and URL Inspection for the English guide and its Spanish twin; confirm the en-US/es-US pair is read as alternates; re-ask esteban-q17 and esteban-q32 on the AI engines and record whether the site is named. Zero impressions on 2027-01-09: keep and add links rather than adding URLs.",
+      "note": "One English URL within the 4-URL per-wave allowance; the Spanish twin was already in the sitemap."
+    },
     {
       "on": "2026-11-21",
       "url": [

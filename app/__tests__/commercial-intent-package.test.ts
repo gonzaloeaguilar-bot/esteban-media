@@ -80,9 +80,11 @@ describe("Spanish videographer price page", () => {
     for (const figure of figures) expect(allowed).toContain(figure);
   });
 
-  it("has no English hreflang twin (none exists)", () => {
-    expect(languageAlternates["/es/cuanto-cobra-un-videografo-en-miami"]).toBeUndefined();
-    expect(Object.values(pairedLanguageRoutes)).not.toContain("/es/cuanto-cobra-un-videografo-en-miami");
+  it("pairs with its English twin (added 2026-12-09)", () => {
+    expect(languageAlternates["/es/cuanto-cobra-un-videografo-en-miami"]).toMatchObject({
+      "en-US": "/guides/how-much-does-a-videographer-cost-in-miami",
+      "es-US": "/es/cuanto-cobra-un-videografo-en-miami",
+    });
   });
 
   it("is linked from the Spanish pricing and Spanish videographer pages", () => {
