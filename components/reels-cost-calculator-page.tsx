@@ -2,6 +2,7 @@ import Link from "next/link";
 
 import { ReelsCostCalculator } from "@/components/reels-cost-calculator";
 import { Container } from "@/components/ui/container";
+import { SubQuestions } from "@/components/sub-questions";
 import RailFaq from "@/vendor/rail-kit/RailFaq";
 import {
   REELS_COST_CALCULATOR_PATHS,
@@ -112,6 +113,8 @@ export function ReelsCostCalculatorPage({ locale }: { locale: CalcLocale }) {
               </div>
             </section>
           ))}
+
+          <SubQuestions page="reels-cost-calculator" locale={locale} />
 
           <section aria-labelledby="calc-faq">
             <h2 id="calc-faq" className="font-serif text-3xl leading-tight sm:text-4xl">

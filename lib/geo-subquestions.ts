@@ -1,0 +1,195 @@
+import {
+  ARRANQUE_WEEKLY_OPTIONS,
+  ARRANQUE_WEEKLY_TERMS,
+  EXPRESS_RULES,
+  FILMING_RATES,
+  REVISION_ROUNDS,
+  SHORT_FORM,
+  TURNAROUND,
+  usd,
+} from "@/lib/pricing";
+
+/**
+ * Follow-up questions an AI assistant fans a buyer question out into
+ * (turnaround, what is included, revisions, ownership, cost of a specific use,
+ * format limits, what to send first), added to the six money and decision pages
+ * with the most buyer intent. Written 2026-12-08.
+ *
+ * Why: Ahrefs (15,000 prompts) found only 12% of ChatGPT, Gemini and Copilot
+ * citations rank in Google's top 10, because assistants split one question
+ * into sub-queries; the page that answers the sub-question is the one cited.
+ *
+ * Truth rules: every price, day count and percentage is read from lib/pricing.ts.
+ * Every outside statement names its source in the sentence and links to it; the
+ * fetch record is docs/geo-sources-2026-12-08.md. Where the site has no fact, the
+ * answer says the item is quoted per project. Drone work is only ever described as
+ * flown by an FAA Part 107 licensed pilot partner.
+ */
+
+export type SubQuestionLocale = "en" | "es";
+
+export type SubQuestion = {
+  id: string;
+  /** Question-shaped H2. */
+  question: string;
+  /** 100-180 words. The first sentence answers the question. */
+  answer: string;
+  /** Primary source the answer attributes a statement to. */
+  source?: { label: string; href: string };
+  /** Optional depth, rendered inside a native, server-rendered details element. */
+  more?: string;
+};
+
+export type SubQuestionPageId =
+  | "short-form-miami"
+  | "reels-fort-lauderdale"
+  | "reels-cost-calculator";
+
+export const SUBQUESTION_UPDATED = "2026-12-08";
+
+export const SOURCES = {
+  buffer: { label: "Buffer: how often to post on Instagram (2025-08-13)", href: "https://buffer.com/resources/how-often-to-post-on-instagram/" },
+  instagramEligibility: { label: "Instagram: recommendations eligibility tips for creators", href: "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators" },
+  youtubeShorts: { label: "YouTube Help: Shorts", href: "https://support.google.com/youtube/answer/10059070" },
+  clutch: { label: "Clutch: video production pricing guide (2026-09-21)", href: "https://clutch.co/agencies/video-production/pricing" },
+} as const;
+
+const [W1, W2, W3] = ARRANQUE_WEEKLY_OPTIONS;
+const T = ARRANQUE_WEEKLY_TERMS;
+const DAYS = TURNAROUND.arranque.minimumDays;
+const RUSH = Math.round((EXPRESS_RULES.rush24to48hMultiplier - 1) * 100);
+const SAME = Math.round((EXPRESS_RULES.sameDayMultiplier - 1) * 100);
+const EDIT = usd(SHORT_FORM.perVideoFrom);
+const CHANGE = usd(REVISION_ROUNDS.shortVideo);
+const PER_VIDEO_WEEKLY = usd(W2.pricePerWeek / W2.videosPerWeek);
+const HALF = usd(FILMING_RATES.halfDay);
+
+type Entry = { en: SubQuestion[]; es: SubQuestion[] };
+
+export const SUBQUESTIONS: Record<SubQuestionPageId, Entry> = {
+  "short-form-miami": {
+    en: [
+      {
+        id: "turnaround",
+        question: "How long does a short-form video edit take?",
+        answer: `A single short-form video takes at least ${DAYS} days from Esteban Moreno Media, and that number is a floor, not a promised delivery date; the date for your project is quoted once the footage has been seen. Weekly plans are faster: each video comes back in ${T.deliveryHoursMin} to ${T.deliveryHoursMax} hours, for up to ${T.maxFootageMinutes} minutes of footage and a finished video of up to ${T.maxVideoSeconds} seconds. If a post cannot wait, rush delivery adds ${RUSH}% to the project total for 24 to 48 hours, or ${SAME}% for same day, and the surcharge is confirmed in writing before work starts. The simplest way to avoid a delay is to send the original files in one folder with the platform and the message named, because a missing clip or an unclear goal costs more time than the cut itself.`,
+      },
+      {
+        id: "included",
+        question: "What does a short-form edit include, and who owns the finished video?",
+        answer: `One round of changes is included with each short video, and every extra round costs ${CHANGE}. A round means one adjustment to the delivered video, such as cuts, text or music, sent as a single list; a new idea counts as a new video. The weekly plans include ${W1.changesPerVideo} round of changes per video on the one-video plan and ${W2.changesPerVideo} on the two- and three-video plans. On the weekly plan the finished videos are yours, to post wherever you want. For any other project this page cannot promise more than that, so ask for ownership and music rights to be written into your quote before the edit starts.`,
+      },
+      {
+        id: "batch-cost",
+        question: "How much does a batch of Reels cost each week?",
+        answer: `A weekly batch costs ${usd(W1.pricePerWeek)} for ${W1.videosPerWeek} video, ${usd(W2.pricePerWeek)} for ${W2.videosPerWeek} videos or ${usd(W3.pricePerWeek)} for ${W3.videosPerWeek} videos, paid week by week, which is ${PER_VIDEO_WEEKLY} per video on the larger plans against ${EDIT} for a single video. A pack of ${SHORT_FORM.packOf} videos is simply ${SHORT_FORM.packOf} single videos at ${EDIT} each; no bulk discount is added on top. Weekly plans run at least ${T.minimumWeeks} weeks and can be cancelled before any later week starts. Buffer's analysis of 2.1 million Instagram feed posts found that accounts posting 3 to 5 times a week grew followers at 0.26%, against 0.12% for 1 to 2 posts, so the larger plans fit accounts that want to post often. That data covers all account types and does not predict your result.`,
+        source: SOURCES.buffer,
+      },
+    ],
+    es: [
+      {
+        id: "turnaround",
+        question: "¿Cuánto tarda la edición de un video corto?",
+        answer: `Un video corto suelto toma al menos ${DAYS} días con Esteban Moreno Media, y esa cifra es un mínimo, no una fecha de entrega prometida; la fecha de tu proyecto se cotiza cuando se ha visto el material. Los planes semanales son más rápidos: cada video vuelve en ${T.deliveryHoursMin} a ${T.deliveryHoursMax} horas, con hasta ${T.maxFootageMinutes} minutos de material y un video final de hasta ${T.maxVideoSeconds} segundos. Si una publicación no puede esperar, la entrega urgente suma ${RUSH}% al total del proyecto en 24 a 48 horas, o ${SAME}% el mismo día, y el recargo se confirma por escrito antes de empezar. La forma más simple de evitar un retraso es enviar los archivos originales en una sola carpeta, con la plataforma y el mensaje indicados, porque un clip que falta o un objetivo poco claro cuestan más tiempo que el corte.`,
+      },
+      {
+        id: "included",
+        question: "¿Qué incluye la edición de un video corto y de quién es el video final?",
+        answer: `Cada video corto incluye una ronda de cambios, y cada ronda adicional cuesta ${CHANGE}. Una ronda es un ajuste al video entregado, como cortes, texto o música, enviado en una sola lista; una idea nueva cuenta como un video nuevo. Los planes semanales incluyen ${W1.changesPerVideo} ronda de cambios por video en el plan de un video y ${W2.changesPerVideo} en los planes de dos y tres videos. En el plan semanal los videos finales son tuyos y los publicas donde quieras. Para cualquier otro proyecto esta página no puede prometer más que eso, así que pide que la propiedad y los derechos de la música queden por escrito en tu cotización antes de empezar.`,
+      },
+      {
+        id: "batch-cost",
+        question: "¿Cuánto cuesta un lote semanal de Reels?",
+        answer: `Un lote semanal cuesta ${usd(W1.pricePerWeek)} por ${W1.videosPerWeek} video, ${usd(W2.pricePerWeek)} por ${W2.videosPerWeek} videos o ${usd(W3.pricePerWeek)} por ${W3.videosPerWeek} videos, pagado semana a semana, es decir ${PER_VIDEO_WEEKLY} por video en los planes grandes frente a ${EDIT} por un video suelto. Un paquete de ${SHORT_FORM.packOf} videos son ${SHORT_FORM.packOf} videos sueltos a ${EDIT} cada uno; no se agrega ningún descuento por volumen. Los planes semanales duran al menos ${T.minimumWeeks} semanas y se cancelan antes de cualquier semana posterior. El análisis de Buffer sobre 2.1 millones de publicaciones de Instagram encontró que las cuentas que publican de 3 a 5 veces por semana crecieron en seguidores 0.26%, frente a 0.12% con 1 o 2 publicaciones, así que los planes grandes sirven a quien quiere publicar seguido. Esos datos cubren todo tipo de cuentas y no predicen tu resultado.`,
+        source: SOURCES.buffer,
+      },
+    ],
+  },
+
+  "reels-fort-lauderdale": {
+    en: [
+      {
+        id: "format",
+        question: "What length and format should a Reel have?",
+        answer: `A Reel should be vertical, 9 by 16, and no longer than 3 minutes, and the clips Esteban Moreno Media edits for Fort Lauderdale businesses follow the same rule. Instagram's creator guidance recommends "9 x 16 vertical videos with no borders" and says content must be "3 minutes or less" to be recommended; that page is dated August 2022, so check the live help page for any change. YouTube Help says Shorts are "up to 3 minutes long". Weekly plans cap each finished video at ${T.maxVideoSeconds} seconds. Keep captions and logos inside the platform's safe area so the interface does not cover them.`,
+        source: SOURCES.instagramEligibility,
+        more: `YouTube's own help page for Shorts is ${SOURCES.youtubeShorts.href}. Both platforms change their rules; the sources document for this page records the day each page was read.`,
+      },
+      {
+        id: "turnaround",
+        question: "How fast can a Fort Lauderdale business get a Reel back?",
+        answer: `A single Reel takes at least ${DAYS} days, a floor and not a promised date, while a weekly plan returns each video in ${T.deliveryHoursMin} to ${T.deliveryHoursMax} hours. Both start from clips you already filmed, so nobody has to travel and a Broward restaurant, dealership or clinic can send files from the phone. Send the originals in one Drive or Dropbox folder, up to ${T.maxFootageMinutes} minutes per video on the weekly plan, and name the platform and the one action the viewer should take. Rush delivery adds ${RUSH}% for 24 to 48 hours or ${SAME}% for same day, confirmed in writing first. One round of changes is included, and each extra round is ${CHANGE}. If the footage still has to be filmed, filming is scoped separately, starting at ${HALF} for a half day of up to 4 hours.`,
+      },
+      {
+        id: "agency-rate",
+        question: "How does a per-video Reels price compare with an agency's hourly rate?",
+        answer: `Esteban Moreno Media starts a Reel edit at ${EDIT} per video, while Clutch reports that "Most agencies charge between $100–$149 per hour"; the two are priced in different units and are not a like-for-like saving. Clutch's pricing guide, dated September 2026, also puts typical agency projects under $10,000, which describes whole productions with crews rather than edits of footage you already have. The fair comparison is the same job, so ask any provider for the price of one finished vertical video from your clips, the number of included changes, and the delivery time. Here that is ${EDIT} from, one round of changes included, and at least ${DAYS} days for a single video. Filming, a crew or an ad campaign are different jobs and are quoted separately.`,
+        source: SOURCES.clutch,
+      },
+    ],
+    es: [
+      {
+        id: "format",
+        question: "¿Qué duración y formato debe tener un Reel?",
+        answer: `Un Reel debe ser vertical, 9 por 16, y durar como máximo 3 minutos, y los clips que Esteban Moreno Media edita para negocios de Fort Lauderdale siguen esa misma regla. La guía de Instagram para creadores recomienda videos verticales de 9 x 16 sin bordes y dice que el contenido debe durar 3 minutos o menos para ser recomendado; esa página es de agosto de 2022, así que revisa la página de ayuda vigente por si cambió. La ayuda de YouTube dice que los Shorts duran hasta 3 minutos. Los planes semanales limitan cada video final a ${T.maxVideoSeconds} segundos. Mantén subtítulos y logos dentro del área segura de la plataforma para que la interfaz no los tape.`,
+        source: SOURCES.instagramEligibility,
+        more: `La página de ayuda de YouTube para Shorts es ${SOURCES.youtubeShorts.href}. Ambas plataformas cambian sus reglas; el documento de fuentes de esta página registra el día en que se leyó cada una.`,
+      },
+      {
+        id: "turnaround",
+        question: "¿Qué tan rápido recibe un negocio de Fort Lauderdale su Reel?",
+        answer: `Un Reel suelto toma al menos ${DAYS} días, un mínimo y no una fecha prometida, mientras que un plan semanal devuelve cada video en ${T.deliveryHoursMin} a ${T.deliveryHoursMax} horas. Ambos parten de clips que ya grabaste, así que nadie viaja y un restaurante, concesionario o clínica de Broward puede enviar archivos desde el celular. Envía los originales en una carpeta de Drive o Dropbox, hasta ${T.maxFootageMinutes} minutos por video en el plan semanal, e indica la plataforma y la acción que debe hacer quien ve el video. La entrega urgente suma ${RUSH}% en 24 a 48 horas o ${SAME}% el mismo día, confirmado antes por escrito. Se incluye una ronda de cambios y cada ronda extra cuesta ${CHANGE}. Si el material aún hay que grabarlo, la grabación se cotiza aparte, desde ${HALF} por medio día de hasta 4 horas.`,
+      },
+      {
+        id: "agency-rate",
+        question: "¿Cómo se compara un precio por video con la tarifa por hora de una agencia?",
+        answer: `Esteban Moreno Media empieza la edición de un Reel en ${EDIT} por video, mientras que Clutch informa que la mayoría de las agencias cobra entre $100 y $149 por hora; son unidades distintas y no un ahorro comparable uno a uno. La guía de precios de Clutch, de septiembre de 2026, también ubica los proyectos típicos de agencia por debajo de $10,000, que describe producciones completas con equipo y no ediciones de material que ya tienes. La comparación justa es el mismo trabajo, así que pide a cualquier proveedor el precio de un video vertical terminado a partir de tus clips, la cantidad de cambios incluidos y el plazo. Aquí es desde ${EDIT}, con una ronda de cambios incluida y al menos ${DAYS} días para un video suelto. La grabación, un equipo o una campaña son otros trabajos y se cotizan aparte.`,
+        source: SOURCES.clutch,
+      },
+    ],
+  },
+
+  "reels-cost-calculator": {
+    en: [
+      {
+        id: "how-many",
+        question: "How many Reels a week should a business post?",
+        answer: `Between 3 and 5 Instagram posts a week is the range with the strongest published growth result, and one or two a week is a sound start if you can keep it up. Buffer analysed 2.1 million Instagram feed posts from more than 102,000 accounts and reports follower growth of 0.26% at 3 to 5 posts a week against 0.12% at 1 to 2. The data covers all account types and Reels, photos and carousels together, so it is not a promise for a particular business. In this calculator, ${W1.videosPerWeek} video a week is ${usd(W1.pricePerWeek)}, ${W2.videosPerWeek} is ${usd(W2.pricePerWeek)} and ${W3.videosPerWeek} is ${usd(W3.pricePerWeek)}. More than ${W3.videosPerWeek} a week is quoted separately, because no price exists for that volume. Pick the number you can film every week, not the number that looks best on paper.`,
+        source: SOURCES.buffer,
+      },
+      {
+        id: "left-out",
+        question: "What does the Reels cost estimate leave out?",
+        answer: `The estimate covers editing clips you already filmed and nothing else, so filming, rush delivery and extra changes are added separately and are priced on the pricing page. Filming only, without editing, is sold by the half day of up to 4 hours or the full day of up to 8 hours, with a rate for each extra hour. Rush delivery adds ${RUSH}% for 24 to 48 hours or ${SAME}% for same day, confirmed in writing before work starts. One round of changes is included in each video, and each further round has its own price. Music is not a hidden cost on weekly plans: the editor cuts to the beat and you choose the song in the app when you post. Every figure is a starting point and the written quote follows your scope. Nothing in the calculator is a guarantee of views, followers or sales.`,
+      },
+      {
+        id: "send-first",
+        question: "What should I send after I get my number?",
+        answer: `Send the original clips in one Drive or Dropbox folder, together with the platform, the message and the one action you want a viewer to take. On the weekly plan each video accepts up to ${T.maxFootageMinutes} minutes of footage and returns a finished video of up to ${T.maxVideoSeconds} seconds, so a folder with a few labelled clips works better than one long unedited recording. Originals matter more than screen-recorded copies, because compressed downloads lose sharpness and audio. Add any must-use clip, brand colours or logo, and a reference account whose pacing you like. Then send it with the number from the calculator in the same message, and the written quote comes back for that exact scope. A single video is at least ${DAYS} days; weekly plans are ${T.deliveryHoursMin} to ${T.deliveryHoursMax} hours.`,
+      },
+    ],
+    es: [
+      {
+        id: "how-many",
+        question: "¿Cuántos Reels a la semana debe publicar un negocio?",
+        answer: `Entre 3 y 5 publicaciones de Instagram por semana es el rango con el mejor resultado de crecimiento publicado, y una o dos por semana es un buen comienzo si las puedes sostener. Buffer analizó 2.1 millones de publicaciones de Instagram de más de 102,000 cuentas y reporta un crecimiento de seguidores de 0.26% con 3 a 5 publicaciones por semana frente a 0.12% con 1 o 2. Los datos cubren todo tipo de cuentas y mezclan Reels, fotos y carruseles, así que no son una promesa para un negocio en particular. En esta calculadora, ${W1.videosPerWeek} video por semana cuesta ${usd(W1.pricePerWeek)}, ${W2.videosPerWeek} cuestan ${usd(W2.pricePerWeek)} y ${W3.videosPerWeek} cuestan ${usd(W3.pricePerWeek)}. Más de ${W3.videosPerWeek} por semana se cotiza aparte, porque no existe un precio para ese volumen. Elige el número que puedas grabar cada semana, no el que se ve mejor en el papel.`,
+        source: SOURCES.buffer,
+      },
+      {
+        id: "left-out",
+        question: "¿Qué deja fuera la estimación de costo de Reels?",
+        answer: `La estimación cubre editar clips que ya grabaste y nada más, así que la grabación, la entrega urgente y los cambios extra se suman aparte y se precian en la página de precios. Solo grabación, sin edición, se vende por medio día de hasta 4 horas o por día completo de hasta 8 horas, con una tarifa por cada hora extra. La entrega urgente suma ${RUSH}% en 24 a 48 horas o ${SAME}% el mismo día, confirmado por escrito antes de empezar. Cada video incluye una ronda de cambios y cada ronda adicional tiene su propio precio. La música no es un costo oculto en los planes semanales: el editor corta al ritmo y tú eliges la canción en la app al publicar. Toda cifra es un punto de partida y la cotización por escrito sigue tu alcance. Nada en la calculadora garantiza vistas, seguidores o ventas.`,
+      },
+      {
+        id: "send-first",
+        question: "¿Qué debo enviar después de ver mi número?",
+        answer: `Envía los clips originales en una carpeta de Drive o Dropbox, junto con la plataforma, el mensaje y la acción que quieres que haga quien ve el video. En el plan semanal cada video admite hasta ${T.maxFootageMinutes} minutos de material y devuelve un video final de hasta ${T.maxVideoSeconds} segundos, así que una carpeta con unos pocos clips con nombre funciona mejor que una sola grabación larga sin ordenar. Los originales importan más que las copias grabadas de pantalla, porque las descargas comprimidas pierden nitidez y audio. Suma cualquier clip obligatorio, los colores o el logo de la marca y una cuenta de referencia cuyo ritmo te guste. Envíalo con el número de la calculadora en el mismo mensaje y la cotización por escrito llega para ese alcance exacto. Un video suelto toma al menos ${DAYS} días; los planes semanales, ${T.deliveryHoursMin} a ${T.deliveryHoursMax} horas.`,
+      },
+    ],
+  },
+
+};
+
+export function subQuestionsFor(page: SubQuestionPageId, locale: SubQuestionLocale): SubQuestion[] {
+  return SUBQUESTIONS[page][locale];
+}
