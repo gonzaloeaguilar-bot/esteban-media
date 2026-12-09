@@ -205,6 +205,7 @@ Prices are starting points, not fixed rates: every project gets a written quote.
 ## Service Areas
 
 - Fort Lauderdale is the operating base. On-location projects can be scoped across South Florida, from Palm Beach through the Florida Keys.
+- Travel beyond the first 40 estimated drive miles from Fort Lauderdale is priced by distance on the pricing page (https://estebanmorenomedia.com/pricing), per shoot, and confirmed in the written quote before booking.
 - Every on-location quote confirms the exact site, access, schedule, capture needs, deliverables and any transportation cost for a location far from the Fort Lauderdale base before a production date is set.
 - The Palm Beach County pages (https://estebanmorenomedia.com/areas/palm-beach-county, https://estebanmorenomedia.com/es/areas/palm-beach-county) and existing city-named Palm Beach County pages do not mean a local office or studio.
 - Remote editing, AI-assisted content, and social planning do not require an on-location visit.

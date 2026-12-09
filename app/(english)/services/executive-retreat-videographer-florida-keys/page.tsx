@@ -1,3 +1,4 @@
+import { TravelFeeNote } from "@/components/travel-fee";
 import Link from "next/link";
 import { ArrowRight, Palmtree, Mail, Phone } from "lucide-react";
 
@@ -183,6 +184,7 @@ export default function Page() {
       />
       <EventSeasonLinks locale="en" path="/services/executive-retreat-videographer-florida-keys" />
       <NicheAnswers path="/services/executive-retreat-videographer-florida-keys" fact={String(metadata.description ?? "")} />
+    <TravelFeeNote locale="en" />
     </main>
   );
 }

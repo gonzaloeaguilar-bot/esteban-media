@@ -88,7 +88,7 @@ const COPY: Record<Locale, PlanCopy> = {
     terms: [
       "{months}-month minimum. Billed on the 1st of each month. {notice} days' notice to cancel.",
       "Not included: paid ad spend and replying to comments or direct messages.",
-      "Out-of-area fees are billed separately, per property.",
+      "Out-of-area fees are billed separately, per property. Listings farther than 60 estimated drive miles from Fort Lauderdale use the travel fee schedule on the pricing page instead.",
     ],
   },
 };

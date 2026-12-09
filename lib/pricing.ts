@@ -207,6 +207,30 @@ export const REAL_ESTATE_MEDIA_PRICES = {
   reshootFee: 100,
 } as const;
 
+/**
+ * Travel from the Fort Lauderdale base, one schedule for every page (owner
+ * decision 2026-12-08: "do it by miles", then confirmed). Distances are
+ * ESTIMATED one-way drive miles (straight line x 1.25), not measured routes.
+ * Fees are per shoot, confirmed in the written quote before booking. The
+ * real-estate $75 tier stays "per property" in its own wording
+ * (REAL_ESTATE_MEDIA_PRICES.outOfAreaFee is the same number).
+ */
+export const TRAVEL_FEE_SCHEDULE = {
+  tiers: [
+    {
+      id: "included",
+      maxMiles: 40,
+      fee: 0,
+      cities: ["Broward County", "Miami-Dade through Kendall", "Boca Raton", "Delray Beach", "Boynton Beach"],
+    },
+    { id: "near", maxMiles: 60, fee: REAL_ESTATE_MEDIA_PRICES.outOfAreaFee, cities: ["West Palm Beach"] },
+    { id: "far", maxMiles: 100, fee: 150, cities: ["Homestead", "Palm Beach Gardens", "Jupiter", "Key Largo"] },
+    { id: "farthest", maxMiles: null, fee: 200, cities: ["Islamorada", "Marathon"] },
+  ],
+  /** Beyond any tier: quoted per project, starting at the top fee. */
+  quotedFrom: { city: "Key West", fee: 200 },
+} as const;
+
 export const REAL_ESTATE_PLAN_TERMS = {
   minimumMonths: 3,
   /** Metricool report cadence, in days (every 2 weeks). */
