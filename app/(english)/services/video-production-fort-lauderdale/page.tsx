@@ -1,3 +1,4 @@
+import { SubQuestions } from "@/components/sub-questions";
 import { GeoServicePage, type GeoServicePageContent } from "@/components/geo-service-page";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { priceSentence } from "@/lib/packages";
@@ -136,5 +137,5 @@ export const metadata = buildPageMetadata({
 });
 
 export default function VideoProductionFortLauderdalePage() {
-  return <GeoServicePage content={content} />;
+  return <GeoServicePage content={content} showcase={<SubQuestions page="video-production-fort-lauderdale" locale="en" />} />;
 }

@@ -1,3 +1,4 @@
+import { SubQuestions } from "@/components/sub-questions";
 import {
   buildSpanishNicheMetadata,
   SpanishNichePage,
@@ -17,6 +18,7 @@ export default function Page() {
         <>
           <RealEstateReels locale="es" />
           <CaseStudyRail ids={["real-estate-reels-davie"]} locale="es" source="real_estate_service_case_es" />
+          <SubQuestions page="real-estate-listing-south-florida" locale="es" />
         </>
       }
     />

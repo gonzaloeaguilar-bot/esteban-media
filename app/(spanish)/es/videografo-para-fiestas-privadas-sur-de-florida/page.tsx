@@ -1,3 +1,4 @@
+import { SubQuestions } from "@/components/sub-questions";
 import { TravelFeeNote } from "@/components/travel-fee";
 import Link from "next/link";
 import { NeedSomeoneThisWeek } from "@/components/need-someone-this-week";
@@ -28,6 +29,7 @@ export default function PrivatePartyVideographerSpanishPage() {
     <section id="que-enviar" className="border-b border-[#ddd4c8] py-12 sm:py-16"><Container size="lg"><h2 className="max-w-3xl font-serif text-3xl sm:text-4xl">Qué enviar en el primer mensaje.</h2><ul className="mt-6 max-w-3xl space-y-3 text-base leading-7 text-[#252a2d]"><li>Fecha, lugar o zona y horario aproximado.</li><li>Tipo de fiesta y uno o dos momentos que no se pueden perder.</li><li>Si necesitas grabación, edición de material existente o ambas cosas.</li><li>Reglas de acceso, horario, referencias y archivos originales que ya tengas.</li></ul><p className="mt-6 max-w-3xl text-base leading-8 text-[#252a2d]">Esteban trabaja desde Fort Lauderdale y cubre South Florida hasta los Keys. El transporte para una ubicación lejana se incluye solo cuando aparece en la cotización del proyecto.</p></Container></section>
     <NeedSomeoneThisWeek locale="es" proof={{ href: "/es/portafolio/diana-jack", label: "Diana & Jack, una película publicada de una celebración familiar (una boda)" }} />
     <section className="py-12 sm:py-16"><Container size="lg"><h2 className="font-serif text-3xl sm:text-4xl">Preguntas antes de reservar.</h2><div className="mt-6 divide-y divide-[#ddd4c8] border-y border-[#ddd4c8]">{faqs.map((faq) => <details key={faq.question} className="py-5"><summary className="cursor-pointer font-medium">{faq.question}</summary><p className="mt-3 max-w-3xl text-sm leading-7 text-[#252a2d]">{faq.answer}</p></details>)}</div></Container></section>
+<SubQuestions page="private-party-south-florida" locale="es" />
   <TravelFeeNote locale="es" />
     </main>;
 }

@@ -1,3 +1,4 @@
+import { SubQuestions } from "@/components/sub-questions";
 import Link from "next/link";
 import { ArrowRight, Megaphone } from "lucide-react";
 
@@ -174,6 +175,7 @@ export default function ContentCreatorVideoEditingPage() {
         services={CREATOR_DEPTH.related}
       />
       <NicheAnswers path="/services/content-creator-video-editing-miami" fact={String(metadata.description ?? "")} />
+<SubQuestions page="creator-editing-miami" locale="en" />
       <RetainerAddOns locale="en" focus="social" source="content_creator_video_editing_miami" />
     </main>
   );
