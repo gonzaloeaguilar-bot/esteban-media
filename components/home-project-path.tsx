@@ -488,12 +488,12 @@ export function HomeProjectPath({ locale }: { locale: AudienceLocale }) {
     if (locale === "es") {
       if (id === "grabacion") return "Material en bruto para que tu equipo lo edite.";
       if (id === "multicam") return "Conferencias, entrevistas o eventos con 2 a 3 cámaras.";
-      if (id === "yate") return "Producción a bordo con operador solo o equipo de dos.";
+      if (id === "yate") return "Producción a bordo con un equipo pequeño.";
       return "Demo, brand film o producción con actores y estudio.";
     }
     if (id === "grabacion") return "Raw footage for your team to edit.";
     if (id === "multicam") return "Conferences, interviews, or events with 2 to 3 cameras.";
-    if (id === "yate") return "On-board production with a solo operator or two-person crew.";
+    if (id === "yate") return "On-board production with a small on-board crew.";
     return "Demo, brand film, or a production with actors and studio.";
   };
   const commercialScope = locale === "es"

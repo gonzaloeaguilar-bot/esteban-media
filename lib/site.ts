@@ -42,7 +42,9 @@ export const site = {
     e164: "+13054974478",
     href: "tel:+13054974478",
   },
-  instagram: "https://www.instagram.com/steeban1/",
+  // The brand account. The old personal handle was retired from public pages
+  // 2026-12-08 (owner direction); the brand account answers HTTP 200.
+  instagram: "https://www.instagram.com/estebanmorenomedia/",
   youtube: "https://www.youtube.com/@estebanmorenomedia",
   // Esteban's personal LinkedIn. The duplicate profile
   // /in/esteban-moreno-l%C3%B3pez-a95290377/ was closed 2026-12-07; this is the
@@ -71,7 +73,7 @@ export const site = {
   // slug was never the listing. Yelp answers 403 to every scripted client, so
   // a curl status here proves nothing either way.
   yelp: "https://www.yelp.com/biz/esteban-moreno-media-plantation",
-  // The brand account, distinct from the personal @steeban1 above. Verified live
+  // Same brand account as `instagram` above. Verified live
   // 2026-10-07: display name "Esteban Moreno Media", bio lists video editing and
   // the Fort Lauderdale / Broward / Miami-Dade / Palm Beach area, links this site.
   instagramBusiness: "https://www.instagram.com/estebanmorenomedia/",

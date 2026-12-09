@@ -1,11 +1,14 @@
 import {
   ARRANQUE_WEEKLY_OPTIONS,
   ARRANQUE_WEEKLY_TERMS,
+  DERIVED_PRICES,
   EXPRESS_RULES,
   FILMING_RATES,
+  REAL_ESTATE_MEDIA_PRICES,
   REVISION_ROUNDS,
   SHORT_FORM,
   TURNAROUND,
+  YACHT_PRODUCTION,
   usd,
 } from "@/lib/pricing";
 
@@ -43,7 +46,9 @@ export type SubQuestion = {
 export type SubQuestionPageId =
   | "short-form-miami"
   | "reels-fort-lauderdale"
-  | "reels-cost-calculator";
+  | "reels-cost-calculator"
+  | "pricing"
+  | "yacht-party";
 
 export const SUBQUESTION_UPDATED = "2026-12-08";
 
@@ -52,6 +57,7 @@ export const SOURCES = {
   instagramEligibility: { label: "Instagram: recommendations eligibility tips for creators", href: "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators" },
   youtubeShorts: { label: "YouTube Help: Shorts", href: "https://support.google.com/youtube/answer/10059070" },
   clutch: { label: "Clutch: video production pricing guide (2026-09-21)", href: "https://clutch.co/agencies/video-production/pricing" },
+  part107: { label: "14 CFR 107.12, remote pilot certificate (Cornell LII)", href: "https://www.law.cornell.edu/cfr/text/14/107.12" },
 } as const;
 
 const [W1, W2, W3] = ARRANQUE_WEEKLY_OPTIONS;
@@ -63,6 +69,8 @@ const EDIT = usd(SHORT_FORM.perVideoFrom);
 const CHANGE = usd(REVISION_ROUNDS.shortVideo);
 const PER_VIDEO_WEEKLY = usd(W2.pricePerWeek / W2.videosPerWeek);
 const HALF = usd(FILMING_RATES.halfDay);
+const FULL = usd(FILMING_RATES.fullDay);
+const EXTRA_HOUR = usd(FILMING_RATES.extraHour);
 
 type Entry = { en: SubQuestion[]; es: SubQuestion[] };
 
@@ -188,6 +196,71 @@ export const SUBQUESTIONS: Record<SubQuestionPageId, Entry> = {
     ],
   },
 
+  pricing: {
+    en: [
+      {
+        id: "listing-video",
+        question: "How much does a real estate listing video cost?",
+        answer: `A vertical listing Reel of up to ${DERIVED_PRICES.listingReelMaxSeconds} seconds costs ${usd(DERIVED_PRICES.listingReel)}, and a listing walkthrough with a horizontal cut and a vertical cut costs ${usd(DERIVED_PRICES.listingWalkthrough)}. The Reel includes up to 1 hour at the property and the walkthrough up to 2 hours. A longer, premium listing video is ${usd(REAL_ESTATE_MEDIA_PRICES.premiumListingVideoPerMinute)} per finished minute. A reshoot is ${usd(REAL_ESTATE_MEDIA_PRICES.reshootFee)} and a property outside the usual area adds ${usd(REAL_ESTATE_MEDIA_PRICES.outOfAreaFee)}. If you have already filmed the home, editing it starts from ${EDIT} per video. Drone shots are flown by an FAA Part 107 licensed pilot partner. Every figure is a starting point, and the written quote follows the size of the home and the number of cuts you want.`,
+      },
+      {
+        id: "rush-and-changes",
+        question: "What do rush delivery and extra changes cost?",
+        answer: `Rush delivery adds ${RUSH}% to the project total for 24 to 48 hours, or ${SAME}% for same day, and a round of changes beyond the one included costs ${CHANGE} per short video or ${usd(REVISION_ROUNDS.filmOrProject)} per film or project. Both rules are confirmed in writing before work starts. Without a rush, a single video takes at least ${DAYS} days, which is a floor and not a promised date, and weekly plans are delivered in ${T.deliveryHoursMin} to ${T.deliveryHoursMax} hours. The cheapest way to avoid extra rounds is to send every change as one list after the first draft, because the included round covers one adjustment to the delivered video: cuts, text or music. A new idea is a new video and is priced as one.`,
+      },
+      {
+        id: "quote-details",
+        question: "What should I tell you to get an accurate quote?",
+        answer: `Tell us what footage exists, what has to be filmed, where it will run and the date you need it. Those four answers move the price more than anything else on this page. Editing footage you already have starts from ${EDIT} per video. Filming only, without editing, is ${HALF} for a half day of up to 4 hours and ${FULL} for a full day of up to 8 hours, plus ${EXTRA_HOUR} for each extra hour, and an edit is added on top when you want finished clips. Say whether you need Spanish, English or both, and name any drone work, which is flown by an FAA Part 107 licensed pilot partner. The quote comes back in writing for that scope, and every price listed here is a starting point we can talk through.`,
+      },
+    ],
+    es: [
+      {
+        id: "listing-video",
+        question: "¿Cuánto cuesta un video de una propiedad en venta?",
+        answer: `Un Reel vertical de una propiedad de hasta ${DERIVED_PRICES.listingReelMaxSeconds} segundos cuesta ${usd(DERIVED_PRICES.listingReel)}, y un recorrido con corte horizontal y corte vertical cuesta ${usd(DERIVED_PRICES.listingWalkthrough)}. El Reel incluye hasta 1 hora en la propiedad y el recorrido hasta 2 horas. Un video de listado más largo y premium cuesta ${usd(REAL_ESTATE_MEDIA_PRICES.premiumListingVideoPerMinute)} por minuto terminado. Una nueva sesión de grabación cuesta ${usd(REAL_ESTATE_MEDIA_PRICES.reshootFee)} y una propiedad fuera del área habitual suma ${usd(REAL_ESTATE_MEDIA_PRICES.outOfAreaFee)}. Si ya grabaste la casa, editarla empieza desde ${EDIT} por video. Las tomas con dron las vuela un piloto aliado con licencia FAA Part 107. Toda cifra es un punto de partida y la cotización por escrito sigue el tamaño de la casa y la cantidad de cortes que quieras.`,
+      },
+      {
+        id: "rush-and-changes",
+        question: "¿Cuánto cuestan la entrega urgente y los cambios extra?",
+        answer: `La entrega urgente suma ${RUSH}% al total del proyecto en 24 a 48 horas, o ${SAME}% el mismo día, y una ronda de cambios más allá de la incluida cuesta ${CHANGE} por video corto o ${usd(REVISION_ROUNDS.filmOrProject)} por película o proyecto. Ambas reglas se confirman por escrito antes de empezar. Sin urgencia, un video suelto toma al menos ${DAYS} días, un mínimo y no una fecha prometida, y los planes semanales se entregan en ${T.deliveryHoursMin} a ${T.deliveryHoursMax} horas. La forma más barata de evitar rondas extra es enviar todos los cambios en una sola lista después del primer borrador, porque la ronda incluida cubre un ajuste al video entregado: cortes, texto o música. Una idea nueva es un video nuevo y se cotiza como tal.`,
+      },
+      {
+        id: "quote-details",
+        question: "¿Qué debo contarte para recibir una cotización exacta?",
+        answer: `Cuéntanos qué material existe, qué hay que grabar, dónde se va a publicar y la fecha en que lo necesitas. Esas cuatro respuestas mueven el precio más que cualquier otra cosa de esta página. Editar material que ya tienes empieza desde ${EDIT} por video. Solo grabación, sin edición, cuesta ${HALF} por medio día de hasta 4 horas y ${FULL} por día completo de hasta 8 horas, más ${EXTRA_HOUR} por cada hora extra, y la edición se suma cuando quieres clips terminados. Indica si necesitas español, inglés o ambos, y menciona cualquier trabajo con dron, que lo vuela un piloto aliado con licencia FAA Part 107. La cotización vuelve por escrito para ese alcance, y todo precio listado aquí es un punto de partida que se puede conversar.`,
+      },
+    ],
+  },
+
+  "yacht-party": {
+    en: [
+      {
+        id: "duration",
+        question: "How long should a yacht party shoot be?",
+        answer: `A yacht party shoot is booked as a half day or a full day, and a half day is the minimum. Filming only, with the footage handed over unedited, is ${usd(YACHT_PRODUCTION.halfDaySolo)} for a half day and ${usd(YACHT_PRODUCTION.fullDaySolo)} for a full day with one operator, and ${usd(YACHT_PRODUCTION.halfDayTwoPerson)} and ${usd(YACHT_PRODUCTION.fullDayTwoPerson)} with two people. Which one fits depends on the cruise hours you send, and the written quote says which one applies. Tell us the departure marina, the hours on the water and the guest count, and say whether you want a horizontal recap, vertical Reels or both. Delivery time is quoted per project once the date and deliverables are known.`,
+      },
+      {
+        id: "drone",
+        question: "Can a drone film my yacht party?",
+        answer: `Yes, drone shots can be added, and they are flown by an FAA Part 107 licensed pilot partner. A marine drone add-on is ${usd(YACHT_PRODUCTION.marineDroneAddOn)} to a yacht shoot, and the finished full-day party film with marine drone tracking is quoted from the yacht full-day bundle on this page. The licence matters because federal rule 14 CFR 107.12 states that the person flying "has a remote pilot certificate with a small UAS rating". Ask for the drone to be named as its own line in the written quote so the scope is clear and nothing is assumed. If you are marketing a charter boat rather than filming a party, the yacht charter video page is the better fit.`,
+        source: SOURCES.part107,
+      },
+    ],
+    es: [
+      {
+        id: "duration",
+        question: "¿Cuánto debe durar la grabación de una fiesta en yate?",
+        answer: `La grabación de una fiesta en yate se reserva por medio día o por día completo, y medio día es el mínimo. Solo grabación, con el material entregado sin editar, cuesta ${usd(YACHT_PRODUCTION.halfDaySolo)} por medio día y ${usd(YACHT_PRODUCTION.fullDaySolo)} por día completo con un operador, y ${usd(YACHT_PRODUCTION.halfDayTwoPerson)} y ${usd(YACHT_PRODUCTION.fullDayTwoPerson)} con dos personas. Cuál conviene depende de las horas de navegación que envíes, y la cotización por escrito indica cuál aplica. Indícanos la marina de salida, las horas en el agua y la cantidad de invitados, y si quieres un resumen horizontal, Reels verticales o ambos. El tiempo de entrega se cotiza por proyecto cuando se conocen la fecha y los entregables.`,
+      },
+      {
+        id: "drone",
+        question: "¿Se puede grabar mi fiesta en yate con dron?",
+        answer: `Sí, se pueden añadir tomas con dron, y las vuela un piloto aliado con licencia FAA Part 107. El complemento de dron marino cuesta ${usd(YACHT_PRODUCTION.marineDroneAddOn)} sobre la grabación del yate, y el video final de día completo con seguimiento de dron marino se cotiza desde el paquete de yate de día completo de esta página. La licencia importa porque la regla federal 14 CFR 107.12 establece que quien vuela debe tener un certificado de piloto remoto con la habilitación de sistemas de aeronaves pequeñas no tripuladas. Pide que el dron quede nombrado como una línea propia en la cotización por escrito para que el alcance sea claro y nada se dé por hecho. Si lo que promocionas es un barco de charter y no una fiesta, la página de video para charters de yates es la opción adecuada.`,
+        source: SOURCES.part107,
+      },
+    ],
+  },
 };
 
 export function subQuestionsFor(page: SubQuestionPageId, locale: SubQuestionLocale): SubQuestion[] {

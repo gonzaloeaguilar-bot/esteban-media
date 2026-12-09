@@ -20,7 +20,7 @@ describe("shared entity graph", () => {
       "@id": entityIds.person,
       name: "Esteban Moreno López",
       alternateName: "Esteban Moreno",
-      sameAs: [site.instagram, site.linkedin, site.upwork, site.contra, site.fiverr],
+      sameAs: [site.linkedin, site.upwork, site.contra, site.fiverr],
       worksFor: { "@id": entityIds.business },
       jobTitle: "Video editor and content creator",
     });
@@ -58,10 +58,10 @@ describe("shared entity graph", () => {
 
 describe("Google Business Profile entity link", () => {
   it("lists the brand Instagram on the business only", () => {
-    // @estebanmorenomedia is the business account; @steeban1 stays the person's.
+    // @estebanmorenomedia is the business account; the retired personal handle is gone.
     expect(localBusinessEntityJsonLd.sameAs).toContain(site.instagramBusiness);
     expect(personEntityJsonLd.sameAs).not.toContain(site.instagramBusiness);
-    expect(personEntityJsonLd.sameAs).toContain(site.instagram);
+    expect(JSON.stringify([personEntityJsonLd, localBusinessEntityJsonLd])).not.toContain("steeban1");
   });
 
   it("lists the Bing Places listing on the business only", () => {
