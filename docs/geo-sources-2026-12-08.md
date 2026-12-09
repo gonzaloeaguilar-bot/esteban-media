@@ -8,6 +8,15 @@ Every URL below was fetched with WebFetch on 2026-12-08 (checked date). "Quote" 
 | https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators | Recommended Reels: vertical 9:16, 3 minutes or less | "3 minutes or less" and "9 x 16 vertical videos with no borders" | 2022-08-30 (page is old; answer tells readers to check the live page) | 2026-12-08 |
 | https://support.google.com/youtube/answer/10059070 | YouTube Shorts length: up to 3 minutes; vertical upload allowed; page names no exact aspect ratio, so the site makes no aspect-ratio claim from it | "up to 3 minutes long" | none shown | 2026-12-08 |
 | https://clutch.co/agencies/video-production/pricing | Agency hourly rate $100-$149; most projects under $10,000 (whole productions, not edits) | "Most agencies charge between $100–$149 per hour" | 2026-09-21 | 2026-12-08 |
+| https://www.law.cornell.edu/cfr/text/14/107.12 | 14 CFR 107.12: a remote pilot certificate with a small UAS rating is required to operate a small unmanned aircraft (supports the "FAA Part 107 licensed pilot partner" wording) | "That person has a remote pilot certificate with a small UAS rating." | current CFR text | 2026-12-08 |
+| https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm | Median annual wage for film and video editors $75,420 (May 2025); used only for the in-house vs outside editor arithmetic, labelled wages-only and not short-form specific | "The median annual wage for film and video editors was $75,420 in May 2025." | modified 2026-08-27 | 2026-12-08 |
+
+## Dropped or not usable
+
+| URL | Why |
+|---|---|
+| https://www.faa.gov/uas/commercial_operations/part_107_waivers, .../become_a_pilot, .../newsroom/small-unmanned-aircraft-systems-uas-regulations-part-107 | HTTP 403 to WebFetch on 2026-12-08. Replaced by the Cornell LII copy of 14 CFR 107.12 (the regulation itself). |
+| https://www.ecfr.gov/current/title-14/.../section-107.12 | Redirected to an unblock page; not fetched. |
 
 ## Claims deliberately not made
 
