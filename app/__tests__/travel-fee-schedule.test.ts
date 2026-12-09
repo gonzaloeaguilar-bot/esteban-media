@@ -7,7 +7,7 @@ import { REAL_ESTATE_MEDIA_PRICES, TRAVEL_FEE_SCHEDULE as T } from "@/lib/pricin
 
 describe("travel fee schedule", () => {
   it("tiers rise with distance and the near tier equals the real-estate out-of-area fee", () => {
-    const maxes = T.tiers.map((t) => t.maxMiles).filter((m): m is number => m !== null);
+    const maxes = T.tiers.map((t) => t.maxMiles as number | null).filter((m) => m !== null) as number[];
     expect([...maxes].sort((a, b) => a - b)).toEqual(maxes);
     const fees = T.tiers.map((t) => t.fee);
     expect([...fees].sort((a, b) => a - b)).toEqual(fees);
