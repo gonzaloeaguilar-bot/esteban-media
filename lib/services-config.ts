@@ -122,8 +122,8 @@ export const REAL_ESTATE_MEDIA = {
       name: { en: "Out of area", es: "Fuera del área" },
       amount: REAL_ESTATE_MEDIA_PRICES.outOfAreaFee,
       note: {
-        en: "North of West Palm Beach or south of Hollywood.",
-        es: "Al norte de West Palm Beach o al sur de Hollywood.",
+        en: "For listings about 40 to 60 estimated drive miles from Fort Lauderdale, such as West Palm Beach. Listings farther away, such as Palm Beach Gardens, Jupiter or the Florida Keys, use the travel fee schedule on the pricing page instead of this fee.",
+        es: "Para propiedades a unas 40 a 60 millas de manejo estimadas desde Fort Lauderdale, como West Palm Beach. Las propiedades más lejanas, como Palm Beach Gardens, Jupiter o los Cayos de Florida, usan la tabla de traslado de la página de precios en lugar de esta tarifa.",
       },
     },
     {

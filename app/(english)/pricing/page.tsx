@@ -1,3 +1,4 @@
+import { TravelFeeTable } from "@/components/travel-fee";
 import { RetainerAddOns } from "@/components/retainer-add-ons";
 import { filmingPriceText } from "@/lib/pricing";
 import Link from "next/link";
@@ -136,6 +137,7 @@ export default function PricingPage() {
       <ClientReviews locale="en" compact />
       <ContactCta locale="en" />
       <ClosingCredits locale="en" />
+    <TravelFeeTable locale="en" />
     </main>
   );
 }
