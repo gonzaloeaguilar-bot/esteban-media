@@ -1,3 +1,4 @@
+import { SubQuestions } from "@/components/sub-questions";
 import React from "react";
 import Link from "next/link";
 import {
@@ -599,6 +600,7 @@ export default function RestaurantPromoVideoEditingMiamiPage() {
           </div>
         </Container>
       </section>
+      <SubQuestions page="restaurant-video-miami" locale="en" />
     </main>
   );
 }

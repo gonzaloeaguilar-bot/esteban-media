@@ -1,3 +1,4 @@
+import { SubQuestions } from "@/components/sub-questions";
 import { TravelFeeNote } from "@/components/travel-fee";
 import Link from "next/link";
 import { NeedSomeoneThisWeek } from "@/components/need-someone-this-week";
@@ -141,6 +142,7 @@ export default function PrivatePartyVideographerPage() {
           </div>
         </Container>
       </section>
+<SubQuestions page="private-party-south-florida" locale="en" />
     <TravelFeeNote locale="en" />
     </main>
   );

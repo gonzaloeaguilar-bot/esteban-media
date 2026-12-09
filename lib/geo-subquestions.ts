@@ -3,8 +3,12 @@ import {
   ARRANQUE_WEEKLY_TERMS,
   DERIVED_PRICES,
   EXPRESS_RULES,
+  CELEBRATION_FILM_BUNDLES,
   FILMING_RATES,
+  PACKAGE_PRICES,
   REAL_ESTATE_MEDIA_PRICES,
+  RESTAURANT_PROMO,
+  TRAVEL_FEE_SCHEDULE,
   REVISION_ROUNDS,
   SHORT_FORM,
   TURNAROUND,
@@ -48,9 +52,14 @@ export type SubQuestionPageId =
   | "reels-fort-lauderdale"
   | "reels-cost-calculator"
   | "pricing"
-  | "yacht-party";
+  | "yacht-party"
+  | "restaurant-video-miami"
+  | "video-production-fort-lauderdale"
+  | "private-party-south-florida"
+  | "real-estate-listing-south-florida"
+  | "creator-editing-miami";
 
-export const SUBQUESTION_UPDATED = "2026-12-08";
+export const SUBQUESTION_UPDATED = "2026-12-09";
 
 export const SOURCES = {
   buffer: { label: "Buffer: how often to post on Instagram (2025-08-13)", href: "https://buffer.com/resources/how-often-to-post-on-instagram/" },
@@ -71,6 +80,16 @@ const PER_VIDEO_WEEKLY = usd(W2.pricePerWeek / W2.videosPerWeek);
 const HALF = usd(FILMING_RATES.halfDay);
 const FULL = usd(FILMING_RATES.fullDay);
 const EXTRA_HOUR = usd(FILMING_RATES.extraHour);
+
+const [TRV0, TRV1, TRV2, TRV3] = TRAVEL_FEE_SCHEDULE.tiers;
+const TRAVEL_EN = `Travel from Fort Lauderdale is included for the first ${TRV0.maxMiles} estimated drive miles (${TRV0.cities.join(", ")}), ${usd(TRV1.fee)} for ${TRV1.cities.join(", ")}, ${usd(TRV2.fee)} for ${TRV2.cities.join(", ")}, and ${usd(TRV3.fee)} for ${TRV3.cities.join(" and ")}, confirmed in the written quote before booking.`;
+const TRAVEL_ES = `El traslado desde Fort Lauderdale está incluido en las primeras ${TRV0.maxMiles} millas de manejo estimadas (${TRV0.cities.join(", ")}), cuesta ${usd(TRV1.fee)} hasta ${TRV1.cities.join(", ")}, ${usd(TRV2.fee)} hasta ${TRV2.cities.join(", ")} y ${usd(TRV3.fee)} hasta ${TRV3.cities.join(" y ")}, confirmado en la cotización por escrito antes de reservar.`;
+const PROMO = usd(RESTAURANT_PROMO.from);
+const ON_SITE_PRICE = PACKAGE_PRICES["presencia-local"];
+const ON_SITE_MONTH = usd(ON_SITE_PRICE.kind === "from" ? ON_SITE_PRICE.amount : 0);
+const PARTY_HALF = usd(CELEBRATION_FILM_BUNDLES.halfDay);
+const PARTY_FULL = usd(CELEBRATION_FILM_BUNDLES.fullDay);
+const PARTY_TWO = usd(CELEBRATION_FILM_BUNDLES.twoPersonFullDay);
 
 type Entry = { en: SubQuestion[]; es: SubQuestion[] };
 
@@ -258,6 +277,100 @@ export const SUBQUESTIONS: Record<SubQuestionPageId, Entry> = {
         question: "¿Se puede grabar mi fiesta en yate con dron?",
         answer: `Sí, se pueden añadir tomas con dron, y las vuela un piloto aliado con licencia FAA Part 107. El complemento de dron marino cuesta ${usd(YACHT_PRODUCTION.marineDroneAddOn)} sobre la grabación del yate, y el video final de día completo con seguimiento de dron marino se cotiza desde el paquete de yate de día completo de esta página. La licencia importa porque la regla federal 14 CFR 107.12 establece que quien vuela debe tener un certificado de piloto remoto con la habilitación de sistemas de aeronaves pequeñas no tripuladas. Pide que el dron quede nombrado como una línea propia en la cotización por escrito para que el alcance sea claro y nada se dé por hecho. Si lo que promocionas es un barco de charter y no una fiesta, la página de video para charters de yates es la opción adecuada.`,
         source: SOURCES.part107,
+      },
+    ],
+  },
+  "restaurant-video-miami": {
+    en: [
+      {
+        id: "restaurant-cost",
+        question: "How much does a restaurant video cost in Miami?",
+        answer: `A restaurant promo video from Esteban Moreno Media starts at ${PROMO} per project, and the written quote sets the final number once the dishes, the room and the deliverables are known. If the restaurant already has footage, editing starts from ${EDIT} per video. If the footage still has to be filmed, filming only is ${HALF} for a half day of up to 4 hours and ${FULL} for a full day of up to 8 hours, plus ${EXTRA_HOUR} for each extra hour, and an edit is added when you want finished clips. ${TRAVEL_EN} Send the restaurant name, the dishes or moments to show, the platform and the date you want it live, and the quote comes back in writing for that scope.`,
+      },
+    ],
+    es: [
+      {
+        id: "restaurant-cost",
+        question: "¿Cuánto cuesta un video para un restaurante en Miami?",
+        answer: `Un video promocional de restaurante de Esteban Moreno Media empieza en ${PROMO} por proyecto, y la cotización por escrito fija el número final cuando se conocen los platos, el local y los entregables. Si el restaurante ya tiene material, la edición empieza desde ${EDIT} por video. Si el material aún hay que grabarlo, solo la grabación cuesta ${HALF} por medio día de hasta 4 horas y ${FULL} por día completo de hasta 8 horas, más ${EXTRA_HOUR} por cada hora extra, y la edición se suma cuando quieres clips terminados. ${TRAVEL_ES} Envía el nombre del restaurante, los platos o momentos que quieres mostrar, la plataforma y la fecha de publicación, y la cotización vuelve por escrito para ese alcance.`,
+      },
+    ],
+  },
+
+  "video-production-fort-lauderdale": {
+    en: [
+      {
+        id: "production-cost",
+        question: "How much does video production cost in Fort Lauderdale?",
+        answer: `Filming in Fort Lauderdale is ${HALF} for a half day of up to 4 hours and ${FULL} for a full day of up to 8 hours, plus ${EXTRA_HOUR} for each extra hour, and editing starts from ${EDIT} per video, so a finished business video is priced as filming plus editing. Weekly editing plans run ${usd(W1.pricePerWeek)} a week for ${W1.videosPerWeek} video, and the Local Presence on-site production plan starts from ${ON_SITE_MONTH} a month. Broward County is inside the included travel zone, so a Fort Lauderdale shoot carries no travel fee. ${TRAVEL_EN} Every figure is a starting point; tell us what footage exists, what has to be filmed, where it will run and the date, and the written quote follows that scope.`,
+      },
+    ],
+    es: [
+      {
+        id: "production-cost",
+        question: "¿Cuánto cuesta la producción de video en Fort Lauderdale?",
+        answer: `Grabar en Fort Lauderdale cuesta ${HALF} por medio día de hasta 4 horas y ${FULL} por día completo de hasta 8 horas, más ${EXTRA_HOUR} por cada hora extra, y la edición empieza desde ${EDIT} por video, así que un video de negocio terminado se precia como grabación más edición. Los planes semanales de edición cuestan ${usd(W1.pricePerWeek)} por semana por ${W1.videosPerWeek} video, y el plan de producción en sitio Presencia Local empieza desde ${ON_SITE_MONTH} al mes. El condado de Broward está dentro de la zona de traslado incluido, así que una sesión en Fort Lauderdale no lleva tarifa de traslado. ${TRAVEL_ES} Cuéntanos qué material existe, qué hay que grabar y la fecha, y la cotización por escrito sigue ese alcance.`,
+      },
+    ],
+  },
+
+  "private-party-south-florida": {
+    en: [
+      {
+        id: "party-cost",
+        question: "How much does it cost to film a private party in South Florida?",
+        answer: `A private party is quoted as a finished film: a half day starts from ${PARTY_HALF}, a full day from ${PARTY_FULL}, and a full day with a two-person crew from ${PARTY_TWO}, covering the consultation, the coverage and an edited highlight film. Filming only, with no edit, is ${HALF} for a half day of up to 4 hours and ${FULL} for a full day of up to 8 hours, plus ${EXTRA_HOUR} for each extra hour. If you already filmed the party, editing your clips starts from ${EDIT} per video. ${TRAVEL_EN} Send the date, the venue, the guest count and the moments you cannot miss, and the written quote confirms the scope before the date.`,
+      },
+      {
+        id: "birthday-fort-lauderdale",
+        question: "Who films a birthday party in Fort Lauderdale?",
+        answer: `Esteban Moreno Media films birthday parties from its Fort Lauderdale base, and a Broward County party sits inside the included travel zone, so the price is the film itself. A half-day birthday film starts from ${PARTY_HALF} and a full day from ${PARTY_FULL}, each with an edited highlight film. If family and friends already filmed the day, editing those clips into a short video starts from ${EDIT}. The same booking works for a quinceañera, a christening, a graduation or a baby shower. Send the date, the place, who has to appear and the one or two moments to keep, and the written quote comes back for that exact scope. Any drone shot is flown by an FAA Part 107 licensed pilot partner and named as its own line.`,
+      },
+    ],
+    es: [
+      {
+        id: "party-cost",
+        question: "¿Cuánto cuesta grabar una fiesta privada en el sur de Florida?",
+        answer: `Una fiesta privada se cotiza como una película terminada: el medio día parte desde ${PARTY_HALF}, el día completo desde ${PARTY_FULL} y el día completo con dos personas de equipo desde ${PARTY_TWO}, e incluye la consulta, la cobertura y una película resumen editada. Solo grabación, sin edición, cuesta ${HALF} por medio día de hasta 4 horas y ${FULL} por día completo de hasta 8 horas, más ${EXTRA_HOUR} por cada hora extra. Si ya grabaste la fiesta, editar tus clips empieza desde ${EDIT} por video. ${TRAVEL_ES} Envía la fecha, el lugar, la cantidad de invitados y los momentos que no pueden faltar, y la cotización por escrito confirma el alcance antes de la fecha.`,
+      },
+      {
+        id: "birthday-fort-lauderdale",
+        question: "¿Quién graba una fiesta de cumpleaños en Fort Lauderdale?",
+        answer: `Esteban Moreno Media graba fiestas de cumpleaños desde su base en Fort Lauderdale, y una fiesta en el condado de Broward está dentro de la zona de traslado incluido, así que el precio es el de la película. Una película de cumpleaños de medio día parte desde ${PARTY_HALF} y un día completo desde ${PARTY_FULL}, ambas con una película resumen editada. Si familia y amigos ya grabaron el día, editar esos clips en un video corto empieza desde ${EDIT}. La misma reserva sirve para una quinceañera, un bautizo, una graduación o un baby shower. Envía la fecha, el lugar, quién debe aparecer y uno o dos momentos que guardar, y la cotización por escrito vuelve para ese alcance exacto. Cualquier toma con dron la vuela un piloto aliado con licencia FAA Part 107 y se nombra como una línea propia.`,
+      },
+    ],
+  },
+
+  "real-estate-listing-south-florida": {
+    en: [
+      {
+        id: "listing-cost",
+        question: "How much does a real estate listing video cost in Fort Lauderdale?",
+        answer: `A vertical listing Reel of up to ${DERIVED_PRICES.listingReelMaxSeconds} seconds costs ${usd(DERIVED_PRICES.listingReel)}, and a listing walkthrough with a horizontal cut and a vertical cut costs ${usd(DERIVED_PRICES.listingWalkthrough)}, with no travel fee inside the included zone that covers Broward County. A longer premium listing video is ${usd(REAL_ESTATE_MEDIA_PRICES.premiumListingVideoPerMinute)} per finished minute, a reshoot is ${usd(REAL_ESTATE_MEDIA_PRICES.reshootFee)}, and a property outside the usual area adds ${usd(REAL_ESTATE_MEDIA_PRICES.outOfAreaFee)} per property. If you or the agent already filmed the home, editing it into Reels starts from ${EDIT} per video. Drone shots are flown by an FAA Part 107 licensed pilot partner. Send the address area, the size of the home and the cuts you want, and the written quote follows.`,
+      },
+    ],
+    es: [
+      {
+        id: "listing-cost",
+        question: "¿Cuánto cuesta un video de listado de bienes raíces en Fort Lauderdale?",
+        answer: `Un Reel vertical de una propiedad de hasta ${DERIVED_PRICES.listingReelMaxSeconds} segundos cuesta ${usd(DERIVED_PRICES.listingReel)}, y un recorrido con corte horizontal y corte vertical cuesta ${usd(DERIVED_PRICES.listingWalkthrough)}, sin tarifa de traslado dentro de la zona incluida que cubre el condado de Broward. Un video de listado premium más largo cuesta ${usd(REAL_ESTATE_MEDIA_PRICES.premiumListingVideoPerMinute)} por minuto terminado, una nueva sesión de grabación cuesta ${usd(REAL_ESTATE_MEDIA_PRICES.reshootFee)} y una propiedad fuera del área habitual suma ${usd(REAL_ESTATE_MEDIA_PRICES.outOfAreaFee)} por propiedad. Si tú o el agente ya grabaron la casa, editarla en Reels empieza desde ${EDIT} por video. Las tomas con dron las vuela un piloto aliado con licencia FAA Part 107. Envía la zona, el tamaño de la casa y los cortes que quieres, y la cotización por escrito sigue.`,
+      },
+    ],
+  },
+
+  "creator-editing-miami": {
+    en: [
+      {
+        id: "creator-cost",
+        question: "How much does a video editor for content creators in Miami cost?",
+        answer: `Editing for a content creator starts from ${EDIT} per video, with one round of changes included and each extra round ${CHANGE}. Weekly plans are ${usd(W1.pricePerWeek)} a week for ${W1.videosPerWeek} video, ${usd(W2.pricePerWeek)} for ${W2.videosPerWeek} videos and ${usd(W3.pricePerWeek)} for ${W3.videosPerWeek} videos, which is ${PER_VIDEO_WEEKLY} per video on the larger plans, and each video comes back in ${T.deliveryHoursMin} to ${T.deliveryHoursMax} hours. A single video takes at least ${DAYS} days, a floor and not a promised date. The work is remote, so you send the original clips in one folder and nobody has to travel; say whether the finished video should be in Spanish, English or both. Rush delivery adds ${RUSH}% for 24 to 48 hours.`,
+      },
+    ],
+    es: [
+      {
+        id: "creator-cost",
+        question: "¿Cuánto cuesta un editor de video para creadores de contenido en Miami?",
+        answer: `La edición para un creador de contenido empieza desde ${EDIT} por video, con una ronda de cambios incluida y cada ronda extra a ${CHANGE}. Los planes semanales cuestan ${usd(W1.pricePerWeek)} por semana por ${W1.videosPerWeek} video, ${usd(W2.pricePerWeek)} por ${W2.videosPerWeek} videos y ${usd(W3.pricePerWeek)} por ${W3.videosPerWeek} videos, es decir ${PER_VIDEO_WEEKLY} por video en los planes grandes, y cada video vuelve en ${T.deliveryHoursMin} a ${T.deliveryHoursMax} horas. Un video suelto toma al menos ${DAYS} días, un mínimo y no una fecha prometida. El trabajo es remoto: envías los clips originales en una carpeta y nadie viaja; indica si el video final debe estar en español, inglés o ambos. La entrega urgente suma ${RUSH}% en 24 a 48 horas.`,
       },
     ],
   },

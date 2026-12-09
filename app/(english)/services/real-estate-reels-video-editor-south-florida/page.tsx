@@ -1,3 +1,4 @@
+import { SubQuestions } from "@/components/sub-questions";
 import { GeoServicePage, type GeoServicePageContent } from "@/components/geo-service-page";
 import { RealEstateReels } from "@/components/real-estate-reels";
 import { CaseStudyRail } from "@/components/case-study-rail";
@@ -112,6 +113,7 @@ export default function RealEstateReelsVideoEditorSouthFloridaPage() {
         <>
           <RealEstateReels locale="en" />
           <CaseStudyRail ids={["real-estate-reels-davie"]} locale="en" source="real_estate_service_case" />
+          <SubQuestions page="real-estate-listing-south-florida" locale="en" />
         </>
       }
     />
