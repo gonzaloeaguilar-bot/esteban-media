@@ -27,6 +27,7 @@ const content: GeoServicePageContent = {
   contactSource: "reels-editor-fort-lauderdale",
   secondaryHref: "/resources/remote-editing-handoff-checklist",
   secondaryLabel: "Prepare your footage",
+  spanishVersion: { href: "/es/editor-de-reels-fort-lauderdale", label: "¿Prefieres en español? Editor de Reels en Fort Lauderdale" },
   localProof: {
     href: reviewSourceUrl,
     label: "Read public Google reviews before you ask",
