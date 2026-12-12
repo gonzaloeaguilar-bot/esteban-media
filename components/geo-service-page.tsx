@@ -48,6 +48,13 @@ export type GeoServicePageContent = {
   secondaryHref: string;
   secondaryLabel: string;
   /**
+   * Optional link to the Spanish twin, shown under the hero buttons. 2026-12-12:
+   * the Spanish query "editor de reels fort lauderdale" (66 impr, pos 9.3) lands on
+   * the English Fort Lauderdale page while its Spanish twin sits at pos 63, so the
+   * person who searched in Spanish gets a one-tap way to the page in their language.
+   */
+  spanishVersion?: { href: string; label: string };
+  /**
    * Optional source-linked local proof at the first decision point. The page
    * can surface a public profile without asserting a rating or review count
    * that may change between site releases.
@@ -212,6 +219,19 @@ export function GeoServicePage({
                   {content.secondaryLabel}
                 </Link>
               </div>
+              {content.spanishVersion ? (
+                <p className="mt-4 text-sm text-[#252a2d]" lang="es">
+                  <Link
+                    href={content.spanishVersion.href}
+                    hrefLang="es-US"
+                    data-cta={`geo_service_spanish_version_${content.path.split("/").pop()}`}
+                    className="inline-flex min-h-11 items-center gap-2 font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]"
+                  >
+                    {content.spanishVersion.label}
+                    <ArrowRight className="size-4" aria-hidden="true" />
+                  </Link>
+                </p>
+              ) : null}
               {content.localProof ? (
                 <a
                   href={content.localProof.href}
