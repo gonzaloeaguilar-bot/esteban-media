@@ -865,7 +865,7 @@
       "/services/youtube-long-form-video-editing": "proposed target /services/youtube-video-editing-service-miami is excluded by noindex at its last crawl (2026-11-17)",
       "/services/real-estate-drone-video-editing-miami": "a card on the /real-estate hub links it; merging into /real-estate would self-link",
       "/es/drone-real-estate-miami": "two cards on the Real Estate Hub v2 (not a today-PR hold)",
-      "/es/video-inmobiliario-coral-gables": "card on the Real Estate Hub v2 (not a today-PR hold)",
+      "/es/video-inmobiliario-coral-gables": "hold released 2026-12-12: hub card removed and the page merged into /es/editor-de-video-real-estate-miami (see merges)",
       "/es/videografo-para-bodas-de-destino-palm-beach": "city row on the wedding-packages page (not a today-PR hold)",
       "/es/fotografia-de-producto-con-ia-miami": "cross-sold from its target, would self-link (not a today-PR hold)"
     }

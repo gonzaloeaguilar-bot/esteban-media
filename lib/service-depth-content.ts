@@ -2070,7 +2070,7 @@ export const PORTED_SERVICE_FAQS: Readonly<Record<string, readonly ServiceFaq[]>
     {
       question: "Can you film a monthly construction content series with talking heads and B-roll?",
       answer:
-        "Yes. A common setup is two half-day sessions a month, each producing a few talking-head explainers and a few B-roll cuts of the work in progress, edited into vertical videos. The number of videos, revision rounds and the monthly total are confirmed in writing before the first shoot.",
+        "Yes. A monthly series can be filmed in recurring sessions, for example two half days a month, mixing talking-head explainers with B-roll of the work in progress, edited into vertical videos. The schedule, number of videos, revision rounds and monthly total are agreed in writing before the first shoot.",
     },
     {
       question: "How often should video progress updates be filmed on a construction site?",
@@ -2882,7 +2882,7 @@ export const PORTED_SERVICE_FAQS: Readonly<Record<string, readonly ServiceFaq[]>
     {
       question: "Can you edit several short videos a day as a dedicated editor?",
       answer:
-        "High-volume daily editing, such as four or five vertical videos a day plus clips from a daily live with Spanish and English captions, is scoped as a monthly retainer. It works remotely and edit-only: you upload footage by a fixed daily cutoff and the finished cuts come back on an agreed schedule. Volume, turnaround and the monthly rate are confirmed in writing after a short call.",
+        "High-volume daily editing, such as four or five vertical videos a day plus clips from a daily live with Spanish and English captions, is scoped as a monthly retainer. It works remotely and edit-only, with footage uploaded and finished cuts returned on a schedule agreed in advance. Volume, turnaround and the monthly rate are confirmed in writing after a short call.",
     },
     {
       question: "What source media formats can be submitted for monthly video repurposing?",
