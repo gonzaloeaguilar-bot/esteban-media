@@ -785,6 +785,16 @@
       "from": "/es/automatizacion-de-operaciones",
       "to": "/es/captura-y-automatizacion-de-clientes-con-ia",
       "reason": "0 Google impressions/clicks (GSC live API), 0 GA4 sessions, 0 contact/lead events 2026-08-29..2026-11-27; indexed per index watch 2026-11-29; first shipped on or before 2026-10-22; both language halves qualify; Spanish twin of the operations-automation merge; follows its English pair to the AI lead-capture twin"
+    },
+    {
+      "from": "/services/real-estate-video-coral-gables",
+      "to": "/services/real-estate-reels-video-editor-south-florida",
+      "reason": "0 Google impressions 2026-09-12..2026-12-10 (GSC page report, both languages); same-language same-intent: neighborhood listing video is the general real estate Reels/listing service. Consolidated 2026-12-12 so real estate signals concentrate on one page per language (4 of 7 real buyer emails to info@ in 30 days were real estate or mortgage)."
+    },
+    {
+      "from": "/es/video-inmobiliario-coral-gables",
+      "to": "/es/editor-de-video-real-estate-miami",
+      "reason": "0 Google impressions 2026-09-12..2026-12-10 (GSC page report, both languages); same-language same-intent: neighborhood listing video is the general real estate Reels/listing service. Consolidated 2026-12-12 so real estate signals concentrate on one page per language (4 of 7 real buyer emails to info@ in 30 days were real estate or mortgage)."
     }
   ],
   "deferralReason": "All 19 MERGE decisions are guide URLs, and the 2026-08-12 clustering ran per-language: the EN and ES clusters picked different winners for the same concept. Propagating each merge to its language counterpart would merge two surviving winners away (/guides/how-to-mix-audio-for-social-video and /guides/drone-video-editing-guidelines-florida) and create redirect chains. Choosing one winner per concept across both languages is an editorial decision, not a mechanical one, so the merges are deferred to a follow-up rather than executed unsafely here. The 40 noindex decisions are independent of pairing and ship now.",

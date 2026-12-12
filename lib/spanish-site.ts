@@ -9426,6 +9426,9 @@ const nicheBatch20261006Hreflang = Object.fromEntries(
     [
       ["/services/reels-editor-fort-lauderdale", "/es/editor-de-reels-fort-lauderdale"],
       ["/services/reels-editor-miami", "/es/editor-de-reels-miami"],
+  // Real estate Reels: the Spanish page is already the merge target of the Spanish
+  // real estate cluster; pairing gives each language one real estate money page.
+  ["/services/real-estate-reels-video-editor-south-florida", "/es/editor-de-video-real-estate-miami"],
       ["/services/video-production-boca-raton", "/es/editor-de-reels-boca-raton"],
       ["/services/real-estate-reels-video-editor-south-florida", "/es/editor-de-video-real-estate-miami"],
       ["/services/wealth-management-video-production-miami", "/es/produccion-de-video-para-asesores-financieros-miami"],
@@ -10381,6 +10384,20 @@ const languageAlternatesRaw: Record<string, Record<string, string>> = {
 for (const id of ["real-estate-reels-davie", "ai-edit-prep-reel", "dupont-ai-commercial", "gains-from-geebs", "caro-sells-miami", "dupont-realty-international", "great-reviewer-website", "gains-from-geebs-shorts", "exatlon", "juanchis-burguer", "portosole", "punto-de-giro"] as const) {
   const en = `/case-studies/${id}`;
   const es = `/es/casos-de-estudio/${id}`;
+  languageAlternatesRaw[en] = { "en-US": en, "es-US": es, "x-default": en };
+  languageAlternatesRaw[es] = { "en-US": en, "es-US": es, "x-default": en };
+}
+
+// Reels editor pairs (2026-12-12). GSC 2026-09-12..12-10: the Spanish query
+// "editor de reels fort lauderdale" (66 impr, pos 9.3) and "editor de reels
+// miami" (22 impr) landed on the ENGLISH pages, while the Spanish twins
+// /es/editor-de-reels-* got far less, because neither side declared the other.
+// Pairing them lets Google serve the Spanish page to Spanish searchers instead
+// of splitting the query across two languages.
+for (const [en, es] of [
+  ["/services/reels-editor-fort-lauderdale", "/es/editor-de-reels-fort-lauderdale"],
+  ["/services/reels-editor-miami", "/es/editor-de-reels-miami"],
+] as const) {
   languageAlternatesRaw[en] = { "en-US": en, "es-US": es, "x-default": en };
   languageAlternatesRaw[es] = { "en-US": en, "es-US": es, "x-default": en };
 }

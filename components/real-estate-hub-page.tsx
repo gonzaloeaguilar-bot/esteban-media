@@ -8,6 +8,7 @@ import { entityIds } from "@/lib/entity-schema";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { whatsappHref } from "@/lib/packages";
 import {
+  FILMING_RATES,
   PACKAGE_PRICES,
   REAL_ESTATE_DRONE_PHOTO_ADD_ON,
   REAL_ESTATE_MEDIA_PRICES,
@@ -135,13 +136,6 @@ const HUB_COPY: Record<
         icon: "commercial",
       },
       {
-        title: "Coral Gables Real Estate Video",
-        description: "Tailored property walkthroughs and social cuts for Coral Gables single-family homes, estates, and boutique developments.",
-        href: "/services/real-estate-video-coral-gables",
-        coverage: "Coral Gables · Miami-Dade",
-        icon: "coralgables",
-      },
-      {
         title: "Aventura & Sunny Isles Video",
         description: "High-rise condo and waterfront listing video for Aventura and Sunny Isles Beach agents targeting local and international buyers.",
         href: "/services/real-estate-video-aventura-miami",
@@ -169,6 +163,11 @@ const HUB_COPY: Record<
     faqEyebrow: "Common Questions",
     faqHeading: "Quick answers for agents, brokers, and teams.",
     faqs: [
+      {
+        // 2026-12-12: a South Florida investor (off-market, wholesale, fix-and-flip) asked info@ for this.
+        q: "Do you make content for real estate investors, wholesalers and flippers?",
+        a: `Yes. Investors use the same short vertical formats as agents, aimed at sellers and partners: property walkthroughs before and after a rehab, deal breakdowns explained on camera, and personal-brand clips. Filming is ${usd(FILMING_RATES.halfDay)} for a half day of up to ${FILMING_RATES.halfDayHours} hours or ${usd(FILMING_RATES.fullDay)} for a full day, and editing is from ${starterPrice} per finished video. Numbers shown in a deal breakdown come from you and stay as you approve them.`,
+      },
       {
         q: "Who makes real estate video in Miami?",
         a: `Esteban Moreno Media, based in Fort Lauderdale, edits listing Reels and films property video for agents in Miami-Dade and Broward, in Spanish first with fluent English. Remote editing starts at ${starterPrice} per video and monthly plans at ${usd(essentialPlan.price)}/mo. Published real estate work: AI commercials for DuPont International Realty and Reels from a Davie home tour.`,
@@ -236,13 +235,6 @@ const HUB_COPY: Record<
         icon: "commercial",
       },
       {
-        title: "Video Inmobiliario en Coral Gables",
-        description: "Recorridos y piezas sociales para residencias y desarrollos boutique en Coral Gables.",
-        href: "/es/video-inmobiliario-coral-gables",
-        coverage: "Coral Gables · Miami-Dade",
-        icon: "coralgables",
-      },
-      {
         title: "Video en Aventura y Sunny Isles",
         description: "Video de condominios y propiedades frente al agua en Aventura y Sunny Isles para compradores locales e internacionales.",
         href: "/es/video-inmobiliario-aventura-miami",
@@ -270,6 +262,11 @@ const HUB_COPY: Record<
     faqEyebrow: "Preguntas Frecuentes",
     faqHeading: "Respuestas directas para agentes y equipos inmobiliarios.",
     faqs: [
+      {
+        // 2026-12-12: misma pregunta de un inversionista inmobiliario del sur de Florida a info@.
+        q: "¿Hacen contenido para inversionistas, wholesalers y flippers de bienes raíces?",
+        a: `Sí. Los inversionistas usan los mismos formatos verticales cortos que los agentes, pensados para vendedores y socios: recorridos de la propiedad antes y después de la remodelación, explicación del negocio frente a cámara y clips de marca personal. La grabación cuesta ${usd(FILMING_RATES.halfDay)} por media jornada de hasta ${FILMING_RATES.halfDayHours} horas o ${usd(FILMING_RATES.fullDay)} por jornada completa, y la edición desde ${starterPrice} por video terminado. Las cifras de cada negocio las da usted y se publican tal como las aprueba.`,
+      },
       {
         q: "¿Quién hace video inmobiliario en Miami?",
         a: `Esteban Moreno Media, con base en Fort Lauderdale, edita Reels de propiedades y graba video inmobiliario para agentes en Miami-Dade y Broward, en español primero y con inglés fluido. La edición remota parte desde ${starterPrice} por video y los planes mensuales desde ${usd(essentialPlan.price)}/mes. Trabajo inmobiliario publicado: comerciales con IA para DuPont International Realty y Reels de un recorrido en Davie.`,
