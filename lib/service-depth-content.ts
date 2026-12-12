@@ -2058,6 +2058,20 @@ export const PORTED_SERVICE_FAQS: Readonly<Record<string, readonly ServiceFaq[]>
     },
   ],
   "/services/construction-progress-video-miami": [
+    // 2026-12-12: a South Florida construction agency asked info@ for exactly this
+    // (full day vs half days, talking heads plus B-roll, monthly). Rates are the
+    // owner's FILMING_RATES decision (2026-11-26) and are shown on /pricing; ported
+    // FAQs stay figure-free by owner decision, so the answer links there.
+    {
+      question: "How is construction content filming priced in South Florida?",
+      answer:
+        "Filming is priced by time on site, as a half day or a full day, and editing is priced separately per finished vertical video with captions and music; the current rates are on the [pricing page](/pricing). One session usually covers talking-head clips with the owner or superintendent plus B-roll of crews, equipment and progress, cut into 9:16 videos for Instagram, TikTok and Shorts. Drone shots are flown by an FAA Part 107 licensed pilot partner and quoted as an add-on.",
+    },
+    {
+      question: "Can you film a monthly construction content series with talking heads and B-roll?",
+      answer:
+        "Yes. A monthly series can be filmed in recurring sessions, for example two half days a month, mixing talking-head explainers with B-roll of the work in progress, edited into vertical videos. The schedule, number of videos, revision rounds and monthly total are agreed in writing before the first shoot.",
+    },
     {
       question: "How often should video progress updates be filmed on a construction site?",
       answer:
@@ -2862,6 +2876,14 @@ export const PORTED_SERVICE_FAQS: Readonly<Record<string, readonly ServiceFaq[]>
     },
   ],
   "/services/monthly-video-repurposing-retainer": [
+    // 2026-12-12: a Spanish-first real estate brand asked info@ for a full-time
+    // editor (4-5 vertical videos a day plus clips from a daily live, captions in
+    // Spanish and English). No price is published for that volume on purpose.
+    {
+      question: "Can you edit several short videos a day as a dedicated editor?",
+      answer:
+        "High-volume daily editing, such as four or five vertical videos a day plus clips from a daily live with Spanish and English captions, is scoped as a monthly retainer. It works remotely and edit-only, with footage uploaded and finished cuts returned on a schedule agreed in advance. Volume, turnaround and the monthly rate are confirmed in writing after a short call.",
+    },
     {
       question: "What source media formats can be submitted for monthly video repurposing?",
       answer:
@@ -3387,6 +3409,12 @@ export const MORTGAGE_BROKER_DEPTH: NicheWave8Depth = {
   ],
   faqHeading: "Questions before a loan officer sends footage.",
   faqs: [
+    // 2026-12-12: a Weston mortgage brokerage asked info@ for these by name.
+    {
+      question: "Do you make Just Funded and Just Closed posts for mortgage brokers?",
+      answer:
+        "Yes. Branded Just Funded and Just Closed graphics and short clips are made in your existing brand colors, in English, Spanish or both, alongside loan officer spotlights and short educational Reels. Borrower names and photos are used only with their written permission, and rates, loan amounts and terms stay off the post unless your compliance review approves them. The monthly calendar can be handled through the [social media management](/services/social-media-management-fort-lauderdale-miami) service.",
+    },
     {
       question: "Who provides the NMLS number and disclosures on mortgage videos?",
       answer:

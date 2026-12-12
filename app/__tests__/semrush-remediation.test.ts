@@ -15,7 +15,8 @@ describe("Semrush remediation", () => {
       expect.arrayContaining([
         {
           source: "/es/servicios/produccion-video-bienes-raices-coral-gables",
-          destination: "/es/video-inmobiliario-coral-gables",
+          // 2026-12-12: Coral Gables page merged; point straight at the merge target (no chain).
+          destination: "/es/editor-de-video-real-estate-miami",
           permanent: true,
         },
         {

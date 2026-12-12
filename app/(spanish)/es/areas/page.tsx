@@ -184,8 +184,8 @@ const projectTypeLinks = [
       "Postproducción de video profesional para empresas y firmas corporativas en Broward.",
   },
   {
-    href: "/es/video-inmobiliario-coral-gables",
-    title: "Video inmobiliario en Coral Gables",
+    href: "/es/editor-de-video-real-estate-miami",
+    title: "Video inmobiliario en Miami-Dade",
     detail:
       "Recorridos inmobiliarios y video de arquitectura para propiedades en Miami-Dade.",
   },

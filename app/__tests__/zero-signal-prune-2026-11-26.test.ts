@@ -49,7 +49,7 @@ describe("zero-signal prune 2026-11-26", () => {
   it("merges exactly 74 pages (52 by #843, 2 reversed by #842, 24 by the follow-up), each same-language, never a guide, never into another merge", () => {
     // 50 from the first pass + 24 from the follow-up prune
     // (app/__tests__/prune-followup-2026-11-26.test.ts).
-    expect(MERGE_DECISIONS).toHaveLength(78); // +4 offer merges 2026-11-29
+    expect(MERGE_DECISIONS).toHaveLength(80); // +4 offer merges 2026-11-29, +2 Coral Gables real estate pair 2026-12-12
     const sources = new Set(MERGE_DECISIONS.map((entry) => entry.from));
     for (const { from, to } of MERGE_DECISIONS) {
       expect(from.startsWith("/es/"), from).toBe(to.startsWith("/es/") || to === "/es");

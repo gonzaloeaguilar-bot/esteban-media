@@ -186,7 +186,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/es/servicios/produccion-video-bienes-raices-coral-gables",
-        destination: "/es/video-inmobiliario-coral-gables",
+        destination: "/es/editor-de-video-real-estate-miami",
         permanent: true,
       },
       {

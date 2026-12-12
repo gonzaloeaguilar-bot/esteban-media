@@ -237,6 +237,13 @@ export const EVENT_INTERVIEW_FAQS = [
 ] as const;
 
 export const AI_COMMERCIAL_REELS_FAQS = [
+  // 2026-12-12: a national property restoration brand asked info@ for this exact
+  // format (AI educational Reels with cross-sections), as a paid trial.
+  {
+    question: "Can you make AI educational Reels that show what happens inside a wall or floor?",
+    answer:
+      "Yes. You send the concept, brand assets and technical notes, for example how water travels after a basement floods or where mold grows behind drywall. The Reel uses AI-generated cutaways and cross-sections, motion graphics, captions and a voiceover to explain one idea at a time. AI visuals can invent details, so the visuals are checked against your technical guidance before delivery, and the Reel is published with the platform's AI label.",
+  },
   {
     question: "How does Esteban Moreno Media disclose the use of AI in commercial Reels?",
     answer:
