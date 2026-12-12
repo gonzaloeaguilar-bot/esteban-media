@@ -242,7 +242,7 @@ export const AI_COMMERCIAL_REELS_FAQS = [
   {
     question: "Can you make AI educational Reels that show what happens inside a wall or floor?",
     answer:
-      "Yes. You send the concept, brand assets and technical notes, for example how water travels after a basement floods or where mold grows behind drywall. The Reel uses AI-generated cutaways and cross-sections, motion graphics, captions and a voiceover to explain one idea at a time. AI visuals can invent details, so every frame is checked against your technical guidance before delivery and the Reel carries the platform's AI label. Projects usually start with one paid trial Reel.",
+      "Yes. You send the concept, brand assets and technical notes, for example how water travels after a basement floods or where mold grows behind drywall. The Reel uses AI-generated cutaways and cross-sections, motion graphics, captions and a voiceover to explain one idea at a time. AI visuals can invent details, so the visuals are checked against your technical guidance before delivery, and the Reel is published with the platform's AI label. Projects usually start with one paid trial Reel.",
   },
   {
     question: "How does Esteban Moreno Media disclose the use of AI in commercial Reels?",
