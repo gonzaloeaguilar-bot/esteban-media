@@ -1120,7 +1120,7 @@ const nicheWave8Pages: SpanishNichePage[] = [
       },
       {
         question: "¿Cuánto cuesta el video de una quinceañera en Miami?",
-        answer: `Los paquetes de película completa para celebraciones privadas parten desde ${usd(CELEBRATION_FILM_BUNDLES.halfDay)} para medio día de cobertura, incluyendo consulta y película de momentos destacados. Si otro videógrafo graba la fiesta y solo necesitas edición de clips para redes, parte de ${esArranque()}. Cada cotización se confirma por escrito según horas y traslados.`,
+        answer: `Un paquete ligero para celebraciones parte desde ${usd(CELEBRATION_FILM_BUNDLES.light)}: medio día de grabación y un Reel de momentos destacados editado. Los paquetes de película completa para celebraciones privadas parten desde ${usd(CELEBRATION_FILM_BUNDLES.halfDay)} para medio día de cobertura, incluyendo consulta y película de momentos destacados. Si otro videógrafo graba la fiesta y solo necesitas edición de clips para redes, parte de ${esArranque()}. Cada cotización se confirma por escrito según horas y traslados.`,
       },
     ],
   },

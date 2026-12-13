@@ -3593,7 +3593,7 @@ export const QUINCEANERA_DEPTH: NicheWave8Depth = {
     },
     {
       question: "How much does a quinceañera video cost in Miami?",
-      answer: `Private celebration finished film packages start from ${usd(CELEBRATION_FILM_BUNDLES.halfDay)} for half-day coverage, including consultation and a finished highlight film. If another videographer films the party, editing supplied footage into social clips starts from ${enStarter()}. Scope, hours, and travel are confirmed in writing before booking.`,
+      answer: `A light celebration package starts at ${usd(CELEBRATION_FILM_BUNDLES.light)}: a half day of filming and one edited highlight Reel. Finished film packages start from ${usd(CELEBRATION_FILM_BUNDLES.halfDay)} for half-day coverage, including consultation and a finished highlight film. If another videographer films the party, editing supplied footage into social clips starts from ${enStarter()}. Scope, hours, and travel are confirmed in writing before booking.`,
     },
   ],
   relatedHeading: "Related services for celebrations and events.",
