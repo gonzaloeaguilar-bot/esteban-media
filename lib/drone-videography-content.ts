@@ -15,13 +15,13 @@
  * partner is never named. Airspace authorization and insurance are the
  * partner's responsibility; no certificate numbers are published.
  *
- * Prices: no standalone drone-shoot price exists, so the shoot is "quoted per
- * project". The two published drone add-ons and the editing floor are read
+ * Prices: standalone drone shoots use DRONE_SHOOT_TIERS (owner decision 2026-12-13);
+ * restricted airspace or mixed ground filming is still "quoted per project". The two published drone add-ons and the editing floor are read
  * from lib/pricing.ts; never hand-type a figure here. EXPANSION_SERVICES
  * .droneSessionFrom is deliberately NOT used (Part 107 boundary test).
  */
 import type { CraftCard, DeepDiveSection, RelatedService, ServiceFaq } from "@/components/service-depth";
-import { ON_SITE_ADD_ONS, REAL_ESTATE_DRONE_PHOTO_ADD_ON, SHORT_FORM, usd } from "@/lib/pricing";
+import { ON_SITE_ADD_ONS, REAL_ESTATE_DRONE_PHOTO_ADD_ON, SHORT_FORM, droneTiersText, usd } from "@/lib/pricing";
 
 export const DRONE_VIDEOGRAPHY_PATHS = {
   en: "/services/drone-videography-fort-lauderdale",
@@ -91,7 +91,7 @@ export const DRONE_VIDEOGRAPHY_EN: DroneVideographyContent = {
   crumb: "Drone videography",
   eyebrow: "Fort Lauderdale / Broward / Miami",
   h1: "Drone videography in Fort Lauderdale.",
-  answer: `Yes, Esteban Moreno Media books drone videography in Fort Lauderdale, Broward, Miami and the rest of South Florida. The aerial footage is ${DRONE_PARTNER_PHRASE.en}. Esteban plans the shot list, directs the shoot, combines the aerials with ground footage and edits the finished video. Each drone shoot is quoted per project.`,
+  answer: `Yes, Esteban Moreno Media books drone videography in Fort Lauderdale, Broward, Miami and the rest of South Florida. The aerial footage is ${DRONE_PARTNER_PHRASE.en}. Esteban plans the shot list, directs the shoot, combines the aerials with ground footage and edits the finished video. Standalone shoots start at the Starter tier; a shoot in restricted airspace or one that mixes in ground filming is quoted per project.`,
   whatsappLabel: "Ask about a drone shoot",
   whatsappMessage:
     "Hi Esteban, I need drone video. Location, date, what the video is for, and whether I already have footage:",
@@ -123,7 +123,7 @@ export const DRONE_VIDEOGRAPHY_EN: DroneVideographyContent = {
       id: "cost",
       question: "How much does drone videography cost in Fort Lauderdale?",
       paragraphs: [
-        `A standalone drone shoot is quoted per project, because the price depends on the location, the airspace work, the number of flights and how much ground footage and editing the video needs. Two drone add-ons are already published. On a monthly real-estate content plan, drone photography is a ${REAL_ESTATE_ADD_ON} add-on on the Essential and Plus plans and is included on Premium. On a yacht shoot, over-water drone aerials are a ${MARINE_ADD_ON} add-on.`,
+        `${droneTiersText("en")} A shoot in restricted airspace, with several flights or with ground footage is quoted per project, because the price depends on the location, the airspace work and how much editing the video needs. Two drone add-ons are already published. On a monthly real-estate content plan, drone photography is a ${REAL_ESTATE_ADD_ON} add-on on the Essential and Plus plans and is included on Premium. On a yacht shoot, over-water drone aerials are a ${MARINE_ADD_ON} add-on.`,
         `If you already have aerial footage, the edit alone starts at ${EDIT_FROM} per video. Every quote states, in writing, what is filmed, who flies, how many finished videos you receive and in which formats, before you pay a deposit.`,
       ],
     },
@@ -263,7 +263,7 @@ export const DRONE_VIDEOGRAPHY_ES: DroneVideographyContent = {
   crumb: "Videografía con dron",
   eyebrow: "Fort Lauderdale / Broward / Miami",
   h1: "Videografía con dron en Fort Lauderdale.",
-  answer: `Sí, Esteban Moreno Media hace videografía con dron en Fort Lauderdale, Broward, Miami y el resto del sur de Florida. El material aéreo es ${DRONE_PARTNER_PHRASE.es}. Esteban planifica la lista de tomas, dirige la grabación, combina las tomas aéreas con las de tierra y edita el video final. Cada grabación con dron se cotiza por proyecto.`,
+  answer: `Sí, Esteban Moreno Media hace videografía con dron en Fort Lauderdale, Broward, Miami y el resto del sur de Florida. El material aéreo es ${DRONE_PARTNER_PHRASE.es}. Esteban planifica la lista de tomas, dirige la grabación, combina las tomas aéreas con las de tierra y edita el video final. Las grabaciones por separado parten del nivel Inicial; una grabación en espacio aéreo restringido o con grabación en tierra se cotiza por proyecto.`,
   whatsappLabel: "Preguntar por una grabación con dron",
   whatsappMessage:
     "Hola Esteban, necesito video con dron. Lugar, fecha, para qué es el video y si ya tengo material:",
@@ -295,7 +295,7 @@ export const DRONE_VIDEOGRAPHY_ES: DroneVideographyContent = {
       id: "precio",
       question: "¿Cuánto cuesta la videografía con dron en Fort Lauderdale?",
       paragraphs: [
-        `Una grabación con dron por separado se cotiza por proyecto, porque el precio depende del lugar, del trámite del espacio aéreo, de la cantidad de vuelos y de cuánta grabación en tierra y edición necesita el video. Hay dos adicionales de dron ya publicados. En un plan mensual de contenido inmobiliario, la fotografía con dron cuesta ${REAL_ESTATE_ADD_ON} en los planes Essential y Plus y viene incluida en Premium. En una grabación en yate, las tomas aéreas sobre el agua son un adicional de ${MARINE_ADD_ON}.`,
+        `${droneTiersText("es")} Una grabación en espacio aéreo restringido, con varios vuelos o con grabación en tierra se cotiza por proyecto, porque el precio depende del lugar, del trámite del espacio aéreo y de cuánta edición necesita el video. Hay dos adicionales de dron ya publicados. En un plan mensual de contenido inmobiliario, la fotografía con dron cuesta ${REAL_ESTATE_ADD_ON} en los planes Essential y Plus y viene incluida en Premium. En una grabación en yate, las tomas aéreas sobre el agua son un adicional de ${MARINE_ADD_ON}.`,
         `Si ya tienes material aéreo, solo la edición empieza en ${EDIT_FROM} por video. Cada cotización dice por escrito qué se graba, quién vuela, cuántos videos finales recibes y en qué formatos, antes de pagar un depósito.`,
       ],
     },

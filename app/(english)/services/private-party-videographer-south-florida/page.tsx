@@ -1,3 +1,4 @@
+import { CompetitorComparison } from "@/components/competitor-comparison";
 import { SubQuestions } from "@/components/sub-questions";
 import { TravelFeeNote } from "@/components/travel-fee";
 import Link from "next/link";
@@ -144,6 +145,7 @@ export default function PrivatePartyVideographerPage() {
       </section>
 <SubQuestions page="private-party-south-florida" locale="en" />
     <TravelFeeNote locale="en" />
+      <CompetitorComparison locale="en" source="private_party" groups={["celebrations"]} />
     </main>
   );
 }

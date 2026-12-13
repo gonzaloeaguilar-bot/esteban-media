@@ -60,13 +60,19 @@ export const COMPARISON_GROUPS: ComparisonGroup[] = [
   },
   {
     id: "celebrations",
-    heading: { en: "Weddings and short Reels: how do the prices compare?", es: "Bodas y Reels cortos: ¿cómo se comparan los precios?" },
+    heading: { en: "Small weddings: how do the prices compare?", es: "Bodas pequeñas: ¿cómo se comparan los precios?" },
     rows: [
       {
         service: { en: "Small wedding, up to 2 hours", es: "Boda pequeña, hasta 2 horas" },
         esteban: { amount: O.smallWedding, price: { en: usd(O.smallWedding), es: usd(O.smallWedding) }, includes: { en: "3 to 4 minute film plus one vertical Reel, Spanish or English", es: "Película de 3 a 4 minutos y un Reel vertical, en español o inglés" }, turnaround: notPublished },
         competitor: { name: "Miami Wedding Studio", amount: 650, price: { en: "$650", es: "$650" }, includes: { en: "Small wedding film, up to 2 hours", es: "Película de boda pequeña, hasta 2 horas" }, turnaround: notPublished, sourceUrl: "https://www.zola.com/wedding-vendors/wedding-videographers/miami-wedding-studio--2" },
       },
+    ],
+  },
+  {
+    id: "editing",
+    heading: { en: "Short-form editing: how do the prices compare?", es: "Edición de video corto: ¿cómo se comparan los precios?" },
+    rows: [
       {
         service: { en: "Short-form editing, per video", es: "Edición de video corto, por video" },
         esteban: { amount: SHORT_FORM.perVideoFrom, price: { en: `from ${usd(SHORT_FORM.perVideoFrom)}`, es: `desde ${usd(SHORT_FORM.perVideoFrom)}` }, includes: { en: "One edited Reel, TikTok or Short from your clips, no monthly contract", es: "Un Reel, TikTok o Short editado con tus clips, sin contrato mensual" }, turnaround: notPublished },

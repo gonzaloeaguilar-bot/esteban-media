@@ -1,3 +1,4 @@
+import { CompetitorComparison } from "@/components/competitor-comparison";
 import Link from "next/link";
 import { NeedSomeoneThisWeek } from "@/components/need-someone-this-week";
 import { FITCE_BOOKING } from "@/lib/verified-bookings";
@@ -196,6 +197,7 @@ export default function CorporateEventVideographerFortLauderdalePage() {
       />
       <EventSeasonLinks locale="en" path="/services/corporate-event-videographer-fort-lauderdale" />
       <NicheAnswers path="/services/corporate-event-videographer-fort-lauderdale" fact={String(metadata.description ?? "")} />
+      <CompetitorComparison locale="en" source="corporate_event_ftl" groups={["events"]} />
     </main>
   );
 }

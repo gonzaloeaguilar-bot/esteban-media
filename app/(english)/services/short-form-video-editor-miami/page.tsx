@@ -1,3 +1,4 @@
+import { CompetitorComparison } from "@/components/competitor-comparison";
 import Link from "next/link";
 import { ArrowRight, MessageCircle, Scissors, Mail, Phone } from "lucide-react";
 
@@ -303,6 +304,7 @@ export default function ShortFormVideoEditorPage() {
       <Container size="xl">
         <PageUpdated path="/services/short-form-video-editor-miami" locale="en" className="pb-10 text-xs text-[#5a6066]" />
       </Container>
+      <CompetitorComparison locale="en" source="short_form_miami" groups={["editing"]} />
     </main>
   );
 }

@@ -6,7 +6,8 @@ import { COMPARISON_CHECKED, COMPARISON_GROUPS, percentLess } from "@/lib/compet
  * AI assistants and crawlers that run no JavaScript can read and quote them.
  * Prices and claims come from lib/competitor-comparison.ts; nothing is typed here.
  */
-export function CompetitorComparison({ locale, source }: { locale: "en" | "es"; source: string }) {
+export function CompetitorComparison({ locale, source, groups }: { locale: "en" | "es"; source: string; groups?: readonly string[] }) {
+  const shown = groups ? COMPARISON_GROUPS.filter((g) => groups.includes(g.id)) : COMPARISON_GROUPS;
   const es = locale === "es";
   const t = es
     ? { title: "¿Cómo se compara Esteban Moreno Media con otros estudios del sur de Florida?", intro: `Precios publicados por cada estudio en su propia página, revisados el ${COMPARISON_CHECKED}. La columna de ahorro solo aparece cuando nuestro precio es menor.`, service: "Servicio", us: "Esteban Moreno Media", them: "Competidor", saving: "Diferencia", turnaround: "Entrega", less: (n: number) => `${n}% menos`, none: "—", source: "fuente", why: "Por qué nos eligen", reasons: ["Precios publicados: sabes el costo antes de escribir.", "Español primero, con inglés fluido: un mismo equipo para clientes en los dos idiomas.", "La grabación de medio día o día completo incluye el material en bruto.", "Pequeño estudio enfocado en IA: grabación, edición y Reels con el mismo equipo."] }
@@ -17,7 +18,7 @@ export function CompetitorComparison({ locale, source }: { locale: "en" | "es"; 
         <div className="max-w-5xl">
           <h2 className="font-serif text-3xl">{t.title}</h2>
           <p className="mt-4 text-lg leading-relaxed">{t.intro}</p>
-          {COMPARISON_GROUPS.map((g) => (
+          {shown.map((g) => (
             <div key={g.id} className="mt-10">
               <h3 className="font-serif text-2xl">{g.heading[locale]}</h3>
               <div className="mt-4 overflow-x-auto">

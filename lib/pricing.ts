@@ -1119,3 +1119,25 @@ export const COMPETITIVE_OFFERS = {
   boatListingPerFoot: 15,
   boatListingMinimum: 400,
 } as const;
+
+/**
+ * Standalone drone shoot tiers, owner decision 2026-12-13 ("if we don't have drone
+ * prices, put them lower than market"). Always flown by an FAA Part 107 licensed
+ * pilot partner (never Esteban); airspace authorization is the partner's. Market:
+ * Seven Mile Digital $300 / $550 / $900 (own page; may be a demo site), Dronegenuity
+ * $299 per visit, Fame drone add-on +$400 (all VERIFIED in the vault catalog).
+ * Partner cost was not known when these were set; revisit if the partner rate
+ * squeezes margin. Restricted airspace near FLL/MIA can add authorization time.
+ */
+export const DRONE_SHOOT_TIERS = {
+  starter: { price: 249, flightMinutes: 30, photos: 10, clipSeconds: "30 to 45" },
+  standard: { price: 449, flightMinutes: 60, photos: 20, clipSeconds: "60" },
+  cinematic: { price: 749, flightMinutes: 120, photos: 25, clipSeconds: "90" },
+} as const;
+
+export function droneTiersText(locale: "en" | "es"): string {
+  const t = DRONE_SHOOT_TIERS;
+  return locale === "es"
+    ? `Las grabaciones con dron por separado tienen tres niveles: Inicial ${usd(t.starter.price)} (hasta ${t.starter.flightMinutes} minutos de vuelo, ${t.starter.photos} fotos editadas y un clip de ${t.starter.clipSeconds} segundos), Estándar ${usd(t.standard.price)} (hasta 1 hora, ${t.standard.photos} fotos y un clip editado de ${t.standard.clipSeconds} segundos) y Cinemático ${usd(t.cinematic.price)} (hasta 2 horas, ${t.cinematic.photos} fotos y una edición 4K de ${t.cinematic.clipSeconds} segundos).`
+    : `Standalone drone shoots come in three tiers: Starter ${usd(t.starter.price)} (up to ${t.starter.flightMinutes} minutes of flight, ${t.starter.photos} edited photos and one ${t.starter.clipSeconds} second clip), Standard ${usd(t.standard.price)} (up to 1 hour, ${t.standard.photos} photos and one edited ${t.standard.clipSeconds} second clip) and Cinematic ${usd(t.cinematic.price)} (up to 2 hours, ${t.cinematic.photos} photos and a ${t.cinematic.clipSeconds} second 4K edit).`;
+}
