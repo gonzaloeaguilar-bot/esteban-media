@@ -1148,3 +1148,62 @@ export function droneTiersText(locale: "en" | "es"): string {
     ? `Las grabaciones con dron por separado tienen tres niveles: Inicial ${usd(t.starter.price)} (hasta ${t.starter.flightMinutes} minutos de vuelo, ${t.starter.photos} fotos editadas y un clip de ${t.starter.clipSeconds} segundos), Estándar ${usd(t.standard.price)} (hasta 1 hora, ${t.standard.photos} fotos y un clip editado de ${t.standard.clipSeconds} segundos) y Cinemático ${usd(t.cinematic.price)} (hasta 2 horas, ${t.cinematic.photos} fotos y una edición 4K de ${t.cinematic.clipSeconds} segundos).`
     : `Standalone drone shoots come in three tiers: Starter ${usd(t.starter.price)} (up to ${t.starter.flightMinutes} minutes of flight, ${t.starter.photos} edited photos and one ${t.starter.clipSeconds} second clip), Standard ${usd(t.standard.price)} (up to 1 hour, ${t.standard.photos} photos and one edited ${t.standard.clipSeconds} second clip) and Cinematic ${usd(t.cinematic.price)} (up to 2 hours, ${t.cinematic.photos} photos and a ${t.cinematic.clipSeconds} second 4K edit).`;
 }
+
+/**
+ * Same-night event content ("Contenido Instantáneo para Eventos"), owner-requested
+ * offer 2026-12-13: phone filming through the whole event, Reels edited on the spot
+ * and delivered the SAME NIGHT, plus organic behind-the-scenes clips. It complements
+ * (never replaces) a professional photographer or videographer, who delivers weeks
+ * later.
+ *
+ * PRICES ARE NOT DECIDED. The three tiers below carry placeholder figures only, set
+ * between existing offers so the owner has a starting point: the light celebration
+ * package (CELEBRATION_FILM_BUNDLES.light, 4 hours + 2 next-day Reels on a camera),
+ * the same-day highlight Reel add-on (COMPETITIVE_OFFERS.sameDayHighlightReel) and
+ * the filming half day (FILMING_RATES.halfDay). While `pricesConfirmed` is false, NO
+ * placeholder figure may render on a page, in schema or in llms.txt: every surface
+ * reads instantEventPriceText() / instantEventTierPriceText(), which return the
+ * "price on request" line. app/__tests__/same-night-event-content.test.ts fails if a
+ * placeholder figure renders. To publish: replace each placeholder with the owner's
+ * number, flip pricesConfirmed to true, delete the TODO comments.
+ */
+export const INSTANT_EVENT_CONTENT = {
+  pricesConfirmed: false as boolean,
+  tiers: {
+    esencial: {
+      hours: 3,
+      sameNightReels: 2,
+      price: 589, // TODO-PRECIO-POR-CONFIRMAR
+    },
+    completo: {
+      hours: 5,
+      sameNightReels: 4,
+      price: 949, // TODO-PRECIO-POR-CONFIRMAR
+    },
+    premium: {
+      hours: 8,
+      sameNightReels: 6,
+      price: 1390, // TODO-PRECIO-POR-CONFIRMAR
+    },
+  },
+} as const;
+
+export type InstantEventTierId = keyof typeof INSTANT_EVENT_CONTENT.tiers;
+
+const INSTANT_EVENT_PRICE_ON_REQUEST = {
+  es: "Precio por confirmar · cotiza por WhatsApp",
+  en: "Price on request · quote on WhatsApp",
+} as const;
+
+/** The price line for the whole offer: "price on request" until the owner confirms. */
+export function instantEventPriceText(locale: "en" | "es"): string {
+  if (!INSTANT_EVENT_CONTENT.pricesConfirmed) return INSTANT_EVENT_PRICE_ON_REQUEST[locale];
+  const from = usd(INSTANT_EVENT_CONTENT.tiers.esencial.price);
+  return locale === "es" ? `Desde ${from}` : `From ${from}`;
+}
+
+/** The price line for one tier: "price on request" until the owner confirms. */
+export function instantEventTierPriceText(tier: InstantEventTierId, locale: "en" | "es"): string {
+  if (!INSTANT_EVENT_CONTENT.pricesConfirmed) return INSTANT_EVENT_PRICE_ON_REQUEST[locale];
+  return usd(INSTANT_EVENT_CONTENT.tiers[tier].price);
+}
