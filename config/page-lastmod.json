@@ -917,7 +917,7 @@
  },
  "/es/precios": {
   "date": "2026-12-13",
-  "hash": "83b506e333690ccc"
+  "hash": "ac4f5c4c189a82fa"
  },
  "/es/precios/arranque": {
   "date": "2026-11-26",
@@ -1264,8 +1264,8 @@
   "hash": "637d9967af0ab12d"
  },
  "/events": {
-  "date": "2026-11-29",
-  "hash": "da097fe09c86199c"
+  "date": "2026-12-13",
+  "hash": "63e8b4a99f61a64d"
  },
  "/events/art-basel-miami-beach-video": {
   "date": "2026-11-29",
@@ -1685,7 +1685,7 @@
  },
  "/pricing": {
   "date": "2026-12-13",
-  "hash": "6d1b83e3e32c340a"
+  "hash": "0bf465ea560f7442"
  },
  "/pricing/all-in": {
   "date": "2026-09-29",

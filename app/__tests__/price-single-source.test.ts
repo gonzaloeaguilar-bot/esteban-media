@@ -37,6 +37,8 @@ const MARKET_FIGURES: Record<string, string[]> = {
   "lib/reels-price-index.ts": ["$750", "$2,000", "$2,700", "$3,500", "$300", "$800", "$20", "$16", "$14", "$200", "$500", "$1,000", "$2.5", "$2,200", "$1,800", "$75", "$450", "$990", "$5,000", "$1,200", "$250", "$3,500", "$15,000", "$10", "$60", "$100", "$15", "$29", "$50"],
   "lib/fort-lauderdale-editors-compared.ts": ["$250", "$1,200", "$100", "$1,200", "$2,500", "$75", "$450", "$2,000", "$30"],
   "components/reels-capcut-comparison.tsx": ["$15", "$35", "$25", "$150"],
+  // 2026-12-13 verified competitor prices (vault esteban-competitor-price-catalog-2026-12-13).
+  "lib/competitor-comparison.ts": ["$1,500", "$1,800", "$149", "$2,200", "$21", "$250", "$31", "$39", "$400", "$500", "$650", "$900", "$93"],
 };
 
 function walk(dir: string, out: string[] = []): string[] {
