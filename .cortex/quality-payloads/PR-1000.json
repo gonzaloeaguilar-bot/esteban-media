@@ -1,0 +1,50 @@
+{
+  "project": "esteban-media",
+  "target_type": "pr",
+  "target_id": "PR-1000",
+  "status": "review_pending",
+  "evidence": {
+    "obsidian_context": "Daily demand wave 2026-12-13 (window 2026-11-13..2026-12-10, 25 clicks, 1,991 impressions, pos 15.9). Top content_depth candidate in candidates-2026-12-13.json is /portfolio/gains-from-geebs-shorts (136 impressions, 0 clicks, pos 13.53). PortfolioWatchPage already rendered visible copy.depth.faqs via RailFaq in EN and ES, but buildPortfolioWatchSchema omitted FAQPage JSON-LD.",
+    "project_routing": "Repo gonzaloeaguilar-bot/esteban-media, worktree .worktrees/demand-wave-20261213, branch feat/demand-wave-20261213, move class content_depth_faq_schema. CTO decision record 20261213T055638Z-cto-seo-lead-esteban-media-1797141399832242000-10716-ea94e3db02cce152.json.",
+    "hard_stops_checked": "Checked and clear. Zero new URLs, zero sitemap/redirect/noindex changes, zero invented claims/prices/stats/testimonials/guarantees, no street address, no drone/Part 107 claims, no aggregateRating. Full EN/ES parity via shared PortfolioWatchPage + buildPortfolioWatchSchema.",
+    "verification": "pnpm lint exit 0, pnpm typecheck exit 0, pnpm test 273 files / 4,595 tests passed (including new app/__tests__/portfolio-watch-faq-schema.test.ts), git diff --check clean.",
+    "reviewer_ensemble": {
+      "builder": {
+        "status": "ok",
+        "note": "Wired optional faqs into buildPortfolioWatchSchema and passed copy.depth?.faqs from PortfolioWatchPage; added regression test app/__tests__/portfolio-watch-faq-schema.test.ts and updated app/__tests__/portfolio-watch-pages.test.ts."
+      },
+      "skeptic": {
+        "status": "ok",
+        "note": "Deterministic checks: 0 new URLs, 0 new copy claims (FAQPage mirrors existing visible copy.depth.faqs verbatim), EN/ES parity verified across all 22 live portfolio watch items, full 273-file / 4,595-test suite green."
+      },
+      "taste": {
+        "status": "ok",
+        "note": "No visual/UI regression; structured data matches visible RailFaq content 1:1 on both EN and ES routes."
+      }
+    },
+    "reviewer_disagreement_reviewed": "No disagreement. Only structural check was updating app/__tests__/portfolio-watch-pages.test.ts to expect FAQPage in @graph when copy.depth.faqs is non-empty, which was verified against all 22 portfolio watch items in both locales.",
+    "winner_rationale": "Chosen move: emit FAQPage JSON-LD in buildPortfolioWatchSchema for portfolio watch pages with visible copy.depth.faqs, targeting /portfolio/gains-from-geebs-shorts (#1 content_depth candidate at 136 impr, pos 13.53) and fixing the systemic schema gap across both EN and ES with zero URL expansion.",
+    "tests_or_validation": "pnpm lint exit 0; pnpm typecheck exit 0; pnpm test 273 files / 4,595 tests passed; git diff --check clean.",
+    "debt_delta": "Net negative debt: closes schema/visible-FAQ parity gap in buildPortfolioWatchSchema and adds regression coverage in app/__tests__/portfolio-watch-faq-schema.test.ts.",
+    "obsidian_handoff": "Updated /Users/gonzalo/obsidian-wiki/client-esteban-media/wiki/esteban-media-hot.md with PR #1000, branch feat/demand-wave-20261213, commit SHA, move class, and evidence line."
+  },
+  "reviewer_ensemble": {
+    "builder": {
+      "status": "ok",
+      "note": "Wired optional faqs into buildPortfolioWatchSchema and passed copy.depth?.faqs from PortfolioWatchPage; added regression test app/__tests__/portfolio-watch-faq-schema.test.ts and updated app/__tests__/portfolio-watch-pages.test.ts."
+    },
+    "skeptic": {
+      "status": "ok",
+      "note": "Deterministic checks: 0 new URLs, 0 new copy claims (FAQPage mirrors existing visible copy.depth.faqs verbatim), EN/ES parity verified across all 22 live portfolio watch items, full 273-file / 4,595-test suite green."
+    },
+    "taste": {
+      "status": "ok",
+      "note": "No visual/UI regression; structured data matches visible RailFaq content 1:1 on both EN and ES routes."
+    }
+  },
+  "winner_rationale": "Chosen move: emit FAQPage JSON-LD in buildPortfolioWatchSchema for portfolio watch pages with visible copy.depth.faqs, targeting /portfolio/gains-from-geebs-shorts (#1 content_depth candidate at 136 impr, pos 13.53) and fixing the systemic schema gap across both EN and ES with zero URL expansion.",
+  "reviewer_disagreement_reviewed": "No disagreement. Only structural check was updating app/__tests__/portfolio-watch-pages.test.ts to expect FAQPage in @graph when copy.depth.faqs is non-empty, which was verified against all 22 portfolio watch items in both locales.",
+  "tests_or_validation": "pnpm lint exit 0; pnpm typecheck exit 0; pnpm test 273 files / 4,595 tests passed; git diff --check clean.",
+  "debt_delta": "Net negative debt: closes schema/visible-FAQ parity gap in buildPortfolioWatchSchema and adds regression coverage in app/__tests__/portfolio-watch-faq-schema.test.ts.",
+  "obsidian_handoff": "Updated /Users/gonzalo/obsidian-wiki/client-esteban-media/wiki/esteban-media-hot.md with PR #1000, branch feat/demand-wave-20261213, commit SHA, move class, and evidence line."
+}

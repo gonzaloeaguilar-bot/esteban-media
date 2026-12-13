@@ -47,6 +47,10 @@ interface PortfolioWatchSchemaOptions
     name: string;
     path: string;
   }[];
+  faqs?: readonly {
+    question: string;
+    answer: string;
+  }[];
 }
 
 export function buildPortfolioCollectionSchema({
@@ -106,6 +110,7 @@ export function buildPortfolioWatchSchema({
   companionVideos = [],
   location,
   breadcrumbs,
+  faqs = [],
 }: PortfolioWatchSchemaOptions) {
   const pageUrl = absoluteUrl(path);
   const videoIdUrl = `${pageUrl}#video`;
@@ -167,6 +172,25 @@ export function buildPortfolioWatchSchema({
           item: absoluteUrl(breadcrumb.path),
         })),
       },
+      ...(faqs.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              "@id": `${pageUrl}#faq`,
+              url: pageUrl,
+              inLanguage: locale,
+              isPartOf: { "@id": `${pageUrl}#webpage` },
+              mainEntity: faqs.map((faq) => ({
+                "@type": "Question",
+                name: faq.question,
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: faq.answer,
+                },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 }
