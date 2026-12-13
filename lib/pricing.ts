@@ -499,12 +499,13 @@ export const DICTATED_PRICES_2026_12_03 = {
 
 /** Private celebration price answer (private-party pages, EN and ES). */
 export function celebrationPriceText(locale: "en" | "es"): string {
+  const LIGHT = usd(CELEBRATION_FILM_BUNDLES.light);
   const half = usd(CELEBRATION_FILM_BUNDLES.halfDay);
   const full = usd(CELEBRATION_FILM_BUNDLES.fullDay);
   const two = usd(CELEBRATION_FILM_BUNDLES.twoPersonFullDay);
   return locale === "es"
-    ? `Una celebración privada se cotiza como una película terminada, no por hora: el medio día parte desde ${half}, el día completo desde ${full} y el día completo con dos personas de equipo desde ${two}. Incluye la consulta, la cobertura y una película resumen editada; el traslado y cualquier entregable adicional se confirman por escrito antes de reservar.`
-    : `A private celebration is quoted as a finished film, not by the hour: a half day starts from ${half}, a full day from ${full}, and a full day with a two-person crew from ${two}. That covers the consultation, the coverage and an edited highlight film; travel and any additional deliverables are confirmed in writing before booking.`;
+    ? `Para una celebración privada, un paquete ligero parte desde ${LIGHT} (hasta 4 horas de grabación y un Reel de momentos destacados editado, con música y subtítulos). Una película terminada se cotiza por cobertura, no por hora: el medio día parte desde ${half}, el día completo desde ${full} y el día completo con dos personas de equipo desde ${two}. Incluye la consulta, la cobertura y una película resumen editada; el traslado y cualquier entregable adicional se confirman por escrito antes de reservar.`
+    : `For a private celebration, a light package starts at ${LIGHT} (up to 4 hours of filming and one edited highlight Reel with music and captions). A finished film is quoted by coverage, not by the hour: a half day starts from ${half}, a full day from ${full}, and a full day with a two-person crew from ${two}. That covers the consultation, the coverage and an edited highlight film; travel and any additional deliverables are confirmed in writing before booking.`;
 }
 
 /** Answer-first price lines for the three growth-system pages that showed no price. */
@@ -647,6 +648,13 @@ export const TURNKEY_PRODUCTION_BUNDLES = {
  * sit in the competitive South Florida finished-event market, not below it.
  */
 export const CELEBRATION_FILM_BUNDLES = {
+  // Owner decision 2026-12-13: a light entry package so the
+  // celebration line can say "from $599". It is the $500 filming half day plus one
+  // edited highlight Reel (editing starts at $100): up to 4 hours of filming and one
+  // vertical highlight Reel with music and captions. Competitor shown next to Esteban
+  // by ChatGPT for "birthday party videographer fort lauderdale" quotes from $699.
+  light: 599,
+  lightHours: 4,
   halfDay: 1200,
   fullDay: 2800,
   twoPersonFullDay: 4000,

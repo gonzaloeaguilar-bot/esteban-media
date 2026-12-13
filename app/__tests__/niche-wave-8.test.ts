@@ -70,6 +70,7 @@ const publishedFigures = () => {
   out.add(usd(SHORT_FORM.perVideoFrom));
   for (const o of SHORT_FORM.weekly) out.add(usd(o.pricePerWeek));
   out.add(usd(CELEBRATION_FILM_BUNDLES.halfDay));
+  out.add(usd(CELEBRATION_FILM_BUNDLES.light));
   return out;
 };
 
