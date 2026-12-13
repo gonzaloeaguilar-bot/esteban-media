@@ -3143,7 +3143,8 @@ export const spanishNichePages: SpanishNichePage[] = [
   {
     slug: "videografo-para-eventos-corporativos-fort-lauderdale",
     title: "Videógrafo para eventos corporativos en Fort Lauderdale",
-    metadataTitle: "Video para Eventos en Florida",
+    // 2026-12-13 gap #11: "Video para Eventos en Florida" moved to /es/eventos, the one owner of that phrase.
+    metadataTitle: "Eventos Corporativos Fort Lauderdale",
     description:
       `Grabación y edición de video para eventos corporativos, conferencias y exposiciones en Fort Lauderdale y Broward. Equipo bilingüe en español e inglés, y los archivos originales pueden irse contigo el mismo día en un disco por ${usd(ON_SITE_ADD_ONS.rapidSsdDelivery)}, gratis si traes el tuyo.`,
     metaDescription: "Grabación y edición de video para eventos corporativos, conferencias y exposiciones en Fort Lauderdale y Broward.",
@@ -10396,6 +10397,12 @@ const CENTRAL_FLORIDA_GUIDE_EN = "/guides/central-florida-footage-editing";
 const CENTRAL_FLORIDA_GUIDE_ES = "/es/guias/edicion-remota-central-florida";
 languageAlternatesRaw[CENTRAL_FLORIDA_GUIDE_EN] = { "en-US": CENTRAL_FLORIDA_GUIDE_EN, "es-US": CENTRAL_FLORIDA_GUIDE_ES, "x-default": CENTRAL_FLORIDA_GUIDE_EN };
 languageAlternatesRaw[CENTRAL_FLORIDA_GUIDE_ES] = { "en-US": CENTRAL_FLORIDA_GUIDE_EN, "es-US": CENTRAL_FLORIDA_GUIDE_ES, "x-default": CENTRAL_FLORIDA_GUIDE_EN };
+
+// Hialeah quinceañera + small-business pair (2026-12-13, gap #49).
+const HIALEAH_CITY_EN = "/services/quinceanera-and-small-business-video-hialeah";
+const HIALEAH_CITY_ES = "/es/video-para-quinceaneras-y-negocios-hialeah";
+languageAlternatesRaw[HIALEAH_CITY_EN] = { "en-US": HIALEAH_CITY_EN, "es-US": HIALEAH_CITY_ES, "x-default": HIALEAH_CITY_EN };
+languageAlternatesRaw[HIALEAH_CITY_ES] = { "en-US": HIALEAH_CITY_EN, "es-US": HIALEAH_CITY_ES, "x-default": HIALEAH_CITY_EN };
 
 // Videographer price guide pair (2026-12-09): English guide paired with the existing Spanish page.
 const VIDEOGRAPHER_COST_GUIDE_EN = "/guides/how-much-does-a-videographer-cost-in-miami";
