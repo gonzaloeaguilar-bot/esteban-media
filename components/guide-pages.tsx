@@ -45,6 +45,13 @@ import { absoluteUrl } from "@/lib/site";
 import { estebanPriceRows, marketPriceRows, priceIndexAnswer, REELS_PRICE_INDEX_CHECKED_ON } from "@/lib/reels-price-index";
 import RailTable from "@/vendor/rail-kit/RailTable";
 import { FortLauderdaleEditorsTable } from "@/components/fort-lauderdale-editors-table";
+import {
+  FILMING_RATES,
+  PACKAGE_PRICES,
+  PRICING_BANDS,
+  SHORT_FORM,
+  usd,
+} from "@/lib/pricing";
 
 
 const RELATED_GUIDE_COUNT = 6;
@@ -853,6 +860,7 @@ export function GuideDetailPage({ guide }: { guide: Guide }) {
 
             {guide.priceIndex ? <ReelsPriceIndex locale={locale} /> : null}
             {guide.editorsComparison ? <FortLauderdaleEditorsTable locale={locale} /> : null}
+            {guide.id === "corporate-video-cost-guide" ? <MiamiCorporateCostTable locale={locale} /> : null}
 
             {guide.faqs?.length ? (
               <section id="faq" className="scroll-mt-24" aria-labelledby="faq-heading">
@@ -1056,6 +1064,176 @@ function ReelsPriceIndex({ locale }: { locale: GuideLocale }) {
   );
 }
 
+
+function MiamiCorporateCostTable({ locale }: { locale: GuideLocale }) {
+  const es = locale === "es";
+  const localPresence = PACKAGE_PRICES["presencia-local"];
+  const localPresencePrice =
+    localPresence.kind === "from" ? usd(localPresence.amount) : "";
+  const corporateBand = `${usd(PRICING_BANDS.corporate.baseMin)}–${usd(PRICING_BANDS.corporate.baseMax)}`;
+  const corporateMarket = `${usd(PRICING_BANDS.corporate.marketMin)}–${usd(PRICING_BANDS.corporate.marketMax)}`;
+
+  const rows = es
+    ? [
+        {
+          id: "short-form",
+          name: "Edición de video corto (Arranque)",
+          cells: {
+            price: `Desde ${usd(SHORT_FORM.perVideoFrom)} / video`,
+            included: "Edición de clips entregados por el cliente para Reels, TikTok o Shorts",
+            fit: "Equipos que ya graban con teléfono o cámara",
+          },
+        },
+        {
+          id: "corporate-edit",
+          name: "Edición corporativa o explicativa",
+          cells: {
+            price: corporateBand,
+            included: "Narrativa, limpieza de audio, color y subtítulos sobre material existente",
+            fit: "Entrevistas, presentaciones de empresa y videos de servicio",
+          },
+        },
+        {
+          id: "half-day-filming",
+          name: "Grabación en locación (media jornada)",
+          cells: {
+            price: `${usd(FILMING_RATES.halfDay)} (hasta ${FILMING_RATES.halfDayHours} h)`,
+            included: "Captura de video y sonido en locación; la edición se cotiza aparte",
+            fit: "Entrevistas o B-roll en una sola locación en Miami-Dade o Broward",
+          },
+        },
+        {
+          id: "full-day-filming",
+          name: "Grabación en locación (jornada completa)",
+          cells: {
+            price: `${usd(FILMING_RATES.fullDay)} (hasta ${FILMING_RATES.fullDayHours} h; +${usd(FILMING_RATES.extraHour)}/h extra)`,
+            included: "Cobertura extendida en locación; la edición se cotiza aparte",
+            fit: "Jornadas con varias personas, recorridos o cobertura de todo el día",
+          },
+        },
+        {
+          id: "local-presence",
+          name: "Paquete mensual Presencia Local",
+          cells: {
+            price: localPresencePrice ? `Desde ${localPresencePrice} / mes` : "Cotización escrita",
+            included: "Planificación, grabación en locación y edición mensual para un negocio",
+            fit: "Negocios en Miami o Fort Lauderdale con contenido constante",
+          },
+        },
+      ]
+    : [
+        {
+          id: "short-form",
+          name: "Short-form social edit (Starter)",
+          cells: {
+            price: `From ${usd(SHORT_FORM.perVideoFrom)} / video`,
+            included: "Editing of client-supplied clips for Reels, TikTok, or Shorts",
+            fit: "Teams that already have usable phone or camera footage",
+          },
+        },
+        {
+          id: "corporate-edit",
+          name: "Corporate or explainer edit",
+          cells: {
+            price: corporateBand,
+            included: "Story edit, audio cleanup, color, and captions from supplied footage",
+            fit: "Interviews, company overviews, and service explainers",
+          },
+        },
+        {
+          id: "half-day-filming",
+          name: "Half-day on-location filming",
+          cells: {
+            price: `${usd(FILMING_RATES.halfDay)} (up to ${FILMING_RATES.halfDayHours} hrs)`,
+            included: "On-location camera and audio capture; editing priced separately",
+            fit: "Single-location interviews or B-roll in Miami-Dade or Broward",
+          },
+        },
+        {
+          id: "full-day-filming",
+          name: "Full-day on-location filming",
+          cells: {
+            price: `${usd(FILMING_RATES.fullDay)} (up to ${FILMING_RATES.fullDayHours} hrs; +${usd(FILMING_RATES.extraHour)}/extra hr)`,
+            included: "Extended on-location capture; editing priced separately",
+            fit: "Multi-person shoots, office tours, or full-day coverage",
+          },
+        },
+        {
+          id: "local-presence",
+          name: "Local Presence monthly package",
+          cells: {
+            price: localPresencePrice ? `From ${localPresencePrice} / month` : "Written quote",
+            included: "Monthly planning, on-location filming, and editing for one business",
+            fit: "Miami or Fort Lauderdale businesses publishing recurring video",
+          },
+        },
+      ];
+
+  return (
+    <section
+      id="miami-corporate-cost-breakdown"
+      data-section="miami_corporate_cost_breakdown"
+      className="scroll-mt-24"
+    >
+      <h2 className="font-serif text-4xl leading-tight sm:text-5xl">
+        {es
+          ? "Desglose de costos de producción de video corporativo en Miami"
+          : "Miami corporate video production cost breakdown"}
+      </h2>
+      <p className="mt-4 text-base leading-8 text-[#252a2d] sm:text-lg">
+        {es
+          ? "Compara las tarifas iniciales publicadas y los rangos indicativos de Esteban Moreno Media antes de pedir una cotización por escrito línea por línea. La grabación y la edición se separan para que pagues solo por el alcance que tu proyecto necesita."
+          : "Compare published starting rates and indicative bands from Esteban Moreno Media before requesting a line-by-line written quote. Filming and editing are separated so you only pay for the scope your project needs."}
+      </p>
+      <div className="mt-6 overflow-x-auto">
+        <RailTable
+          source="miami_corporate_cost_breakdown"
+          label={
+            es
+              ? "Tabla de costos de producción de video corporativo en Miami"
+              : "Miami corporate video production cost breakdown table"
+          }
+          nameLabel={es ? "Alcance" : "Scope"}
+          className="[--rail-table-cell-padding:10px_8px] [&_td]:align-top [&_tbody_th]:align-top [&_thead_th]:whitespace-normal"
+          columns={[
+            { id: "price", label: es ? "Tarifa publicada" : "Published rate" },
+            { id: "included", label: es ? "Qué incluye" : "What it covers" },
+            { id: "fit", label: es ? "Cuándo conviene" : "Best fit" },
+          ]}
+          rows={rows}
+        />
+      </div>
+      <details className="mt-6 rounded-xl border border-[#ddd4c8] bg-[#fbf6ef] p-5">
+        <summary className="cursor-pointer font-medium text-[#252a2d]">
+          {es
+            ? "Cómo comparar esta tabla con una productora de equipo completo en Miami"
+            : "How to compare this table with a full-crew Miami production agency"}
+        </summary>
+        <p className="mt-3 text-sm leading-7 text-[#3f4548]">
+          {es
+            ? `El rango corporativo de Esteban (${corporateBand}) refleja un modelo independiente enfocado en edición, comparado frente a un rango de mercado de ${corporateMarket} para un proyecto mediano o explicativo. Las productoras con director, productor y varios operadores cotizan otra estructura; separa siempre horas de grabación, piezas finales y rondas de cambios para comparar en igualdad de condiciones.`
+            : `Esteban's corporate band (${corporateBand}) reflects an editing-led freelancer model checked against a published market range of ${corporateMarket} for a medium or explainer project. Full-crew agencies with a director, producer, and multiple operators price a different structure; always separate filming hours, finished deliverables, and revision rounds to compare quotes fairly.`}
+        </p>
+      </details>
+      <div className="mt-6 flex flex-wrap gap-4 text-sm font-medium">
+        <Link
+          href={es ? "/es/precios" : "/pricing"}
+          data-cta="miami_cost_table_pricing"
+          className="text-[#9f3c27] underline underline-offset-4"
+        >
+          {es ? "Ver todos los precios publicados" : "See all published pricing"}
+        </Link>
+        <Link
+          href={es ? "/es/contacto" : "/contact"}
+          data-cta="miami_cost_table_quote"
+          className="text-[#9f3c27] underline underline-offset-4"
+        >
+          {es ? "Pedir una cotización por escrito" : "Request a written quote"}
+        </Link>
+      </div>
+    </section>
+  );
+}
 
 function CaptionGuideStickyCta({ locale }: { locale: GuideLocale }) {
   const isEs = locale === "es";
