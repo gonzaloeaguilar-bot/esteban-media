@@ -1,4 +1,5 @@
 import React from "react";
+import { answerFirstLead } from "@/lib/answer-first-leads";
 import Link from "next/link";
 import {
   Anchor,
@@ -107,7 +108,7 @@ export default function YachtCharterVideoProductionFortLauderdalePage() {
                 Yacht Charter Video Production and Marine Editing in Fort Lauderdale.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                Charter films, dockside capture, and booking Reels for Fort Lauderdale yacht brokers and captains. Remote editing from {usd(SHORT_FORM.perVideoFrom)} per video, half-day shoots from {usd(YACHT_PRODUCTION.halfDaySolo)} raw or {usd(TURNKEY_PRODUCTION_BUNDLES.yachtHalfDay)} turnkey, with captions in English and Spanish.
+                {answerFirstLead("/services/yacht-charter-video-production-fort-lauderdale")}
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link

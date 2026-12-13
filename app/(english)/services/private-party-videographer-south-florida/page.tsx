@@ -1,4 +1,5 @@
 import { CompetitorComparison } from "@/components/competitor-comparison";
+import { answerFirstLead } from "@/lib/answer-first-leads";
 import { SubQuestions } from "@/components/sub-questions";
 import { TravelFeeNote } from "@/components/travel-fee";
 import Link from "next/link";
@@ -83,6 +84,9 @@ export default function PrivatePartyVideographerPage() {
               <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#5a6066]">South Florida private celebrations</p>
               <h1 className="mt-4 max-w-4xl font-serif em-display">Video for the party you want to remember.</h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
+                {answerFirstLead(path)}
+              </p>
+              <p className="mt-4 max-w-2xl text-base leading-7 text-[#252a2d]">
                 From birthdays and quinceañeras to graduations, baby showers, family reunions, proposals, holiday parties and despedidas: share the date and the moments that matter, then choose editing from your footage, on-location filming, or both in a written quote.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">

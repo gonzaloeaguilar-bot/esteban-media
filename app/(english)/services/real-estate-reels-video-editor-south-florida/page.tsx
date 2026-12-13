@@ -3,6 +3,7 @@ import { GeoServicePage, type GeoServicePageContent } from "@/components/geo-ser
 import { RealEstateReels } from "@/components/real-estate-reels";
 import { CaseStudyRail } from "@/components/case-study-rail";
 import { buildPageMetadata } from "@/lib/site-metadata";
+import { answerFirstLead } from "@/lib/answer-first-leads";
 
 const content: GeoServicePageContent = {
   path: "/services/real-estate-reels-video-editor-south-florida",
@@ -10,6 +11,7 @@ const content: GeoServicePageContent = {
   title: "Real estate Reels editor for South Florida listings, agents, and property brands.",
   description:
     "Editing for property walkthroughs, listing Reels, agent clips, drone footage, and short videos for Miami, Fort Lauderdale, Palm Beach, and remote real estate teams.",
+  lead: answerFirstLead("/services/real-estate-reels-video-editor-south-florida"),
   locationLabel: "South Florida / Remote",
   proofTitle: "Property footage needs clarity",
   proofText:

@@ -13,7 +13,8 @@ describe("GEO citation-gap repair", () => {
   it("renders the Miami restaurant-videographer answer in the H1 and its metadata/schema", () => {
     const markup = renderToStaticMarkup(React.createElement(RestaurantPromoPage));
     expect(markup).toContain("Restaurant Videographer &amp; Promo Video Editing in Miami.");
-    expect(markup).toContain("A Miami restaurant videographer for promo edits");
+    // 2026-12-13: the hero now opens with the answer-first lead (lib/answer-first-leads.ts).
+    expect(markup).toContain("films and edits restaurant video for Miami");
     expect(markup).toContain("Miami restaurant videographer and promo video editing");
     expect(restaurantMetadata.description).toContain("Miami restaurant videographer");
   });

@@ -37,6 +37,8 @@ export type GeoServicePageContent = {
   eyebrow: string;
   title: string;
   description: string;
+  /** Optional answer-first hero paragraph (2026-12-13); falls back to description. */
+  lead?: string;
   locationLabel: string;
   proofTitle: string;
   proofText: string;
@@ -201,7 +203,7 @@ export function GeoServicePage({
                 {content.title}
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                {content.description}
+                {content.lead ?? content.description}
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link

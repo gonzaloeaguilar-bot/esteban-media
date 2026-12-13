@@ -4,6 +4,8 @@ import { PageUpdated } from "@/components/page-updated";
 
 import { Container } from "@/components/ui/container";
 import { REAL_ESTATE_MEDIA } from "@/lib/services-config";
+import { REAL_ESTATE_PLANS } from "@/lib/pricing";
+import { REAL_ESTATE_WEEKS_PER_MONTH, realEstatePerPost, realEstatePlanName } from "@/lib/real-estate-plans";
 import { whatsappHref } from "@/lib/packages";
 import { site } from "@/lib/site";
 
@@ -139,6 +141,45 @@ export function RealEstatePricing({ locale }: { locale: Locale }) {
               />
             ))}
           </ul>
+        </section>
+
+        {/* 2026-12-13 (gap #23): per-post math of the monthly plans, computed from REAL_ESTATE_PLANS. */}
+        <section className="mt-12 max-w-3xl" data-section="re_monthly_per_reel">
+          <h2 className="font-serif text-3xl">{es ? "Planes mensuales: ¿cuánto sale cada publicación o Reel?" : "Monthly plans: what does each post or Reel cost?"}</h2>
+          <p className="mt-3 leading-7 text-[#252a2d]">
+            {es
+              ? `Cada plan mensual incluye las sesiones de tus propiedades y la gestión de Instagram y TikTok. Dividido entre las publicaciones o Reels que publica, contando ${REAL_ESTATE_WEEKS_PER_MONTH} semanas al mes:`
+              : `Each monthly plan includes your property shoots and Instagram and TikTok management. Divided by the posts or Reels it publishes, counting ${REAL_ESTATE_WEEKS_PER_MONTH} weeks a month:`}
+          </p>
+          <div className="mt-4 overflow-x-auto">
+            <table className="w-full min-w-[32rem] border-collapse text-left text-sm">
+              <caption className="sr-only">{es ? "Costo por publicación de los planes mensuales" : "Per-post cost of the monthly plans"}</caption>
+              <thead>
+                <tr className="border-b border-[#ddd4c8]">
+                  <th scope="col" className="py-2 pr-4">{es ? "Plan" : "Plan"}</th>
+                  <th scope="col" className="py-2 pr-4">{es ? "Al mes" : "Per month"}</th>
+                  <th scope="col" className="py-2 pr-4">{es ? "Publicaciones o Reels al mes" : "Posts or Reels a month"}</th>
+                  <th scope="col" className="py-2 pr-4">{es ? "Por publicación o Reel" : "Per post or Reel"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {REAL_ESTATE_PLANS.map((plan) => {
+                  const per = realEstatePerPost(plan);
+                  const range = (a: number, b: number, f: (n: number) => string) => (a === b ? f(a) : `${f(a)} ${es ? "a" : "to"} ${f(b)}`);
+                  return (
+                    <tr key={plan.id} className="border-b border-[#eee7dd]">
+                      <th scope="row" className="py-3 pr-4 font-medium">
+                        {realEstatePlanName(plan.id)} ({plan.properties} {es ? (plan.properties === 1 ? "propiedad" : "propiedades") : plan.properties === 1 ? "property" : "properties"})
+                      </th>
+                      <td className="py-3 pr-4">{usd(plan.price)}</td>
+                      <td className="py-3 pr-4">{range(per.postsMin, per.postsMax, String)}</td>
+                      <td className="py-3 pr-4 font-medium">{range(per.min, per.max, usd)}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <div className="mt-12 max-w-3xl rounded-lg bg-[#101214] p-6 text-[#f6f1ea] sm:p-8">

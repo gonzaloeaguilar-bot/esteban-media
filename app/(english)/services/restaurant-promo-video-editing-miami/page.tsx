@@ -1,4 +1,5 @@
 import { SubQuestions } from "@/components/sub-questions";
+import { answerFirstLead } from "@/lib/answer-first-leads";
 import React from "react";
 import Link from "next/link";
 import {
@@ -17,10 +18,9 @@ import {
 import { Container } from "@/components/ui/container";
 import { ServiceInquiryRail, buildServicePageNodes } from "@/components/service-depth";
 import { buildPageMetadata } from "@/lib/site-metadata";
-import { RESTAURANT_PROMO, SHORT_FORM, usd } from "@/lib/pricing";
+import { RESTAURANT_PROMO, usd } from "@/lib/pricing";
 
 const restaurantFrom = usd(RESTAURANT_PROMO.from);
-const singleReelFrom = usd(SHORT_FORM.perVideoFrom);
 import { absoluteUrl, site } from "@/lib/site";
 import { EventSeasonLinks } from "@/components/event-content-page";
 import { NicheAnswers } from "@/components/niche-answers";
@@ -186,12 +186,7 @@ export default function RestaurantPromoVideoEditingMiamiPage() {
                 Restaurant Videographer &amp; Promo Video Editing in Miami.
               </h1>
               <p className="mt-3 max-w-2xl text-lg leading-7 text-[#252a2d] sm:mt-6 sm:leading-8">
-                A Miami restaurant videographer for promo edits from your restaurant footage, with new filming scoped separately.
-              </p>
-              <p className="mt-3 text-base font-medium text-[#9f3c27] sm:mt-4">
-                A restaurant promo project, scoped and quoted for your venue from your
-                footage, starts at {restaurantFrom}. Just one Reel edited from your own
-                clips? That is {singleReelFrom} per video (Starter).
+                {answerFirstLead("/services/restaurant-promo-video-editing-miami")}
               </p>
               <div className="mt-3 flex flex-wrap gap-3 sm:mt-8">
                 <Link

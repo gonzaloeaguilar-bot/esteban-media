@@ -1,3 +1,4 @@
+import { COMPARISON_CHECKED, COMPARISON_GROUPS } from "@/lib/competitor-comparison";
 import { CREW_RECORDING_RATES, FILMING_RATES, SHORT_FORM, TRAVEL_FEE_SCHEDULE, usd } from "@/lib/pricing";
 
 /**
@@ -29,6 +30,24 @@ const FULL = usd(FILMING_RATES.fullDay);
 const EXTRA = usd(FILMING_RATES.extraHour);
 const EDIT = usd(SHORT_FORM.perVideoFrom);
 const [T0, T1, T2, T3] = TRAVEL_FEE_SCHEDULE.tiers;
+
+// 2026-12-13 (gap #17): the dated price check reuses the verified comparison
+// rows (lib/competitor-comparison.ts); no competitor figure is retyped here.
+const CMP = COMPARISON_GROUPS.flatMap((g) => g.rows);
+const cmp = (name: string, service: string) => {
+  const row = CMP.find((r) => r.competitor.name.startsWith(name) && r.service.en.startsWith(service));
+  if (!row) throw new Error(`Comparison row missing: ${name} / ${service}`);
+  return row;
+};
+const FAME_HALF = cmp("Fame", "Half-day event");
+const BEVERLY_HALF = cmp("Beverly Boy", "Half-day brand");
+
+export const VIDEOGRAPHER_COST_CHECKED = COMPARISON_CHECKED;
+/** Heading of the dated comparison block rendered under the price-check section. */
+export const VIDEOGRAPHER_COST_CHECK_HEADING = {
+  en: `South Florida prices, checked ${COMPARISON_CHECKED}`,
+  es: `Precios en el sur de la Florida, revisados el ${COMPARISON_CHECKED}`,
+} as const;
 
 export const VIDEOGRAPHER_COST_TITLE = "How Much Does a Videographer Cost in Miami and South Florida?";
 export const VIDEOGRAPHER_COST_DESCRIPTION = `A videographer in Miami and South Florida costs ${HALF} for a half day of up to ${FILMING_RATES.halfDayHours} hours and ${FULL} for a full day of up to ${FILMING_RATES.fullDayHours} hours with Esteban Moreno Media; editing is separate.`;
@@ -72,7 +91,7 @@ export type VideographerCostSection = {
   question: string;
   /** 100-180 words; the first sentence answers the question. */
   answer: string;
-  table?: "day-rate" | "market";
+  table?: "day-rate" | "market" | "price-check";
 };
 
 export const VIDEOGRAPHER_COST_SECTIONS: VideographerCostSection[] = [
@@ -87,6 +106,12 @@ export const VIDEOGRAPHER_COST_SECTIONS: VideographerCostSection[] = [
     question: "What do other South Florida videographers charge?",
     answer: `Other studios publish wider ranges than a single rate, and the table below quotes two of them exactly as their own pages state them. Lars Miller Media lists a half-day shoot at $750 to $2,000 and a full-day shoot at $1,500 to $4,000+, and says most professional videographers in South Florida charge between $100 and $250 per hour, usually with a two-hour minimum. Osiris Photo and Film gives a planning range of $500 to $1,500 or more for up to four hours of filming labor and $800 to $2,500 or more for a full day. The two sources define a day differently, and neither is a quote for your project. Compare the same job: hours on location, what the camera kit includes, whether an edit is part of the price, and what travel adds.`,
     table: "market",
+  },
+  {
+    id: "price-check",
+    question: `How do South Florida videographer prices compare, checked ${COMPARISON_CHECKED}?`,
+    answer: `Esteban Moreno Media films a half day for ${HALF} and a full day for ${FULL}, and two other South Florida studios publish their half-day prices on their own pages, checked ${COMPARISON_CHECKED}. Fame lists a half-day Miami event crew at ${FAME_HALF.competitor.price.en}, and Beverly Boy Productions lists a half-day Miami brand or interview shoot at ${BEVERLY_HALF.competitor.price.en}. The table below shows each figure next to ours, with what it includes and a link to the page it was read on. The difference column is computed from the two published figures and only shows a saving when our price is lower, so a later price change cannot leave a false claim here. These are published starting prices, not quotes: compare the hours on location, the crew, whether the raw footage or an edit is included, and what travel adds before you choose.`,
+    table: "price-check",
   },
   {
     id: "travel",

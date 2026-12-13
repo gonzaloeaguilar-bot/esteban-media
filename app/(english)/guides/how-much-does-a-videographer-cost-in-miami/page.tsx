@@ -1,10 +1,12 @@
 import Link from "next/link";
 
+import { CompetitorComparison } from "@/components/competitor-comparison";
 import { Container } from "@/components/ui/container";
 import { PageUpdated } from "@/components/page-updated";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl } from "@/lib/site";
 import {
+  VIDEOGRAPHER_COST_CHECK_HEADING,
   VIDEOGRAPHER_COST_DESCRIPTION,
   VIDEOGRAPHER_COST_LEAD,
   VIDEOGRAPHER_COST_MARKET_TABLE,
@@ -128,6 +130,11 @@ export default function VideographerCostGuidePage() {
                 <h2 className="font-serif text-2xl leading-tight sm:text-3xl">{s.question}</h2>
                 <p className="mt-3 text-base leading-8 text-[#252a2d]">{s.answer}</p>
                 {s.table === "day-rate" ? <Table {...VIDEOGRAPHER_COST_TABLE} head={VIDEOGRAPHER_COST_TABLE.head} rows={VIDEOGRAPHER_COST_TABLE.rows} /> : null}
+                {s.table === "price-check" ? (
+                  <div className="-mx-4 mt-5 sm:mx-0">
+                    <CompetitorComparison locale="en" source="videographer_cost_guide" groups={["events", "editing"]} heading={VIDEOGRAPHER_COST_CHECK_HEADING.en} />
+                  </div>
+                ) : null}
                 {s.table === "market" ? (
                   <>
                     <Table {...VIDEOGRAPHER_COST_MARKET_TABLE} head={VIDEOGRAPHER_COST_MARKET_TABLE.head} rows={VIDEOGRAPHER_COST_MARKET_TABLE.rows} />

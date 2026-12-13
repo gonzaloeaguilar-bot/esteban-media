@@ -4,6 +4,7 @@ import { ArrowRight, MessageCircle } from "lucide-react";
 import { reviewSourceUrl } from "@/lib/client-reviews";
 import { whatsappHref } from "@/lib/packages";
 import { site } from "@/lib/site";
+import { captionGuidePriceLine } from "@/lib/caption-guide-price";
 
 type Locale = "en" | "es";
 
@@ -80,6 +81,7 @@ export function CaptionGuideNextStep({ locale }: { locale: Locale }) {
         >
           <span className="block font-serif text-2xl leading-tight">{text.doneTitle}</span>
           <span className="mt-2 block text-sm leading-6 text-white/85">{text.doneDetail}</span>
+          <span className="mt-2 block text-sm font-semibold leading-6 text-white" data-caption-guide-price="top">{captionGuidePriceLine(locale)}</span>
           <Link
             href={locale === "es" ? "/es/contacto?source=caption-guide#video-brief" : "/contact?source=caption-guide#video-brief"}
             data-cta="caption_guide_done_for_you_brief"
