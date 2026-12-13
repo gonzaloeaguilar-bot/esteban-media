@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { CREW_RECORDING_RATES, FILMING_RATES, PRODUCT_PHOTO_MARKET } from "@/lib/pricing";
+import { ON_SITE_ADD_ONS as __OSA } from "@/lib/pricing";
 import {
   REAL_ESTATE_MEDIA,
   listingPhotographyPrice,
@@ -67,6 +68,8 @@ const TEXT_PARITY_FIXTURE = "app/__tests__/fixtures/spanish-niche-text-baseline.
  */
 const PUBLISHED_RUNGS = new Set<number>([
   FILMING_RATES.extraHour,
+  // 2026-12-13: extra hour moved to $120; $150 stays public as the soundboard audio add-on.
+  __OSA.soundboardAudio,
   CREW_RECORDING_RATES.multiCamera.hourly,
   PRODUCT_PHOTO_MARKET.halfDayMin,
 ]);

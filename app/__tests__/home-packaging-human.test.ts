@@ -58,7 +58,7 @@ for (const locale of ["en", "es"] as const) {
       const celebrationStart = path.indexOf('data-route="private-celebrations"');
       const celebrations = path.slice(celebrationStart);
       expect(celebrationStart).toBeGreaterThan(-1);
-      expect(celebrations).toContain(locale === "es" ? "Desde $599 · hasta 4 horas" : "From $599 · up to 4 hours");
+      expect(celebrations).toContain(locale === "es" ? "Desde $699 · hasta 4 horas" : "From $699 · up to 4 hours");
       expect(celebrations).toContain(locale === "es" ? "desde $1,200 · hasta 4 horas" : "from $1,200 · up to 4 hours");
       expect(celebrations).toContain(locale === "es" ? "desde $2,800 · hasta 8 horas" : "from $2,800 · up to 8 hours");
       expect(celebrations).toContain(locale === "es" ? "desde $4,000 · hasta 8 horas" : "from $4,000 · up to 8 hours");
@@ -249,7 +249,7 @@ for (const locale of ["en", "es"] as const) {
       const celebrations = path.slice(celebrationsStart);
       expect(celebrationsStart).toBeGreaterThan(-1);
       expect(celebrations).toContain(locale === "es" ? "Fiestas y celebraciones" : "Parties and celebrations");
-      expect(celebrations).toContain(locale === "es" ? "Desde $599 · hasta 4 horas" : "From $599 · up to 4 hours");
+      expect(celebrations).toContain(locale === "es" ? "Desde $699 · hasta 4 horas" : "From $699 · up to 4 hours");
       expect(celebrations).toContain(locale === "es" ? "/es/videografo-para-fiestas-privadas-sur-de-florida" : "/services/private-party-videographer-south-florida");
       expect(celebrations).toContain("https://wa.me/");
       expect(celebrations).toContain("home_private_celebrations_whatsapp");
@@ -262,7 +262,7 @@ for (const locale of ["en", "es"] as const) {
     it("1d. the content creator route shows editing, a filming day, and scoped-project choices together", () => {
       expect(path).toMatch(/data-route="editing"[\s\S]*\$100[\s\S]*\$85[\s\S]*\$160/);
       expect(path).toMatch(/data-route="editing"[\s\S]*(Content creator|Creador de contenido)/);
-      expect(path).toMatch(/data-route="editing"[\s\S]*(Film content with me|Grabemos tu contenido)[\s\S]*\$650/);
+      expect(path).toMatch(/data-route="editing"[\s\S]*(Film content with me|Grabemos tu contenido)[\s\S]*\$500/);
       expect(path).toContain(locale === "es" ? "Video largo o proyecto a medida" : "Long video or custom project");
       expect(path).toContain(locale === "es" ? "Pedir cotización por proyecto" : "Request a project quote");
       expect(path).not.toContain(locale === "es" ? "Ver el proceso de edición" : "See the editing process");

@@ -53,7 +53,7 @@ const TARGET_PAGES = [
     slug: "video-production-cost-fort-lauderdale",
     path: "/guides/video-production-cost-fort-lauderdale",
     // 2026-12-13: the answer-first lead (lib/answer-first-leads.ts) now opens with the filming price.
-    requiredPhrase: "costs $650 for a half day of filming",
+    requiredPhrase: "costs $500 for a half day of filming",
     serviceLink: "/services",
     contactLink: "/contact",
     companionSlug: "cuanto-cuesta-la-produccion-de-video-en-fort-lauderdale",
@@ -66,7 +66,7 @@ const TARGET_PAGES = [
     slug: "cuanto-cuesta-la-produccion-de-video-en-fort-lauderdale",
     path: "/es/guias/cuanto-cuesta-la-produccion-de-video-en-fort-lauderdale",
     // 2026-12-13: answer-first lead (lib/answer-first-leads.ts).
-    requiredPhrase: "cuesta $650 por medio día de grabación",
+    requiredPhrase: "cuesta $500 por medio día de grabación",
     serviceLink: "/es/servicios",
     contactLink: "/es/contacto",
     companionSlug: "video-production-cost-fort-lauderdale",
