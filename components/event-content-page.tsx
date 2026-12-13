@@ -652,6 +652,21 @@ export function EventsHubPage({ locale }: { locale: EventLocale }) {
         </Container>
       </section>
 
+      {"eventTypes" in copy ? (
+        <ProseSection id={`${prefix}_event_types`} heading={copy.eventTypes.question} paragraphs={copy.eventTypes.paragraphs} tone="paper">
+          <ul className="mt-6 grid max-w-3xl gap-4 sm:grid-cols-2">
+            {copy.eventTypes.links.map((item) => (
+              <li key={item.href} className="rounded-lg border border-[#ddd4c8] bg-[#f6f1ea] p-5">
+                <Link href={item.href} data-cta={`${prefix}_type_${ctaId(item.href.split("/").pop() ?? "type")}`} className="font-serif text-xl text-[#9f3c27] underline underline-offset-4">
+                  {item.title}
+                </Link>
+                <p className="mt-2 text-sm leading-6 text-[#252a2d]">{item.detail}</p>
+              </li>
+            ))}
+          </ul>
+        </ProseSection>
+      ) : null}
+
       <ProseSection id={`${prefix}_answer`} heading={copy.answer.question} paragraphs={copy.answer.paragraphs} />
 
       <ScannableEventList locale={locale} events={EVENTS} cardCta={copy.cardCta} />

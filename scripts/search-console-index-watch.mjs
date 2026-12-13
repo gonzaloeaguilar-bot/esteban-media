@@ -48,6 +48,11 @@ export const WATCH_URLS = [
   // Central Florida supplied-footage editing guide pair (2026-11-08). These
   // routes describe remote post-production only; they do not assert local
   // production coverage or regulated-industry credentials.
+  // City pages, gaps #49/#50 (2026-12-13).
+  "https://estebanmorenomedia.com/es/video-para-quinceaneras-y-negocios-hialeah",
+  "https://estebanmorenomedia.com/services/quinceanera-and-small-business-video-hialeah",
+  "https://estebanmorenomedia.com/services/video-production-coral-springs",
+  "https://estebanmorenomedia.com/services/video-production-kendall",
   // Videographer price guide pair (2026-12-09).
   "https://estebanmorenomedia.com/guides/how-much-does-a-videographer-cost-in-miami",
   "https://estebanmorenomedia.com/guides/central-florida-footage-editing",

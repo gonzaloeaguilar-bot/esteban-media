@@ -132,6 +132,11 @@ export const sitemapRoutes = [
   { path: "/services/bilingual-web-design-video-south-florida", priority: 0.85 },
   { path: "/services/corporate-video-production-brickell", priority: 0.85 },
   { path: "/services/small-business-video-pembroke-pines", priority: 0.85 },
+  // City gaps #49/#50 (2026-12-13): demand evidence in lib/city-video-pages.ts.
+  { path: "/services/quinceanera-and-small-business-video-hialeah", priority: 0.8 },
+  { path: "/es/video-para-quinceaneras-y-negocios-hialeah", priority: 0.8 },
+  { path: "/services/video-production-coral-springs", priority: 0.8 },
+  { path: "/services/video-production-kendall", priority: 0.8 },
   { path: "/services/plastic-surgery-video-marketing-miami", priority: 0.85 },
   { path: "/services/jewelry-product-photography-miami", priority: 0.85 },
   { path: "/services/fitness-gym-video-marketing-miami", priority: 0.85 },

@@ -27,7 +27,7 @@ import {
   type EventLocale,
 } from "@/lib/events";
 import { priceSentence } from "@/lib/packages";
-import { RAW_FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
+import { CELEBRATION_FILM_BUNDLES, COMPETITIVE_OFFERS, FILMING_RATES, RAW_FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 const RAW_HALF_DAY = usd(RAW_FILMING_RATES.halfDay);
 const RAW_FULL_DAY = usd(RAW_FILMING_RATES.fullDay);
 const RAW_EXTRA_HOUR = usd(RAW_FILMING_RATES.extraHour);
@@ -2061,12 +2061,29 @@ export const EVENTS_HUB_COPY = {
     },
   },
   es: {
-    metaTitle: "Calendario de contenido para eventos del sur de Florida",
+    // Gap #11 (December 2026 gap list): "video para eventos florida" (23 impr, GSC 90d) was
+    // split across /es/videografo-para-fiestas-privadas-sur-de-florida (14, pos
+    // 57), /es/videografo-para-eventos-corporativos-fort-lauderdale (6, pos 44)
+    // and /es/videografo-para-eventos-en-yates-miami (3, pos 61). This hub now
+    // owns the phrase; the three pages link here with it as anchor text.
+    metaTitle: "Video para Eventos en Florida",
     metaDescription:
-      `Contenido para negocios en eventos del sur de Florida, por temporada: calendario, edición desde ${FROM} por video y resúmenes. Sin afiliación con ningún evento.`,
+      `Video para eventos en Florida: celebraciones desde ${usd(CELEBRATION_FILM_BUNDLES.light)}, eventos corporativos desde ${RAW_HALF_DAY} medio día, yates y el calendario de eventos del sur de Florida.`,
     breadcrumb: "Eventos",
     eyebrow: "Eventos del año · Broward y Miami-Dade",
-    h1: "Los eventos del año en el sur de Florida, planificados como contenido antes de que ocurran.",
+    h1: "Video para eventos en Florida: celebraciones, empresas, yates y el calendario del año.",
+    eventTypes: {
+      question: "¿Cuánto cuesta el video para eventos en Florida?",
+      paragraphs: [
+        `El video para eventos en Florida con Esteban Moreno Media parte desde ${usd(CELEBRATION_FILM_BUNDLES.light)} para una celebración privada: hasta ${CELEBRATION_FILM_BUNDLES.lightHours} horas de grabación, ${CELEBRATION_FILM_BUNDLES.lightReels} Reels editados con música y subtítulos y todo el material en bruto en ${CELEBRATION_FILM_BUNDLES.lightRawFilesHours} horas. Una celebración de hasta 6 horas parte desde ${usd(COMPETITIVE_OFFERS.celebrationSixHour)} y una fiesta en yate desde ${usd(COMPETITIVE_OFFERS.yachtPartyLight)} por ${COMPETITIVE_OFFERS.yachtPartyLightHours} horas a bordo. Para conferencias, ferias y eventos de empresa, la grabación cuesta ${usd(FILMING_RATES.halfDay)} por medio día de hasta ${FILMING_RATES.halfDayHours} horas y ${usd(FILMING_RATES.fullDay)} por día completo, con la edición aparte desde ${FROM} por video. Esteban trabaja desde Fort Lauderdale, en español nativo con inglés fluido, y cubre Broward y Miami-Dade hasta Kendall sin cargo de traslado. Cada tipo de evento tiene su propia página con lo que incluye y qué enviar para cotizar; la cotización llega por escrito antes de reservar la fecha.`,
+      ],
+      links: [
+        { title: "Fiestas privadas y celebraciones", detail: `Cumpleaños, quinceañeras, graduaciones y baby showers, desde ${usd(CELEBRATION_FILM_BUNDLES.light)}.`, href: "/es/videografo-para-fiestas-privadas-sur-de-florida" },
+        { title: "Eventos corporativos y conferencias", detail: `Convenciones y ferias en Fort Lauderdale y Broward, desde ${RAW_HALF_DAY} medio día.`, href: "/es/videografo-para-eventos-corporativos-fort-lauderdale" },
+        { title: "Fiestas y eventos en yate", detail: `Paseos y celebraciones a bordo, desde ${usd(COMPETITIVE_OFFERS.yachtPartyLight)}.`, href: "/es/videografo-para-eventos-en-yates-miami" },
+        { title: "Quinceañeras y negocios en Hialeah", detail: `Quinceañeras desde ${usd(CELEBRATION_FILM_BUNDLES.light)} y video para negocios, en español.`, href: "/es/video-para-quinceaneras-y-negocios-hialeah" },
+      ],
+    },
     lead: "Para pequeños negocios que exponen, patrocinan o venden alrededor de los eventos recurrentes de la región. Cada página muestra la temporada habitual, las próximas fechas publicadas y un plan de contenido para antes, durante y después.",
     answer: {
       question: "¿Cómo debe planificar un pequeño negocio su contenido alrededor de un evento del sur de Florida?",

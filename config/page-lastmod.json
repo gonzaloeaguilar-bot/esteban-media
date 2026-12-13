@@ -400,8 +400,8 @@
   "hash": "7a2e023ba1602af9"
  },
  "/es/eventos": {
-  "date": "2026-11-29",
-  "hash": "91882be3e5e6dfc8"
+  "date": "2026-12-13",
+  "hash": "3b12a087bd8f22aa"
  },
  "/es/eventos/video-para-art-basel-miami-beach": {
   "date": "2026-11-29",
@@ -1139,6 +1139,10 @@
   "date": "2026-12-13",
   "hash": "e4d0c4f1d94ea274"
  },
+ "/es/video-para-quinceaneras-y-negocios-hialeah": {
+  "date": "2026-12-13",
+  "hash": "f73f59afcbc6cded"
+ },
  "/es/video-para-relojes-de-lujo-miami": {
   "date": "2026-10-18",
   "hash": "25027e70c282bfab"
@@ -1225,7 +1229,7 @@
  },
  "/es/videografo-para-eventos-corporativos-fort-lauderdale": {
   "date": "2026-12-13",
-  "hash": "7d1f696e6f6b3c6f"
+  "hash": "79fece9a1d48b131"
  },
  "/es/videografo-para-eventos-en-yates-miami": {
   "date": "2026-12-08",
@@ -1237,7 +1241,7 @@
  },
  "/es/videografo-para-fiestas-privadas-sur-de-florida": {
   "date": "2026-12-13",
-  "hash": "a9afa925261bb9de"
+  "hash": "7ad7f618dc4efba1"
  },
  "/es/videografo-para-masterminds-miami": {
   "date": "2026-10-18",
@@ -1257,7 +1261,7 @@
  },
  "/events": {
   "date": "2026-12-13",
-  "hash": "63e8b4a99f61a64d"
+  "hash": "18cabd06996fb184"
  },
  "/events/art-basel-miami-beach-video": {
   "date": "2026-11-29",
@@ -2151,6 +2155,10 @@
   "date": "2026-10-19",
   "hash": "6ce881cafa2b0c8e"
  },
+ "/services/quinceanera-and-small-business-video-hialeah": {
+  "date": "2026-12-13",
+  "hash": "607e32131f78add0"
+ },
  "/services/quinceanera-video-miami": {
   "date": "2026-12-06",
   "hash": "3b659e53c8fb7365"
@@ -2275,9 +2283,17 @@
   "date": "2026-11-29",
   "hash": "9607efbffb7a853f"
  },
+ "/services/video-production-coral-springs": {
+  "date": "2026-12-13",
+  "hash": "41cf13c9bc9df045"
+ },
  "/services/video-production-fort-lauderdale": {
   "date": "2026-12-09",
   "hash": "bc97db4852f3e534"
+ },
+ "/services/video-production-kendall": {
+  "date": "2026-12-13",
+  "hash": "af526c16db320c41"
  },
  "/services/videographer-miami": {
   "date": "2026-11-29",

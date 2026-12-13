@@ -6,7 +6,7 @@ import { absoluteUrl } from "@/lib/site";
 type Locale = "en" | "es";
 
 /**
- * Three visible hub links and the "Updated" date, at the foot of the home page.
+ * Visible hub and money-page links and the "Updated" date, at the foot of the home page.
  *
  * Links only, no explainer text: the explainers live on the hubs (guides,
  * pricing, the Miami short-form editor page), which is where an answer engine
@@ -24,6 +24,14 @@ const HUBS: Record<Locale, { href: string; label: string }[]> = {
     { href: "/pricing", label: "Pricing" },
     { href: "/services/reels-editor-fort-lauderdale", label: "Reels editor in Fort Lauderdale" },
     { href: "/services/short-form-video-editor-miami", label: "Short-form video editor in Miami" },
+    // Gap #16 (2026-12-13): 57 of 145 AI citations landed on the home page, so
+    // the money pages it did not link to get a descriptive link here.
+    { href: "/services/reels-editor-miami", label: "Reels editor in Miami" },
+    { href: "/services/corporate-event-videographer-fort-lauderdale", label: "Event videographer in Fort Lauderdale" },
+    { href: "/services/private-party-videographer-south-florida", label: "Private party and celebration video" },
+    { href: "/real-estate", label: "Real estate video and photos" },
+    { href: "/services/drone-videography-fort-lauderdale", label: "Drone videography in Fort Lauderdale" },
+    { href: "/services/quinceanera-and-small-business-video-hialeah", label: "Quinceañera and small-business video in Hialeah" },
   ],
   es: [
     { href: "/es/guias", label: "Guías de video" },
@@ -32,6 +40,8 @@ const HUBS: Record<Locale, { href: string; label: string }[]> = {
     { href: "/es/editor-de-reels-fort-lauderdale", label: "editor de reels Fort Lauderdale" },
     { href: "/es/produccion-de-video-fort-lauderdale", label: "editor de video Fort Lauderdale" },
     { href: "/es/editor-de-reels-miami", label: "editor de reels Miami" },
+    { href: "/es/eventos", label: "video para eventos en Florida" },
+    { href: "/es/video-para-quinceaneras-y-negocios-hialeah", label: "video de quinceañera en Hialeah" },
   ],
 };
 
