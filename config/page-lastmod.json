@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-08",
-  "hash": "16723865d914ce0e"
+  "date": "2026-12-13",
+  "hash": "fb6347f0586672f8"
  },
  "/about": {
   "date": "2026-12-07",
@@ -96,16 +96,12 @@
   "hash": "433fbf99496dc2cb"
  },
  "/contact": {
-  "date": "2026-12-07",
-  "hash": "3f499bd7adbc5a39"
+  "date": "2026-12-13",
+  "hash": "e8fc427595b68a59"
  },
  "/daily-hook-planner": {
   "date": "2026-10-14",
   "hash": "268ea88d18065912"
- },
- "/daily-publish-prompt": {
-  "date": "2026-10-14",
-  "hash": "1a50b38b63ad02ea"
  },
  "/daily-script-pacing-calculator": {
   "date": "2026-10-14",
@@ -360,8 +356,8 @@
   "hash": "0bf8df28471a5a5c"
  },
  "/es/editor-de-video-corto-para-redes-miami": {
-  "date": "2026-12-08",
-  "hash": "6aba285294325cc4"
+  "date": "2026-12-13",
+  "hash": "4ac59a117600f35a"
  },
  "/es/editor-de-video-miami": {
   "date": "2026-12-13",
@@ -987,10 +983,6 @@
   "date": "2026-07-26",
   "hash": "5b587729722edba8"
  },
- "/es/prompt-de-publicacion-diaria": {
-  "date": "2026-10-14",
-  "hash": "eacaec1f125dd895"
- },
  "/es/recursos/kit-video-social": {
   "date": "2026-10-11",
   "hash": "c76c635d2d08770b"
@@ -1320,8 +1312,8 @@
   "hash": "cb2b5aa2adfcb4c7"
  },
  "/guides/ai-video-editing-vs-human-editor": {
-  "date": "2026-12-06",
-  "hash": "208413b30b559c6b"
+  "date": "2026-12-13",
+  "hash": "5f59f05cea45abd8"
  },
  "/guides/b2b-video-marketing-funnel-strategy": {
   "date": "2026-12-07",
@@ -1685,7 +1677,7 @@
  },
  "/pricing": {
   "date": "2026-12-13",
-  "hash": "2431ac053c94480d"
+  "hash": "f7d4daad5ecdce6a"
  },
  "/pricing/all-in": {
   "date": "2026-12-13",
@@ -1732,8 +1724,8 @@
   "hash": "98995f0a945681c5"
  },
  "/services": {
-  "date": "2026-12-07",
-  "hash": "97c5fa6c009c27e9"
+  "date": "2026-12-13",
+  "hash": "78dd02a99070d512"
  },
  "/services/ai-chatbot-for-small-business": {
   "date": "2026-11-11",
@@ -2153,7 +2145,7 @@
  },
  "/services/product-photography-miami": {
   "date": "2026-12-13",
-  "hash": "62ce1457ead400ee"
+  "hash": "b4fd0831c21aff91"
  },
  "/services/product-unboxing-demo-video-south-florida": {
   "date": "2026-10-19",
@@ -2177,7 +2169,7 @@
  },
  "/services/reels-editor-fort-lauderdale": {
   "date": "2026-12-13",
-  "hash": "79c7727d7357fbcf"
+  "hash": "b57d80b5ee423be9"
  },
  "/services/reels-editor-miami": {
   "date": "2026-12-07",
@@ -2201,7 +2193,7 @@
  },
  "/services/short-form-video-editor-miami": {
   "date": "2026-12-13",
-  "hash": "8ee5a3dc79d2c003"
+  "hash": "d4d993475963a01f"
  },
  "/services/small-business-video-hollywood-fl": {
   "date": "2026-10-14",
@@ -2356,8 +2348,8 @@
   "hash": "05299768b50ccfa5"
  },
  "/services/yacht-party-videographer-miami": {
-  "date": "2026-12-08",
-  "hash": "08c970f6a6120b60"
+  "date": "2026-12-13",
+  "hash": "31f2487e1d0c8c62"
  },
  "/services/yacht-refit-boatyard-video-fort-lauderdale": {
   "date": "2026-10-19",
