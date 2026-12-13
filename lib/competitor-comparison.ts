@@ -108,3 +108,31 @@ export function percentLess(esteban: number, competitor: number): number | null 
   if (!(esteban < competitor) || competitor <= 0) return null;
   return Math.floor(((competitor - esteban) / competitor) * 100);
 }
+
+/**
+ * The comparison rows as one plain table (2026-12-13, gap #17), for pages that
+ * render a GuideSection table instead of the <CompetitorComparison> block. Same
+ * rows, same computed saving; nothing is retyped.
+ */
+export function comparisonTable(locale: "en" | "es", groups: readonly string[]) {
+  const es = locale === "es";
+  const rows = COMPARISON_GROUPS.filter((g) => groups.includes(g.id)).flatMap((g) => g.rows);
+  return {
+    caption: es
+      ? `Precios en el sur de la Florida, revisados el ${COMPARISON_CHECKED}`
+      : `South Florida prices, checked ${COMPARISON_CHECKED}`,
+    headers: es
+      ? ["Servicio", "Esteban Moreno Media", "Otro estudio (precio publicado)", "Diferencia"]
+      : ["Service", "Esteban Moreno Media", "Other studio (published price)", "Difference"],
+    rows: rows.map((r) => {
+      const pct = percentLess(r.esteban.amount, r.competitor.amount);
+      return [
+        r.service[locale],
+        `${r.esteban.price[locale]}: ${r.esteban.includes[locale]}`,
+        `${r.competitor.name}: ${r.competitor.price[locale]} (${r.competitor.includes[locale]})`,
+        pct === null ? "—" : es ? `${pct}% menos` : `${pct}% less`,
+      ];
+    }),
+    sources: [...new Set(rows.map((r) => r.competitor.sourceUrl))],
+  };
+}

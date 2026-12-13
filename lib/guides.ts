@@ -25,6 +25,25 @@ import {
   TURNKEY_PRODUCTION_BUNDLES,
 } from "@/lib/pricing";
 import { REAL_ESTATE_MEDIA } from "@/lib/services-config";
+import { answerFirstLead } from "@/lib/answer-first-leads";
+import { COMPARISON_CHECKED, COMPARISON_GROUPS, comparisonTable } from "@/lib/competitor-comparison";
+import { FILMING_RATES, TRAVEL_FEE_SCHEDULE } from "@/lib/pricing";
+
+// Fort Lauderdale cost guide (2026-12-13, gap #17): competitor figures are read
+// from the verified comparison rows, never typed here.
+const CMP_ROWS = COMPARISON_GROUPS.flatMap((g) => g.rows);
+const cmpRow = (name: string, service: string) => {
+  const row = CMP_ROWS.find((r) => r.competitor.name.startsWith(name) && r.service.en.startsWith(service));
+  if (!row) throw new Error(`Comparison row missing: ${name} / ${service}`);
+  return row;
+};
+const FL_BEVERLY = cmpRow("Beverly Boy", "Half-day brand");
+const FL_FAME = cmpRow("Fame", "Half-day event");
+const FL_HALF = usd(FILMING_RATES.halfDay);
+const FL_FULL = usd(FILMING_RATES.fullDay);
+const FL_FREE_MILES = TRAVEL_FEE_SCHEDULE.tiers[0].maxMiles;
+const flSources = (label: string) =>
+  `${label}: ${comparisonTable("en", ["events", "editing"]).sources.map((u) => `[${new URL(u).hostname.replace(/^www\./, "")}](${u})`).join(", ")}.`;
 
 const fromAmount = (p: (typeof PACKAGE_PRICES)[keyof typeof PACKAGE_PRICES]) => (p.kind === "from" ? p.amount : 0);
 const ARRANQUE_FROM = fromAmount(PACKAGE_PRICES.arranque);
@@ -3268,8 +3287,8 @@ const guidePairs: readonly GuidePair[] = [
       description:
         "Compare Fort Lauderdale video editors and production studios for social media reels. Review published rates, deliverables, footage requirements, and workflows.",
       eyebrow: "Budgeting / Fort Lauderdale",
-      answer:
-        `For small businesses in Fort Lauderdale hiring video editors for social media videos and Instagram Reels, dedicated remote editing packages start from ${usd(ARRANQUE_FROM)} per video or ${usd(CRECIMIENTO_FROM)} monthly, whereas full on-location commercial production days start from ${usd(TURNKEY_PRODUCTION_BUNDLES.soloHalfDay)} to ${usd(TURNKEY_PRODUCTION_BUNDLES.twoPersonFullDay)}.`,
+      // 2026-12-13 (gap #17): answer-first lead; 'video production cost Fort Lauderdale' was mentioned 1/34, cited 0.
+      answer: answerFirstLead("/guides/video-production-cost-fort-lauderdale"),
       proof: {
         href: "/portfolio/my-dler",
         title: "My D'ler",
@@ -3290,14 +3309,23 @@ const guidePairs: readonly GuidePair[] = [
           ],
         },
         {
+          heading: "What do Fort Lauderdale and South Florida studios charge, checked ${COMPARISON_CHECKED}?",
+          paragraphs: [
+            `Esteban Moreno Media films a half day in Fort Lauderdale for ${FL_HALF} and a full day for ${FL_FULL}, and the table below sets those rates next to prices other South Florida studios publish on their own pages, checked ${COMPARISON_CHECKED}. Fame lists a half-day Miami event crew at ${FL_FAME.competitor.price.en}, and Beverly Boy Productions lists a half-day brand or interview shoot at ${FL_BEVERLY.competitor.price.en}. The difference column is computed from the two published figures and only shows a saving when our price is lower, so a later price change cannot leave a false claim on this page. Compare the same job before you choose: hours on location, crew size, whether the raw footage or an edit is included, and what travel adds beyond the first ${FL_FREE_MILES} estimated drive miles from Fort Lauderdale. Each row links back to the competitor's page in the comparison on our [pricing page](/pricing).`,
+          ],
+          table: comparisonTable("en", ["events", "editing"]),
+          fold: { summary: "Where each competitor price comes from", paragraphs: [flSources(`Competitor prices read on each studio's own page on ${COMPARISON_CHECKED}`)] },
+        },
+        {
           heading: "How do freelance editors and production agencies compare?",
           paragraphs: [
             "When small businesses compare local video editing and production providers in Fort Lauderdale, options range between freelance marketplaces, specialized boutique editors, and full-service commercial production agencies.",
-            "Freelance platforms (like Thumbtack, Upwork, or Bark) provide wide directory listings of individual freelancers charging $50 to $150 per hour or per-clip rates, though quality consistency, turnaround discipline, and bilingual fluency vary widely. Traditional full-service video production companies in Broward County focus primarily on multi-person commercial film crews with day rates spanning $2,000 to $10,000+, which can be excessive when a business only needs consistent weekly social reels.",
+            // 2026-12-13: the unsourced "$50 to $150 per hour", "$2,000 to $10,000+" and "$2,500-$10,000+" ranges contradicted each other; replaced with figures read on the studios' own pages.
+            `Freelance platforms (like Thumbtack, Upwork, or Bark) list individual freelancers whose rates, quality, turnaround discipline and bilingual fluency vary widely, so compare the same job on each quote. Full-service production companies quote multi-person crews by the day: Beverly Boy Productions publishes a half-day Miami brand or interview shoot at ${FL_BEVERLY.competitor.price.en} on its own page (checked ${COMPARISON_CHECKED}), which can be more than a business needs for consistent weekly social reels.`,
           ],
           bullets: [
             "Freelance marketplaces: Variable quality and communication; useful for one-off tasks with low strategic requirements",
-            "Full-service production agencies: Built for high-budget broadcast commercials ($2,500-$10,000+ per shoot day)",
+            "Full-service production agencies: Built for multi-person crews and broadcast commercials, quoted by the shoot day",
           ],
         },
         {
@@ -3345,7 +3373,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           question: "What is the difference between hiring a freelance editor and a full video production company?",
           answer:
-            `Freelance marketplaces offer low-cost individual editors but require you to manage quality and workflow directly. Full production companies provide multi-person filming crews with day rates from $2,000 to $10,000+. Esteban Moreno Media offers an agile middle tier: direct, bilingual editing and social planning starting from ${usd(ARRANQUE_FROM)} to ${usd(CRECIMIENTO_FROM)}, with selective on-location capture available in Fort Lauderdale.`,
+            `Freelance marketplaces offer low-cost individual editors but require you to manage quality and workflow directly. Full production companies provide multi-person filming crews quoted by the day; Beverly Boy Productions publishes a half-day Miami shoot at ${FL_BEVERLY.competitor.price.en}. Esteban Moreno Media offers an agile middle tier: direct, bilingual editing and social planning starting from ${usd(ARRANQUE_FROM)} to ${usd(CRECIMIENTO_FROM)}, with selective on-location capture available in Fort Lauderdale.`,
         },
         {
           question: "What files should a Fort Lauderdale business send to an editor for social media reels?",
@@ -3366,8 +3394,7 @@ const guidePairs: readonly GuidePair[] = [
       description:
         "Compara opciones de edición de video y productoras en Fort Lauderdale para reels de Instagram y TikTok. Conoce tarifas publicadas, entregables y flujos de trabajo.",
       eyebrow: "Presupuesto / Fort Lauderdale",
-      answer:
-        `Para pequeños negocios en Fort Lauderdale que buscan editores de video para redes sociales y reels de Instagram, los paquetes de edición remota parten desde ${usd(ARRANQUE_FROM)} por video o ${usd(CRECIMIENTO_FROM)} al mes, mientras que las jornadas de producción en locación parten desde ${usd(TURNKEY_PRODUCTION_BUNDLES.soloHalfDay)} a ${usd(TURNKEY_PRODUCTION_BUNDLES.twoPersonFullDay)}.`,
+      answer: answerFirstLead("/es/guias/cuanto-cuesta-la-produccion-de-video-en-fort-lauderdale"),
       proof: {
         href: "/es/portafolio/my-dler",
         title: "My D'ler",
@@ -3388,14 +3415,22 @@ const guidePairs: readonly GuidePair[] = [
           ],
         },
         {
+          heading: `¿Cuánto cobran los estudios de Fort Lauderdale y del sur de la Florida, según lo revisado el ${COMPARISON_CHECKED}?`,
+          paragraphs: [
+            `Esteban Moreno Media graba medio día en Fort Lauderdale por ${FL_HALF} y un día completo por ${FL_FULL}, y la tabla de abajo pone esas tarifas junto a los precios que otros estudios del sur de la Florida publican en sus propias páginas, revisados el ${COMPARISON_CHECKED}. Fame publica medio día de un equipo para eventos en Miami a ${FL_FAME.competitor.price.es}, y Beverly Boy Productions, medio día de grabación de marca o entrevista a ${FL_BEVERLY.competitor.price.es}. La columna de diferencia se calcula con las dos cifras publicadas y solo muestra un ahorro cuando nuestro precio es menor, así que un cambio de precio no puede dejar una afirmación falsa en esta página. Antes de elegir, compara el mismo trabajo: horas en el lugar, tamaño del equipo, si incluye el material en bruto o la edición, y cuánto suma el traslado más allá de las primeras ${FL_FREE_MILES} millas estimadas desde Fort Lauderdale. Cada fila enlaza a la página del competidor en la comparación de nuestra [página de precios](/es/precios).`,
+          ],
+          table: comparisonTable("es", ["events", "editing"]),
+          fold: { summary: "De dónde sale cada precio de la competencia", paragraphs: [flSources(`Precios leídos en la página de cada estudio el ${COMPARISON_CHECKED}`)] },
+        },
+        {
           heading: "¿Cómo se comparan los editores independientes y las productoras?",
           paragraphs: [
             "Al comparar proveedores de video en Fort Lauderdale, las opciones abarcan plataformas freelance, estudios boutique de edición y productoras tradicionales de cine publicitario.",
-            "Las plataformas freelance (como Thumbtack, Upwork o Bark) ofrecen listados de editores independientes con tarifas de $50 a $150 por hora, aunque la consistencia de calidad y la comunicación bilingüe varían considerablemente. Las productoras tradicionales en Broward County cobran tarifas diarias de $2,000 a $10,000+ enfocadas en rodajes de gran escala, lo cual resulta innecesario para publicaciones semanales en redes.",
+            `Las plataformas freelance (como Thumbtack, Upwork o Bark) reúnen editores independientes cuyas tarifas, calidad, puntualidad y dominio del español varían mucho, así que compara el mismo trabajo en cada cotización. Las productoras tradicionales cotizan equipos de varias personas por jornada: Beverly Boy Productions publica en su propia página medio día de grabación de marca o entrevista en Miami a ${FL_BEVERLY.competitor.price.es} (revisado el ${COMPARISON_CHECKED}), algo que puede sobrar si tu negocio solo necesita reels semanales.`,
           ],
           bullets: [
             "Directorios freelance: Calidad variable y gestión directa requerida por el cliente al comparar propuestas y seleccionar al profesional",
-            "Productoras comerciales tradicionales: Enfocadas en spots publicitarios de gran presupuesto ($2,500-$10,000+ por jornada)",
+            "Productoras comerciales tradicionales: Enfocadas en equipos de varias personas y spots publicitarios, cotizados por jornada",
           ],
         },
         {
@@ -3443,7 +3478,7 @@ const guidePairs: readonly GuidePair[] = [
         {
           question: "¿Cuál es la diferencia entre contratar un freelancer y una productora de video?",
           answer:
-            `Las plataformas freelance ofrecen editores independientes pero exigen supervisar la calidad directamente. Las productoras tradicionales proveen equipos de filmación completos con costos de $2,000 a $10,000+. Esteban Moreno Media ofrece un punto medio ágil: edición directa, profesional y bilingüe desde ${usd(ARRANQUE_FROM)} a ${usd(CRECIMIENTO_FROM)}, con opción de grabación selectiva en Fort Lauderdale.`,
+            `Las plataformas freelance ofrecen editores independientes pero exigen supervisar la calidad directamente. Las productoras tradicionales cotizan equipos de filmación completos por jornada; Beverly Boy Productions publica medio día en Miami a ${FL_BEVERLY.competitor.price.es}. Esteban Moreno Media ofrece un punto medio ágil: edición directa, profesional y bilingüe desde ${usd(ARRANQUE_FROM)} a ${usd(CRECIMIENTO_FROM)}, con opción de grabación selectiva en Fort Lauderdale.`,
         },
         {
           question: "¿Qué archivos debe enviar un negocio de Fort Lauderdale a su editor de video?",

@@ -8,6 +8,7 @@ import { NeedSomeoneThisWeek } from "@/components/need-someone-this-week";
 import { getGuides } from "@/lib/guides";
 import { pairedLanguageRoutes } from "@/lib/language-routes";
 import {
+  COMPETITIVE_OFFERS,
   CREW_RECORDING_RATES,
   FILMING_RATES,
   SHORT_FORM,
@@ -74,6 +75,8 @@ describe("Spanish videographer price page", () => {
       usd(FILMING_RATES.halfDay), usd(FILMING_RATES.fullDay), usd(FILMING_RATES.extraHour),
       usd(CREW_RECORDING_RATES.twoPerson.hourly), usd(CREW_RECORDING_RATES.twoPerson.minimumAmount),
       usd(WEDDING_PACKAGES.halfDayFrom), usd(WEDDING_PACKAGES.fullDayFrom), usd(SHORT_FORM.perVideoFrom),
+      // 2026-12-13: the small-wedding floor, so the guide no longer contradicts the comparison table.
+      usd(COMPETITIVE_OFFERS.smallWedding),
     ]);
     const figures = (JSON.stringify(page).match(/\$[\d,]+/g) ?? []).map((f) => f.replace(/,$/, ""));
     expect(figures.length).toBeGreaterThan(0);

@@ -119,3 +119,25 @@ export function realEstateTerms(locale: Locale): string[] {
       .replace("{notice}", String(REAL_ESTATE_PLAN_TERMS.cancelNoticeDays)),
   );
 }
+
+/**
+ * Per-post cost of a monthly real estate plan (gap #23, 2026-12-13): the plan
+ * price divided by the posts or Reels it publishes, counting 4 weeks a month
+ * (the low count, so the per-post figure is never understated). A printed range
+ * such as "3–4" a week gives a range. Computed, never typed.
+ */
+export const REAL_ESTATE_WEEKS_PER_MONTH = 4;
+
+export function realEstatePostsPerWeek(plan: RealEstatePlan): { min: number; max: number } {
+  const nums = plan.postsPerWeek.split(/[–-]/).map((n) => Number(n.trim()));
+  if (nums.some((n) => !Number.isFinite(n) || n <= 0)) throw new Error(`Unreadable postsPerWeek for ${plan.id}`);
+  return { min: Math.min(...nums), max: Math.max(...nums) };
+}
+
+/** Whole-dollar cost per post or Reel; min uses the most posts, max the fewest. */
+export function realEstatePerPost(plan: RealEstatePlan): { min: number; max: number; postsMin: number; postsMax: number } {
+  const week = realEstatePostsPerWeek(plan);
+  const postsMin = week.min * REAL_ESTATE_WEEKS_PER_MONTH;
+  const postsMax = week.max * REAL_ESTATE_WEEKS_PER_MONTH;
+  return { min: Math.round(plan.price / postsMax), max: Math.round(plan.price / postsMin), postsMin, postsMax };
+}

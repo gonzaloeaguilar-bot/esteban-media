@@ -1,3 +1,6 @@
+import { answerFirstLead } from "@/lib/answer-first-leads";
+// 2026-12-13: the Miami videographer guide quotes the small-wedding floor so it no longer contradicts the comparison table.
+import { COMPETITIVE_OFFERS } from "@/lib/pricing";
 import { priceSentence } from "@/lib/packages";
 import { FITCE_BOOKING } from "@/lib/verified-bookings";
 import { buyerQuestion } from "@/lib/buyer-question-answers";
@@ -1486,16 +1489,16 @@ export const spanishNichePages: SpanishNichePage[] = [
     title: "¿Cuánto cobra un videógrafo en Miami?",
     metadataTitle: "¿Cuánto Cobra un Videógrafo en Miami?",
     description:
-      `Cuánto cobra un videógrafo en Miami: grabación ${usd(FILMING_RATES.halfDay)} medio día, ${usd(FILMING_RATES.fullDay)} día completo, ${usd(FILMING_RATES.extraHour)} hora extra; bodas desde ${usd(WEDDING_PACKAGES.halfDayFrom)}; edición aparte.`,
+      `Cuánto cobra un videógrafo en Miami: grabación ${usd(FILMING_RATES.halfDay)} medio día, ${usd(FILMING_RATES.fullDay)} día completo, ${usd(FILMING_RATES.extraHour)} hora extra; bodas pequeñas desde ${usd(COMPETITIVE_OFFERS.smallWedding)}; edición aparte.`,
     eyebrow: "Guía de Precios y Tarifas / Miami-Dade",
     h1: "¿Cuánto cobra un videógrafo en Miami?",
-    lead: `Con Esteban Moreno Media, un videógrafo en Miami cobra ${usd(FILMING_RATES.halfDay)} por medio día de grabación (hasta ${FILMING_RATES.halfDayHours} horas), ${usd(FILMING_RATES.fullDay)} por día completo (hasta ${FILMING_RATES.fullDayHours} horas) y ${usd(FILMING_RATES.extraHour)} por cada hora adicional; el video de una boda parte desde ${usd(WEDDING_PACKAGES.halfDayFrom)}.`,
+    lead: `Con Esteban Moreno Media, un videógrafo en Miami cobra ${usd(FILMING_RATES.halfDay)} por medio día de grabación (hasta ${FILMING_RATES.halfDayHours} horas), ${usd(FILMING_RATES.fullDay)} por día completo (hasta ${FILMING_RATES.fullDayHours} horas) y ${usd(FILMING_RATES.extraHour)} por cada hora adicional; una boda pequeña (hasta ${COMPETITIVE_OFFERS.smallWeddingHours} horas) parte desde ${usd(COMPETITIVE_OFFERS.smallWedding)} y la cobertura de boda de medio día, desde ${usd(WEDDING_PACKAGES.halfDayFrom)}.`,
     keyword: "cuánto cobra un videógrafo en Miami",
     location: "Miami-Dade",
     availability: "confirmed",
     icon: Video,
     answerQuestion: "¿Cuánto cobra un videógrafo en Miami?",
-    answerFirst: `La grabación en locación en Miami cuesta ${usd(FILMING_RATES.halfDay)} por medio día (hasta ${FILMING_RATES.halfDayHours} horas), ${usd(FILMING_RATES.fullDay)} por día completo (hasta ${FILMING_RATES.fullDayHours} horas) y ${usd(FILMING_RATES.extraHour)} por cada hora adicional, un equipo de dos personas cuesta ${usd(CREW_RECORDING_RATES.twoPerson.hourly)} por hora, y las bodas parten desde ${usd(WEDDING_PACKAGES.halfDayFrom)} (medio día o creación de contenido) y ${usd(WEDDING_PACKAGES.fullDayFrom)} para día completo con un depósito del ${WEDDING_PACKAGES.depositPercent}%. ${priceTermsText("es")}`,
+    answerFirst: `La grabación en locación en Miami cuesta ${usd(FILMING_RATES.halfDay)} por medio día (hasta ${FILMING_RATES.halfDayHours} horas), ${usd(FILMING_RATES.fullDay)} por día completo (hasta ${FILMING_RATES.fullDayHours} horas) y ${usd(FILMING_RATES.extraHour)} por cada hora adicional, un equipo de dos personas cuesta ${usd(CREW_RECORDING_RATES.twoPerson.hourly)} por hora, una boda pequeña de hasta ${COMPETITIVE_OFFERS.smallWeddingHours} horas parte desde ${usd(COMPETITIVE_OFFERS.smallWedding)}, y las coberturas de boda parten desde ${usd(WEDDING_PACKAGES.halfDayFrom)} (medio día o creación de contenido) y ${usd(WEDDING_PACKAGES.fullDayFrom)} para día completo con un depósito del ${WEDDING_PACKAGES.depositPercent}%. ${priceTermsText("es")}`,
     bestFor: [
       "Empresas y marcas que necesitan planificar su presupuesto de grabación en locación en Miami.",
       "Parejas que buscan cobertura cinematográfica de bodas con precios de partida claros y transparentes.",
@@ -1522,7 +1525,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       {
         heading: "¿Cuánto cobra un videógrafo de boda en Miami?",
         paragraphs: [
-          `Los paquetes de video para bodas en Miami-Dade parten desde ${usd(WEDDING_PACKAGES.halfDayFrom)} para coberturas de medio día o creación de contenido especializada para redes, y desde ${usd(WEDDING_PACKAGES.fullDayFrom)} para el día completo. Se requiere un depósito del ${WEDDING_PACKAGES.depositPercent}% al confirmar la reserva en el calendario.`,
+          `Una boda pequeña de hasta ${COMPETITIVE_OFFERS.smallWeddingHours} horas parte desde ${usd(COMPETITIVE_OFFERS.smallWedding)}, con una película de 3 a 4 minutos y un Reel vertical. Los paquetes de video para bodas en Miami-Dade parten desde ${usd(WEDDING_PACKAGES.halfDayFrom)} para coberturas de medio día o creación de contenido especializada para redes, y desde ${usd(WEDDING_PACKAGES.fullDayFrom)} para el día completo. Se requiere un depósito del ${WEDDING_PACKAGES.depositPercent}% al confirmar la reserva en el calendario.`,
           `Puedes consultar la estructura detallada de entregables en nuestros [paquetes de boda](/es/paquetes-de-boda) y ver un ejemplo publicado en el proyecto [Diana y Jack](/es/portafolio/diana-jack). El precio final de cada boda se cotiza por escrito según las horas, el lugar y los videos que quieras recibir.`,
         ],
       },
@@ -1832,8 +1835,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       "Edición de Reels y videos promocionales para restaurantes de Miami y South Florida: platos estrella, ambiente del salón y promociones. Atención en español.",
     eyebrow: "Restaurantes / comida / hospitality",
     h1: "Video para restaurantes en Miami: edición de reels y promociones.",
-    lead:
-      `¿Ya tienes clips? Un proyecto promocional para tu restaurante, con alcance y cotización a la medida de tu local, va desde ${usd(RESTAURANT_PROMO.from)}. ¿Solo necesitas un reel editado con tus propios clips? Es ${usd(SHORT_FORM.perVideoFrom)} por video (paquete Arranque). ¿Necesitas video nuevo? Consulta por grabación selectiva. ¿También necesitas fotos reales? Cuéntanos qué, dónde y para qué: la sesión se cotiza por separado.`,
+    lead: answerFirstLead("/es/video-para-restaurantes-miami"),
     keyword: "video para restaurantes Miami",
     location: "Miami / South Florida",
     availability: "confirmed",
@@ -2000,8 +2002,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       "Información sobre edición remota y producción selectiva de video para agentes inmobiliarios y marcas de real estate en South Florida.",
     eyebrow: "Real Estate / Bienes Raíces",
     h1: "Edición de video y Reels para real estate en South Florida.",
-    lead:
-      "La edición de video y contenido para redes es uno de los servicios principales de Esteban. Ayudamos a agentes y agencias inmobiliarias a estructurar recorridos y videos de propiedades a partir de su material grabado en nuestras [áreas de servicio](/es/areas).",
+    lead: answerFirstLead("/es/editor-de-video-real-estate-miami"),
     keyword: "editor de video para real estate",
     location: "South Florida / Miami-Dade / Broward",
     availability: "confirmed",
@@ -2553,8 +2554,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       "Edición de video remota y profesional en español para negocios, agencias y creadores de Miami. Reels, YouTube, comerciales y contenido con material existente.",
     eyebrow: "Miami / Edición en español",
     h1: "Editor de video en Miami en español para negocios, marcas y creadores.",
-    lead:
-      "Esteban edita video de forma remota para negocios y marcas de Miami-Dade. Su idioma principal de trabajo es el español, con inglés fluido para proyectos bilingües. Puedes enviar material existente o consultar producción en locación de forma selectiva.",
+    lead: answerFirstLead("/es/editor-de-video-miami"),
     keyword: "editor de video Miami",
     answerQuestion: miamiEditorAnswer("editor-de-video-miami").question,
     answerFirst: miamiEditorAnswer("editor-de-video-miami").answer,
@@ -3666,8 +3666,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       `Subtítulos en español e inglés para videos de negocio en Miami, revisados línea por línea. Desde ${usd(SUBTITLING_PRICES.perShortVideo)} por video corto, con SRT o incrustados.`,
     eyebrow: "Subtítulos Bilingües / EN y ES",
     h1: "Subtitulado bilingüe profesional en inglés y español para video.",
-    lead:
-      "Traducción precisa, sincronización al ritmo de la voz y subtítulos legibles para audiencias bilingües en Estados Unidos y Latinoamérica.",
+    lead: answerFirstLead("/es/servicio-de-subtitulado-bilingue-de-video"),
     answerFirst:
       "El subtitulado bilingüe lo hace Esteban Moreno Media desde Fort Lauderdale. Envías el video y recibes los subtítulos en español y en inglés revisados línea por línea contra el audio, no generados por una máquina: el texto dice lo que la persona dijo, en el orden en que lo dijo. Esteban trabaja en español primero, con inglés fluido, y así se presenta el servicio: el español sale natural y el inglés se revisa con cuidado antes de entregar. La entrega puede ser con los subtítulos quemados en el video, como archivo SRT o en los dos formatos, con las líneas dentro de las zonas seguras de cada plataforma. Cada proyecto recibe una cotización por escrito antes de empezar.",
     keyword: "servicio de subtitulado bilingüe de video",
@@ -9193,7 +9192,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     metaDescription: "Tú te grabas hablando y envías el enlace de Drive; yo corto silencios, limpio el audio, agrego subtítulos y saco Shorts en español e inglés.",
     eyebrow: "Edición Remota de Material Suministrado",
     h1: "Tú te grabas hablando y envías el enlace de Drive; yo corto pausas, limpio el audio y saco Shorts.",
-    lead: "Sin capas de agencia ni procesos pesados. Grábate con tu teléfono o cámara, comparte tu carpeta en la nube y recibe videos listos para YouTube y clips verticales con subtítulos.",
+    lead: answerFirstLead("/es/edicion-de-video-hablando-a-camara"),
     keyword: "edición de video hablando a cámara",
     location: "Miami-Dade / Broward / Remoto",
     availability: "confirmed",

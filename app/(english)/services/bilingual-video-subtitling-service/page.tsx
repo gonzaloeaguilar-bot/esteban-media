@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { answerFirstLead } from "@/lib/answer-first-leads";
 import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
@@ -98,7 +99,7 @@ export default function BilingualVideoSubtitlingServicePage() {
                 Bilingual Video Subtitling Service.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
-                Esteban Moreno Media subtitles short-form and business video in English and Spanish from Fort Lauderdale. Esteban translates and times every caption himself, and delivers SRT files or burned-in captions inside platform safe zones, with short videos back in 24 to 48 hours.
+                {answerFirstLead("/services/bilingual-video-subtitling-service")}
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link

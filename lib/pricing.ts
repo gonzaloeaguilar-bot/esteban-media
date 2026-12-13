@@ -98,14 +98,14 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
     source: "market $250-1,200 short ad creative",
   },
   // On-location filming add-on: the owner's filming rates (FILMING_RATES),
-  // half day ($500, up to 4 hours) to full day ($900, up to 8 hours).
+  // half day (up to 4 hours) to full day (up to 8 hours); figures in FILMING_RATES.
   "on-location": {
     id: "on-location",
     baseMin: FILMING_RATES.halfDay,
     baseMax: FILMING_RATES.fullDay,
     marketMin: 300,
     marketMax: 1000,
-    source: "owner filming rates 2026-11-26: $500 half day to $900 full day (market $300-1,000 half-day)",
+    source: "owner filming rates 2026-12-13: $650 half day to $1,100 full day (market $300-1,000 half-day)",
   },
 };
 
@@ -380,12 +380,12 @@ export const RAW_FILMING_RATES = {
 export const ON_LOCATION_CAPTURE = {
   from: FILMING_RATES.halfDay,
   unit: "half-day",
-  source: "FILMING_RATES half day ($500, up to 4 hours of filming)",
+  source: "FILMING_RATES half day ($650, up to 4 hours of filming)",
 } as const;
 
 /**
  * The one filming price phrase, EN or ES:
- * "from $500 for a half day (up to 4 hours of filming), $900 for a full day
+ * "from $650 for a half day (up to 4 hours of filming), $1,100 for a full day
  * (up to 8 hours) and $150 for each extra hour".
  */
 export function filmingPriceText(locale: "en" | "es"): string {
@@ -399,7 +399,7 @@ export function filmingPriceText(locale: "en" | "es"): string {
 
 /**
  * Compact form for word-budgeted answers (100-180 word sections):
- * "from $500 a half day or $900 a full day" / "desde $500 medio día o $900 día completo".
+ * "from $650 a half day or $1,100 a full day" / "desde $650 medio día o $1,100 día completo".
  */
 export function filmingPriceShortText(locale: "en" | "es"): string {
   const half = usd(FILMING_RATES.halfDay);

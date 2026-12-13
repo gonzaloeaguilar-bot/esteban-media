@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { answerFirstLead } from "@/lib/answer-first-leads";
 import { ArrowRight, Video, Mail, Phone, MessageCircle } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
@@ -102,6 +103,9 @@ export default function TalkingHeadVideoEditingPage() {
                 You record yourself speaking and send the Drive link; I cut pauses, clean audio, add captions, and cut Shorts.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
+                {answerFirstLead("/services/talking-head-video-editing")}
+              </p>
+              <p className="mt-4 max-w-2xl text-base leading-7 text-[#252a2d]">
                 No complicated agency layers. Record on your phone or camera in English or Spanish, share your cloud folder, and receive drop-ready YouTube videos and vertical social clips with dynamic subtitles.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">

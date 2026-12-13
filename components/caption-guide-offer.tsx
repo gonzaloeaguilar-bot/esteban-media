@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, MessageCircle } from "lucide-react";
 
 import { site } from "@/lib/site";
+import { captionGuidePriceLine } from "@/lib/caption-guide-price";
 import { whatsappHref } from "@/lib/packages";
 
 type Locale = "en" | "es";
@@ -9,10 +10,10 @@ type Locale = "en" | "es";
 /**
  * Done-for-you offer block for the caption-styles guides (EN + ES pair).
  * The guide teaches the styles for free; this block is the paid next step for
- * readers who would rather hand the work over. It carries no price figure on
- * purpose: the subtitling starting price has two live sources (the Stripe
- * product and the site FAQ via Arranque) and stays out of copy until the
- * owner rules on one figure, the same call the wave-2 "En corto" answer made.
+ * readers who would rather hand the work over. 2026-12-13 (gap #7: 586
+ * impressions, 6 clicks, no path to a lead): it now states the subtitling price
+ * from SUBTITLING_PRICES and the Reel edit from SHORT_FORM (lib/pricing.ts), the
+ * figures the subtitling service page already publishes.
  */
 export function CaptionGuideOffer({ locale }: { locale: Locale }) {
   const isEs = locale === "es";
@@ -36,9 +37,13 @@ export function CaptionGuideOffer({ locale }: { locale: Locale }) {
           ? "Puedo subtitular tus videos cortos en español e inglés: subtítulos revisados línea por línea, al ritmo de la voz, en archivo SRT o quemados en el video. Tú grabas; yo entrego el video listo para publicar."
           : "I can subtitle your short videos in Spanish and English: captions reviewed line by line, timed to the voice, as an SRT file or burned into the video. You record; I deliver the video ready to publish."}
       </p>
+      <p className="mt-3 max-w-2xl font-medium leading-7 text-[#101214]" data-caption-guide-price="end">
+        {captionGuidePriceLine(locale)}
+      </p>
       <div className="mt-5 flex flex-wrap gap-3">
         <Link
           href={serviceHref}
+          data-cta="caption_guide_offer_service"
           className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[var(--em-accent-ink)] px-5 text-sm font-semibold text-white hover:bg-[var(--em-accent-ink-hover)]"
         >
           {isEs ? "Ver el servicio de subtitulado bilingüe" : "See bilingual subtitling"}
@@ -53,6 +58,7 @@ export function CaptionGuideOffer({ locale }: { locale: Locale }) {
           )}
           target="_blank"
           rel="noopener noreferrer"
+          data-cta="caption_guide_offer_whatsapp"
           className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#1faa55] px-5 text-sm font-semibold text-white hover:bg-[#178a44]"
         >
           <MessageCircle className="size-4" aria-hidden="true" />

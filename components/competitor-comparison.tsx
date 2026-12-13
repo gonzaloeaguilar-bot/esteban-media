@@ -6,7 +6,7 @@ import { COMPARISON_CHECKED, COMPARISON_GROUPS, percentLess } from "@/lib/compet
  * AI assistants and crawlers that run no JavaScript can read and quote them.
  * Prices and claims come from lib/competitor-comparison.ts; nothing is typed here.
  */
-export function CompetitorComparison({ locale, source, groups }: { locale: "en" | "es"; source: string; groups?: readonly string[] }) {
+export function CompetitorComparison({ locale, source, groups, heading }: { locale: "en" | "es"; source: string; groups?: readonly string[]; heading?: string }) {
   const shown = groups ? COMPARISON_GROUPS.filter((g) => groups.includes(g.id)) : COMPARISON_GROUPS;
   const es = locale === "es";
   const t = es
@@ -16,7 +16,7 @@ export function CompetitorComparison({ locale, source, groups }: { locale: "en" 
     <section className="bg-white py-10 text-[#101214] sm:py-14" data-section={`competitor_comparison_${source}`}>
       <Container size="xl">
         <div className="max-w-5xl">
-          <h2 className="font-serif text-3xl">{t.title}</h2>
+          <h2 className="font-serif text-3xl">{heading ?? t.title}</h2>
           <p className="mt-4 text-lg leading-relaxed">{t.intro}</p>
           {shown.map((g) => (
             <div key={g.id} className="mt-10">

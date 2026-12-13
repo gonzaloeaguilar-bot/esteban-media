@@ -220,6 +220,20 @@ export const DECLARED_SOURCES = [
     },
   },
   {
+    // Price pages (2026-12-13, gap #18): /pricing and /es/precios print figures
+    // read from lib/pricing.ts, so a price change never moved their visible
+    // "Updated" date (the 2026-12-13 filming change left /pricing/* on 09-29).
+    // AI answers kept quoting the old $500/$900 filming rate; the date moving with
+    // the price list is the freshness signal engines re-read.
+    name: "price pages: the published price list (lib/pricing.ts)",
+    contentFile: "lib/pricing.ts",
+    paths: /^\/(pricing|es\/precios)(\/[^/]+)?$/,
+    uses: /(?!)/,
+    blocks(root) {
+      return [blockBetween(root, "lib/pricing.ts", /^/, /(?!)/)].filter(Boolean);
+    },
+  },
+  {
     // Portfolio watch pages (overnight loop row 70): the title, summary and
     // credits come from messages/<locale>.json Portfolio.items.<id>, keyed by
     // the dynamic [id] segment, so contentBlocks() never saw them.
