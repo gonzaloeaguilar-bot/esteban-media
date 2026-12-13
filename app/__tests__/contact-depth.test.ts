@@ -27,7 +27,7 @@ describe("Contact page depth, guides integration, and FAQPage schema", () => {
     expect(enTitleText.length).toBeGreaterThanOrEqual(50);
     expect(enTitleText.length).toBeLessThanOrEqual(60);
     expect(enMetadata.description).toBe(
-      "Contact Esteban Moreno Media in Fort Lauderdale: Reels editing from $100 a video, filming from $650 a half day. Bilingual EN/ES. Send footage, goal, deadline.",
+      "Contact Esteban Moreno Media in Fort Lauderdale: Reels editing from $100 a video, filming from $500 a half day. Bilingual EN/ES. Send footage, goal, deadline.",
     );
     expect(enMetadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(enMetadata.description?.length).toBeLessThanOrEqual(160);

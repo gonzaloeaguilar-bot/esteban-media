@@ -176,10 +176,10 @@ describe("complete page metadata", () => {
     );
 
     expect(metadata.title).toEqual({
-      absolute: "Brand Video Production Miami | From $650",
+      absolute: "Brand Video Production Miami | From $500",
     });
     expect(metadata.description).toBe(
-      "Brand story videos, founder interviews, and company films in Miami. Filming on location from $650 half day, editing from $100. Bilingual EN/ES.",
+      "Brand story videos, founder interviews, and company films in Miami. Filming on location from $500 half day, editing from $100. Bilingual EN/ES.",
     );
     expect(metadata.description?.toLowerCase()).not.toContain("studio");
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
@@ -198,7 +198,7 @@ describe("complete page metadata", () => {
       absolute: "Esteban Moreno Media Services: Fort Lauderdale, from $100",
     });
     expect(metadata.description).toBe(
-      "Short-form video editing from $100, filming from $650 with raw footage included, and websites in Fort Lauderdale & Miami. Bilingual EN/ES, published prices.",
+      "Short-form video editing from $100, filming from $500 with raw footage included, and websites in Fort Lauderdale & Miami. Bilingual EN/ES, published prices.",
     );
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);

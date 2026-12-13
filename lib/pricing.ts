@@ -51,17 +51,18 @@ export type PricingBand = {
 // hour, 4-hour-minimum copy. Editing is separate (from $100 per video, see
 // SHORT_FORM). Every filming figure reads from here; never hard-code it.
 export const FILMING_RATES = {
-  // 2026-12-13 owner decision: $500/$900 -> $650/$1,100. Competitor catalog
-  // (vault esteban-competitor-price-catalog-2026-12-13): Beverly Boy half day
-  // $1,500-$2,200 (verified), Weusi 4h $749 / 8h $1,199, so this stays the lowest
-  // published South Florida filming rate found.
-  halfDay: 650,
+  // 2026-12-13 owner feedback (voice note, same day): the $650/$1,100 raise is
+  // reverted. Filming only (no editing) must cost less than an edited party
+  // package for the same hours, so: half day $500, full day $1,000, extra hour $120.
+  // Still the lowest published South Florida rate found (Beverly Boy half day
+  // $1,500-$2,200, Fame $900).
+  halfDay: 500,
   halfDayHours: 4,
-  fullDay: 1100,
+  fullDay: 1000,
   fullDayHours: 8,
-  extraHour: 150,
+  extraHour: 120,
   currency: "USD",
-  source: "owner decision 2026-12-13 (was 2026-11-26 $500/$900): filming only, half day up to 4 hours $650, full day up to 8 hours $1,100, extra hour $150; editing priced separately",
+  source: "owner decision 2026-12-13 voice note: filming only, half day up to 4 hours $500, full day up to 8 hours $1,000, extra hour $120; editing priced separately",
 } as const;
 
 export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
@@ -385,7 +386,7 @@ export const ON_LOCATION_CAPTURE = {
 
 /**
  * The one filming price phrase, EN or ES:
- * "from $650 for a half day (up to 4 hours of filming), $1,100 for a full day
+ * "from $500 for a half day (up to 4 hours of filming), $1,000 for a full day
  * (up to 8 hours) and $150 for each extra hour".
  */
 export function filmingPriceText(locale: "en" | "es"): string {
@@ -399,7 +400,7 @@ export function filmingPriceText(locale: "en" | "es"): string {
 
 /**
  * Compact form for word-budgeted answers (100-180 word sections):
- * "from $650 a half day or $1,100 a full day" / "desde $650 medio día o $1,100 día completo".
+ * "from $500 a half day or $1,000 a full day" / "desde $500 medio día o $1,000 día completo".
  */
 export function filmingPriceShortText(locale: "en" | "es"): string {
   const half = usd(FILMING_RATES.halfDay);
@@ -415,7 +416,10 @@ export function filmingPriceShortText(locale: "en" | "es"): string {
 export function filmingQuote(hours: number): number {
   const h = Math.max(0, Math.ceil(hours));
   if (h <= FILMING_RATES.halfDayHours) return FILMING_RATES.halfDay;
-  if (h <= FILMING_RATES.fullDayHours) {
+  // 2026-12-13: a full 8-hour day quotes the published full-day price ($1,000),
+  // even though 4 h + 4 extra hours at $120 is $980.
+  if (h === FILMING_RATES.fullDayHours) return FILMING_RATES.fullDay;
+  if (h < FILMING_RATES.fullDayHours) {
     return Math.min(
       FILMING_RATES.halfDay + (h - FILMING_RATES.halfDayHours) * FILMING_RATES.extraHour,
       FILMING_RATES.fullDay,
@@ -657,12 +661,12 @@ export const TURNKEY_PRODUCTION_BUNDLES = {
  * sit in the competitive South Florida finished-event market, not below it.
  */
 export const CELEBRATION_FILM_BUNDLES = {
-  // Owner decision 2026-12-13: a light entry package so the celebration line can
-  // say "from $599": up to 4 hours of filming, two edited vertical highlight Reels
+  // Owner decision 2026-12-13, raised the same day after owner feedback ("a little
+  // more expensive, it's cheap"): $599 -> $699. Up to 4 hours of filming, two edited vertical highlight Reels
   // with music and captions, and all raw footage delivered within 48 hours.
   // Set against Breto Socials (4 hours, 2 edited videos, $450) in the competitor
   // catalog: same two Reels plus the raw footage.
-  light: 599,
+  light: 699,
   lightReels: 2,
   lightRawFilesHours: 48,
   lightHours: 4,
@@ -1097,9 +1101,9 @@ export const AI_COACHING = {
  * priced here until partner costs are known.
  */
 export const COMPETITIVE_OFFERS = {
-  celebrationSixHour: 799,
+  celebrationSixHour: 899,
   celebrationSixHourReels: 3,
-  celebrationEightHour: 999,
+  celebrationEightHour: 1099,
   celebrationEightHourReels: 4,
   smallWedding: 599,
   smallWeddingHours: 2,
