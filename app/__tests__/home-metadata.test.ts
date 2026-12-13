@@ -62,11 +62,10 @@ describe("localized home metadata", () => {
     });
 
     const englishHomeSource = source("app/(english)/page.tsx");
+    // 2026-12-13 (gap #1): the page title leads with "Fort Lauderdale Video
+    // Production", the query's word order; the root default above is unchanged.
     expect(englishHomeSource).toContain(
-      'absolute:\n      "Video Production & Editing in Fort Lauderdale | Esteban Moreno Media"',
-    );
-    expect(englishHomeSource).toContain(
-      "Video Production & Editing in Fort Lauderdale",
+      'absolute:\n      "Fort Lauderdale Video Production & Editing | Esteban Moreno Media"',
     );
     expect(englishHomeSource).toContain("Edición de video en español.");
     // One shared description feeds meta, Open Graph and Twitter, and its
@@ -92,13 +91,15 @@ describe("localized home metadata", () => {
     expect(og.type).toBe("website");
     expect(og.siteName).toBe(site.name);
     expect(og.locale).toBe("en_US");
-    expect(og.title).toBe("Video Production & Editing in Fort Lauderdale | Esteban Moreno Media");
-    expect(og.description).toContain("editing from $100 a video, filming from $650");
+    expect(og.title).toBe("Fort Lauderdale Video Production & Editing | Esteban Moreno Media");
+    // 2026-12-13 (gap #1): price first, then raw footage and bilingual.
+    expect(og.description).toContain("editing from $100 a video, filming from $650 with raw footage included");
+    expect(og.description).toContain("Bilingual");
     expect(og.description).toContain("Edición de video en español.");
     expect((og.description as string).length).toBeLessThanOrEqual(170);
     expect(twitter.card).toBe("summary_large_image");
     expect(twitter.images).toEqual([socialImage.url]);
-    expect(twitter.title).toBe("Video Production & Editing in Fort Lauderdale | Esteban Moreno Media");
+    expect(twitter.title).toBe("Fort Lauderdale Video Production & Editing | Esteban Moreno Media");
     expect(twitter.description).toContain("Fort Lauderdale");
   });
 

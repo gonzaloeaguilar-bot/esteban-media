@@ -250,9 +250,13 @@ export const metadata = buildPageMetadata({
   // and names what comes back (captioned Reels) with the published starting price;
   // the snippet says what the visitor sends and what they get. No new claim: price,
   // remote editing, written quote and Spanish are all published on this page.
-  title: `Reels Editor in Fort Lauderdale: Captioned Reels from ${usd(SHORT_FORM.perVideoFrom)}`,
+  // 2026-12-13 (gap #2, vault esteban-50-gaps-2026-12-13): GSC 90 days, 126 impr at
+  // pos 8.1 and still 0 clicks. "Bilingual" replaces "Captioned" in the title (the
+  // owner-confirmed language fact, and the reason a Spanish searcher clicks), and
+  // the snippet adds "published prices"; the price stays in both.
+  title: `Reels Editor in Fort Lauderdale: Bilingual Reels from ${usd(SHORT_FORM.perVideoFrom)}`,
   description:
-    `Send your clips to a Fort Lauderdale Reels editor and get captioned Reels, TikToks and Shorts back. Remote, from ${usd(SHORT_FORM.perVideoFrom)} a video, written quote first. En español.`,
+    `Send your clips to a Fort Lauderdale Reels editor: captioned Reels, TikToks and Shorts from ${usd(SHORT_FORM.perVideoFrom)} a video. Published prices, written quote first. En español.`,
   path: content.path,
   locale: "en",
 });

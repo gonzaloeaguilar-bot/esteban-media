@@ -62,7 +62,8 @@ export const englishGroups = [
       { href: "/portfolio/healthy-smile", label: "Healthy Smile Miami" },
       { href: "/portfolio/homeowners", label: "Homeowners edit" },
       { href: "/guides", label: "Video guides" },
-      { href: "/daily-publish-prompt", label: "Daily publishing prompt" },
+      // 2026-12-13 gap #12: the daily publish prompt pair is noindexed, so indexed
+      // pages stop linking it (scripts/verify-spanish-hub-indexability.py).
       { href: "/daily-hook-planner", label: "Daily video hook planner" },
       { href: "/daily-shot-list-planner", label: "Daily video shot list planner" },
       { href: "/daily-script-pacing-calculator", label: "Daily video script pacing calculator" },
@@ -120,7 +121,6 @@ export const spanishGroups = [
       { href: "/es/portafolio/healthy-smile", label: "Healthy Smile Miami" },
       { href: "/es/portafolio/homeowners", label: "Edición Homeowners" },
       { href: "/es/guias", label: "Guías de video" },
-      { href: "/es/prompt-de-publicacion-diaria", label: "Prompt de publicación diaria" },
       { href: "/es/planificador-de-ganchos-de-video", label: "Planificador de ganchos de video" },
       { href: "/es/planificador-de-tomas-de-video", label: "Planificador de tomas de video" },
       { href: "/es/calculadora-de-ritmo-de-video", label: "Calculadora de ritmo de video" },

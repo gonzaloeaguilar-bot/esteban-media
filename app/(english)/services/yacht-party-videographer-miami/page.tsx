@@ -22,8 +22,12 @@ import { PageUpdated } from "@/components/page-updated";
 import { LOSING_QUERY_ANSWERS } from "@/lib/losing-query-answers";
 
 export const metadata = buildPageMetadata({
-  title: "Yacht Party Videographer Miami | Birthday & Bachelorette",
-  description: `Yacht party videographer in Miami for birthday cruises, private parties and bachelorette charters, from ${usd(YACHT_PRODUCTION.halfDaySolo)} a half day: stabilized on-water footage, sunset skyline shots and recap reels.`,
+  // 2026-12-13 (gap #10, vault esteban-50-gaps-2026-12-13): GSC 90 days, "miami
+  // yacht videography" 38 impr at pos 47.6 here. That generic query is owned by
+  // the charter page (losing-query-answers.test.ts, 2026-12-07), so this title
+  // keeps the party intent and adds the published half-day price instead.
+  title: `Yacht Party Videographer Miami from ${usd(YACHT_PRODUCTION.halfDaySolo)} a Half Day`,
+  description: `Yacht party videographer in Miami for birthday cruises and bachelorette charters, from ${usd(YACHT_PRODUCTION.halfDaySolo)} a half day: steady on-water footage, skyline shots and recap reels.`,
   path: "/services/yacht-party-videographer-miami",
   locale: "en",
 });

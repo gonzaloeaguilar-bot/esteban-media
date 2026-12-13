@@ -18,14 +18,16 @@ describe("Contact page depth, guides integration, and FAQPage schema", () => {
     // The page's own title already names the brand, so buildPageMetadata
     // wraps it in `{ absolute }` to stop the root layout's title template
     // from appending the brand a second time (fixed 2026-09-24).
+    // 2026-12-13 (gap #9): brand searches land on /contact at pos 27; the title
+    // names the brand and the city, the snippet the published prices.
     expect(enMetadata.title).toEqual({
-      absolute: "Video Editing & South Florida Shoots | Esteban Moreno Media",
+      absolute: "Contact Esteban Moreno Media | Fort Lauderdale Video Editor",
     });
     const enTitleText = (enMetadata.title as { absolute: string }).absolute;
     expect(enTitleText.length).toBeGreaterThanOrEqual(50);
     expect(enTitleText.length).toBeLessThanOrEqual(60);
     expect(enMetadata.description).toBe(
-      "Start a video editing project or request a South Florida shoot. Send footage or filming needs, goal, deadline, and finished formats to Esteban Moreno Media.",
+      "Contact Esteban Moreno Media in Fort Lauderdale: Reels editing from $100 a video, filming from $650 a half day. Bilingual EN/ES. Send footage, goal, deadline.",
     );
     expect(enMetadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(enMetadata.description?.length).toBeLessThanOrEqual(160);

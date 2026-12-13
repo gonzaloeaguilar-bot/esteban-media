@@ -135,7 +135,9 @@ export const REELS_COST_CALCULATOR_UPDATED = "2026-12-08";
 
 export const reelsCostCalculatorCopy: Record<CalcLocale, CalcCopy> = {
   en: {
-    metadataTitle: "Reels Editing Cost Calculator: Per Video or Weekly",
+    // 2026-12-13 (gap #6, vault esteban-50-gaps-2026-12-13): GSC 90 days, 105 impr at
+    // pos 5.7 and 1 click; the starting price is now in the title itself.
+    metadataTitle: `Reels Editing Cost Calculator: From ${usd(PER_VIDEO)} a Video`,
     metadataDescription: `What editing your Reels costs every 4 weeks: per video at ${usd(PER_VIDEO)} or the weekly plan at ${usd(ONE.pricePerWeek)} for 1 video, ${usd(TWO.pricePerWeek)} for 2 and ${usd(THREE.pricePerWeek)} for 3. Free calculator with the method shown.`,
     breadcrumbHome: "Home",
     breadcrumbCurrent: "Reels editing cost calculator",

@@ -540,8 +540,6 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/presencia-local-seo",
   "https://estebanmorenomedia.com/services/creative-production",
   "https://estebanmorenomedia.com/es/produccion-creativa",
-  "https://estebanmorenomedia.com/daily-publish-prompt",
-  "https://estebanmorenomedia.com/es/prompt-de-publicacion-diaria",
   "https://estebanmorenomedia.com/daily-hook-planner",
   "https://estebanmorenomedia.com/es/planificador-de-ganchos-de-video",
   "https://estebanmorenomedia.com/daily-shot-list-planner",

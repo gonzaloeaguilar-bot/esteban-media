@@ -14,13 +14,18 @@ import { KeepReading } from "@/components/keep-reading";
 import { HomeAiWork } from "@/components/home-ai-work";
 import { HomeCaseStudies } from "@/components/home-case-studies";
 import { PortfolioTeaser } from "@/components/portfolio-teaser";
-import { FILMING_RATES, SHORT_FORM } from "@/lib/pricing";
+import { FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 import { englishRootMetadata } from "@/lib/site-metadata";
 
-// Prices come only from lib/pricing.ts: editing "from $100 a video"
-// (SHORT_FORM.perVideoFrom) and filming "from $500" for a half day
+// Prices come only from lib/pricing.ts: editing per video
+// (SHORT_FORM.perVideoFrom) and filming for a half day
 // (FILMING_RATES.halfDay). Spanish stays in the snippet for Spanish searchers.
-const HOME_DESCRIPTION = `Video production and editing in Fort Lauderdale, Broward and Miami-Dade: editing from $${SHORT_FORM.perVideoFrom} a video, filming from $${FILMING_RATES.halfDay}. Edición de video en español.`;
+// 2026-12-13 (gap #1, vault esteban-50-gaps-2026-12-13): the price stays first,
+// then the two reasons to click that the site already publishes: raw footage is
+// included with half-day and full-day filming (components/filming-add-ons.tsx)
+// and every price is published (/pricing). "Bilingual" is the owner-confirmed
+// language fact (AGENTS.md).
+const HOME_DESCRIPTION = `Bilingual video production and editing in Fort Lauderdale: editing from ${usd(SHORT_FORM.perVideoFrom)} a video, filming from ${usd(FILMING_RATES.halfDay)} with raw footage included. Edición de video en español.`;
 
 export const metadata: Metadata = {
   // Keep the observed homepage intent in one bounded contract: video editing,
@@ -53,9 +58,15 @@ export const metadata: Metadata = {
   // "Video Editor" only, so a production searcher saw the wrong service. Now it
   // names both services and the city, and the description carries two published
   // prices plus the Spanish hint. Recheck the same queries 2026-12-18.
+  // 2026-12-13 (gap #1): GSC 90 days, still 0 clicks at pos 1-3 on "editor de
+  // video fort lauderdale" (68 impr, pos 2.8), "video production services" (40,
+  // pos 1.2) and "fort lauderdale video production" (39, pos 1.0). The title now
+  // leads with the exact "fort lauderdale video production" word order and is 3
+  // characters shorter (65), so the brand survives the ~60-character cut less
+  // often truncated; the description carries the price and the reasons to click.
   title: {
     absolute:
-      "Video Production & Editing in Fort Lauderdale | Esteban Moreno Media",
+      "Fort Lauderdale Video Production & Editing | Esteban Moreno Media",
   },
   description: HOME_DESCRIPTION,
   // Next REPLACES a nested openGraph/twitter object instead of merging it with
@@ -65,12 +76,12 @@ export const metadata: Metadata = {
   // with no image and a "summary" card (SEO/GEO audit 2026-10-10, finding 1).
   openGraph: {
     ...englishRootMetadata.openGraph,
-    title: "Video Production & Editing in Fort Lauderdale | Esteban Moreno Media",
+    title: "Fort Lauderdale Video Production & Editing | Esteban Moreno Media",
     description: HOME_DESCRIPTION,
   },
   twitter: {
     ...englishRootMetadata.twitter,
-    title: "Video Production & Editing in Fort Lauderdale | Esteban Moreno Media",
+    title: "Fort Lauderdale Video Production & Editing | Esteban Moreno Media",
     description: HOME_DESCRIPTION,
   },
 };

@@ -31,8 +31,11 @@ import {
 } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
-  title: `Video Editing & Production Fort Lauderdale | From ${usd(SHORT_FORM.perVideoFrom)}`,
-  description: `Short-form video editing from ${usd(SHORT_FORM.perVideoFrom)}, on-location filming from ${usd(FILMING_RATES.halfDay)}, and websites in Fort Lauderdale & Miami. Bilingual EN/ES studio. See services.`,
+  // 2026-12-13 (gap #9, vault esteban-50-gaps-2026-12-13): GSC 90 days, 98 impr at
+  // pos 24, mostly brand searches, and the old 54-character title dropped the brand.
+  // The title now names the brand, the city and the starting price.
+  title: `Esteban Moreno Media Services: Fort Lauderdale, from ${usd(SHORT_FORM.perVideoFrom)}`,
+  description: `Short-form video editing from ${usd(SHORT_FORM.perVideoFrom)}, filming from ${usd(FILMING_RATES.halfDay)} with raw footage included, and websites in Fort Lauderdale & Miami. Bilingual EN/ES, published prices.`,
   path: "/services",
   locale: "en",
 });

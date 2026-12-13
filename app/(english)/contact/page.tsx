@@ -8,14 +8,18 @@ import { CENTRAL_FLORIDA_CAPTURE_SOURCES } from "@/lib/lead-responder";
 import { whatsappHref } from "@/lib/packages";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
+import { FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 
 const CAPTURE_SOURCES = ["caption-safe-zone", "footage-handoff", "executive-interview", "reels-editor-fort-lauderdale", "short-form-editor-miami", "event-attendee-interview", "caption-guide", "large-files-guide", "real-estate-monthly-plan", "real-estate-video-miami", "mastermind-filming-price", "town-hall-filming-price", "keys-retreat-filming-price", "case-study", ...CENTRAL_FLORIDA_CAPTURE_SOURCES] as const;
 
+// 2026-12-13 (gap #9, vault esteban-50-gaps-2026-12-13): GSC 90 days, 188 impr at
+// pos 27, mostly brand searches. The title now names the brand and the city a
+// brand searcher expects, and the snippet carries the published prices.
 const contactDescription =
-  "Start a video editing project or request a South Florida shoot. Send footage or filming needs, goal, deadline, and finished formats to Esteban Moreno Media.";
+  `Contact Esteban Moreno Media in Fort Lauderdale: Reels editing from ${usd(SHORT_FORM.perVideoFrom)} a video, filming from ${usd(FILMING_RATES.halfDay)} a half day. Bilingual EN/ES. Send footage, goal, deadline.`;
 
 export const metadata = buildPageMetadata({
-  title: "Video Editing & South Florida Shoots | Esteban Moreno Media",
+  title: "Contact Esteban Moreno Media | Fort Lauderdale Video Editor",
   description: contactDescription,
   path: "/contact",
   locale: "en",

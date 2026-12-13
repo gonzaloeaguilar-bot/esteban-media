@@ -19,7 +19,8 @@ const titleOf = (t: unknown) =>
 
 describe("wave 3 (2026-12-07): rewrites, links and blocks on existing pages only", () => {
   it("answers first in the snippet of the top-impression pages", () => {
-    expect(titleOf(ftlEn.title)).toBe(`Reels Editor in Fort Lauderdale: Captioned Reels from ${price}`);
+    // 2026-12-13 (gap #2): "Bilingual" replaced "Captioned" after 126 impr, 0 clicks.
+    expect(titleOf(ftlEn.title)).toBe(`Reels Editor in Fort Lauderdale: Bilingual Reels from ${price}`);
     expect(String(ftlEn.description)).toMatch(/^Send your clips to a Fort Lauderdale Reels editor/);
     expect(titleOf(miamiEn.title)).toBe("Short-Form Video Editor Miami: Clips to Finished Shorts");
     expect(String(miamiEn.description)).toMatch(/^Send raw clips to a Miami short-form video editor/);

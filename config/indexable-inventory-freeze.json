@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 595,
-  "approvedSitemapUrlSetSha256": "f40ab331f5c6103e11722b7eb0896a102a3724f917b08f514a36c11f2288a58e",
+  "approvedSitemapUrlCount": 593,
+  "approvedSitemapUrlSetSha256": "77ed5afd92941d5f6bb29622f1a205035b252460a20852d9ff3c4c5aa642d02b",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
