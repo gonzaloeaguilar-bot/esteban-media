@@ -22,8 +22,8 @@ export function FilmingAddOns({ locale, source }: { locale: "en" | "es"; source:
           </h2>
           <p className="mt-4 text-lg leading-relaxed">
             {es
-              ? "Cada extra tiene precio publicado y se suma a la grabación de medio día o día completo, sin cotización aparte."
-              : "Every add-on has a published price and stacks on a half-day or full-day shoot, with no separate quote."}
+              ? "La grabación de medio día o día completo incluye el material en bruto. Cada extra tiene precio publicado y se suma a la grabación de medio día o día completo, sin cotización aparte."
+              : "Half-day and full-day filming includes the raw footage. Every add-on has a published price and stacks on a half-day or full-day shoot, with no separate quote."}
           </p>
           <ul className="mt-6 divide-y divide-[#ddd4c8]">
             {ON_SITE_PRODUCTION_RATES.addOns.map((a) => (

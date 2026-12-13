@@ -1080,3 +1080,42 @@ export const AI_COACHING = {
   starterUsd: AI_ASSISTANT_PLANS.sessionFirstUsd,
   groupQuoted: true,
 } as const;
+
+/**
+ * Competitive offers, owner decision 2026-12-13, priced from the vault competitor
+ * catalog (esteban-competitor-price-catalog-2026-12-13, esteban-20-competitive-gaps-2026-12-13).
+ * Rule: undercut the published competitor price where Esteban still clears about
+ * $75/hour of his total time on consumer work and $100/hour on business work
+ * (filming time plus an assumed ~1.5 hours of editing per Reel).
+ * Competitor references (V = read on their own page): Breto Socials 6h $650 / 8h $850 (V),
+ * Miami Wedding Studio 2h film $650 (V), Feeling Yachty party bundle $400-$450,
+ * Fame highlight reel $500 (V), Editing Garage 10 Reels $149-$299 (V, offshore),
+ * Level Your Sound episode + 3 reels $200, Soona $39/photo and $93/clip (V),
+ * V1 vertical reel $99, YachtWay $21-$31 per foot (V), Breto $100 date hold (V).
+ * Partner-dependent items (drone tiers, event photographer, livestream) are NOT
+ * priced here until partner costs are known.
+ */
+export const COMPETITIVE_OFFERS = {
+  celebrationSixHour: 799,
+  celebrationSixHourReels: 3,
+  celebrationEightHour: 999,
+  celebrationEightHourReels: 4,
+  smallWedding: 599,
+  smallWeddingHours: 2,
+  yachtPartyLight: 549,
+  yachtPartyLightHours: 2,
+  yachtPartyLightReels: 2,
+  dateHoldDeposit: 100,
+  dateHoldBelow: 1000,
+  sameDayHighlightReel: 349,
+  reelPackTen: 849,
+  podcastEpisodeClips: 299,
+  podcastEpisodeMinutes: 60,
+  productPhotoEach: 35,
+  productPhotoMinimum: 10,
+  productVideoClip: 85,
+  realEstateVerticalCut: 79,
+  realEstateAgentIntro: 49,
+  boatListingPerFoot: 15,
+  boatListingMinimum: 400,
+} as const;

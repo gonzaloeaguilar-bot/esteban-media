@@ -23,6 +23,7 @@ import {
   COMMERCIAL_VIDEO_TIERS,
   CREW_RECORDING_RATES,
   ON_SITE_ADD_ONS,
+  COMPETITIVE_OFFERS,
   EXPANSION_SERVICES,
   REAL_ESTATE_DRONE_PHOTO_ADD_ON,
   REAL_ESTATE_MEDIA_PRICES,
@@ -83,6 +84,24 @@ export const REAL_ESTATE_MEDIA = {
   ] satisfies SizeTier[],
 
   addOns: [
+    {
+      id: "vertical-cut",
+      name: { en: "Vertical Reel cut from your listing video", es: "Versión vertical para Reels de tu video de la propiedad" },
+      amount: COMPETITIVE_OFFERS.realEstateVerticalCut,
+      note: {
+        en: "Cut from the same shoot, so no extra filming time.",
+        es: "Se edita con el mismo material, sin tiempo extra de grabación.",
+      },
+    },
+    {
+      id: "agent-intro",
+      name: { en: "Agent on-camera intro", es: "Presentación del agente en cámara" },
+      amount: COMPETITIVE_OFFERS.realEstateAgentIntro,
+      note: {
+        en: "A short intro or sign-off with you on camera, filmed during the same visit.",
+        es: "Una presentación o cierre corto contigo en cámara, grabado en la misma visita.",
+      },
+    },
     {
       id: "drone-photography",
       name: { en: "Drone photography", es: "Fotografía con dron" },
@@ -236,6 +255,7 @@ export const ON_SITE_PRODUCTION_RATES = {
     { id: "mobile-teleprompter", name: { en: "Mobile Teleprompter Kit", es: "Kit de teleprompter móvil" }, amount: ON_SITE_ADD_ONS.mobileTeleprompter },
     { id: "rapid-ssd-wrap", name: { en: "On-Site Fast NVMe SSD Footage Delivery", es: "Entrega inmediata de material en SSD NVMe rápido" }, amount: ON_SITE_ADD_ONS.rapidSsdDelivery },
     // 2026-12-13: published menu priced under Fame's Miami add-ons (vault competitor catalog).
+    { id: "same-day-highlight-reel", name: { en: "Same-Day Highlight Reel, Edited at the Event", es: "Reel de momentos destacados el mismo día, editado en el evento" }, amount: COMPETITIVE_OFFERS.sameDayHighlightReel },
     { id: "second-camera", name: { en: "Second Camera Angle", es: "Segunda cámara" }, amount: ON_SITE_ADD_ONS.secondCamera },
     { id: "extra-reels-three", name: { en: "3 Extra Edited Reels from the Same Shoot", es: "3 Reels editados adicionales de la misma grabación" }, amount: ON_SITE_ADD_ONS.extraReelsThree },
     { id: "drone-session", name: { en: "Drone Aerials by an FAA Part 107 Licensed Pilot Partner", es: "Tomas con dron de un piloto aliado con licencia FAA Part 107" }, amount: EXPANSION_SERVICES.droneSessionFrom },

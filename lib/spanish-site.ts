@@ -13,7 +13,7 @@ import { eventLanguageAlternates } from "@/lib/events";
 import { packageRoutes } from "@/lib/package-routes";
 import type { LucideIcon } from "lucide-react";
 import { miamiEditorAnswer } from "@/lib/miami-editor-answers";
-import { AI_COMMERCIAL, aiCommercialPriceText, ARRANQUE_WEEKLY_OPTIONS, ARRANQUE_WEEKLY_TERMS, RAW_FILMING_RATES, CELEBRATION_FILM_BUNDLES, CREW_RECORDING_RATES, EXPANSION_SERVICES, FILMING_RATES, PACKAGE_PRICES, PRICING_BANDS, RESTAURANT_PROMO, SHORT_FORM, WEDDING_PACKAGES, filmingPriceText, priceTermsText, shortFormPriceText, shortFormWeeklyText, turnaroundFor, usd, DERIVED_PRICES } from "@/lib/pricing";
+import { AI_COMMERCIAL, ON_SITE_ADD_ONS, aiCommercialPriceText, ARRANQUE_WEEKLY_OPTIONS, ARRANQUE_WEEKLY_TERMS, RAW_FILMING_RATES, CELEBRATION_FILM_BUNDLES, CREW_RECORDING_RATES, EXPANSION_SERVICES, FILMING_RATES, PACKAGE_PRICES, PRICING_BANDS, RESTAURANT_PROMO, SHORT_FORM, WEDDING_PACKAGES, filmingPriceText, priceTermsText, shortFormPriceText, shortFormWeeklyText, turnaroundFor, usd, DERIVED_PRICES } from "@/lib/pricing";
 import {
   Anchor,
   Building2,
@@ -3141,7 +3141,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     title: "Videógrafo para eventos corporativos en Fort Lauderdale",
     metadataTitle: "Video para Eventos en Florida",
     description:
-      "Grabación y edición de video para eventos corporativos, conferencias y exposiciones en Fort Lauderdale y Broward.",
+      `Grabación y edición de video para eventos corporativos, conferencias y exposiciones en Fort Lauderdale y Broward. Equipo bilingüe en español e inglés, y los archivos originales pueden irse contigo el mismo día en un disco por ${usd(ON_SITE_ADD_ONS.rapidSsdDelivery)}, gratis si traes el tuyo.`,
+    metaDescription: "Grabación y edición de video para eventos corporativos, conferencias y exposiciones en Fort Lauderdale y Broward.",
     eyebrow: "Eventos Corporativos Fort Lauderdale",
     h1: "Videografía y edición para conferencias y eventos en Fort Lauderdale.",
     lead:
