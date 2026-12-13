@@ -86,7 +86,7 @@ describe("niche-specific answer-first openers on 8 service pages", () => {
 
     // Executive interview page
     const execInterviewHtml = renderToStaticMarkup(React.createElement(ExecutiveInterviewVideographerMiamiPage));
-    expect(execInterviewHtml).toContain("$500 for a half day");
+    expect(execInterviewHtml).toContain("$650 for a half day");
     expect(execInterviewHtml).not.toContain("$125");
 
     // Doral page

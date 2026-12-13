@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { NeedSomeoneThisWeek } from "@/components/need-someone-this-week";
 import { FITCE_BOOKING } from "@/lib/verified-bookings";
-import { DERIVED_PRICES, usd } from "@/lib/pricing";
+import { ON_SITE_ADD_ONS, DERIVED_PRICES, usd } from "@/lib/pricing";
 import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
@@ -101,6 +101,9 @@ export default function CorporateEventVideographerFortLauderdalePage() {
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
                 Esteban Moreno Media films corporate events and conferences in Fort Lauderdale: on-location capture and recap editing for Broward County conventions, corporate meetings and multi-day summits. He filmed FITCE at the Broward County Convention Center in {FITCE_BOOKING.monthYear.en}. The event day package (a full day of filming, a 1–2 minute recap, {DERIVED_PRICES.eventDayClips} speaker or interview clips and the raw files) is {usd(DERIVED_PRICES.eventDay)}; coverage, sound and deliverables are confirmed in writing before the event date.
+              </p>
+              <p className="mt-3 max-w-2xl text-base leading-7 text-[#252a2d]" data-section="event_bilingual_same_day">
+                Bilingual crew in Spanish and English. Raw files leave with you the same day on a drive for {usd(ON_SITE_ADD_ONS.rapidSsdDelivery)}, free if you bring your own.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link

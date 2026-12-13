@@ -23,6 +23,7 @@ import {
   COMMERCIAL_VIDEO_TIERS,
   CREW_RECORDING_RATES,
   ON_SITE_ADD_ONS,
+  EXPANSION_SERVICES,
   REAL_ESTATE_DRONE_PHOTO_ADD_ON,
   REAL_ESTATE_MEDIA_PRICES,
   TURNKEY_PRODUCTION_BUNDLES,
@@ -234,5 +235,9 @@ export const ON_SITE_PRODUCTION_RATES = {
     { id: "marine-drone", name: { en: "Licensed Marine Drone Aerials (Over-Water)", es: "Tomas aéreas con dron en agua (Licencia FAA)" }, amount: ON_SITE_ADD_ONS.marineDrone },
     { id: "mobile-teleprompter", name: { en: "Mobile Teleprompter Kit", es: "Kit de teleprompter móvil" }, amount: ON_SITE_ADD_ONS.mobileTeleprompter },
     { id: "rapid-ssd-wrap", name: { en: "On-Site Fast NVMe SSD Footage Delivery", es: "Entrega inmediata de material en SSD NVMe rápido" }, amount: ON_SITE_ADD_ONS.rapidSsdDelivery },
+    // 2026-12-13: published menu priced under Fame's Miami add-ons (vault competitor catalog).
+    { id: "second-camera", name: { en: "Second Camera Angle", es: "Segunda cámara" }, amount: ON_SITE_ADD_ONS.secondCamera },
+    { id: "extra-reels-three", name: { en: "3 Extra Edited Reels from the Same Shoot", es: "3 Reels editados adicionales de la misma grabación" }, amount: ON_SITE_ADD_ONS.extraReelsThree },
+    { id: "drone-session", name: { en: "Drone Aerials by an FAA Part 107 Licensed Pilot Partner", es: "Tomas con dron de un piloto aliado con licencia FAA Part 107" }, amount: EXPANSION_SERVICES.droneSessionFrom },
   ],
 } as const;

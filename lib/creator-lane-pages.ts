@@ -871,7 +871,7 @@ export const creatorEsPages: CreatorEsPage[] = [
     title: "Video resumen de conferencias en el sur de Florida",
     metadataTitle: "Video Resumen de Conferencias",
     description: `Esteban Moreno Media graba conferencias y edita un resumen de 1 a 2 minutos y clips de oradores. Grabación desde ${F.half} por medio día; el paquete de día de evento cuesta ${F.eventDay}.`,
-    metaDescription: `Video resumen de conferencias en Broward y Miami-Dade: grabación desde ${F.half} medio día, ${F.full} día completo, o paquete de día de evento a ${F.eventDay} con resumen y ${F.eventClips} clips.`,
+    metaDescription: `Video resumen de conferencias en Broward y Miami-Dade: grabación desde ${F.half} medio día, ${F.full} día completo, o día de evento a ${F.eventDay} con resumen y ${F.eventClips} clips.`,
     eyebrow: "Conferencias / Broward y Miami-Dade",
     h1: "Video resumen de conferencias: grabación, resumen y clips de oradores.",
     lead: `Esteban Moreno Media graba tu conferencia y edita un resumen de 1 a 2 minutos y clips de oradores. Grabación desde ${F.half} por medio día.`,

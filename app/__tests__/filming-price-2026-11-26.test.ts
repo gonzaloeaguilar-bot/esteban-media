@@ -58,7 +58,8 @@ const OLD_FILMING = [
 
 describe("filming price 2026-11-26: one structure, $500 / $900 / $150", () => {
   it("lib/pricing.ts holds the owner figures and every alias reads from them", () => {
-    expect(FILMING_RATES).toMatchObject({ halfDay: 500, halfDayHours: 4, fullDay: 900, fullDayHours: 8, extraHour: 150 });
+    // 2026-12-13 owner decision: $650 / $1,100 (was $500 / $900); extra hour stays $150.
+    expect(FILMING_RATES).toMatchObject({ halfDay: 650, halfDayHours: 4, fullDay: 1100, fullDayHours: 8, extraHour: 150 });
     expect(RAW_FILMING_RATES.halfDay).toBe(FILMING_RATES.halfDay);
     expect(RAW_FILMING_RATES.fullDay).toBe(FILMING_RATES.fullDay);
     expect(RAW_FILMING_RATES.extraHour).toBe(FILMING_RATES.extraHour);
@@ -72,16 +73,16 @@ describe("filming price 2026-11-26: one structure, $500 / $900 / $150", () => {
   });
 
   it("prices hours on the half day, extra hours and the full-day cap", () => {
-    expect(filmingQuote(2)).toBe(500);
-    expect(filmingQuote(4)).toBe(500);
-    expect(filmingQuote(5)).toBe(650);
-    expect(filmingQuote(6)).toBe(800);
-    expect(filmingQuote(7)).toBe(900);
-    expect(filmingQuote(8)).toBe(900);
-    expect(filmingQuote(9)).toBe(1050);
+    expect(filmingQuote(2)).toBe(650);
+    expect(filmingQuote(4)).toBe(650);
+    expect(filmingQuote(5)).toBe(800);
+    expect(filmingQuote(6)).toBe(950);
+    expect(filmingQuote(7)).toBe(1100);
+    expect(filmingQuote(8)).toBe(1100);
+    expect(filmingQuote(9)).toBe(1250);
     // Fractional hours round up to the started hour, so a quote is always whole dollars.
-    expect(filmingQuote(4.5)).toBe(650);
-    expect(filmingQuote(0)).toBe(500);
+    expect(filmingQuote(4.5)).toBe(800);
+    expect(filmingQuote(0)).toBe(650);
   });
 
   it("the phrases name all three figures (full) or both day rates (short)", () => {
@@ -134,6 +135,6 @@ describe("filming price 2026-11-26: one structure, $500 / $900 / $150", () => {
     const html = readFileSync(join(ROOT, "public/deliverables/esteban-moreno-media-catalogo-2026.html"), "utf8");
     expect(html).not.toContain(">$125<");
     expect(html).toContain(">$150</span><span class=\"price-sub\">/ hora adicional");
-    expect(html).toContain(">$900</span><span class=\"price-sub\">día completo (8h)");
+    expect(html).toContain(">$1,100</span><span class=\"price-sub\">día completo (8h)");
   });
 });

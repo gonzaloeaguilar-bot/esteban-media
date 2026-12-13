@@ -51,13 +51,17 @@ export type PricingBand = {
 // hour, 4-hour-minimum copy. Editing is separate (from $100 per video, see
 // SHORT_FORM). Every filming figure reads from here; never hard-code it.
 export const FILMING_RATES = {
-  halfDay: 500,
+  // 2026-12-13 owner decision: $500/$900 -> $650/$1,100. Competitor catalog
+  // (vault esteban-competitor-price-catalog-2026-12-13): Beverly Boy half day
+  // $1,500-$2,200 (verified), Weusi 4h $749 / 8h $1,199, so this stays the lowest
+  // published South Florida filming rate found.
+  halfDay: 650,
   halfDayHours: 4,
-  fullDay: 900,
+  fullDay: 1100,
   fullDayHours: 8,
   extraHour: 150,
   currency: "USD",
-  source: "owner decision 2026-11-26: filming only, half day up to 4 hours $500, full day up to 8 hours $900, extra hour $150; editing priced separately",
+  source: "owner decision 2026-12-13 (was 2026-11-26 $500/$900): filming only, half day up to 4 hours $650, full day up to 8 hours $1,100, extra hour $150; editing priced separately",
 } as const;
 
 export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
@@ -504,8 +508,8 @@ export function celebrationPriceText(locale: "en" | "es"): string {
   const full = usd(CELEBRATION_FILM_BUNDLES.fullDay);
   const two = usd(CELEBRATION_FILM_BUNDLES.twoPersonFullDay);
   return locale === "es"
-    ? `Para una celebración privada, un paquete ligero parte desde ${LIGHT} (hasta 4 horas de grabación y un Reel de momentos destacados editado, con música y subtítulos). Una película terminada se cotiza por cobertura, no por hora: el medio día parte desde ${half}, el día completo desde ${full} y el día completo con dos personas de equipo desde ${two}. Incluye la consulta, la cobertura y una película resumen editada; el traslado y cualquier entregable adicional se confirman por escrito antes de reservar.`
-    : `For a private celebration, a light package starts at ${LIGHT} (up to 4 hours of filming and one edited highlight Reel with music and captions). A finished film is quoted by coverage, not by the hour: a half day starts from ${half}, a full day from ${full}, and a full day with a two-person crew from ${two}. That covers the consultation, the coverage and an edited highlight film; travel and any additional deliverables are confirmed in writing before booking.`;
+    ? `Para una celebración privada, un paquete ligero parte desde ${LIGHT} (hasta 4 horas de grabación, dos Reels de momentos destacados editados, con música y subtítulos, y todo el material en bruto en 48 horas). Una película terminada se cotiza por cobertura, no por hora: el medio día parte desde ${half}, el día completo desde ${full} y el día completo con dos personas de equipo desde ${two}. Incluye la consulta, la cobertura y una película resumen editada; el traslado y cualquier entregable adicional se confirman por escrito antes de reservar.`
+    : `For a private celebration, a light package starts at ${LIGHT} (up to 4 hours of filming, two edited highlight Reels with music and captions, and all raw footage within 48 hours). A finished film is quoted by coverage, not by the hour: a half day starts from ${half}, a full day from ${full}, and a full day with a two-person crew from ${two}. That covers the consultation, the coverage and an edited highlight film; travel and any additional deliverables are confirmed in writing before booking.`;
 }
 
 /** Answer-first price lines for the three growth-system pages that showed no price. */
@@ -625,6 +629,10 @@ export const ON_SITE_ADD_ONS = {
   marineDrone: 250,
   mobileTeleprompter: 100,
   rapidSsdDelivery: 120,
+  // 2026-12-13 owner decision: a published add-on menu priced under Fame's
+  // Miami menu (second camera +$250, 3 social clips +$300, drone +$400).
+  secondCamera: 200,
+  extraReelsThree: 250,
 } as const;
 
 export const TURNKEY_PRODUCTION_BUNDLES = {
@@ -648,12 +656,14 @@ export const TURNKEY_PRODUCTION_BUNDLES = {
  * sit in the competitive South Florida finished-event market, not below it.
  */
 export const CELEBRATION_FILM_BUNDLES = {
-  // Owner decision 2026-12-13: a light entry package so the
-  // celebration line can say "from $599". It is the $500 filming half day plus one
-  // edited highlight Reel (editing starts at $100): up to 4 hours of filming and one
-  // vertical highlight Reel with music and captions. Competitor shown next to Esteban
-  // by ChatGPT for "birthday party videographer fort lauderdale" quotes from $699.
+  // Owner decision 2026-12-13: a light entry package so the celebration line can
+  // say "from $599": up to 4 hours of filming, two edited vertical highlight Reels
+  // with music and captions, and all raw footage delivered within 48 hours.
+  // Set against Breto Socials (4 hours, 2 edited videos, $450) in the competitor
+  // catalog: same two Reels plus the raw footage.
   light: 599,
+  lightReels: 2,
+  lightRawFilesHours: 48,
   lightHours: 4,
   halfDay: 1200,
   fullDay: 2800,

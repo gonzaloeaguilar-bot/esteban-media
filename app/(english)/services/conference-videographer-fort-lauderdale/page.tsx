@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CREW_RECORDING_RATES, usd } from "@/lib/pricing";
+import { ON_SITE_ADD_ONS, CREW_RECORDING_RATES, usd } from "@/lib/pricing";
 import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
@@ -99,6 +99,9 @@ export default function ConferenceVideographerFortLauderdalePage() {
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
                 Comprehensive convention coverage, stage keynote filming, and sponsor recap videos at the Broward County Convention Center and Fort Lauderdale hotel venues. Redundant audio and power for all-day reliability.
+              </p>
+              <p className="mt-3 max-w-2xl text-base leading-7 text-[#252a2d]" data-section="event_bilingual_same_day">
+                Bilingual crew in Spanish and English. Raw files leave with you the same day on a drive for {usd(ON_SITE_ADD_ONS.rapidSsdDelivery)}, free if you bring your own.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
