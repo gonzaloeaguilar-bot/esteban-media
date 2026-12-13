@@ -154,31 +154,62 @@ export function sameNightJsonLd(locale: Locale) {
   };
 }
 
+/**
+ * Answer first, depth folded: the opening sentences stay visible and the rest
+ * of the section goes into a native <details>. Collapsed is not removed: the
+ * folded text is in the served HTML, so crawlers and the GEO word budget still
+ * see the whole section (owner taste rule: short optional reading).
+ */
+export function splitLead(paragraphs: readonly string[], minChars = 60): { lead: string; rest: string[] } {
+  const [first = "", ...others] = paragraphs;
+  const sentences = first.match(/[^.?!]+[.?!]+(\s+|$)/g) ?? [first];
+  let lead = "";
+  let used = 0;
+  while (used < sentences.length && lead.trim().length < minChars) lead += sentences[used++];
+  const remainder = sentences.slice(used).join("").trim();
+  return { lead: lead.trim(), rest: [remainder, ...others].filter(Boolean) };
+}
+
 function QuestionSection({
   id,
   question,
   paragraphs,
+  locale,
   tone = "light",
 }: {
   id: string;
   question: string;
   paragraphs: readonly string[];
+  locale: Locale;
   tone?: "light" | "dark";
 }) {
   const dark = tone === "dark";
+  const { lead, rest } = splitLead(paragraphs);
+  const body = dark ? "text-[#e9e1d6]" : "text-[#252a2d]";
   return (
     <div id={id} className="scroll-mt-24" data-section={`same-night-${id}`}>
       <h2 id={`${id}-heading`} className="max-w-3xl font-serif text-3xl leading-tight sm:text-4xl">
         {question}
       </h2>
-      {paragraphs.map((paragraph) => (
-        <p
-          key={paragraph}
-          className={`mt-5 max-w-3xl text-base leading-8 ${dark ? "text-[#e9e1d6]" : "text-[#252a2d]"}`}
-        >
-          {paragraph}
-        </p>
-      ))}
+      <p className={`mt-5 max-w-3xl text-base leading-8 ${body}`}>{lead}</p>
+      {rest.length > 0 ? (
+        <details className="group mt-3 max-w-3xl">
+          <summary
+            className={`inline-flex min-h-11 cursor-pointer list-none items-center gap-1.5 text-sm font-medium underline underline-offset-4 marker:hidden ${
+              dark ? "text-[#ffb49e] decoration-[#ffb49e]/60" : "text-[#9f3c27] decoration-[#e85d3e]"
+            }`}
+            data-cta={`same_night_read_more_${id}`}
+          >
+            <ArrowRight className="size-4 transition-transform group-open:rotate-90" aria-hidden="true" />
+            {locale === "es" ? "Leer más" : "Read more"}
+          </summary>
+          {rest.map((paragraph) => (
+            <p key={paragraph} className={`mt-4 text-base leading-8 ${body}`}>
+              {paragraph}
+            </p>
+          ))}
+        </details>
+      ) : null}
     </div>
   );
 }
@@ -294,7 +325,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       {/* What it is: the answer-first definition. */}
       <section className="border-b border-[#ddd4c8] py-12 sm:py-16" aria-labelledby={`${whatItIs.id}-heading`}>
         <Container size="lg">
-          <QuestionSection {...whatItIs} />
+          <QuestionSection {...whatItIs} locale={locale} />
         </Container>
       </section>
 
@@ -367,7 +398,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
               </div>
               <p className="mt-6 max-w-xl text-sm leading-6 text-[#cfc6ba]">{tl.note}</p>
             </div>
-            <QuestionSection {...photographer} tone="dark" />
+            <QuestionSection {...photographer} locale={locale} tone="dark" />
           </div>
         </Container>
       </section>
@@ -403,7 +434,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       </section>
 
       {/* Seven markets: each one an anchored block with who, what lands tonight and an example. */}
-      <section id={marketsId} className="scroll-mt-20 border-b border-[#ddd4c8] bg-[#fbf6ef] py-14 sm:py-20" aria-labelledby={`${marketsId}-heading`} data-section="same-night-markets">
+      <section id={marketsId} className="scroll-mt-20 border-b border-[#ddd4c8] bg-[#fbf6ef] py-10 sm:py-20" aria-labelledby={`${marketsId}-heading`} data-section="same-night-markets">
         <Container size="xl">
           <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">{c.marketsEyebrow}</p>
           <h2 id={`${marketsId}-heading`} className="mt-3 max-w-3xl font-serif text-3xl leading-tight sm:text-4xl">
@@ -424,7 +455,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
               ))}
             </ul>
           </nav>
-          <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <div className="-mx-4 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 md:mx-0 md:grid md:grid-cols-2 md:gap-6 md:overflow-visible md:px-0 md:pb-0 xl:grid-cols-3">
             {c.markets.map((market, index) => {
               const media = MARKET_MEDIA[market.key];
               return (
@@ -432,10 +463,10 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                   key={market.key}
                   id={market.anchor}
                   aria-labelledby={`${market.anchor}-heading`}
-                  className="flex scroll-mt-24 flex-col overflow-hidden rounded-xl border border-[#ddd4c8] bg-[#f6f1ea]"
+                  className="flex w-[84%] shrink-0 snap-start scroll-mt-24 scroll-ml-4 flex-col overflow-hidden rounded-xl border border-[#ddd4c8] bg-[#f6f1ea] md:w-auto"
                   data-section={`same-night-market-${market.key}`}
                 >
-                  <div className="relative aspect-[16/9] overflow-hidden bg-[#101214]">
+                  <div className="relative aspect-[2/1] overflow-hidden bg-[#101214] md:aspect-[16/9]">
                     {media.kind === "photo" ? (
                       <Image
                         src={media.src}
@@ -497,10 +528,10 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       </section>
 
       {/* Included vs not included. */}
-      <section className="border-b border-[#ddd4c8] py-14 sm:py-20" data-section="same-night-included">
+      <section className="border-b border-[#ddd4c8] py-10 sm:py-20" data-section="same-night-included">
         <Container size="xl">
-          <div className="grid gap-6 md:grid-cols-2">
-            <div className="rounded-xl border border-[#ddd4c8] bg-[#fbf6ef] p-6 text-[#101214] sm:p-8 [--rail-benefits-body-color:#4a5056] [--rail-benefits-glyph-bg:#e7efe9]">
+          <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 md:mx-0 md:grid md:overflow-visible md:px-0 md:pb-0 md:grid-cols-2 md:gap-6">
+            <div className="w-[88%] shrink-0 snap-start scroll-ml-4 rounded-xl border border-[#ddd4c8] bg-[#fbf6ef] md:w-auto p-6 text-[#101214] sm:p-8 [--rail-benefits-body-color:#4a5056] [--rail-benefits-glyph-bg:#e7efe9]">
               <h2 className="font-serif text-3xl">{c.includedHeading}</h2>
               <RailBenefits
                 className="mt-6"
@@ -512,7 +543,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                 }))}
               />
             </div>
-            <div className="rounded-xl border border-[#101214] bg-[#101214] p-6 text-[#f6f1ea] sm:p-8 [--rail-benefits-body-color:#cfc6ba] [--rail-benefits-glyph-bg:#24272b]">
+            <div className="w-[88%] shrink-0 snap-start scroll-ml-4 rounded-xl border border-[#101214] bg-[#101214] md:w-auto p-6 text-[#f6f1ea] sm:p-8 [--rail-benefits-body-color:#cfc6ba] [--rail-benefits-glyph-bg:#24272b]">
               <h2 className="font-serif text-3xl">{c.notIncludedHeading}</h2>
               <RailBenefits
                 className="mt-6"
@@ -529,20 +560,20 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       </section>
 
       {/* Three options by hours; prices read from the helper (price on request while unconfirmed). */}
-      <section id={tiersId} className="scroll-mt-20 border-b border-[#ddd4c8] py-14 sm:py-20" aria-labelledby={`${tiersId}-heading`} data-section="same-night-tiers">
+      <section id={tiersId} className="scroll-mt-20 border-b border-[#ddd4c8] py-10 sm:py-20" aria-labelledby={`${tiersId}-heading`} data-section="same-night-tiers">
         <Container size="xl">
           <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">{c.tiersEyebrow}</p>
           <h2 id={`${tiersId}-heading`} className="mt-3 max-w-3xl font-serif text-3xl leading-tight sm:text-4xl">
             {c.tiersHeading}
           </h2>
-          <div className="mt-8 grid gap-5 md:grid-cols-3">
+          <div className="mt-8 -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 md:mx-0 md:grid md:overflow-visible md:px-0 md:pb-0 md:grid-cols-3 md:gap-5">
             {TIER_IDS.map((id) => {
               const tier = INSTANT_EVENT_CONTENT.tiers[id];
               const featured = id === "completo";
               return (
                 <article
                   key={id}
-                  className={`flex flex-col rounded-xl border p-6 ${
+                  className={`flex w-[80%] shrink-0 snap-start scroll-ml-4 flex-col rounded-xl border p-6 md:w-auto ${
                     featured ? "border-[#c84a2c] bg-[#fbf1ea]" : "border-[#ddd4c8] bg-[#fbf6ef]"
                   }`}
                   data-section={`same-night-tier-${id}`}
@@ -550,10 +581,9 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                   <h3 className="font-serif text-2xl">{c.tierNames[id]}</h3>
                   <p className="mt-4 font-serif text-4xl leading-none sm:text-5xl">
                     {tier.hours}
-                    <span className="ml-2 align-middle font-sans text-sm text-[#5a6066]">h</span>
+                    <span className="ml-2 align-middle font-sans text-sm text-[#5a6066]">{c.hoursLabel(tier.hours).replace(/^\d+\s*/, "")}</span>
                   </p>
                   <ul className="mt-4 space-y-1.5 text-sm text-[#252a2d]">
-                    <li>{c.hoursLabel(tier.hours)}</li>
                     <li>{c.reelsLabel(tier.sameNightReels)}</li>
                   </ul>
                   <p className="mt-3 text-sm leading-6 text-[#5a6066]">{c.tierDetail[id]}</p>
@@ -575,9 +605,8 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
               );
             })}
           </div>
-          <p className="mt-5 max-w-3xl text-sm leading-6 text-[#5a6066]">{c.tiersNote}</p>
-          <div className="mt-14" aria-labelledby={`${cost.id}-heading`}>
-            <QuestionSection {...cost} />
+          <div className="mt-10 sm:mt-14" aria-labelledby={`${cost.id}-heading`}>
+            <QuestionSection {...cost} locale={locale} />
           </div>
         </Container>
       </section>
@@ -603,7 +632,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
           <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#ffb49e]">{c.contactEyebrow}</p>
           <h2 className="mt-3 max-w-3xl font-serif text-3xl leading-tight sm:text-4xl">{c.contactHeading}</h2>
           <p className="mt-4 max-w-2xl text-base leading-7 text-[#cfc6ba]">{c.contactText}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
             <a
               href={whatsappHref(site.phone.e164, c.whatsappMessage)}
               target="_blank"
@@ -616,14 +645,14 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
             <a
               href={site.phone.href}
               data-cta="same_night_contact_phone"
-              className="inline-flex min-h-12 items-center gap-2 rounded-full border border-white/30 px-6 text-sm font-medium text-white hover:bg-white hover:text-[#101214]"
+              className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
             >
               <Phone className="size-4" aria-hidden="true" /> {c.callLabel} {site.phone.display}
             </a>
             <a
               href={`mailto:${site.email}?subject=${encodeURIComponent(c.emailSubject)}`}
               data-cta="same_night_contact_email"
-              className="inline-flex min-h-12 items-center gap-2 rounded-full border border-white/30 px-6 text-sm font-medium text-white hover:bg-white hover:text-[#101214]"
+              className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
             >
               <Mail className="size-4" aria-hidden="true" /> {c.emailLabel} {site.email}
             </a>

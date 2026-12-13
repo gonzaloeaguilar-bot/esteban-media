@@ -5,7 +5,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 
 import sitemap from "@/app/sitemap";
-import { sameNightJsonLd } from "@/components/same-night-event-page";
+import { sameNightJsonLd, splitLead } from "@/components/same-night-event-page";
 import { englishGroups, spanishGroups } from "@/components/site-footer-client";
 import { pairedLanguageRoutes } from "@/lib/language-routes";
 import { buildLlmsTxt } from "@/lib/llms-txt";
@@ -131,9 +131,25 @@ describe("same-night event content: page rules", () => {
       for (const market of c.markets) {
         expect(market.anchor).toMatch(/^[a-z0-9-]+$/);
         expect(html).toContain(`id="${market.anchor}"`);
-        expect(market.tonight.length).toBeGreaterThanOrEqual(3);
+        // 2026-12-13 review: three short bullets per card, the example stays folded.
+        expect(market.tonight).toHaveLength(3);
+        for (const bullet of market.tonight) expect(bullet.length, bullet).toBeLessThanOrEqual(48);
         expect(market.example.startsWith(locale === "es" ? "Por ejemplo:" : "For example:")).toBe(true);
       }
+    });
+
+    it(`${locale}: long sections show the answer and fold the rest in served <details>`, () => {
+      // 2026-12-13 review (page length): folded text must stay in the HTML, so the
+      // GEO word budget above still counts every word of each section.
+      const html = renderToStaticMarkup(React.createElement(Page));
+      for (const section of c.sections) {
+        const { lead, rest } = splitLead(section.paragraphs);
+        expect(lead.length).toBeGreaterThanOrEqual(60);
+        expect(html).toContain(lead.replace(/'/g, "&#x27;"));
+        expect(rest.length).toBeGreaterThan(0);
+        for (const paragraph of rest) expect(html).toContain(paragraph.replace(/'/g, "&#x27;"));
+      }
+      expect(html.match(/<details/g)?.length ?? 0).toBeGreaterThanOrEqual(c.sections.length + c.markets.length);
     });
 
     it(`${locale}: says it does not replace a photographer and keeps the drone wording`, () => {
