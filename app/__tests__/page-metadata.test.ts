@@ -144,8 +144,9 @@ describe("complete page metadata", () => {
     );
 
     expect(metadata.title).toBe("Editor de Videos Cortos Miami | $100");
+    // 2026-12-13 (gap #8): the snippet adds "en español" and "con precio publicado".
     expect(metadata.description).toBe(
-      "Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts terminados, con subtítulos legibles. Remoto, desde $100 por video.",
+      "Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts subtitulados. En español, desde $100 por video, con precio publicado.",
     );
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);
@@ -191,11 +192,13 @@ describe("complete page metadata", () => {
   it("verifies /services metadata includes city, published starting prices, and bilingual cue for CTR", async () => {
     const { metadata } = await import("../(english)/services/page");
 
+    // 2026-12-13 (gap #9): brand searches land here at pos 24, so the title names
+    // the brand, the city and the price; the snippet adds raw footage and published prices.
     expect(metadata.title).toEqual({
-      absolute: "Video Editing & Production Fort Lauderdale | From $100",
+      absolute: "Esteban Moreno Media Services: Fort Lauderdale, from $100",
     });
     expect(metadata.description).toBe(
-      "Short-form video editing from $100, on-location filming from $650, and websites in Fort Lauderdale & Miami. Bilingual EN/ES studio. See services.",
+      "Short-form video editing from $100, filming from $650 with raw footage included, and websites in Fort Lauderdale & Miami. Bilingual EN/ES, published prices.",
     );
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);

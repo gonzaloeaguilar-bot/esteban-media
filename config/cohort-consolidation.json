@@ -113,6 +113,14 @@
     {
       "path": "/services/video-production-davie-fl",
       "reason": "Google discovered it and declined to index; no demand and no differentiation"
+    },
+    {
+      "path": "/daily-publish-prompt",
+      "reason": "2026-12-13 gap #12 (vault esteban-50-gaps-2026-12-13): GSC 2026-09-13..12-11 shows 17 impressions, 0 clicks; 11 of them are the brand query 'esteban moreno media' (pos 10), so the tool clutters brand results and has no non-brand demand. Noindexed with its Spanish twin (pair rule). The page stays live and linked from the footer."
+    },
+    {
+      "path": "/es/prompt-de-publicacion-diaria",
+      "reason": "2026-12-13 gap #12: Spanish twin of /daily-publish-prompt; 0 Search Console impressions in 90 days. Noindexed with the English half under the pair rule."
     }
   ],
   "strategicExemptions": [

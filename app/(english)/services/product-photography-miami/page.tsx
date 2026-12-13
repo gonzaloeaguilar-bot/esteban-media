@@ -7,14 +7,17 @@ import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
-import { PRODUCT_PHOTO_MARKET, PRODUCT_PHOTO_SESSION } from "@/lib/pricing";
+import { PRODUCT_PHOTO_MARKET, PRODUCT_PHOTO_SESSION, usd } from "@/lib/pricing";
 
 const path = "/services/product-photography-miami";
 
 export const metadata = buildPageMetadata({
-  title: "Product Photographer in Miami | Real Product Photos",
+  // 2026-12-13 (gap #10, vault esteban-50-gaps-2026-12-13): GSC 90 days, "product
+  // photography miami" at pos 57-80. The title now uses the query's words and the
+  // published session price (PRODUCT_PHOTO_SESSION.from).
+  title: `Product Photography Miami: Real Shoots from ${usd(PRODUCT_PHOTO_SESSION.from)} a Session`,
   description:
-    "Product photography for Miami and Broward businesses. Ask Esteban Moreno Media about a real product shoot for ecommerce, a website, or social content.",
+    `Product photography in Miami and Broward from ${usd(PRODUCT_PHOTO_SESSION.from)} a session: a real shoot of your product for ecommerce, a website or social content. Published prices, bilingual EN/ES.`,
   path,
   locale: "en",
 });

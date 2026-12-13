@@ -97,6 +97,16 @@ export default function ShortFormVideoEditorPage() {
                 </Link>{" "}
                 separately when the footage still needs to be filmed.
               </p>
+              {/* 2026-12-13 (gap #3, vault esteban-50-gaps-2026-12-13): "short form video
+                  editor fort lauderdale" sent 30 of 30 impressions (pos 14.8) to this Miami
+                  page. One short, visible line hands Fort Lauderdale searchers to the owner. */}
+              <p className="mt-4 max-w-2xl text-base leading-7 text-[#252a2d]" data-section="fort-lauderdale-owner">
+                In Fort Lauderdale or elsewhere in Broward? See the{" "}
+                <Link href="/services/reels-editor-fort-lauderdale" data-cta="fort-lauderdale-owner" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">
+                  short-form video editor in Fort Lauderdale
+                </Link>
+                : the same remote editing, from {usd(SHORT_FORM.perVideoFrom)} a video.
+              </p>
               <p className="mt-4 max-w-2xl text-sm leading-6 text-[#252a2d]">
                 If recurring clips need a publishing rhythm as well as editing, the{" "}
                 <Link href="/pricing/growth" className="font-semibold text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]">

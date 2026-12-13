@@ -81,8 +81,8 @@ describe("portfolio sitemap entries", () => {
     // +2 = owner-ordered DuPont AI commercial case-study pair (2026-11-26).
     // -24 = prune follow-up (2026-11-26): one survivor per zero-signal cluster
     // (config/cohort-consolidation.json#prune20261126Followup).
-    expect(entries).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6 + 16 + 8 + 1 + 4 + 4 + 1 - 2); // -2 Coral Gables real estate pair merged 2026-12-12; +1 EN videographer price guide 2026-12-09; +4 ES platform-reach twins 2026-12-07; +4 EN platform-reach guides 2026-12-07; +1 ES LatAm US-entry page 2026-12-07; +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
-    expect(new Set(urls)).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6 + 16 + 8 + 1 + 4 + 4 + 1 - 2); // -2 Coral Gables real estate pair merged 2026-12-12; +1 EN videographer price guide 2026-12-09; +4 ES platform-reach twins 2026-12-07; +4 EN platform-reach guides 2026-12-07; +1 ES LatAm US-entry page 2026-12-07; +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
+    expect(entries).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6 + 16 + 8 + 1 + 4 + 4 + 1 - 2 - 2); // -2 2026-12-13 daily publish prompt pair noindexed (gap #12); -2 Coral Gables real estate pair merged 2026-12-12; +1 EN videographer price guide 2026-12-09; +4 ES platform-reach twins 2026-12-07; +4 EN platform-reach guides 2026-12-07; +1 ES LatAm US-entry page 2026-12-07; +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
+    expect(new Set(urls)).toHaveLength(601 - 50 + 4 + 2 - 24 - 4 + 2 + 2 + 2 + 2 + 1 + 11 + 8 + 6 + 16 + 8 + 1 + 4 + 4 + 1 - 2 - 2); // -2 2026-12-13 daily publish prompt pair noindexed (gap #12); -2 Coral Gables real estate pair merged 2026-12-12; +1 EN videographer price guide 2026-12-09; +4 ES platform-reach twins 2026-12-07; +4 EN platform-reach guides 2026-12-07; +1 ES LatAm US-entry page 2026-12-07; +8 2026-12-07: small-business lane pages (4 EN + 4 ES). +11 creator-lane pages (6 EN + 5 ES) 2026-12-07; +1 Spanish Doral videographer page 2026-12-07; +2 social media management pair 2026-12-06; -4 2026-11-29 offer merges
   });
 
   it("pairs real product photography pages with reciprocal language alternatives", () => {
@@ -98,7 +98,6 @@ describe("portfolio sitemap entries", () => {
     const byUrl = new Map(entries.map((entry) => [entry.url, entry]));
     const paired: Record<string, string> = {
       "/daily-hook-planner": "/es/planificador-de-ganchos-de-video",
-      "/daily-publish-prompt": "/es/prompt-de-publicacion-diaria",
       "/daily-script-timer": "/es/temporizador-de-guiones-de-video",
       "/daily-shot-list-planner": "/es/planificador-de-tomas-de-video",
       "/daily-script-pacing-calculator": "/es/calculadora-de-ritmo-de-video",
@@ -110,7 +109,7 @@ describe("portfolio sitemap entries", () => {
     for (const path of inventoryAdditions20261010Paths) {
       expect(byUrl.has(`https://estebanmorenomedia.com${path}`), path).toBe(true);
     }
-    expect(inventoryAdditions20261010Paths).toHaveLength(22); // 4 retired by owner order 2026-11-29
+    expect(inventoryAdditions20261010Paths).toHaveLength(20); // 4 retired by owner order 2026-11-29; 2 (daily publish prompt pair) noindexed 2026-12-13
 
     for (const [en, es] of Object.entries(paired)) {
       const expected = {

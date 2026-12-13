@@ -2450,7 +2450,11 @@ export const spanishNichePages: SpanishNichePage[] = [
     title: "Editor de video corto para redes en Miami",
     metadataTitle: `Editor de Videos Cortos Miami | ${usd(SHORT_FORM.perVideoFrom)}`,
     // 2026-12-07 (wave 3): resultado primero: envías clips, recibes los videos terminados.
-    description: `Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts terminados, con subtítulos legibles. Remoto, desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+    // 2026-12-13 (gap #8, vault esteban-50-gaps-2026-12-13): "editor de videos cortos
+    // miami" 30 impr, pos 7.9, 0 clics en 90 días. El título ya lleva el precio y no
+    // cabe más con la marca (60 caracteres); el snippet suma "en español" y "precio
+    // publicado", las dos razones para elegir este resultado.
+    description: `Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts subtitulados. En español, desde ${usd(SHORT_FORM.perVideoFrom)} por video, con precio publicado.`,
     eyebrow: "Video Corto / Reels",
     updated: "2026-10-08",
     sectionsDisclosure: "Videos cortos, YouTube y anuncios UGC: costo, grabar con el celular y contacto",

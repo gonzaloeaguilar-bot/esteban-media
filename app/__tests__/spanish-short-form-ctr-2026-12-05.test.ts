@@ -13,8 +13,9 @@ describe("Spanish short-form Miami CTR answer (2026-12-05)", () => {
     expect(metadata.title).toBe(
       `Editor de Videos Cortos Miami | ${usd(SHORT_FORM.perVideoFrom)}`,
     );
+    // 2026-12-13 (gap #8): "en español" and "con precio publicado" join the price.
     expect(metadata.description).toBe(
-      `Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts terminados, con subtítulos legibles. Remoto, desde ${usd(SHORT_FORM.perVideoFrom)} por video.`,
+      `Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts subtitulados. En español, desde ${usd(SHORT_FORM.perVideoFrom)} por video, con precio publicado.`,
     );
     expect(metadata.description?.length).toBeLessThanOrEqual(160);
     expect(metadata.alternates?.canonical).toBe(

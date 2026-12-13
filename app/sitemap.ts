@@ -37,12 +37,12 @@ export const inventoryAdditions20261010Paths: readonly string[] = [
   ...growthSystems
     .flatMap((system) => [`/services/${system.slug}`, `/es/${system.spanishSlug}`])
     .filter((path) => !isConsolidatedPath(path)),
-  "/daily-publish-prompt",
+  // 2026-12-13 gap #12: the daily publish prompt pair is noindexed
+  // (config/cohort-consolidation.json) and leaves this list.
   "/daily-hook-planner",
   "/daily-shot-list-planner",
   "/daily-script-pacing-calculator",
   "/daily-script-timer",
-  "/es/prompt-de-publicacion-diaria",
   "/es/planificador-de-ganchos-de-video",
   "/es/planificador-de-tomas-de-video",
   "/es/calculadora-de-ritmo-de-video",

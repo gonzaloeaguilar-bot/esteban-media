@@ -3,7 +3,7 @@ import { RetainerAddOns } from "@/components/retainer-add-ons";
 import { FilmingAddOns } from "@/components/filming-add-ons";
 import { OfferPacks } from "@/components/offer-packs";
 import { CompetitorComparison } from "@/components/competitor-comparison";
-import { filmingPriceText } from "@/lib/pricing";
+import { FILMING_RATES, SHORT_FORM, filmingPriceText, usd } from "@/lib/pricing";
 import Link from "next/link";
 
 import { ClientReviews } from "@/components/client-reviews";
@@ -23,9 +23,12 @@ import { AssistantsSection } from "@/components/assistants-section";
 const PATH = "/pricing";
 
 export const metadata = buildPageMetadata({
-  title: "Pricing & Packages — Video, Photo and Content",
+  // 2026-12-13 (gap #6, vault esteban-50-gaps-2026-12-13): GSC 90 days, 23 impr at
+  // pos 5.7 and 1 click. The old title named no price, so a searcher comparing
+  // costs had no reason to pick this result. Both figures read from lib/pricing.ts.
+  title: `Video Prices: Reels Editing from ${usd(SHORT_FORM.perVideoFrom)}, Filming from ${usd(FILMING_RATES.halfDay)}`,
   description:
-    "What working with Esteban Moreno Media costs: four packages with starting prices, services you can book on their own, and how a written quote is put together.",
+    `Esteban Moreno Media publishes its prices: Reels editing from ${usd(SHORT_FORM.perVideoFrom)} a video, filming from ${usd(FILMING_RATES.halfDay)} a half day with raw footage included, and four packages. Bilingual EN/ES.`,
   path: PATH,
   locale: "en",
 });
