@@ -212,6 +212,7 @@ export function PortfolioWatchPage({ item, locale }: PortfolioWatchPageProps) {
       { name: text.portfolio, path: portfolioPath },
       { name: copy.title, path },
     ],
+    faqs: copy.depth?.faqs,
   });
   const ServiceIcon = service.icon;
 

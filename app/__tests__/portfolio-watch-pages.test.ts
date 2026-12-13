@@ -194,10 +194,11 @@ describe("rendered portfolio watch-page evidence", () => {
         const schema = JSON.parse(schemaHtml ?? "{}");
         // A VideoObject only where the page plays a video. Image projects
         // (website builds) used to ship one with a placeholder date.
+        const faqTypes = copy.depth?.faqs?.length ? ["FAQPage"] : [];
         expect(schema["@graph"]?.map((node: { "@type": string }) => node["@type"])).toEqual(
           item.media.kind === "youtube"
-            ? ["WebPage", "VideoObject", ...(item.companionVideos?.map(() => "VideoObject") ?? []), "BreadcrumbList"]
-            : ["WebPage", "BreadcrumbList"],
+            ? ["WebPage", "VideoObject", ...(item.companionVideos?.map(() => "VideoObject") ?? []), "BreadcrumbList", ...faqTypes]
+            : ["WebPage", "BreadcrumbList", ...faqTypes],
         );
       }
     }
