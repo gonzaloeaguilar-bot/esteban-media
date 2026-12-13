@@ -228,6 +228,12 @@ export default function ServicesPage() {
                     "Local business video, Reels, website clips, and production planning around Broward projects.",
                 },
                 {
+                  href: "/services/same-night-event-content",
+                  title: "Get event Reels the same night",
+                  detail:
+                    "Phone coverage of your event, Reels edited on the spot and delivered that night. A complement to your photographer, not a replacement.",
+                },
+                {
                   href: "/services/drone-videography-fort-lauderdale",
                   title: "Add drone aerials in Fort Lauderdale",
                   detail:

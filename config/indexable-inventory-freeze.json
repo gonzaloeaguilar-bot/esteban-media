@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 597,
-  "approvedSitemapUrlSetSha256": "c0ee4d848cefc2fa6926e259f4fc5fc3fbf1357fb78033f3225c546f05dbdf9c",
+  "approvedSitemapUrlCount": 599,
+  "approvedSitemapUrlSetSha256": "57161878d36e68636aaca1ec2bd33b3e74474885ddd8c231db5bc5cc213385c6",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1166,6 +1166,19 @@
       "followUpDate": "2027-01-06",
       "followUp": "GSC query+page and URL Inspection for the 8 URLs, and downloads of the three PNGs (cta_click data-cta=download-safe-zone-*) in GA4; compare the caption guide EN and ES CTR (255 impressions at position 8.4 with 3 clicks, and 42 at 7.5 with 0) after the title and description rewrite. Zero impressions on 2027-01-06: keep and link from more pages rather than adding URLs.",
       "note": "8 URLs (4 bilingual pairs), above the default 4-URL allowance of allowedNewIndexableUrls: the task asks for the whole set in one release; the owner can trim by removing pairs. The allowance IS exceeded and this entry says so on purpose."
+    },
+    {
+      "on": "2026-12-13",
+      "url": [
+        "/services/same-night-event-content",
+        "/es/contenido-instantaneo-para-eventos"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-13, relaying Esteban: new offer, phone filming with Reels edited and delivered the same night plus behind-the-scenes content)",
+      "kind": "new service pair (owner-requested same-night event content offer)",
+      "demandEvidence": "New owner-requested offer, not a GSC query. Competitor catalog 2026-12-13 (vault esteban-50-gaps-2026-12-13): no South Florida competitor publishes a priced same-night Reel package for celebrations or local events; Candid Studios lists an unpriced same-day event hype reel (UNVERIFIED snippet, site returned 429), Beverly Boy lists same-day social clips only as a scoped trade-show add-on, Fame shares clips mid-event for trade shows. Prices unconfirmed: pages show price on request (INSTANT_EVENT_CONTENT.pricesConfirmed=false). The 7 markets are anchored sections on these two URLs, not subpages.",
+      "followUpDate": "2027-01-13",
+      "followUp": "GSC query+page and URL Inspection for both URLs; count WhatsApp cta_click from same_night_* data-cta. Once the owner confirms prices, flip pricesConfirmed and re-check snippets.",
+      "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
     }
   ],
   "pruneExecuted20261126": {

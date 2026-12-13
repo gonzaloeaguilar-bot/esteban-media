@@ -27,6 +27,7 @@ export const englishGroups = [
     items: [
       { href: "/services#editing", label: "Video editing" },
       { href: "/services/restaurant-promo-video-editing-miami", label: "Restaurant promo" },
+      { href: "/services/same-night-event-content", label: "Same-night event content" },
       { href: "/services#ai-content", label: "AI content" },
       { href: "/services#social-planning", label: "Social planning" },
       { href: "/services#on-location", label: "Local capture" },
@@ -87,6 +88,7 @@ export const spanishGroups = [
         href: "/es/edicion-de-video-promocional-para-restaurantes-miami",
         label: "Video para restaurantes",
       },
+      { href: "/es/contenido-instantaneo-para-eventos", label: "Contenido instantáneo para eventos" },
       { href: "/es/servicios#contenido-ia", label: "Contenido IA" },
       { href: "/es/servicios#planificacion-social", label: "Plan social" },
       { href: "/es/servicios#videografia", label: "Video" },

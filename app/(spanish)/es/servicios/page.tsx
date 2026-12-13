@@ -182,7 +182,12 @@ export default function SpanishServicesPage() {
             ))}
           </nav>
 
-          <p className="mt-5 text-sm leading-6 text-[#252a2d]" data-section="drone-ftl-hub-link">
+          <p className="mt-5 text-sm leading-6 text-[#252a2d]" data-section="same-night-hub-link">
+            ¿Quieres publicar tu evento esa misma noche? Grabamos con el celular, editamos los Reels ahí mismo y te los entregamos antes de que termine la noche:{" "}
+            <Link href="/es/contenido-instantaneo-para-eventos" data-cta="servicios_same_night" className="font-medium text-[#9f3c27] underline underline-offset-4">contenido instantáneo para eventos</Link>.
+          </p>
+
+          <p className="mt-3 text-sm leading-6 text-[#252a2d]" data-section="drone-ftl-hub-link">
             ¿Necesitas tomas aéreas? El material de dron es volado por un piloto aliado con licencia FAA Part 107 y Esteban lo planifica, lo combina con tomas de tierra y lo edita:{" "}
             <Link href="/es/videografia-con-dron-fort-lauderdale" data-cta="servicios_drone_ftl" className="font-medium text-[#9f3c27] underline underline-offset-4">videografía con dron en Fort Lauderdale</Link>.
           </p>

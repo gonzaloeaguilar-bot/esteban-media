@@ -251,6 +251,10 @@
   "date": "2026-12-07",
   "hash": "ab5ae207d35f5311"
  },
+ "/es/contenido-instantaneo-para-eventos": {
+  "date": "2026-12-13",
+  "hash": "048747046c25fe53"
+ },
  "/es/contratar-editor-de-video-remoto": {
   "date": "2026-12-04",
   "hash": "9ab9531c66aa21f6"
@@ -377,7 +381,7 @@
  },
  "/es/editor-de-video-real-estate-miami": {
   "date": "2026-12-13",
-  "hash": "1f26ecaf303b14f3"
+  "hash": "97b20343df9df19d"
  },
  "/es/editor-de-video-ugc-para-ecommerce": {
   "date": "2026-10-28",
@@ -796,8 +800,8 @@
   "hash": "c03af493ccb2b851"
  },
  "/es/paquetes-de-boda": {
-  "date": "2026-11-24",
-  "hash": "0aeba5267387575d"
+  "date": "2026-12-13",
+  "hash": "4dfbc463e83114a7"
  },
  "/es/planificador-de-ganchos-de-video": {
   "date": "2026-10-14",
@@ -913,27 +917,27 @@
  },
  "/es/precios": {
   "date": "2026-12-13",
-  "hash": "a1cd221f335fa8e4"
+  "hash": "0740c7002ee7b3b1"
  },
  "/es/precios/arranque": {
   "date": "2026-12-13",
-  "hash": "953f2d0522fe78e0"
+  "hash": "9623560d659a4a01"
  },
  "/es/precios/crecimiento": {
   "date": "2026-12-13",
-  "hash": "9bca103fe4b44c3b"
+  "hash": "c2b6cecb01fca884"
  },
  "/es/precios/inmobiliaria": {
   "date": "2026-12-13",
-  "hash": "a66f6b8be0631c95"
+  "hash": "8c5177ed56238334"
  },
  "/es/precios/presencia-local": {
   "date": "2026-12-13",
-  "hash": "ef66bf61f08dfb8d"
+  "hash": "d13ead8e7a2a42be"
  },
  "/es/precios/todo-incluido": {
   "date": "2026-12-13",
-  "hash": "6e6c9c8aa914ccaa"
+  "hash": "a6ca43925562d3ac"
  },
  "/es/presencia-local-seo": {
   "date": "2026-12-03",
@@ -1008,8 +1012,8 @@
   "hash": "1f450c6a4537f1e4"
  },
  "/es/servicios": {
-  "date": "2026-12-07",
-  "hash": "00841d789aef634a"
+  "date": "2026-12-13",
+  "hash": "447a4283f7b65423"
  },
  "/es/sitios-web-de-conversion": {
   "date": "2026-12-03",
@@ -1137,7 +1141,7 @@
  },
  "/es/video-para-quinceaneras-miami": {
   "date": "2026-12-13",
-  "hash": "e4d0c4f1d94ea274"
+  "hash": "3cec03cd5210d491"
  },
  "/es/video-para-quinceaneras-y-negocios-hialeah": {
   "date": "2026-12-13",
@@ -1153,7 +1157,7 @@
  },
  "/es/video-para-restaurantes-miami": {
   "date": "2026-12-13",
-  "hash": "63301c7c4e1c1997"
+  "hash": "ae87905833f76f55"
  },
  "/es/video-para-venta-de-barcos-fort-lauderdale": {
   "date": "2026-12-04",
@@ -1168,12 +1172,12 @@
   "hash": "22463d2e96d85940"
  },
  "/es/video-resumen-de-conferencias": {
-  "date": "2026-12-06",
-  "hash": "9fc54873fe0d3791"
+  "date": "2026-12-13",
+  "hash": "10d3f938378b61ec"
  },
  "/es/videografia-con-dron-fort-lauderdale": {
-  "date": "2026-11-30",
-  "hash": "2be98034f0b5f38d"
+  "date": "2026-12-13",
+  "hash": "65b68eece1c2d645"
  },
  "/es/videografo-de-bodas-fort-lauderdale": {
   "date": "2026-11-29",
@@ -1229,7 +1233,7 @@
  },
  "/es/videografo-para-eventos-corporativos-fort-lauderdale": {
   "date": "2026-12-13",
-  "hash": "79fece9a1d48b131"
+  "hash": "4720cf08a9da758c"
  },
  "/es/videografo-para-eventos-en-yates-miami": {
   "date": "2026-12-08",
@@ -1241,7 +1245,7 @@
  },
  "/es/videografo-para-fiestas-privadas-sur-de-florida": {
   "date": "2026-12-13",
-  "hash": "7ad7f618dc4efba1"
+  "hash": "4d09b8290d4f02c2"
  },
  "/es/videografo-para-masterminds-miami": {
   "date": "2026-10-18",
@@ -1681,27 +1685,27 @@
  },
  "/pricing": {
   "date": "2026-12-13",
-  "hash": "cfa7967c783aaa48"
+  "hash": "69197a0919aeacad"
  },
  "/pricing/all-in": {
   "date": "2026-12-13",
-  "hash": "dd6e88db2e1c24a8"
+  "hash": "5ef8f8439a500bb1"
  },
  "/pricing/growth": {
   "date": "2026-12-13",
-  "hash": "31139af7e5bc5df5"
+  "hash": "4c6cf6323727073c"
  },
  "/pricing/local-presence": {
   "date": "2026-12-13",
-  "hash": "176632ac406057f8"
+  "hash": "42a294c596eab572"
  },
  "/pricing/real-estate": {
   "date": "2026-12-13",
-  "hash": "4b38c05bc18c1460"
+  "hash": "b5e2a0dd6cd4be18"
  },
  "/pricing/starter": {
   "date": "2026-12-13",
-  "hash": "bb09e1dce25f6838"
+  "hash": "a548ea459eb0dc76"
  },
  "/real-estate": {
   "date": "2026-12-04",
@@ -1729,7 +1733,7 @@
  },
  "/services": {
   "date": "2026-12-13",
-  "hash": "78dd02a99070d512"
+  "hash": "78778dc6a98e98e6"
  },
  "/services/ai-chatbot-for-small-business": {
   "date": "2026-11-11",
@@ -1852,8 +1856,8 @@
   "hash": "e1f0e9ffc58cdf2e"
  },
  "/services/conference-recap-video": {
-  "date": "2026-12-06",
-  "hash": "e30af12fa0ae3a33"
+  "date": "2026-12-13",
+  "hash": "6a812288679b6d98"
  },
  "/services/conference-videographer-fort-lauderdale": {
   "date": "2026-12-13",
@@ -1885,7 +1889,7 @@
  },
  "/services/corporate-event-videographer-fort-lauderdale": {
   "date": "2026-12-13",
-  "hash": "37fccbdd70648c3b"
+  "hash": "0ef74297d3ff1e7e"
  },
  "/services/corporate-event-videographer-miami": {
   "date": "2026-10-18",
@@ -1944,8 +1948,8 @@
   "hash": "1593bfe96e550377"
  },
  "/services/drone-videography-fort-lauderdale": {
-  "date": "2026-11-30",
-  "hash": "8d1a88134b2fa2c5"
+  "date": "2026-12-13",
+  "hash": "edb014ef0af7e94c"
  },
  "/services/edit-my-phone-videos-and-what-to-film-next": {
   "date": "2026-12-07",
@@ -2137,7 +2141,7 @@
  },
  "/services/private-party-videographer-south-florida": {
   "date": "2026-12-13",
-  "hash": "6033525a5039ab9d"
+  "hash": "b7ac62818342cb2b"
  },
  "/services/private-school-admissions-video-miami": {
   "date": "2026-10-19",
@@ -2160,8 +2164,8 @@
   "hash": "607e32131f78add0"
  },
  "/services/quinceanera-video-miami": {
-  "date": "2026-12-06",
-  "hash": "3b659e53c8fb7365"
+  "date": "2026-12-13",
+  "hash": "5cb07f46197076f5"
  },
  "/services/real-estate-drone-video-editing-miami": {
   "date": "2026-12-02",
@@ -2169,7 +2173,7 @@
  },
  "/services/real-estate-reels-video-editor-south-florida": {
   "date": "2026-12-13",
-  "hash": "f8320f4fab960943"
+  "hash": "771d240cf062c4f1"
  },
  "/services/real-footage-and-ai-video-prices": {
   "date": "2026-12-07",
@@ -2193,11 +2197,15 @@
  },
  "/services/restaurant-promo-video-editing-miami": {
   "date": "2026-12-13",
-  "hash": "7e51286ba4ef75a7"
+  "hash": "66ef885aed93bb87"
  },
  "/services/salon-barbershop-video-marketing-miami": {
   "date": "2026-10-13",
   "hash": "7fe15c1e91652250"
+ },
+ "/services/same-night-event-content": {
+  "date": "2026-12-13",
+  "hash": "a5bdfd6352eb47b2"
  },
  "/services/short-form-video-editor-miami": {
   "date": "2026-12-13",
@@ -2324,8 +2332,8 @@
   "hash": "7f4ef850186637b0"
  },
  "/services/wedding-packages": {
-  "date": "2026-11-24",
-  "hash": "714dc12d22cce500"
+  "date": "2026-12-13",
+  "hash": "067e7f5908afdad1"
  },
  "/services/wedding-videographer-fort-lauderdale": {
   "date": "2026-11-29",

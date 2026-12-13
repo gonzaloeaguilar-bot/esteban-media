@@ -182,6 +182,10 @@ export const sitemapRoutes = [
   { path: "/es/videografo-para-fiestas-privadas-sur-de-florida", priority: 0.8 },
   { path: "/services/drone-videography-fort-lauderdale", priority: 0.85 },
   { path: "/es/videografia-con-dron-fort-lauderdale", priority: 0.8 },
+  // New owner-requested offer 2026-12-13 (same-night event Reels); demand note in
+  // lib/same-night-event-content.ts and config/indexable-inventory-freeze.json.
+  { path: "/services/same-night-event-content", priority: 0.85 },
+  { path: "/es/contenido-instantaneo-para-eventos", priority: 0.8 },
   { path: "/services/monthly-video-partner-south-florida", priority: 0.85 },
   { path: "/services/social-media-management-fort-lauderdale-miami", priority: 0.85 },
   // Tool-answer pages (2026-12-07): four free tools, EN + ES.

@@ -10425,6 +10425,12 @@ const DRONE_FTL_ES = "/es/videografia-con-dron-fort-lauderdale";
 languageAlternatesRaw[DRONE_FTL_EN] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
 languageAlternatesRaw[DRONE_FTL_ES] = { "en-US": DRONE_FTL_EN, "es-US": DRONE_FTL_ES, "x-default": DRONE_FTL_EN };
 
+// Same-night event content pair (2026-12-13, owner-requested offer).
+const SAME_NIGHT_EN = "/services/same-night-event-content";
+const SAME_NIGHT_ES = "/es/contenido-instantaneo-para-eventos";
+languageAlternatesRaw[SAME_NIGHT_EN] = { "en-US": SAME_NIGHT_EN, "es-US": SAME_NIGHT_ES, "x-default": SAME_NIGHT_EN };
+languageAlternatesRaw[SAME_NIGHT_ES] = { "en-US": SAME_NIGHT_EN, "es-US": SAME_NIGHT_ES, "x-default": SAME_NIGHT_EN };
+
 const SOCIAL_EN = "/services/social-media-management-fort-lauderdale-miami";
 const SOCIAL_ES = "/es/manejo-de-redes-sociales-fort-lauderdale-miami";
 languageAlternatesRaw[SOCIAL_EN] = { "en-US": SOCIAL_EN, "es-US": SOCIAL_ES, "x-default": SOCIAL_EN };
