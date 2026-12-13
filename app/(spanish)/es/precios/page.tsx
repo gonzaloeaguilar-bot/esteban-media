@@ -1,6 +1,7 @@
 import { TravelFeeTable } from "@/components/travel-fee";
 import { RetainerAddOns } from "@/components/retainer-add-ons";
 import { FilmingAddOns } from "@/components/filming-add-ons";
+import { OfferPacks } from "@/components/offer-packs";
 import { filmingPriceText } from "@/lib/pricing";
 import Link from "next/link";
 
@@ -137,6 +138,7 @@ export default function SpanishPricingPage() {
       <PricingAnswer locale="es" />
       <SubQuestions page="pricing" locale="es" />
       <FilmingAddOns locale="es" source="pricing_hub" />
+      <OfferPacks locale="es" source="pricing_hub" />
       <RetainerAddOns locale="es" focus="all" source="pricing_hub" />
       <AssistantsSection locale="es" source="pricing_hub" />
       <ClosingCredits locale="es" />
