@@ -116,7 +116,7 @@
     },
     {
       "path": "/daily-publish-prompt",
-      "reason": "2026-12-13 gap #12 (vault esteban-50-gaps-2026-12-13): GSC 2026-09-13..12-11 shows 17 impressions, 0 clicks; 11 of them are the brand query 'esteban moreno media' (pos 10), so the tool clutters brand results and has no non-brand demand. Noindexed with its Spanish twin (pair rule). The page stays live and linked from the footer."
+      "reason": "2026-12-13 gap #12 (vault esteban-50-gaps-2026-12-13): GSC 2026-09-13..12-11 shows 17 impressions, 0 clicks; 11 of them are the brand query 'esteban moreno media' (pos 10), so the tool clutters brand results and has no non-brand demand. Noindexed with its Spanish twin (pair rule). The page stays live; the footer link is removed so indexed pages do not point at it."
     },
     {
       "path": "/es/prompt-de-publicacion-diaria",

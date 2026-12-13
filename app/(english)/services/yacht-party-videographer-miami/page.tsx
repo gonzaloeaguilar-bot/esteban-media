@@ -27,7 +27,7 @@ export const metadata = buildPageMetadata({
   // the charter page (losing-query-answers.test.ts, 2026-12-07), so this title
   // keeps the party intent and adds the published half-day price instead.
   title: `Yacht Party Videographer Miami from ${usd(YACHT_PRODUCTION.halfDaySolo)} a Half Day`,
-  description: `Yacht party videographer in Miami for birthday cruises, private parties and bachelorette charters, from ${usd(YACHT_PRODUCTION.halfDaySolo)} a half day: stabilized on-water footage, sunset skyline shots and recap reels.`,
+  description: `Yacht party videographer in Miami for birthday cruises and bachelorette charters, from ${usd(YACHT_PRODUCTION.halfDaySolo)} a half day: steady on-water footage, skyline shots and recap reels.`,
   path: "/services/yacht-party-videographer-miami",
   locale: "en",
 });
