@@ -198,9 +198,9 @@ const guidePairs: readonly GuidePair[] = [
     id: "fort-lauderdale-video-editors-compared-guide",
     en: {
       slug: "video-editors-fort-lauderdale-compared",
-      metadataTitle: "Fort Lauderdale Editors Compared",
+      metadataTitle: "Fort Lauderdale Video & Reel Editors Compared: 12 Prices",
       title: "Video editors in Fort Lauderdale compared: 12 options, prices and specialties (updated November 2026)",
-      description: "This page compares twelve video editors and studios that serve Fort Lauderdale, with each one's published starting price and specialty, checked on 4 November 2026. Esteban Moreno Media is one of them and is included on the same terms.",
+      description: `Compare 12 Fort Lauderdale video and Reel editors by published starting price, specialty, and format (from ${usd(SHORT_FORM.perVideoFrom)}/video). Checked November 2026.`,
       eyebrow: "Fort Lauderdale editors comparison",
       answer: "This page compares twelve video editors and studios that serve Fort Lauderdale, with each one's published starting price and specialty, checked on 4 November 2026. Esteban Moreno Media is one of them and is included on the same terms.",
       editorsComparison: true,
