@@ -1,3 +1,4 @@
+import { CompetitorComparison } from "@/components/competitor-comparison";
 import Link from "next/link";
 import { ON_SITE_ADD_ONS, CREW_RECORDING_RATES, usd } from "@/lib/pricing";
 import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
@@ -182,6 +183,7 @@ export default function ConferenceVideographerFortLauderdalePage() {
       />
       <EventSeasonLinks locale="en" path="/services/conference-videographer-fort-lauderdale" />
       <NicheAnswers path="/services/conference-videographer-fort-lauderdale" fact={String(metadata.description ?? "")} />
+      <CompetitorComparison locale="en" source="conference_ftl" groups={["events"]} />
     </main>
   );
 }

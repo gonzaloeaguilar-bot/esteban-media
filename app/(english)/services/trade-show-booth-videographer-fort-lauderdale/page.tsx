@@ -1,3 +1,4 @@
+import { CompetitorComparison } from "@/components/competitor-comparison";
 import Link from "next/link";
 import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 
@@ -197,6 +198,7 @@ export default function TradeShowBoothVideographerFortLauderdalePage() {
       />
       <EventSeasonLinks locale="en" path="/services/trade-show-booth-videographer-fort-lauderdale" />
       <NicheAnswers path="/services/trade-show-booth-videographer-fort-lauderdale" fact={String(metadata.description ?? "")} />
+      <CompetitorComparison locale="en" source="trade_show_ftl" groups={["events"]} />
     </main>
   );
 }

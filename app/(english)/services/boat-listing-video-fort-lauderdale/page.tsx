@@ -1,3 +1,4 @@
+import { CompetitorComparison } from "@/components/competitor-comparison";
 import Link from "next/link";
 import { ArrowRight, Anchor, Mail, Phone } from "lucide-react";
 
@@ -184,6 +185,7 @@ export default function BoatListingVideoFortLauderdalePage() {
       />
       <EventSeasonLinks locale="en" path="/services/boat-listing-video-fort-lauderdale" />
       <NicheAnswers path="/services/boat-listing-video-fort-lauderdale" fact={String(metadata.description ?? "")} />
+      <CompetitorComparison locale="en" source="boat_listing_ftl" groups={["product-boats"]} />
     </main>
   );
 }

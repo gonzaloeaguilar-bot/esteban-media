@@ -1,3 +1,4 @@
+import { CompetitorComparison } from "@/components/competitor-comparison";
 import { SubQuestions } from "@/components/sub-questions";
 import { TravelFeeNote } from "@/components/travel-fee";
 import Link from "next/link";
@@ -31,5 +32,6 @@ export default function PrivatePartyVideographerSpanishPage() {
     <section className="py-12 sm:py-16"><Container size="lg"><h2 className="font-serif text-3xl sm:text-4xl">Preguntas antes de reservar.</h2><div className="mt-6 divide-y divide-[#ddd4c8] border-y border-[#ddd4c8]">{faqs.map((faq) => <details key={faq.question} className="py-5"><summary className="cursor-pointer font-medium">{faq.question}</summary><p className="mt-3 max-w-3xl text-sm leading-7 text-[#252a2d]">{faq.answer}</p></details>)}</div></Container></section>
 <SubQuestions page="private-party-south-florida" locale="es" />
   <TravelFeeNote locale="es" />
+      <CompetitorComparison locale="es" source="private_party_es" groups={["celebrations"]} />
     </main>;
 }

@@ -1,6 +1,6 @@
 import { Container } from "@/components/ui/container";
 import { whatsappHref } from "@/lib/packages";
-import { COMPETITIVE_OFFERS as O, usd } from "@/lib/pricing";
+import { COMPETITIVE_OFFERS as O, DRONE_SHOOT_TIERS as D, usd } from "@/lib/pricing";
 import { site } from "@/lib/site";
 
 /**
@@ -15,6 +15,7 @@ function rows(es: boolean) {
         { name: "Episodio de podcast + 3 clips", price: usd(O.podcastEpisodeClips), what: `Un episodio de hasta ${O.podcastEpisodeMinutes} minutos editado y 3 clips verticales para redes.` },
         { name: "Fotos de producto", price: `${usd(O.productPhotoEach)} por foto`, what: `Mínimo ${O.productPhotoMinimum} fotos editadas (${usd(O.productPhotoEach * O.productPhotoMinimum)}).` },
         { name: "Clip de video de producto", price: `${usd(O.productVideoClip)} por clip`, what: "Un clip corto de producto listo para tienda en línea o anuncio." },
+        { name: "Grabación con dron", price: `desde ${usd(D.starter.price)}`, what: `Volada por un piloto aliado con licencia FAA Part 107: ${D.starter.photos} fotos editadas y un clip corto desde ${usd(D.starter.price)}, hasta ${usd(D.cinematic.price)} con edición 4K.` },
         { name: "Video para venta de embarcaciones", price: `${usd(O.boatListingPerFoot)} por pie`, what: `Fotos y video para el anuncio de tu barco, mínimo ${usd(O.boatListingMinimum)}.` },
       ]
     : [
@@ -22,6 +23,7 @@ function rows(es: boolean) {
         { name: "Podcast episode + 3 clips", price: usd(O.podcastEpisodeClips), what: `One episode up to ${O.podcastEpisodeMinutes} minutes, edited, plus 3 vertical clips for social.` },
         { name: "Product photos", price: `${usd(O.productPhotoEach)} per photo`, what: `${O.productPhotoMinimum}-photo minimum, edited (${usd(O.productPhotoEach * O.productPhotoMinimum)}).` },
         { name: "Product video clip", price: `${usd(O.productVideoClip)} per clip`, what: "One short product clip ready for an online store or ad." },
+        { name: "Drone shoot", price: `from ${usd(D.starter.price)}`, what: `Flown by an FAA Part 107 licensed pilot partner: ${D.starter.photos} edited photos and a short clip from ${usd(D.starter.price)}, up to ${usd(D.cinematic.price)} with a 4K edit.` },
         { name: "Boat listing media", price: `${usd(O.boatListingPerFoot)} per foot`, what: `Photos and video for your boat listing, ${usd(O.boatListingMinimum)} minimum.` },
       ];
 }

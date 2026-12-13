@@ -11,7 +11,7 @@ import {
   DRONE_VIDEOGRAPHY_PATHS,
 } from "@/lib/drone-videography-content";
 import { pairedLanguageRoutes } from "@/lib/language-routes";
-import { ON_SITE_ADD_ONS, REAL_ESTATE_DRONE_PHOTO_ADD_ON, SHORT_FORM, usd } from "@/lib/pricing";
+import { DRONE_SHOOT_TIERS, ON_SITE_ADD_ONS, REAL_ESTATE_DRONE_PHOTO_ADD_ON, SHORT_FORM, usd } from "@/lib/pricing";
 import { languageAlternates } from "@/lib/spanish-site";
 
 /**
@@ -87,7 +87,8 @@ describe("drone videography Fort Lauderdale pair", () => {
 
     it(`${locale}: prices come only from lib/pricing.ts`, () => {
       for (const m of text.match(/\$\d[\d,]*/g) ?? []) {
-        expect([usd(REAL_ESTATE_DRONE_PHOTO_ADD_ON), usd(ON_SITE_ADD_ONS.marineDrone), usd(SHORT_FORM.perVideoFrom)]).toContain(m);
+        // 2026-12-13: standalone drone tiers (DRONE_SHOOT_TIERS) are published too.
+        expect([usd(REAL_ESTATE_DRONE_PHOTO_ADD_ON), usd(ON_SITE_ADD_ONS.marineDrone), usd(SHORT_FORM.perVideoFrom), usd(DRONE_SHOOT_TIERS.starter.price), usd(DRONE_SHOOT_TIERS.standard.price), usd(DRONE_SHOOT_TIERS.cinematic.price)]).toContain(m);
       }
     });
 

@@ -1,3 +1,4 @@
+import { CompetitorComparison } from "@/components/competitor-comparison";
 import Link from "next/link";
 import { ArrowRight, Mail, Phone } from "lucide-react";
 
@@ -169,6 +170,7 @@ export default function ProductPhotographyMiamiPage() {
         </Container>
       </section>
       <NicheAnswers path="/services/product-photography-miami" fact={String(metadata.description ?? "")} />
+      <CompetitorComparison locale="en" source="product_photo_miami" groups={["product-boats"]} />
     </main>
   );
 }
