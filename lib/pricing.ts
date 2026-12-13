@@ -199,8 +199,9 @@ export const REAL_ESTATE_PLANS: RealEstatePlan[] = [
   { id: "premium", price: 1950, properties: 3, productionDays: 3, drone: "included", postsPerWeek: "5" },
 ];
 
-/** Drone photography add-on on the smaller real estate plans (catalog 2026: +$99). */
-export const REAL_ESTATE_DRONE_PHOTO_ADD_ON = 99;
+/** Drone photography add-on on the smaller real estate plans. 2026-12-13: $99 -> $75,
+ * under SnapSpace's $79 and Estate Shutter's $199 South Florida drone add-ons. */
+export const REAL_ESTATE_DRONE_PHOTO_ADD_ON = 75;
 
 /** Real estate listing media (catalog 2026): photo tiers by home size, add-ons and fees. */
 export const REAL_ESTATE_MEDIA_PRICES = {
@@ -1126,13 +1127,15 @@ export const COMPETITIVE_OFFERS = {
  * pilot partner (never Esteban); airspace authorization is the partner's. Market:
  * Seven Mile Digital $300 / $550 / $900 (own page; may be a demo site), Dronegenuity
  * $299 per visit, Fame drone add-on +$400 (all VERIFIED in the vault catalog).
- * Partner cost was not known when these were set; revisit if the partner rate
- * squeezes margin. Restricted airspace near FLL/MIA can add authorization time.
+ * 2026-12-13 second pass (owner: "grab from competition but lower"): Miami Sky Drone
+ * $250 photo package (1h, 20 photos) and $475 photo+video, OmniScenic video $500,
+ * ProShoot Florida $250-$800 per session. Partner-cost proxy: contract Part 107 pilots
+ * earn $48-$73/h (Indeed), so a short shoot costs the partner roughly $100. Restricted airspace near FLL/MIA can add authorization time.
  */
 export const DRONE_SHOOT_TIERS = {
-  starter: { price: 249, flightMinutes: 30, photos: 10, clipSeconds: "30 to 45" },
-  standard: { price: 449, flightMinutes: 60, photos: 20, clipSeconds: "60" },
-  cinematic: { price: 749, flightMinutes: 120, photos: 25, clipSeconds: "90" },
+  starter: { price: 229, flightMinutes: 30, photos: 10, clipSeconds: "30 to 45" },
+  standard: { price: 429, flightMinutes: 60, photos: 20, clipSeconds: "60" },
+  cinematic: { price: 699, flightMinutes: 120, photos: 25, clipSeconds: "90" },
 } as const;
 
 export function droneTiersText(locale: "en" | "es"): string {
