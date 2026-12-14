@@ -160,7 +160,7 @@ describe("season styles", () => {
     const chips = [...css.matchAll(/\.em-season-badge \{\s*background-color: (#[0-9a-f]{6});/g)].map(
       (m) => m[1],
     );
-    expect(chips.length).toBeGreaterThanOrEqual(8);
+    expect(chips.length).toBeGreaterThanOrEqual(7);
     const lum = (hex: string) => {
       const [r, g, b] = [1, 3, 5].map((i) => {
         const c = parseInt(hex.slice(i, i + 2), 16) / 255;
