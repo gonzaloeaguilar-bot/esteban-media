@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, Film, Mail, Play, Upload } from "lucide-react";
+import { PortfolioItemOffer } from "@/components/portfolio-item-offer";
 import { PortfolioVideo } from "@/components/portfolio-video";
 
 import {
@@ -99,6 +100,13 @@ export default function SpanishPortfolioPage() {
                 <h2 id="featured-work-heading" className="mt-2 font-serif text-3xl leading-tight sm:text-4xl">{resolvePortfolioItemCopy(liveItems[0], "es").title}</h2>
                 <p className="mt-3 text-sm leading-6 text-[#3f4548]">{resolvePortfolioItemCopy(liveItems[0], "es").summary}</p>
                 <Link href={`/es/portafolio/${liveItems[0].id}`} className="mt-4 inline-flex min-h-11 items-center gap-2 font-medium text-[#9f3c27] underline underline-offset-4">Ver proyecto y créditos <ArrowRight className="size-4" aria-hidden="true" /></Link>
+                <PortfolioItemOffer
+                  item={liveItems[0]}
+                  title={resolvePortfolioItemCopy(liveItems[0], "es").title}
+                  locale="es"
+                  placement="featured"
+                  className="mt-5"
+                />
               </div>
             </div>
           </Container>

@@ -3,14 +3,9 @@
 import { useState } from "react";
 import { MessageCircle, Phone } from "lucide-react";
 
+import { FoundViaField, foundViaPayload } from "@/components/found-via-field";
 import { trackLeadSubmit } from "@/lib/analytics-events";
-import {
-  FOUND_QUERY_MAX,
-  FOUND_VIA_ASKS_QUERY,
-  FOUND_VIA_OPTIONS,
-  isFoundVia,
-  type FoundVia,
-} from "@/lib/lead-responder";
+import type { FoundVia } from "@/lib/lead-responder";
 import { whatsappHref } from "@/lib/packages";
 import { site } from "@/lib/site";
 
@@ -29,7 +24,6 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
   const [foundQuery, setFoundQuery] = useState("");
   const [submitState, setSubmitState] = useState<SubmitState>("idle");
   const isSpanish = locale === "es";
-  const asksQuery = foundVia !== "" && FOUND_VIA_ASKS_QUERY.has(foundVia);
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -46,10 +40,7 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
           phone,
           email,
           notes: projectNeed,
-          ...(foundVia ? { foundVia } : {}),
-          ...(asksQuery && foundQuery.trim()
-            ? { foundQuery: foundQuery.trim().slice(0, FOUND_QUERY_MAX) }
-            : {}),
+          ...foundViaPayload(foundVia, foundQuery),
         }),
       });
 
@@ -89,42 +80,6 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
         { label: "Email and SMS follow-up", value: "Automate customer follow-up by email and SMS" },
         { label: "Website design", value: "Website to receive project inquiries" },
       ];
-
-  const foundViaLabels: Record<FoundVia, string> = isSpanish
-    ? {
-        chatgpt: "ChatGPT",
-        muse: "Muse",
-        grok: "Grok",
-        gemini: "Gemini",
-        perplexity: "Perplexity",
-        claude: "Claude",
-        other_ai: "Otra IA",
-        google_search: "Búsqueda en Google",
-        google_maps: "Google Maps",
-        instagram: "Instagram",
-        linkedin: "LinkedIn",
-        tiktok: "TikTok",
-        directory: "Directorio (Yelp, Clutch, Thumbtack)",
-        referral: "Me lo recomendaron",
-        other: "Otro",
-      }
-    : {
-        chatgpt: "ChatGPT",
-        muse: "Muse",
-        grok: "Grok",
-        gemini: "Gemini",
-        perplexity: "Perplexity",
-        claude: "Claude",
-        other_ai: "Another AI assistant",
-        google_search: "Google search",
-        google_maps: "Google Maps",
-        instagram: "Instagram",
-        linkedin: "LinkedIn",
-        tiktok: "TikTok",
-        directory: "A directory (Yelp, Clutch, Thumbtack)",
-        referral: "Someone recommended you",
-        other: "Something else",
-      };
 
   const whatsappFallback = whatsappHref(
     site.phone.e164,
@@ -231,44 +186,20 @@ export function HeroProjectIntake({ locale }: HeroProjectIntakeProps) {
           </button>
         ))}
       </div>
-      <div className="sm:col-span-2">
-        <label htmlFor={`hero-found-via-${locale}`} className="text-xs text-[#d8d0c7]">
-          {isSpanish ? "¿Cómo nos encontró?" : "How did you find us?"}{" "}
-          <span className="text-[#aaa29a]">({isSpanish ? "opcional" : "optional"})</span>
-        </label>
-        <select
-          id={`hero-found-via-${locale}`}
-          name="foundVia"
-          value={foundVia}
-          disabled={submitState === "submitting"}
-          onChange={(event) => {
-            setFoundVia(isFoundVia(event.target.value) ? event.target.value : "");
-            setFoundQuery("");
-          }}
-          className="mt-1.5 min-h-11 w-full rounded-lg border border-white/20 bg-[#1b1e21] px-3 text-sm text-white focus:border-[#f0b384] focus:outline-none disabled:opacity-70"
-        >
-          <option value="">{isSpanish ? "Elegir una" : "Choose one"}</option>
-          {FOUND_VIA_OPTIONS.map((value) => (
-            <option key={value} value={value}>
-              {foundViaLabels[value]}
-            </option>
-          ))}
-        </select>
-        {asksQuery && (
-          <input
-            id={`hero-found-query-${locale}`}
-            name="foundQuery"
-            type="text"
-            maxLength={FOUND_QUERY_MAX}
-            value={foundQuery}
-            disabled={submitState === "submitting"}
-            onChange={(event) => setFoundQuery(event.target.value)}
-            className="mt-2 min-h-11 w-full rounded-lg border border-white/20 bg-white/10 px-3 text-sm text-white placeholder:text-[#d8d0c7] focus:border-[#f0b384] focus:outline-none disabled:opacity-70"
-            placeholder={isSpanish ? "ej. editor de video para restaurantes en Miami" : "e.g. video editor for restaurants in Miami"}
-            aria-label={isSpanish ? "¿Qué escribió o preguntó?" : "What did you type or ask?"}
-          />
-        )}
-      </div>
+      <FoundViaField
+        className="sm:col-span-2"
+        locale={locale}
+        idPrefix="hero"
+        tone="dark"
+        question={isSpanish ? "¿Cómo nos encontró?" : "How did you find us?"}
+        labelClassName="text-xs text-[#d8d0c7]"
+        foundVia={foundVia}
+        foundQuery={foundQuery}
+        onFoundViaChange={setFoundVia}
+        onFoundQueryChange={setFoundQuery}
+        disabled={submitState === "submitting"}
+        controlClassName="mt-2 min-h-11 w-full rounded-lg border border-white/20 bg-white/10 px-3 text-sm text-white placeholder:text-[#d8d0c7] focus:border-[#f0b384] focus:outline-none disabled:opacity-70"
+      />
       {submitState === "error" && (
         <div role="alert" className="sm:col-span-2 rounded-lg border border-[#f7b9aa]/40 bg-white/5 px-4 py-3">
           <p className="text-sm text-[#f7b9aa]">

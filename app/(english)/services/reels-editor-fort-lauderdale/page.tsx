@@ -7,7 +7,7 @@ import { CaseStudyRail } from "@/components/case-study-rail";
 import { ReelsCapCutComparison } from "@/components/reels-capcut-comparison";
 import { reviewSourceUrl } from "@/lib/client-reviews";
 import { googleReviewSnapshot } from "@/lib/client-reviews";
-import { SHORT_FORM, usd } from "@/lib/pricing";
+import { ARRANQUE_WEEKLY_TERMS, SHORT_FORM, turnaroundFor, usd } from "@/lib/pricing";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { whatsappHref } from "@/lib/packages";
 import { site } from "@/lib/site";
@@ -20,7 +20,9 @@ const content: GeoServicePageContent = {
     "Send existing clips and a clear goal; Esteban turns them into a focused Reel, TikTok, or Short with one message, legible captions, and one final action. The edit can stay remote, while a local shoot is scoped separately only when new footage is needed.",
   // Two-sentence visible opening (art direction 2026-12-13); the full
   // description still feeds metadata, schema and the answer sections.
-  lead: "Send your clips and a clear goal. Esteban turns them into a focused Reel, TikTok or Short with legible captions and one final action.",
+  // 2026-12-14: answer-first with the price. GSC 90d: "reel editor fort
+  // lauderdale" 56 impressions at 16.6, "editor de reels fort lauderdale" 108 at 17.3.
+  lead: `Reels editing in Fort Lauderdale from ${usd(SHORT_FORM.perVideoFrom)} per video: send the clips you already have and a clear goal. Esteban turns them into a focused Reel, TikTok or Short with legible captions and one final action.`,
   locationLabel: "Fort Lauderdale / South Florida / Remote",
   proofTitle: "A published example",
   // Art direction pass 3 (2026-12-14, defect 4): the ML Colombia poster is a
@@ -126,6 +128,11 @@ const content: GeoServicePageContent = {
       question: "Do Reels need trending audio?",
       answer:
         "Not always. A trend can help discovery, but it cannot fix unclear footage or a weak message. For businesses, clear captions, understandable audio, and a fast path to the offer usually matter more than copying a sound. If a trend is used, the edit still needs to make sense when the viewer watches with sound off.",
+    },
+    {
+      question: "How long does a Reel edit take in Fort Lauderdale?",
+      answer:
+        `For a single short video, turnaround is at least ${turnaroundFor("arranque").minimumDays} days on the footage you send, a floor and not a promised date. Weekly plans return each video in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours. The delivery date is written into the quote.`,
     },
     {
       question: "Can you edit Reels remotely for a Fort Lauderdale business?",

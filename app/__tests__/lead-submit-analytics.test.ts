@@ -89,18 +89,16 @@ describe("confirmed lead instrumentation", () => {
     expect(gtag.mock.calls[0][2]).not.toHaveProperty("notes");
   });
 
-  it("the homepage form asks how the visitor found Esteban, optionally, in both locales", () => {
+  it("the homepage form asks how the visitor found Esteban, as a required one-tap choice, in both locales", () => {
     const contact = source("components/contact-cta.tsx");
-    // ContactCta now takes a locale prop (2026-10-13: it renders on both "/"
-    // and "/es"), so the EN/ES question text lives in its own COPY table
-    // rather than as one hardcoded English string.
+    // ContactCta takes a locale prop (it renders on both "/" and "/es"); the
+    // question text lives in its COPY table and is passed to the shared field.
     expect(contact).toContain("How did you find me?");
     expect(contact).toContain("¿Cómo nos encontró?");
-    expect(contact).toContain('name="foundVia"');
-    expect(contact).toContain('name="foundQuery"');
+    expect(contact).toContain("<FoundViaField");
+    expect(contact).toContain("question={c.foundViaQuestion}");
+    expect(contact).toContain("...foundViaPayload(foundVia, foundQuery)");
     expect(contact).toContain('trackLeadSubmit("contact", locale, foundVia || "not_answered")');
-    // Optional: the select must not be required.
-    expect(contact).not.toMatch(/id={`homepage-found-via-\$\{locale\}`}[\s\S]{0,200}required/);
   });
 
   it("does nothing when gtag is unavailable rather than throwing", () => {
@@ -153,8 +151,8 @@ describe("confirmed lead instrumentation", () => {
     expect(intake).toContain('name="email"');
     expect(intake).toContain('name="projectNeed"');
     expect(intake).toContain('trackLeadSubmit("hero-intake", locale, foundVia || "not_answered")');
-    expect(intake).toContain('name="foundVia"');
-    expect(intake).toContain('name="foundQuery"');
+    expect(intake).toContain("<FoundViaField");
+    expect(intake).toContain("...foundViaPayload(foundVia, foundQuery)");
     expect(contact).toContain('source: "contact"');
     expect(contact).toContain('trackLeadSubmit("contact", locale, foundVia');
   });
@@ -177,8 +175,11 @@ describe("confirmed lead instrumentation", () => {
     expect(field).toContain("¿Qué escribiste o preguntaste?");
     expect(field).toContain('name="foundVia"');
     expect(field).toContain('name="foundQuery"');
-    // Optional: neither control may be required.
-    expect(field).not.toMatch(/\brequired\b/);
+    // 2026-12-14: the choice is required by default (found_via was empty on
+    // every real web lead while it was optional); the typed words stay optional.
+    expect(field).toContain("required = true");
+    expect(field).toContain('type="radio"');
+    expect(field).toContain("required={required && index === 0}");
 
     const brief = source("components/video-brief-builder.tsx");
     expect(brief).toContain("<FoundViaField");
@@ -211,7 +212,9 @@ describe("confirmed lead instrumentation", () => {
 
   it("fires lead event on success in home-path-funnel", () => {
     const funnel = source("components/home-path-funnel.tsx");
-    expect(funnel).toContain('trackLeadSubmit("home-path-funnel", locale)');
+    expect(funnel).toContain('trackLeadSubmit("home-path-funnel", locale, foundVia || "not_answered")');
+    expect(funnel).toContain("<FoundViaField");
+    expect(funnel).toContain("...foundViaPayload(foundVia, foundQuery)");
     expect(funnel).toContain('trackFunnelEvent("lead"');
     expect(funnel).toContain('error_type: "persistence_failed"');
   });
