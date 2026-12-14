@@ -44,29 +44,29 @@ function rows(locale: Locale) {
 export function TravelFeeTable({ locale }: { locale: Locale }) {
   const c = COPY[locale];
   return (
-    <section data-section="travel-fee" className="border-t border-[#ddd4c8] py-12 sm:py-16">
+    <section data-section="travel-fee" className="border-t border-em-line py-12 sm:py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="text-2xl font-semibold tracking-tight">{c.heading}</h2>
-        <p className="mt-3 max-w-3xl text-base leading-7 text-[#3d4349]">{c.lead}</p>
+        <p className="mt-3 max-w-3xl text-base leading-7 text-em-body">{c.lead}</p>
         <div className="mt-5 overflow-x-auto">
           <table className="w-full min-w-[32rem] border-collapse text-left text-sm">
             <caption className="sr-only">{c.heading}</caption>
             <thead>
-              <tr>{c.cols.map((h) => <th key={h} scope="col" className="border-b border-[#ddd4c8] p-3 font-semibold">{h}</th>)}</tr>
+              <tr>{c.cols.map((h) => <th key={h} scope="col" className="border-b border-em-line p-3 font-semibold">{h}</th>)}</tr>
             </thead>
             <tbody>
               {rows(locale).map((r) => (
                 <tr key={r.id}>
-                  <th scope="row" className="border-b border-[#ddd4c8] p-3 font-medium">{r.miles}</th>
-                  <td className="border-b border-[#ddd4c8] p-3">{r.fee}</td>
-                  <td className="border-b border-[#ddd4c8] p-3">{r.cities}</td>
+                  <th scope="row" className="border-b border-em-line p-3 font-medium">{r.miles}</th>
+                  <td className="border-b border-em-line p-3">{r.fee}</td>
+                  <td className="border-b border-em-line p-3">{r.cities}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-sm leading-6 text-[#3d4349]">{c.quoted(T.quotedFrom.city, usd(T.quotedFrom.fee))}</p>
-        <p className="mt-2 text-sm leading-6 text-[#5a6066]">{c.estimate}</p>
+        <p className="mt-3 text-sm leading-6 text-em-body">{c.quoted(T.quotedFrom.city, usd(T.quotedFrom.fee))}</p>
+        <p className="mt-2 text-sm leading-6 text-em-muted">{c.estimate}</p>
       </div>
     </section>
   );
@@ -80,7 +80,7 @@ export function TravelFeeNote({ locale }: { locale: Locale }) {
   const mid = locale === "es" ? `${T.tiers[0].maxMiles} a ${T.tiers[1].maxMiles} millas` : `${T.tiers[0].maxMiles} to ${T.tiers[1].maxMiles} miles`;
   return (
     <div data-section="travel-fee-note" className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
-      <p className="text-sm leading-6 text-[#3d4349]">{c.note(first, mid, far)}</p>
+      <p className="text-sm leading-6 text-em-body">{c.note(first, mid, far)}</p>
     </div>
   );
 }

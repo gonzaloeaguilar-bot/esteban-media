@@ -68,23 +68,23 @@ export function FoodCreatorChoice({ locale, sourcePage }: { locale: Locale; sour
   ] as const;
 
   return (
-    <section className="border-b border-[#ddd4c8] bg-[#fbf6ef] py-10 sm:py-14" data-section={`food_creator_choice_${locale}`}>
+    <section className="border-b border-em-line bg-em-card py-10 sm:py-14" data-section={`food_creator_choice_${locale}`}>
       <Container size="xl">
         <div className="mx-auto max-w-4xl">
-          <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">{c.eyebrow}</p>
+          <p className="text-sm font-medium text-em-accent-ink">{c.eyebrow}</p>
           <h2 className="mt-3 font-serif text-3xl leading-tight sm:text-4xl">{c.heading}</h2>
-          <p className="mt-3 max-w-3xl text-base leading-7 text-[#252a2d]">{c.intro}</p>
+          <p className="mt-3 max-w-3xl text-base leading-7 text-em-body">{c.intro}</p>
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
             {choices.map(([id, choice]) => (
-              <article key={id} className="rounded-lg border border-[#ddd4c8] bg-[#f6f1ea] p-5">
+              <article key={id} className="rounded-lg border border-em-line bg-em-cream p-5">
                 <h3 className="font-serif text-2xl leading-tight">{choice.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#252a2d]">{choice.detail}</p>
+                <p className="mt-2 text-sm leading-6 text-em-body">{choice.detail}</p>
                 <a
                   href={whatsappHref(site.phone.e164, `${choice.message}${sourceLine[locale][sourcePage]}`)}
                   target="_blank"
                   rel="noopener noreferrer"
                   data-cta={`food_creator_choice_${locale}_${id}_whatsapp`}
-                  className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-[#9f3c27] underline decoration-[#9f3c27]/40 underline-offset-4 hover:decoration-[#9f3c27]"
+                  className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-em-accent-ink underline decoration-em-accent-ink/40 underline-offset-4 hover:decoration-em-accent-ink"
                 >
                   <MessageCircle className="size-4" aria-hidden="true" />
                   {choice.action}

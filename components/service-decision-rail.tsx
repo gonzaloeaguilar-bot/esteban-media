@@ -24,23 +24,23 @@ export type ServiceDecisionRailContent = {
  */
 export function ServiceDecisionRail({ content }: { content: ServiceDecisionRailContent }) {
   return (
-    <section className="border-b border-[#ddd4c8] bg-[#fbf6ef] py-10 sm:py-14" data-section="service-decision-rail">
+    <section className="border-b border-em-line bg-em-card py-10 sm:py-14" data-section="service-decision-rail">
       <Container size="xl">
         <div className="mx-auto max-w-5xl">
-          <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">{content.eyebrow}</p>
+          <p className="text-sm font-medium text-em-accent-ink">{content.eyebrow}</p>
           <h2 className="mt-3 max-w-3xl font-serif text-3xl leading-tight sm:text-4xl">{content.heading}</h2>
-          <p className="mt-3 max-w-3xl text-base leading-7 text-[#252a2d]">{content.intro}</p>
+          <p className="mt-3 max-w-3xl text-base leading-7 text-em-body">{content.intro}</p>
           <div className="mt-6 grid gap-3 sm:grid-cols-3">
             {content.decisions.map((decision) => (
-              <article key={decision.id} className="flex min-h-64 flex-col rounded-xl border border-[#ddd4c8] bg-[#f6f1ea] p-5 sm:p-6">
-                <h3 className="font-serif text-2xl leading-tight text-[#101214]">{decision.title}</h3>
-                <p className="mt-3 text-base leading-7 text-[#252a2d]">{decision.detail}</p>
+              <article key={decision.id} className="flex min-h-64 flex-col rounded-xl border border-em-line bg-em-cream p-5 sm:p-6">
+                <h3 className="font-serif text-2xl leading-tight text-em-ink">{decision.title}</h3>
+                <p className="mt-3 text-base leading-7 text-em-body">{decision.detail}</p>
                 <a
                   href={decision.href}
                   target="_blank"
                   rel="noopener noreferrer"
                   data-cta={`service_decision_${decision.id}_whatsapp`}
-                  className="mt-auto inline-flex min-h-11 items-center gap-2 pt-5 text-sm font-semibold text-[#9f3c27] underline decoration-[#9f3c27]/40 underline-offset-4 hover:decoration-[#9f3c27]"
+                  className="mt-auto inline-flex min-h-11 items-center gap-2 pt-5 text-sm font-semibold text-em-accent-ink underline decoration-em-accent-ink/40 underline-offset-4 hover:decoration-em-accent-ink"
                 >
                   <MessageCircle className="size-4" aria-hidden="true" />
                   {decision.action}

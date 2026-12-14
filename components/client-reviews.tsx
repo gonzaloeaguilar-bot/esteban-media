@@ -120,7 +120,7 @@ export function ClientReviews({
   return (
     <section
       aria-labelledby="client-reviews-heading"
-      className={`border-b border-[#ddd4c8] bg-[#f6f1ea] ${compact ? "py-10 sm:py-14" : "py-14 sm:py-20"}`}
+      className={`border-b border-em-line bg-em-cream ${compact ? "py-10 sm:py-14" : "py-14 sm:py-20"}`}
     >
       <Container size="xl">
         <p className="em-eyebrow">
@@ -129,13 +129,13 @@ export function ClientReviews({
         <h2
           id="client-reviews-heading"
           /* The shared section heading (.em-h2), like every home h2. */
-          className="mt-2 max-w-2xl em-h2 text-[#101214]"
+          className="mt-2 max-w-2xl em-h2 text-em-ink"
         >
           {compact
             ? (locale === "es" ? "Opiniones reales de clientes, verificadas en Google." : "Real client feedback, verified on Google.")
             : t.title}
         </h2>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#41474d] sm:text-base">
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-em-body sm:text-base">
           {compact
             ? (locale === "es" ? "Reseñas públicas enlazadas directamente a su fuente." : "Public reviews linked directly to their source.")
             : t.lead}
@@ -152,19 +152,19 @@ export function ClientReviews({
           target="_blank"
           rel="noopener noreferrer"
           aria-label={t.ratingAria}
-          className="em-rating-hero mt-8 flex flex-col gap-6 rounded-2xl border border-[#ddd4c8] bg-white p-6 transition-colors hover:border-[#e85d3e] sm:flex-row sm:items-center sm:justify-between sm:p-8"
+          className="em-rating-hero mt-8 flex flex-col gap-6 rounded-2xl border border-em-line bg-white p-6 transition-colors hover:border-em-accent-bright sm:flex-row sm:items-center sm:justify-between sm:p-8"
         >
           <div className="min-w-0">
-            <p className="text-xs font-medium uppercase tracking-wide text-[#5a6066]">
+            <p className="text-sm font-medium text-em-muted">
               {t.ratingKicker}
             </p>
             <div className="mt-2 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <span className="em-rating font-serif text-[#101214]">
+              <span className="em-rating font-serif text-em-ink">
                 {rating.toFixed(1)}
               </span>
               <BigStars />
             </div>
-            <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium text-[#101214]">
+            <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium text-em-ink">
               {t.reviewCount(reviewCount)}
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#cfe3d4] bg-[#eef6f0] px-2.5 py-1 text-xs font-medium text-[#256a3d]">
                 <Star className="size-3 fill-current" aria-hidden="true" />
@@ -172,7 +172,7 @@ export function ClientReviews({
               </span>
             </p>
           </div>
-          <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-medium text-[#9f3c27]">
+          <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-medium text-em-accent-ink">
             {t.verify}
             <ExternalLink className="size-4" aria-hidden="true" />
           </span>
@@ -191,7 +191,7 @@ export function ClientReviews({
             move: quotes stay verbatim and dated in lib/client-reviews.ts, and
             no aggregateRating/review markup is emitted about the business
             (lib/__tests__/client-reviews.test.ts). */}
-        <p className="mt-8 text-xs leading-relaxed text-[#5a6066]">
+        <p className="mt-8 text-xs leading-relaxed text-em-muted">
           {compact
             ? (locale === "es" ? "Lee todas las reseñas verificadas en Google." : "Read every verified review on Google.")
             : t.summaryNote(googleReviews.length, reviewCount)}

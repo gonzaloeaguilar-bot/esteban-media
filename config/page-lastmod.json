@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-13",
-  "hash": "fb6347f0586672f8"
+  "hash": "353214f2805eebb5"
  },
  "/about": {
   "date": "2026-12-07",
@@ -124,8 +124,8 @@
   "hash": "0135f80e80d9613c"
  },
  "/es": {
-  "date": "2026-12-08",
-  "hash": "b31380b22b284160"
+  "date": "2026-12-13",
+  "hash": "8acd390da4a8f306"
  },
  "/es/areas": {
   "date": "2026-12-12",
@@ -925,7 +925,7 @@
  },
  "/es/precios": {
   "date": "2026-12-13",
-  "hash": "0aed6a1f71383639"
+  "hash": "541d4714683e3239"
  },
  "/es/precios/arranque": {
   "date": "2026-12-13",
@@ -1693,7 +1693,7 @@
  },
  "/pricing": {
   "date": "2026-12-13",
-  "hash": "b28e8d41c7a1bfb8"
+  "hash": "762ab3a3ff0ecbc0"
  },
  "/pricing/all-in": {
   "date": "2026-12-13",
@@ -2189,7 +2189,7 @@
  },
  "/services/reels-editor-fort-lauderdale": {
   "date": "2026-12-13",
-  "hash": "b57d80b5ee423be9"
+  "hash": "cf62bf3d43ba7c44"
  },
  "/services/reels-editor-miami": {
   "date": "2026-12-07",
@@ -2217,7 +2217,7 @@
  },
  "/services/short-form-video-editor-miami": {
   "date": "2026-12-13",
-  "hash": "d4d993475963a01f"
+  "hash": "70a955d229fe2af4"
  },
  "/services/small-business-video-hollywood-fl": {
   "date": "2026-10-14",

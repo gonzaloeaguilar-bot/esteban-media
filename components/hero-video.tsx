@@ -169,7 +169,7 @@ export function HeroVideo({ locale = "en" }: HeroVideoProps) {
               : "Video editing and content production for businesses, agents, and creators who want their work to look as good as it really is."}
           </p>
           {isSpanish ? (
-            <Link href="/es/editor-de-reels-fort-lauderdale" className="mt-3 inline-flex min-h-11 items-center text-sm font-medium text-[#a93e29] underline underline-offset-4">
+            <Link href="/es/editor-de-reels-fort-lauderdale" className="mt-3 inline-flex min-h-11 items-center text-sm font-medium text-em-peach underline decoration-em-accent-bright underline-offset-4">
               Editar Reels y video en Fort Lauderdale
             </Link>
           ) : null}

@@ -447,6 +447,7 @@ export function ServiceFaqs({
 export function ServiceInquiryRail({
   service,
   sectionId = "service-inquiry",
+  narrow = false,
   trackInterest = false,
   locale = "en",
   relationship = "service",
@@ -456,6 +457,8 @@ export function ServiceInquiryRail({
 }: {
   service: ServiceInquiry;
   sectionId?: string;
+  /** Align to the centered max-w-4xl column the geo service pages use (2026-12-13). */
+  narrow?: boolean;
   locale?: ServiceInquiryLocale;
   trackInterest?: boolean;
   /** Keeps the direct-working relationship specific to the kind of work. */
@@ -488,9 +491,9 @@ export function ServiceInquiryRail({
       data-section={sectionId}
     >
       <Container size="xl">
-        <div className="grid gap-8 lg:grid-cols-[1fr_.92fr] lg:items-center">
+        <div className={`grid gap-8 lg:grid-cols-[1fr_.92fr] lg:items-center${narrow ? " mx-auto max-w-4xl" : ""}`}>
           <div>
-            <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#f0b384]">
+            <p className="text-sm font-medium text-[#f0b384]">
               {t.eyebrow}
             </p>
             <h2 id={`${sectionId}-heading`} className="mt-4 max-w-3xl font-serif text-4xl leading-tight sm:text-5xl">

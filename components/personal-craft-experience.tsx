@@ -68,7 +68,7 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
   return (
     <section
       aria-labelledby={`personal-craft-heading-${locale}`}
-      className="border-t border-[#e4e0da] bg-[#f7f5f1] py-14 sm:py-18 lg:py-22 text-[#101214]"
+      className="border-t border-em-line bg-em-paper py-12 sm:py-14 lg:py-16 text-em-ink"
       data-section="personal-craft-experience"
     >
       <Container size="xl">
@@ -83,7 +83,7 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
                 playsInline
                 preload="metadata"
                 poster="/about/esteban-on-set-frame.jpg"
-                className="size-full object-cover object-[center_35%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                className="size-full object-cover object-[center_35%]"
                 aria-label={c.photoAlt}
               >
                 <source src="/about/esteban-on-set.mp4" type="video/mp4" />
@@ -100,24 +100,24 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
               <span className="pointer-events-none absolute bottom-3.5 right-3.5 size-3.5 border-b-2 border-r-2 border-white/60 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
 
               <div className="absolute top-4 inset-x-4 flex items-center justify-between" aria-hidden="true">
-                <span className="rounded-full border border-white/15 bg-black/60 px-2.5 py-1 text-[10px] font-mono font-medium tracking-widest text-white/90 backdrop-blur-md">
+                <span className="rounded-full border border-white/15 bg-black/60 px-2.5 py-1 text-[10px] font-mono font-medium text-white/90 backdrop-blur-md">
                   SONY 4K · 60P
                 </span>
 
-                <div className="flex items-center gap-1.5 rounded-full border border-white/15 bg-black/60 px-3 py-1 text-[10px] font-mono tracking-wider text-white backdrop-blur-md shadow-xs">
-                  <span className="size-2 rounded-full bg-[#e62b26] animate-pulse shadow-[0_0_8px_#e62b26]" />
+                <div className="flex items-center gap-1.5 rounded-full border border-white/15 bg-black/60 px-3 py-1 text-[10px] font-mono text-white backdrop-blur-md shadow-xs">
+                  <span className="size-2 rounded-full bg-[#e62b26]" />
                   <span className="font-bold">REC</span>
                 </div>
               </div>
 
-              <div className="absolute inset-x-0 bottom-0 px-7 pt-6 pb-8 text-[#f6f1ea]">
+              <div className="absolute inset-x-0 bottom-0 px-7 pt-6 pb-8 text-em-cream">
                 <p className="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#ff8c73]">
                   {c.roleTag}
                 </p>
                 <p className="mt-1 font-serif text-2xl text-white">
                   Esteban Moreno
                 </p>
-                <p className="mt-1.5 text-xs text-[#ddd4c8] leading-relaxed max-w-xs">
+                <p className="mt-1.5 text-xs text-em-line leading-relaxed max-w-xs">
                   {c.roleNote}
                 </p>
               </div>
@@ -126,19 +126,19 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
 
           {/* Simplified narrative & 3-step column */}
           <div className="max-w-xl">
-            <p className="em-eyebrow text-[#9d3d2b]">{c.eyebrow}</p>
+            <p className="em-eyebrow text-em-accent-ink">{c.eyebrow}</p>
             <h2
               id={`personal-craft-heading-${locale}`}
               className="mt-3 em-h2 text-balance"
             >
               {c.heading}
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#4d5358] sm:text-lg sm:leading-8">
+            <p className="mt-4 text-base leading-relaxed text-em-muted sm:text-lg sm:leading-8">
               {c.lead}
             </p>
 
             <ol
-              className="mt-7 divide-y divide-[#e4e0da] border-y border-[#e4e0da]"
+              className="mt-7 divide-y divide-em-line border-y border-em-line"
               aria-label={c.eyebrow}
             >
               {c.steps.map((step, index) => (
@@ -147,16 +147,16 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
                   className="flex items-start gap-4 py-4 sm:py-5"
                 >
                   <span
-                    className="mt-0.5 shrink-0 font-mono text-xs font-bold tracking-[0.14em] text-[#9d3d2b]"
+                    className="mt-0.5 shrink-0 font-mono text-xs font-bold text-em-accent-ink"
                     aria-hidden="true"
                   >
                     0{index + 1}
                   </span>
                   <div className="min-w-0 flex-1">
-                    <h3 className="font-serif text-lg sm:text-xl font-semibold tracking-tight text-[#101214]">
+                    <h3 className="font-serif text-lg sm:text-xl font-semibold tracking-tight text-em-ink">
                       {step.title}
                     </h3>
-                    <p className="mt-1 text-sm leading-relaxed text-[#4d5358] sm:text-[15px] sm:leading-6">
+                    <p className="mt-1 text-sm leading-relaxed text-em-muted sm:text-[15px] sm:leading-6">
                       {step.detail}
                     </p>
                   </div>
@@ -168,7 +168,7 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
             <div className="mt-7 flex flex-wrap items-center gap-4">
               <a
                 href="#start"
-                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#101214] px-6 py-2.5 text-sm font-medium text-[#f6f1ea] transition hover:bg-[#25282c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9d3d2b]"
+                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-em-ink px-6 py-2.5 text-sm font-medium text-em-cream transition hover:bg-[#25282c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-em-accent-ink"
                 data-cta="personal_craft_choose_path"
               >
                 <span>{c.action}</span>
@@ -176,9 +176,9 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
               </a>
 
               <details className="group text-left">
-                <summary className="inline-flex min-h-11 cursor-pointer items-center gap-2 text-sm font-semibold text-[#9d3d2b] transition hover:text-[#7f2f20] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9d3d2b] list-none [&::-webkit-details-marker]:hidden">
+                <summary className="inline-flex min-h-11 cursor-pointer items-center gap-2 text-sm font-semibold text-em-accent-ink transition hover:text-em-accent-ink-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-em-accent-ink list-none [&::-webkit-details-marker]:hidden">
                   <span
-                    className="flex size-5 items-center justify-center rounded-full border border-[#d16a55]/40 text-xs font-mono font-bold leading-none text-[#9d3d2b] transition-transform group-open:rotate-45"
+                    className="flex size-5 items-center justify-center rounded-full border border-[#d16a55]/40 text-xs font-mono font-bold leading-none text-em-accent-ink transition-transform group-open:rotate-45"
                     aria-hidden="true"
                   >
                     +
@@ -187,18 +187,18 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
                     {c.detail}
                   </span>
                 </summary>
-                <div className="mt-3 max-w-xl rounded-xl border border-[#e4e0da] bg-white p-4 text-sm leading-relaxed text-[#4d5358] shadow-[0_1px_2px_rgba(0,0,0,0.03)] sm:p-5">
+                <div className="mt-3 max-w-xl rounded-xl border border-em-line bg-white p-4 text-sm leading-relaxed text-em-muted shadow-[0_1px_2px_rgba(0,0,0,0.03)] sm:p-5">
                   <p className="m-0">{c.detailText}</p>
                   <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
                     <Link
                       href={locale === "es" ? "/es/servicios" : "/services"}
-                      className="inline-flex items-center gap-1 font-medium text-[#9d3d2b] underline decoration-[#d16a55] underline-offset-4 transition hover:text-[#7f2f20]"
+                      className="inline-flex items-center gap-1 font-medium text-em-accent-ink underline decoration-[#d16a55] underline-offset-4 transition hover:text-em-accent-ink-hover"
                     >
                       {c.services} →
                     </Link>
                     <Link
                       href={locale === "es" ? "/es/portafolio" : "/portfolio"}
-                      className="inline-flex items-center gap-1 font-medium text-[#9d3d2b] underline decoration-[#d16a55] underline-offset-4 transition hover:text-[#7f2f20]"
+                      className="inline-flex items-center gap-1 font-medium text-em-accent-ink underline decoration-[#d16a55] underline-offset-4 transition hover:text-em-accent-ink-hover"
                     >
                       {c.portfolio} →
                     </Link>

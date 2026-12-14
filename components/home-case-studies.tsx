@@ -112,7 +112,7 @@ export function HomeCaseStudies({ locale }: { locale: Locale }) {
   const c = copy[locale];
   return (
     <section
-      className="border-b border-[#ddd4c8] bg-[#fbf6ef] py-12 text-[#101214] sm:py-16"
+      className="border-b border-em-line bg-em-card py-12 text-em-ink sm:py-16"
       aria-labelledby={c.id}
       data-section="home_case_studies"
     >
@@ -122,7 +122,7 @@ export function HomeCaseStudies({ locale }: { locale: Locale }) {
           <h2 id={c.id} className="mt-3 em-h2">
             {c.heading}
           </h2>
-          <p className="mt-4 text-base leading-7 text-[#4a4540]">{c.lead}</p>
+          <p className="mt-4 text-base leading-7 text-em-body">{c.lead}</p>
         </div>
         {/* The poster rail pads the description a second time inside the card
             body, so it sat 18px right of its own title; pulling it back to the

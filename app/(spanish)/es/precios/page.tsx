@@ -16,6 +16,7 @@ import { pageLastModified } from "@/lib/page-lastmod";
 import { absoluteUrl } from "@/lib/site";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { SubQuestions } from "@/components/sub-questions";
+import { KeepReading } from "@/components/keep-reading";
 import { AssistantsSection } from "@/components/assistants-section";
 
 const PATH = "/es/precios";
@@ -70,7 +71,7 @@ export default function SpanishPricingPage() {
   };
 
   return (
-    <main className="bg-[#f6f1ea] text-[#101214]">
+    <main className="bg-em-cream text-em-ink">
       <script
         type="application/ld+json"
         suppressHydrationWarning
@@ -81,15 +82,15 @@ export default function SpanishPricingPage() {
 
       <section className="pt-12 pb-2 sm:pt-16">
         <Container size="xl">
-          <nav aria-label="Breadcrumbs" className="mb-8 text-sm text-[#5a6066]">
+          <nav aria-label="Breadcrumbs" className="mb-8 text-sm text-em-muted">
             <ol className="flex flex-wrap items-center gap-2">
               <li>
-                <Link href="/es" className="hover:text-[#9f3c27]">
+                <Link href="/es" className="hover:text-em-accent-ink">
                   Inicio
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
-              <li aria-current="page" className="text-[#252a2d]">
+              <li aria-current="page" className="text-em-body">
                 Precios
               </li>
             </ol>
@@ -98,53 +99,50 @@ export default function SpanishPricingPage() {
           <h1 className="max-w-3xl text-balance font-serif em-display">
             Cuánto cuesta trabajar juntos
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#40474d] sm:text-lg">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-em-body sm:text-lg">
             Editar un video cuesta {priceSentence("es", "arranque").toLowerCase()}, y un día de producción en tu
-            negocio, {priceSentence("es", "presencia-local").toLowerCase()}. La grabación sola, sin edición, va {filmingPriceText("es")}. Cada paquete muestra su precio de partida para que sepas el orden de
-            magnitud antes de escribirme. La cifra final depende de cuánto video
-            necesitas, de si hay grabación presencial en nuestras{" "}
-            <Link
-              href="/es/areas"
-              className="underline underline-offset-4 hover:text-[#9f3c27]"
-            >
-              áreas de servicio de Fort Lauderdale, Broward y Miami-Dade
-            </Link>{" "}
-            y de qué tan rápido lo necesitas — por eso siempre recibes una
-            cotización por escrito para tu proyecto.
+            negocio, {priceSentence("es", "presencia-local").toLowerCase()}. Cada proyecto recibe una cotización por escrito.
           </p>
-          <PageUpdated path={PATH} locale="es" className="mt-3 text-xs text-[#5a6066]" />
-          <p className="mt-3 max-w-2xl text-sm text-[#5a6066]">
-            ¿Quieres un número para tu proyecto ahora mismo? Usa la{" "}
-            <Link href="/es/calculadora" className="underline hover:text-[#9f3c27]">
-              calculadora de presupuesto
-            </Link>
-            , o mira{" "}
-            <Link href="/es/servicios" className="underline hover:text-[#9f3c27]">
-              todos los servicios
-            </Link>
-            , consulta{" "}
-            <Link href="/es/cuanto-cobra-un-videografo-en-miami" className="underline hover:text-[#9f3c27]">
-              cuánto cobra un videógrafo en Miami
-            </Link>
-            {" "}o compara el{" "}
-            <Link href="/es/guias/precios-edicion-de-reels-y-video-sur-de-florida" className="underline hover:text-[#9f3c27]">
-              índice de precios de edición de Reels en South Florida
-            </Link>
-            .
-          </p>
+          <PageUpdated path={PATH} locale="es" className="mt-3 text-xs text-em-muted" />
         </Container>
       </section>
 
       <PackagesSection locale="es" />
-      <PricingAnswer locale="es" />
-      <SubQuestions page="pricing" locale="es" />
-      <FilmingAddOns locale="es" source="pricing_hub" />
-      <OfferPacks locale="es" source="pricing_hub" />
-      <CompetitorComparison locale="es" source="pricing_hub" />
-      <RetainerAddOns locale="es" focus="all" source="pricing_hub" />
-      <AssistantsSection locale="es" source="pricing_hub" />
+      {/* Todo lo que sigue a los paquetes se pliega en un <details> nativo
+          (dirección de arte 2026-12-13). El texto sigue en el HTML servido. */}
+      <KeepReading id="detalle-de-precios" className="em-fold" title="Detalle de precios, comparaciones y respuestas" destinations="Tarifas de grabación, extras, costo de traslado, cómo nos comparamos y preguntas frecuentes.">
+        <Container size="xl">
+          <p className="max-w-2xl pt-6 text-base leading-relaxed text-em-body">La grabación sola, sin edición, va {filmingPriceText("es")}. Cada paquete muestra su precio de partida para que sepas el orden de magnitud antes de escribirme. La cifra final depende de cuánto video necesitas, de si hay grabación presencial en nuestras{" "}<Link href="/es/areas" className="underline underline-offset-4 hover:text-em-accent-ink">áreas de servicio de Fort Lauderdale, Broward y Miami-Dade</Link>{" "}y de qué tan rápido lo necesitas.</p>
+            <p className="mt-3 max-w-2xl text-sm text-em-muted">
+              ¿Quieres un número para tu proyecto ahora mismo? Usa la{" "}
+              <Link href="/es/calculadora" className="underline hover:text-em-accent-ink">
+                calculadora de presupuesto
+              </Link>
+              , o mira{" "}
+              <Link href="/es/servicios" className="underline hover:text-em-accent-ink">
+                todos los servicios
+              </Link>
+              , consulta{" "}
+              <Link href="/es/cuanto-cobra-un-videografo-en-miami" className="underline hover:text-em-accent-ink">
+                cuánto cobra un videógrafo en Miami
+              </Link>
+              {" "}o compara el{" "}
+              <Link href="/es/guias/precios-edicion-de-reels-y-video-sur-de-florida" className="underline hover:text-em-accent-ink">
+                índice de precios de edición de Reels en South Florida
+              </Link>
+              .
+            </p>
+        </Container>
+        <PricingAnswer locale="es" />
+        <SubQuestions page="pricing" locale="es" />
+        <FilmingAddOns locale="es" source="pricing_hub" />
+        <OfferPacks locale="es" source="pricing_hub" />
+        <TravelFeeTable locale="es" />
+        <CompetitorComparison locale="es" source="pricing_hub" />
+        <RetainerAddOns locale="es" focus="all" source="pricing_hub" />
+        <AssistantsSection locale="es" source="pricing_hub" />
+      </KeepReading>
       <ClosingCredits locale="es" />
-    <TravelFeeTable locale="es" />
     </main>
   );
 }

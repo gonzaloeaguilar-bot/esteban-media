@@ -148,7 +148,7 @@ export const SAME_NIGHT_EN: SameNightContent = {
   breadcrumbServices: "Services",
   crumb: "Same-night event content",
   eyebrow: "Fort Lauderdale / Broward / Miami-Dade",
-  h1: "Same-night event content.",
+  h1: "Same-night event content",
   answer:
     "We film your event on a phone from start to finish, edit the Reels right there and deliver them the same night, with behind-the-scenes clips, so you post while the excitement is still alive.",
   tonightLabel: "Tonight you get",
@@ -157,7 +157,7 @@ export const SAME_NIGHT_EN: SameNightContent = {
   whatsappMessage:
     "Hi Esteban, I want same-night content for my event. Type of event, date, place and how many hours:",
   howLabel: "See how it works",
-  phoneAlt: "Miami skyline at night seen from the deck of a yacht, from an event Esteban filmed",
+  phoneAlt: "A couple during an outdoor wedding ceremony, from a wedding Esteban filmed and edited",
   phoneBadge: "Tonight",
   phoneCaption: "Reel ready to post",
   timeline: {
@@ -480,7 +480,7 @@ export const SAME_NIGHT_ES: SameNightContent = {
   breadcrumbServices: "Servicios",
   crumb: "Contenido instantáneo para eventos",
   eyebrow: "Fort Lauderdale / Broward / Miami-Dade",
-  h1: "Contenido instantáneo para eventos.",
+  h1: "Contenido instantáneo para eventos",
   answer:
     "Grabamos tu evento con el celular de principio a fin, editamos los Reels ahí mismo y te los entregamos esa misma noche, con contenido detrás de cámaras, para que publiques mientras la emoción sigue viva.",
   tonightLabel: "Esta noche recibes",
@@ -489,7 +489,7 @@ export const SAME_NIGHT_ES: SameNightContent = {
   whatsappMessage:
     "Hola Esteban, quiero contenido instantáneo para mi evento. Tipo de evento, fecha, lugar y cuántas horas:",
   howLabel: "Ver cómo funciona",
-  phoneAlt: "El skyline de Miami de noche desde la cubierta de un yate, en un evento que grabó Esteban",
+  phoneAlt: "Una pareja durante su ceremonia de boda al aire libre, de una boda que Esteban grabó y editó",
   phoneBadge: "Esta noche",
   phoneCaption: "Reel listo para publicar",
   timeline: {

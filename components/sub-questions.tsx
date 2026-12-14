@@ -19,7 +19,7 @@ export function SubQuestions({
   const sourceLabel = locale === "es" ? "Fuente" : "Source";
   return (
     <section
-      className="border-b border-[#ddd4c8] bg-[#fbf6ef] py-10 text-[#101214] sm:py-12"
+      className="border-b border-em-line bg-em-card py-10 text-em-ink sm:py-12"
       data-section={`sub-questions-${page}`}
       aria-label={heading ?? (locale === "es" ? "Preguntas frecuentes de compra" : "Questions buyers ask next")}
     >
@@ -28,22 +28,22 @@ export function SubQuestions({
           {items.map((item) => (
             <div key={item.id} data-sub-question={item.id}>
               <h2 className="font-serif text-2xl leading-tight sm:text-3xl">{item.question}</h2>
-              <p className="mt-3 text-base leading-8 text-[#252a2d]">{item.answer}</p>
+              <p className="mt-3 text-base leading-8 text-em-body">{item.answer}</p>
               {item.source ? (
-                <p className="mt-2 text-sm text-[#5a6066]">
+                <p className="mt-2 text-sm text-em-muted">
                   {sourceLabel}:{" "}
                   <a
                     href={item.source.href}
                     rel="noopener noreferrer"
                     target="_blank"
-                    className="font-medium text-[#9f3c27] underline underline-offset-4 hover:text-[#101214]"
+                    className="font-medium text-em-accent-ink underline underline-offset-4 hover:text-em-ink"
                   >
                     {item.source.label}
                   </a>
                 </p>
               ) : null}
               {item.more ? (
-                <details className="mt-3 text-sm leading-7 text-[#252a2d]">
+                <details className="mt-3 text-sm leading-7 text-em-body">
                   <summary className="cursor-pointer font-medium">
                     {locale === "es" ? "Más detalle" : "More detail"}
                   </summary>

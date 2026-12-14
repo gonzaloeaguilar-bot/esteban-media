@@ -714,3 +714,18 @@ details.em-route-card:is([data-route="ai-agents"],[data-route="seo-landing"],[da
 .em-route-list>.em-route-card:not([open]){align-self:stretch}
 .em-home-cases .rail-card{height:100%}
 .em-home-cases .rail__scroller{align-items:stretch}
+/* Gear bench on a phone (art direction 2026-12-13, defect 7): the bench took
+   about three screens after the contact block. It is now one row of three
+   compact tiles (photo + name); each still opens its full specifications, and
+   the unboxing clip is shorter with its highlight list kept in the HTML for
+   larger screens. */
+@media (max-width:639px){
+  .em-camera-kit__unboxing-stage{height:min(40svh,320px);padding:10px}
+  .em-camera-kit__unboxing-highlights{display:none}
+  .em-camera-kit__cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .em-camera-kit__card:not([open]) .em-camera-kit__card-stage{height:96px}
+  .em-camera-kit__card:not([open]) .em-camera-kit__card-stage img{height:88px;padding:6px}
+  .em-camera-kit__card:not([open]) :is(.em-camera-kit__card-tag,.em-camera-kit__card-summary,.em-camera-kit__card-action,.em-camera-kit__card-mark){display:none}
+  .em-camera-kit__card:not([open]) .em-camera-kit__card-body{padding:8px}
+  .em-camera-kit__card:not([open]) .em-camera-kit__card-body strong{font-size:13px;line-height:1.25}
+}

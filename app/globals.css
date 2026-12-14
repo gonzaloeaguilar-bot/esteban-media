@@ -23,6 +23,31 @@
   --em-accent: #c84a2c;
   --em-accent-ink: #a8381d;
   --em-accent-ink-hover: #8d2f18;
+
+  /* The neutral ramp, named once (unslop pass 2026-12-13). These are the
+     exact values the site already used, previously pasted as literals into
+     hundreds of class names and scoped only under `.rail`. Same colours, one
+     source: components use them as Tailwind utilities (`text-em-ink`,
+     `border-em-line`, ...) through the @theme block below.
+       ink    #101214  headings, primary text, dark bands
+       body   #252a2d  long copy on cream (13.5:1 on card)
+       muted  #5a6066  secondary text and meta (5.9:1 on card)
+       line   #ddd4c8  hairlines and card borders
+       paper  #f7f5f1  page background
+       card   #fbf6ef  raised cards
+       cream  #f6f1ea  bands, and light text on dark bands
+     Accent roles stay the three tokens above, plus two decorative ones:
+       bright #e85d3e  glyphs, dots and edges only, never small text (3.2:1)
+       peach  #f0b384  the warm button and focus ring on dark bands */
+  --em-ink: #101214;
+  --em-body: #252a2d;
+  --em-muted: #5a6066;
+  --em-line: #ddd4c8;
+  --em-paper: #f7f5f1;
+  --em-card: #fbf6ef;
+  --em-cream: #f6f1ea;
+  --em-accent-bright: #e85d3e;
+  --em-peach: #f0b384;
 }
 
 @import "tailwindcss";
@@ -103,6 +128,19 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-em-ink: var(--em-ink);
+  --color-em-body: var(--em-body);
+  --color-em-muted: var(--em-muted);
+  --color-em-line: var(--em-line);
+  --color-em-paper: var(--em-paper);
+  --color-em-card: var(--em-card);
+  --color-em-cream: var(--em-cream);
+  --color-em-accent: var(--em-accent);
+  --color-em-accent-ink: var(--em-accent-ink);
+  --color-em-accent-ink-hover: var(--em-accent-ink-hover);
+  --color-em-accent-bright: var(--em-accent-bright);
+  --color-em-peach: var(--em-peach);
+  --color-em-on-dark-accent: var(--em-eyebrow-color-inverted);
   --font-sans: var(--font-geist-sans);
   --font-serif: var(--font-newsreader);
   --font-mono: var(--font-geist-mono);
@@ -238,6 +276,12 @@
 
   /* The focus ring belongs to the brand. The browser's blue is not from here. */
   --rail-focus: #9f3c27;
+
+  /* Eyebrows in sentence case, like the site's own .em-eyebrow (unslop pass
+     2026-12-13). The kit defaults to uppercase tracked 0.14em at 11px. */
+  --rail-eyebrow-transform: none;
+  --rail-eyebrow-tracking: 0.01em;
+  --rail-eyebrow-size: 13px;
 
   /* Headings take the same serif the pages use. The rail is scanned, not read. */
   --rail-title-font: var(--font-newsreader), ui-serif, Georgia, serif;
@@ -862,9 +906,14 @@ body {
   --em-h2-sub-size: clamp(26px, 1.3rem + 1.3vw, 34px);
 
   --em-eyebrow-font: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
-  --em-eyebrow-size: 12px;
-  --em-eyebrow-weight: 600;
-  --em-eyebrow-tracking: 0.2em;
+  /* Sentence case since the unslop pass (2026-12-13): the eyebrow was 12px,
+     600, uppercase and tracked 0.2em, which is the most common template tell.
+     It is now the label it reads as: 14px, 500, open by a hair. The words in
+     the source were already sentence case; only the CSS shouted them. */
+  --em-eyebrow-size: 14px;
+  --em-eyebrow-weight: 500;
+  --em-eyebrow-tracking: 0.01em;
+  --em-eyebrow-transform: none;
   --em-eyebrow-color: var(--em-accent-ink);
   --em-eyebrow-color-inverted: #ffb49e;
 
@@ -913,7 +962,7 @@ body {
   font-weight: var(--em-eyebrow-weight);
   line-height: 1.3;
   letter-spacing: var(--em-eyebrow-tracking);
-  text-transform: uppercase;
+  text-transform: var(--em-eyebrow-transform);
   color: var(--em-eyebrow-color);
 }
 .em-eyebrow--inverted {
@@ -1847,4 +1896,49 @@ div.relative:has(> .em-carousel-track) {
 @media (prefers-reduced-motion: reduce) {
   .em-cartel .rail-card[data-rail-kind="media"] { transition: none; }
   .em-cartel .rail-card[data-em-spotlight] { transform: none; }
+}
+
+/* Comparison tables on a phone (art direction 2026-12-13, defect 4).
+   Below 640px the competitor column was cut off ("Soona (M", "Compet…"). The
+   same server-rendered <table> stays in the HTML for crawlers; CSS lays each
+   row out as a stacked card, and every cell names its column through the
+   data-label attribute the component writes from the header text. */
+@media (max-width: 639px) {
+  .em-stack-table,
+  .em-stack-table tbody,
+  .em-stack-table tr,
+  .em-stack-table th,
+  .em-stack-table td {
+    display: block;
+    width: 100%;
+  }
+  .em-stack-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .em-stack-table tbody tr {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--em-line);
+  }
+  .em-stack-table tbody th[scope="row"] {
+    padding: 0 0 8px;
+    font-family: var(--em-heading-font);
+    font-size: 20px;
+    line-height: 1.2;
+  }
+  .em-stack-table td {
+    padding: 8px 0 0;
+  }
+  .em-stack-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--em-muted);
+  }
 }

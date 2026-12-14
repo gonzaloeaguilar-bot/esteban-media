@@ -1964,6 +1964,19 @@ html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(3) { transition
   .em-appnav,
   .rail-bottomnav__spacer { display: none; }
 }
+/* One fixed bottom control per page (art direction 2026-12-13, defect 1).
+   A page that ships its own sticky call to action (geo service pages, guides,
+   the Miami short-form page) marks it `data-em-sticky-cta`; the app bar then
+   steps aside instead of stacking on it. Measured before: the bar sat over the
+   Reels sticky CTA and left a 366x2px tap target. */
+body:has([data-em-sticky-cta]) .em-appnav,
+body:has([data-em-sticky-cta]) .rail-bottomnav__spacer { display: none; }
+/* Short screens (a phone in landscape, 844x390): the floating bar covered the
+   hero buttons and the reels H1. Below 500px of height the header is enough. */
+@media (max-height: 499px) {
+  .em-appnav,
+  .rail-bottomnav__spacer { display: none; }
+}
 
 /* ------------------------------------------------------- the fold-out ---- */
 /* For the folds that render FULL-BLEED — a direct child of <main>: both home
@@ -3017,4 +3030,127 @@ iframe.em-funnel__video { border: 0; }
   min-height: 44px;
   align-items: center;
   padding-inline: 4px;
+}
+
+/* ---------------------------------------------------------------------------
+   Labels in sentence case (unslop pass, 2026-12-13).
+
+   Uppercase labels with wide tracking were the loudest template tell on the
+   home, pricing, same-night and Reels pages: 10-11px, weight 700-800, tracked
+   0.08-0.26em, on almost every card and section. The words in the source are
+   already sentence case; only the CSS shouted them.
+
+   The ONE place uppercase mono stays is the viewfinder, which is the brand's
+   signature: REC, the timecode, the hero ident, the signal intro and the
+   closing sign (.em-cine__*, .em-signal__*, .em-close__sign, .em-funnel-rec,
+   .em-funnel__watching). Nothing here touches them.
+
+   This file loads last (after globals.css and illustrated-commercial.css), so
+   the same selectors declared here win without raising specificity.
+   --------------------------------------------------------------------------- */
+.em-pkcard__word,
+.em-pkcard__custom-line,
+.em-pkcard__price .rail-price__prefix,
+.em-pk-need__go,
+.em-pk-card__go,
+.em-pk-open-price__box--custom .em-pk-open-price__custom-line,
+.em-pk-starter-tile__name,
+.em-revband__meta,
+.em-revband__roll cite,
+.em-funnel__more-h,
+.em-property-category,
+.em-art-price-label,
+.em-art-result-label,
+.em-pricefold__h,
+.em-single-group h4,
+.em-camera-kit__unboxing small,
+.em-camera-kit__gear-header p,
+.em-camera-kit__card-tag,
+.em-camera-kit__card-details > p:first-child,
+.em-camera-kit__specs dt,
+.em-route-card__eyebrow,
+.em-route-card__label,
+.em-funnel-chip-k,
+.em-cartel .rail-card[data-rail-kind="media"] .rail-card__meta--block,
+.em-cartel .rail-card[data-rail-kind="media"] .rail-card__value-note {
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+/* The smallest of them were also the heaviest (10-11px at 800). A sentence-
+   case label needs the opposite: a step larger and lighter to stay legible. */
+.em-pkcard__word,
+.em-pkcard__custom-line,
+.em-pkcard__price .rail-price__prefix,
+.em-art-price-label,
+.em-art-result-label,
+.em-single-group h4,
+.em-camera-kit__unboxing small,
+.em-camera-kit__card-tag,
+.em-camera-kit__card-details > p:first-child,
+.em-camera-kit__specs dt,
+.em-route-card__eyebrow,
+.em-route-card__label {
+  font-size: 13px;
+  font-weight: 600;
+}
+.em-camera-kit__gear-header p,
+.em-pricefold__h,
+.em-funnel__more-h,
+.em-funnel-chip-k {
+  font-weight: 600;
+}
+/* A heading should not sit below body size (15px): 12px uppercase becomes a
+   14px sentence-case label. The home's scoped 15px override still wins. */
+.em-pricefold__h {
+  font-size: 14px;
+}
+
+/* One chooser card (art direction 2026-12-13, defect 6). The home chooser had
+   three layouts: a translucent black box over the photo, media on top with a
+   flat panel below (AI agents, SEO, websites), and a celebration card whose
+   image stopped short of its edge. Every card is now the same: media to all
+   four edges, a bottom gradient for the words, no box, no kicker. The
+   unreadable website capture is gone; that card keeps its dark scene. */
+.em-route-card > summary {
+  min-height: 0;
+  aspect-ratio: 4 / 3;
+  align-items: flex-end;
+}
+@media (min-width: 640px) {
+  .em-route-card > summary { aspect-ratio: 16 / 10; }
+}
+.em-route-card .em-route-card__visual {
+  position: absolute !important;
+  inset: 0 !important;
+  height: auto !important;
+  z-index: 0;
+}
+.em-route-card .em-route-card__visual::after {
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(9, 11, 12, 0) 35%, rgba(9, 11, 12, 0.88) 100%) !important;
+}
+.em-route-card .em-route-card__copy {
+  position: relative;
+  z-index: 3;
+  max-width: 100% !important;
+  padding: 0 44px 0 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.em-route-card .em-route-card__eyebrow { display: none; }
+.em-route-card__private-celebrations-cover,
+.em-route-card__private-celebrations-loop { height: 100% !important; }
+.em-route-card .em-route-card__site-loop-image { display: none; }
+.em-route-card .em-route-card__copy { align-self: flex-end; height: auto; min-height: 0; align-content: end; }
+.em-route-card .em-route-card__copy > * { margin: 0; }
+/* Real step labels instead of decorative 01/02/03 (slop gate, 2026-12-13). */
+.em-pk-steps__n {
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.01em;
+  line-height: 1.4;
 }

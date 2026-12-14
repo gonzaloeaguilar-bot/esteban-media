@@ -275,7 +275,7 @@ export function HomePortfolioRail({
             </span>
             <span className="em-phone-video__screen">
               {item.poster ? (
-                <Image src={item.poster} alt="" fill sizes="(min-width: 768px) 380px, 78vw" className="em-phone-video__poster" />
+                <Image src={item.poster} alt="" fill sizes="(min-width: 768px) 760px, 200vw" className="em-phone-video__poster" />
               ) : null}
               {item.embedUrl && item.id === litId && !reduced ? (
                 <iframe
@@ -318,7 +318,7 @@ export function HomePortfolioRail({
             // set in globals.css — so the srcset hint matches what is actually
             // shown (the previous 332px values described a layout two
             // generations back).
-            sizes="(min-width: 768px) 380px, 78vw"
+            sizes="(min-width: 768px) 760px, 200vw"
             className="object-cover"
           />
         )}
