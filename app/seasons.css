@@ -347,7 +347,7 @@ html[data-season="thanksgiving"] .em-season-badge::after {
 }
 
 /* ===================================================================== *
- * More touches (Gonzalo, 2026-12-14): the phone shortcut bar's icons, a
+ * More touches (2026-12-14): the phone shortcut bar's icons, a
  * small mark before section eyebrows, and the garland along the top of the
  * footer. All read the same calendar, so they change with every season.
  * `--em-season-mark` is each season's small mark; Christmas swaps in a
