@@ -15,7 +15,16 @@
 // publishes (FTC: a material connection is disclosed where viewers notice it).
 
 import type { GuidePair, GuideSection } from "@/lib/guides";
-import { ARRANQUE_WEEKLY_TERMS as T, PACKAGE_PRICES, PRICING_BANDS, SHORT_FORM, shortFormWeeklyText, usd } from "@/lib/pricing";
+import {
+  ARRANQUE_WEEKLY_TERMS as T,
+  PACKAGE_PRICES,
+  PRICING_BANDS,
+  REAL_ESTATE_PLAN_TERMS,
+  REAL_ESTATE_PLANS,
+  SHORT_FORM,
+  shortFormWeeklyText,
+  usd,
+} from "@/lib/pricing";
 
 function from(id: keyof typeof PACKAGE_PRICES): string {
   const price = PACKAGE_PRICES[id];
@@ -28,6 +37,32 @@ const market = `${usd(SHORT_FORM.marketMin)}–${usd(SHORT_FORM.marketMax)}`;
 const [oneWeekly, twoWeekly] = SHORT_FORM.weekly;
 const local = from("presencia-local");
 const growth = from("crecimiento");
+
+// 2026-12-14 (buyer search replay 2026-12-13, row S4): "cuánto cuesta un editor de
+// video bilingüe por mes para agente inmobiliario en Florida" got a price answer that
+// named no provider; engines cited per-video price guides. The monthly figures below
+// are the published ones, plus plain arithmetic on the published weekly price
+// (weekly price x the 4-week minimum). Nothing here is a new price.
+const [, , threeWeekly] = SHORT_FORM.weekly;
+const fourWeeks = (pricePerWeek: number) => usd(pricePerWeek * T.minimumWeeks);
+const reEssential = REAL_ESTATE_PLANS[0];
+const reEssentialPrice = usd(reEssential.price);
+const monthlyEditorSection = {
+  en: {
+    heading: "How much does a video editor cost per month?",
+    paragraphs: [
+      `With Esteban Moreno Media, monthly editing costs what your posting rhythm costs: the weekly Starter is ${usd(oneWeekly.pricePerWeek)} a week for ${oneWeekly.videosPerWeek} video, so the ${T.minimumWeeks}-week minimum comes to ${fourWeeks(oneWeekly.pricePerWeek)}; ${threeWeekly.videosPerWeek} videos a week is ${usd(threeWeekly.pricePerWeek)} a week, or ${fourWeeks(threeWeekly.pricePerWeek)} for ${T.minimumWeeks} weeks. You film and send the footage; Esteban edits.`,
+      `If you want the editor to also plan what you post, the [Growth package](/pricing/growth) is from ${growth} per month with a content plan, a publishing calendar, editing and a monthly report. Real estate agents have their own monthly plans, from ${reEssentialPrice} a month for ${reEssential.properties} property and ${reEssential.productionDays} production days, with a ${REAL_ESTATE_PLAN_TERMS.minimumMonths}-month minimum ([real estate pricing](/pricing/real-estate)). Esteban works in Spanish and English, so a bilingual agent gets one editor for both languages, not two.`,
+    ],
+  },
+  es: {
+    heading: "¿Cuánto cuesta un editor de video por mes?",
+    paragraphs: [
+      `Con Esteban Moreno Media, la edición mensual cuesta lo que cuesta tu ritmo de publicación: el Arranque semanal es ${usd(oneWeekly.pricePerWeek)} por semana por ${oneWeekly.videosPerWeek} video, así que el mínimo de ${T.minimumWeeks} semanas suma ${fourWeeks(oneWeekly.pricePerWeek)}; ${threeWeekly.videosPerWeek} videos por semana son ${usd(threeWeekly.pricePerWeek)} por semana, o ${fourWeeks(threeWeekly.pricePerWeek)} por ${T.minimumWeeks} semanas. Tú grabas y mandas el material; Esteban edita.`,
+      `Si quieres que el editor también planee lo que publicas, el paquete [Crecimiento](/es/precios/crecimiento) cuesta desde ${growth} al mes con plan de contenido, calendario de publicación, edición y un reporte mensual. Los agentes inmobiliarios tienen sus propios planes mensuales, desde ${reEssentialPrice} al mes por ${reEssential.properties} propiedad y ${reEssential.productionDays} días de producción, con un mínimo de ${REAL_ESTATE_PLAN_TERMS.minimumMonths} meses ([precios inmobiliarios](/es/precios/inmobiliaria)). Esteban trabaja en español y en inglés, así que un agente bilingüe tiene un solo editor para los dos idiomas.`,
+    ],
+  },
+} as const;
 
 export const GUIDE_HUB_IDS = [
   "food-account-start-guide",
@@ -283,7 +318,7 @@ export const guideHubPairs: readonly GuidePair[] = [
     en: {
       slug: "how-much-does-a-short-form-video-editor-cost",
       metadataTitle: "Short-Form Editing Cost: Per Video",
-      title: "How much does a short-form video editor cost, per video or weekly?",
+      title: "How much does a short-form video editor cost, per video, weekly or monthly?",
       description: `What it costs to edit a Reel, TikTok or Short: Esteban's ${once} per-video Starter, the weekly option, when each one makes sense, and what changes the price.`,
       eyebrow: "Short-form editing costs",
       answer: `Esteban Moreno Media edits a Reel, TikTok or Short from ${once} per video. If you post every week, the same Starter is ${shortFormWeeklyText("en")}, paid weekly with a ${T.minimumWeeks}-week minimum.`,
@@ -314,6 +349,7 @@ export const guideHubPairs: readonly GuidePair[] = [
             `The weekly plan suits creators and small businesses with a filming routine, because the cost becomes a fixed line rather than a decision every time. If you also want a content plan, a publishing calendar and a monthly report on top of the editing, the [Growth package](/pricing/growth) starts from ${growth} per month. The [short-form video editor page](/services/short-form-video-editor-miami) compares the options side by side.`,
           ],
         },
+        monthlyEditorSection.en,
         {
           heading: "What changes the price of a short-form edit?",
           paragraphs: [
@@ -325,6 +361,7 @@ export const guideHubPairs: readonly GuidePair[] = [
       faqs: [
         { question: "How much does it cost to edit one Reel?", answer: `Esteban's Starter is from ${once} per video, with one revision round, from footage you supply.` },
         { question: "What does the weekly plan cost?", answer: `${shortFormWeeklyText("en")}, paid weekly with a ${T.minimumWeeks}-week minimum, then cancel before any following week.` },
+        { question: "How much does a video editor cost per month?", answer: `${usd(oneWeekly.pricePerWeek)} a week for ${oneWeekly.videosPerWeek} video (${fourWeeks(oneWeekly.pricePerWeek)} for the ${T.minimumWeeks}-week minimum), Growth from ${growth} a month with planning and a report, or real estate plans from ${reEssentialPrice} a month.` },
         { question: "Is filming included?", answer: `No. Editing prices assume you supply the footage. Filming can be scoped through Local Presence, from ${local} per month.` },
         { question: "What do other editors charge?", answer: `Published market rates for a short-form edit run ${market} per video. Compare revisions, length and versions, not only the price.` },
       ],
@@ -332,7 +369,7 @@ export const guideHubPairs: readonly GuidePair[] = [
     es: {
       slug: "cuanto-cuesta-un-editor-de-videos-cortos",
       metadataTitle: "Precio de Editar Videos Cortos",
-      title: "¿Cuánto cuesta un editor de videos cortos, por video o por semana?",
+      title: "¿Cuánto cuesta un editor de videos cortos, por video, por semana o por mes?",
       description: `Cuánto cuesta editar un Reel, TikTok o Short: el Arranque de Esteban desde ${once} por video, la opción semanal, cuándo conviene cada una y qué cambia el precio.`,
       eyebrow: "Precios de edición de video corto",
       answer: `Esteban Moreno Media edita un Reel, TikTok o Short desde ${once} por video. Si publicas cada semana, el mismo Arranque es ${shortFormWeeklyText("es")}, con pago semanal y un mínimo de ${T.minimumWeeks} semanas.`,
@@ -363,6 +400,7 @@ export const guideHubPairs: readonly GuidePair[] = [
             `El plan semanal encaja con creadores y pequeños negocios que ya graban con rutina, porque el costo se vuelve un gasto fijo y no una decisión cada vez. Si además quieres un plan de contenido, un calendario de publicación y un reporte mensual, el [paquete Crecimiento](/es/precios/crecimiento) cuesta desde ${growth} al mes. La página de [editor de video corto para redes](/es/editor-de-video-corto-para-redes-miami) compara las opciones.`,
           ],
         },
+        monthlyEditorSection.es,
         {
           heading: "¿Qué cambia el precio de editar un video corto?",
           paragraphs: [
@@ -374,6 +412,7 @@ export const guideHubPairs: readonly GuidePair[] = [
       faqs: [
         { question: "¿Cuánto cuesta editar un reel?", answer: `El Arranque de Esteban cuesta desde ${once} por video, con una ronda de cambios, usando el material que tú envías.` },
         { question: "¿Cuánto cuesta el plan semanal?", answer: `${shortFormWeeklyText("es")}, con pago semanal y un mínimo de ${T.minimumWeeks} semanas; después puedes cancelar antes de la semana siguiente.` },
+        { question: "¿Cuánto cuesta un editor de video por mes?", answer: `${usd(oneWeekly.pricePerWeek)} por semana por ${oneWeekly.videosPerWeek} video (${fourWeeks(oneWeekly.pricePerWeek)} por el mínimo de ${T.minimumWeeks} semanas), Crecimiento desde ${growth} al mes con plan y reporte, o planes inmobiliarios desde ${reEssentialPrice} al mes.` },
         { question: "¿La grabación está incluida?", answer: `No. Los precios de edición suponen que tú pones el material. La grabación se cotiza con Presencia Local, desde ${local} al mes.` },
         { question: "¿Cuánto cobran otros editores?", answer: `Las tarifas publicadas del mercado para editar un video corto van de ${market} por video. Compara cambios, duración y versiones, no solo el precio.` },
       ],
