@@ -491,7 +491,16 @@ html.rail-anim:not([data-brand-moment]) .em-cine__eyebrow {
    now covers that allowance, so the line starts at or below the first
    screen's edge. svh-based like the stage itself (hero untouched). */
 @media (max-width: 1023px) and (min-height: 521px) {
-  .em-cine-caption { padding-top: calc(86px + env(safe-area-inset-bottom, 0px)); }
+  /* iOS 26 Safari: 100svh excludes the floating toolbar but the page paints
+     under it, so the hero ends (100lvh - 100svh) short of the visible bottom.
+     Add that gap back; it is 0 in browsers where svh == lvh. */
+  .em-cine-caption { padding-top: calc(86px + (100lvh - 100svh) + env(safe-area-inset-bottom, 0px)); }
+  /* Measured in the iOS 26 simulator (art pass 5): without viewport-fit=cover
+     the glass toolbar and home-indicator band (~56px) sit below 100lvh, so the
+     lead still started under the bar. iOS Safari only. */
+  @supports (-webkit-touch-callout: none) {
+    .em-cine-caption { padding-top: calc(142px + (100lvh - 100svh) + env(safe-area-inset-bottom, 0px)); }
+  }
 }
 
 .em-cine-caption__lead {
