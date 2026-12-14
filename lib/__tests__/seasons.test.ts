@@ -138,7 +138,7 @@ describe("season styles", () => {
       .map((m) => m[1].trim())
       .filter((sel) => sel && !/^(from|to)$/.test(sel) && !/^(media|keyframes)/.test(sel));
     for (const sel of selectors) {
-      if (sel === ".em-season-band") continue; // the hidden default
+      if (sel === ".em-season-band" || sel === ".em-season-snow") continue; // hidden defaults
       for (const part of sel.split(",")) {
         expect(part.trim()).toMatch(/^html\[data-season/);
       }
@@ -151,8 +151,8 @@ describe("season styles", () => {
     const animations = [...css.matchAll(/animation:/g)].map((m) => m.index ?? 0);
     expect(animations.length).toBeGreaterThan(0);
     for (const at of animations) {
-      expect(at).toBeGreaterThan(motion);
-      expect(css.lastIndexOf("@media", at)).toBe(motion);
+      const media = css.lastIndexOf("@media", at);
+      expect(css.slice(media, media + 46)).toBe("@media (prefers-reduced-motion: no-preference)");
     }
   });
 
@@ -171,6 +171,17 @@ describe("season styles", () => {
     for (const hex of chips) {
       expect(1.05 / (lum(hex) + 0.05)).toBeGreaterThanOrEqual(4.5);
     }
+  });
+
+  it("snows only at Christmas, over the hero footage and under its text", () => {
+    const hero = readFileSync(join(process.cwd(), "components/hero-video.tsx"), "utf8");
+    const frame = hero.indexOf('className="em-cine__frame"');
+    const snow = hero.indexOf('className="em-season-snow"');
+    expect(snow).toBeGreaterThan(frame);
+    expect(snow).toBeLessThan(hero.indexOf('className="em-cine__hud"'));
+    expect(snow).toBeLessThan(hero.indexOf('className="em-cine__credit"'));
+    const shown = [...css.matchAll(/html\[data-season="([a-z-]+)"\] \.em-season-snow \{/g)].map((m) => m[1]);
+    expect(shown.join()).toBe("christmas");
   });
 
   it("loads no image files", () => {
