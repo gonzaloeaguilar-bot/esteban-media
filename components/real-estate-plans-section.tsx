@@ -38,14 +38,14 @@ export function RealEstatePlansSection({ locale }: { locale: Locale }) {
           const visual = REAL_ESTATE_PLAN_VISUALS[plan.id];
           return <article key={plan.id} hidden={enhanced && active !== plan.id} className="em-visual-plan" aria-label={name} data-plan={plan.id}>
             <div className="em-plan-art">
-              <IllustratedScene image={visual.image} alt={visual[locale].alt} kind={plan.drone === "included" ? "aerial" : "photo"} locale={locale} source={`plan-${plan.id}`}
+              <IllustratedScene image={visual.image} photoPosition={visual.objectPosition} alt={visual[locale].alt} kind={plan.drone === "included" ? "aerial" : "photo"} locale={locale} source={`plan-${plan.id}`}
                 label={es ? `Explora ${name}` : `Explore ${name}`}
                 facts={[
                   `${plan.properties} ${es ? (plan.properties === 1 ? "propiedad al mes" : "propiedades al mes") : (plan.properties === 1 ? "property per month" : "properties per month")}`,
                   `${plan.postsPerWeek} ${es ? "posts o Reels por semana" : "posts or Reels per week"}`,
                   `${c.rows.drone}: ${plan.drone === "included" ? c.values.included : c.values.addOn}`,
                 ]} />
-              <p>{es ? "Ilustración conceptual" : "Concept illustration"}</p>
+              <p>{es ? "Fotograma de un reel inmobiliario que Esteban editó" : "A frame from a listing reel Esteban edited"}</p>
             </div>
             <div className="em-plan-overview">
               <div className="em-plan-name"><h3>{name}</h3><span>{plan.properties} {es ? (plan.properties === 1 ? "propiedad / mes" : "propiedades / mes") : (plan.properties === 1 ? "property / month" : "properties / month")}</span></div>
@@ -80,10 +80,12 @@ export function RealEstatePlansSection({ locale }: { locale: Locale }) {
         })}
         {/* The every-plan list is identical for all three plans; it renders
             once here instead of inside each plan's details fold. */}
-        <div className="em-plan-every">
-          <h4>{c.everyPlan.title}</h4>
+        {/* Art pass 4 (2026-12-14): folded to bring /pricing under 12 phone
+            screens. Native <details>, the list stays in the served HTML. */}
+        <details className="em-plan-every">
+          <summary>{c.everyPlan.title}</summary>
           <ul>{c.everyPlan.items.map(item => <li key={item}>{item}</li>)}</ul>
-        </div>
+        </details>
         <Link href={es ? "/es/precios/inmobiliaria" : "/pricing/real-estate"} className="em-plan-pricing-link" data-cta="real_estate_plans_per_shoot">{c.perShoot}<ArrowRight className="size-4" aria-hidden="true" /></Link>
       </Container>
     </section>

@@ -10,11 +10,18 @@ import type { Locale } from "@/lib/packages";
  * file is used twice.
  */
 const PHOTOS = {
+  // Art pass 4 (2026-12-14): "Product or real estate photography" showed an
+  // AI render. Now a staged-bedroom frame from a listing reel Esteban edited
+  // (lib/real-estate-reels.ts "Staged bedroom walkthrough"), not used by any
+  // plan card. Crop position lives in PHOTO_POSITION.
+  foto: "/real-estate-reels/reel-03.jpg",
   grabacion: "/portfolio/local-business-camera-work.jpg",
   multicam: "/portfolio/event-conference-filming.jpg",
   yate: "/private-events/yacht-party-miami-skyline-cover.jpg",
   kickstarter: "/portfolio/sony-a7iv-unboxing.png",
 } as const;
+/** Vertical sources need their own 3:2 crop; landscape stills keep the CSS default. */
+const PHOTO_POSITION: Partial<Record<keyof typeof PHOTOS, string>> = { foto: "50% 60%" };
 const scenes = {
   ia: {
     image: "ai-content", kind: "create",
@@ -75,6 +82,7 @@ export function aLaCarteVisual(id: string, locale: Locale) {
   return {
     image: photo ?? `/illustrations/carte-${scene.image}.webp`,
     photo: Boolean(photo),
+    objectPosition: PHOTO_POSITION[id as keyof typeof PHOTOS],
     kind: scene.kind,
     preparation: scene[locale],
   };

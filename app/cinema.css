@@ -506,26 +506,11 @@ html.rail-anim:not([data-brand-moment]) .em-cine__eyebrow {
   counter-reset: steps;
 }
 .em-cine-caption__steps li {
-  display: grid;
-  grid-template-columns: 2.65rem minmax(0, 1fr);
-  gap: 12px;
-  align-items: start;
+  display: block;
   padding: 15px 0;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 .em-cine-caption__steps li:last-child { border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
-.em-cine-caption__step-number {
-  display: grid;
-  place-items: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  border: 1px solid rgba(255, 180, 158, 0.55);
-  border-radius: 50%;
-  color: var(--cine-accent-soft);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .08em;
-}
 .em-cine-caption__steps li > span:last-child { display: grid; gap: 3px; }
 .em-cine-caption__steps strong { color: #fff; font-size: 16px; line-height: 1.3; }
 .em-cine-caption__steps li > span:last-child > span,
@@ -1196,8 +1181,22 @@ html.rail-anim .em-pk-steps__list.rail-reveal li {
 html.rail-anim .em-pk-steps__list.rail-reveal.is-in li { opacity: 1; transform: none; }
 html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(2) { transition-delay: 0.15s; }
 html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(3) { transition-delay: 0.3s; }
+.em-pk-steps__more { margin-top: 14px; max-width: 760px; }
+.em-pk-steps__more > summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--em-accent-ink, #9f3c27);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.em-pk-steps__more > summary::-webkit-details-marker { display: none; }
 .em-pk-steps__note {
-  margin: 18px 0 0;
+  margin: 8px 0 0;
   font-size: 13.5px;
   color: var(--cine-muted);
 }
@@ -1994,6 +1993,10 @@ body:has([data-em-sticky-cta]) .rail-bottomnav__spacer { display: none; }
      #f6f1ea, and a hard-coded paper tone would show as a band. */
   background: inherit;
 }
+/* Art pass 4 (2026-12-14): the kit's 28px block margin doubled the section
+   padding around a one-line row. Two classes so it wins over the kit rule
+   whatever the stylesheet order. */
+.wk-keep-reading.em-fold { margin-block: 12px; }
 .em-fold > summary {
   /* 80rem = the Container size="xl" max-width; the gutters below match its
      px-4 / sm:px-6 / lg:px-8, so the summary text lines up exactly with the
@@ -2641,7 +2644,9 @@ iframe.em-funnel__video { border: 0; }
 .em-revband__roll {
   position: relative;
   margin: 26px 0 0;
-  height: clamp(200px, 34vh, 280px);
+  /* Art pass 4 (2026-12-14): 34vh -> 28vh, 287 -> 236 px at 390x844, to
+     bring home, /es and pricing under 12 phone screens. */
+  height: clamp(200px, 28vh, 280px);
   overflow: hidden;
   /* the roll fades gently at the edges instead of obscuring the text */
   -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
@@ -2675,6 +2680,14 @@ iframe.em-funnel__video { border: 0; }
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.85);
+}
+
+.em-revband__orig {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .em-revband__cta {

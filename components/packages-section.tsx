@@ -325,7 +325,13 @@ export function PackagesSection({
               </li>
             ))}
           </ol>
-          <p className="em-pk-steps__note">{copy.process.note}</p>
+          {/* Art pass 4 (2026-12-14): the rates paragraph is ~280 px of fine
+              print on a phone. Native <details>, so every figure stays in the
+              served HTML (collapsed, not unmounted). */}
+          <details className="em-pk-steps__more">
+            <summary>{locale === "es" ? "Tarifas, recargos y tiempos de entrega" : "Rates, rush fees and delivery times"}</summary>
+            <p className="em-pk-steps__note">{copy.process.note}</p>
+          </details>
         </Container>
       </section>
       ) : null}

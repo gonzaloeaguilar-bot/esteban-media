@@ -1,3 +1,12 @@
+## 2026-12-14 — Art direction pass 4 fixes (branch feat/art-round-4, worktree ../esteban-media-art4)
+
+- Home + /es "How it works" fold (hero caption, not the video): circled 01/02/03 removed (`em-cine-caption__step-number` gone from TSX + CSS; test pinned to its absence).
+- Instant page phone frame: "Reel listo para publicar" is now a plain caption (no check badge, no card), not a fake notification.
+- Pricing: real-estate plans use frames from listing reels Esteban edited (reel-02/04/05, cover crop via `objectPosition` in lib/real-estate-plan-visuals.ts, label "A frame from a listing reel Esteban edited"); a la carte "Product or real estate photography" uses reel-03. AI cards keep labelled renders. `IllustratedScene` takes `photoPosition` (cover, no drawn flight path).
+- Reels FTL "In short": `answerFold: true` keeps 2 sentences visible, rest in native <details> "Read more" (`splitAnswerLead` in service-depth.tsx).
+- /es review band: each English quote gets lang="en" + "Reseña original en inglés" (no translation).
+- Length at 390x844 (local prod build): home 10,009 px = 11.86 screens, /es 10,093 = 11.96, pricing 10,005 = 11.85. Levers: home case-study cards in <details>, pricing rates note + "Every plan includes" in <details>, review roll 34vh->28vh, contact py-16->py-12 on phone, em-fold margin 28->12, personal-craft image 4/3->16/10 on phone, small gaps.
+
 ## 2026-12-14 — Art direction pass 3 fixes (branch feat/art-round-3, worktree ../esteban-media-art3)
 
 - Home chooser: "SEO, GEO and landing pages" now shows The Great Reviewer site UI (`/portfolio/great-reviewer-current-ui.png`), "Websites and ecommerce" shows the Front Line Auto site (`/portfolio/front-line-auto.jpg`); 8 cards, 8 distinct images (DOM probe).

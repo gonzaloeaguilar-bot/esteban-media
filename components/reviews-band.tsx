@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ExternalLink } from "lucide-react";
 
-export type BandQuote = { author: string; quote: string; publishedAt?: string };
+export type BandQuote = { author: string; quote: string; publishedAt?: string; /** Language of the verbatim quote; defaults to "en". */ lang?: "en" | "es" };
 
 /**
  * The reviews band, art-directed.
@@ -150,8 +150,15 @@ export function ReviewsBand({
               <ul key={copy} aria-hidden={copy === 1 ? "true" : undefined}>
                 {quotes.map((q) => (
                   <li key={`${copy}-${q.author}`}>
-                    <blockquote>{q.quote}</blockquote>
+                    <blockquote lang={locale === "es" ? (q.lang ?? "en") : undefined}>{q.quote}</blockquote>
                     <cite>{q.author}</cite>
+                    {/* Art pass 4 (2026-12-14): the quotes are verbatim and
+                        never translated, so a Spanish page says so instead of
+                        looking broken. Every review in data/google-reviews.json
+                        is in English today; a Spanish one passes lang "es". */}
+                    {locale === "es" && (q.lang ?? "en") === "en" ? (
+                      <span className="em-revband__orig">Reseña original en inglés</span>
+                    ) : null}
                   </li>
                 ))}
               </ul>

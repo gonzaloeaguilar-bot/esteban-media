@@ -17,12 +17,14 @@ describe("homepage How it works disclosure", () => {
     expect(hero).toContain("Recibe un plan claro");
   });
 
-  it("uses numbered rows, not the old body paragraph and chip collection", () => {
-    expect(hero).toContain("em-cine-caption__step-number");
+  // 2026-12-14 art pass 4: the circled 01/02/03 badges were removed on purpose
+  // (template decoration; the <ol> keeps the order). Pin their absence.
+  it("uses plain ordered rows without decorative step numbers, not the old body paragraph and chip collection", () => {
+    expect(hero).not.toContain("em-cine-caption__step-number");
+    expect(cinema).not.toContain(".em-cine-caption__step-number");
     expect(hero).not.toContain("em-cine-caption__body");
     expect(hero).not.toContain("em-cine-caption__facts");
     expect(cinema).toContain(".em-cine-caption__steps li");
-    expect(cinema).toContain(".em-cine-caption__step-number");
   });
 
   it("states confirmed shoot coverage and location-independent remote editing in both languages", () => {

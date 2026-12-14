@@ -193,9 +193,11 @@ export function HeroVideo({ locale = "en" }: HeroVideoProps) {
                   ["Choose your starting point", "Pick a package, or tell me what you’re trying to make."],
                   ["Get a clear plan", "You’ll receive the price, timeline, and what you’ll receive in writing before we begin."],
                 ]
-            ).map(([title, detail], index) => (
+            ).map(([title, detail]) => (
+              // Art pass 4 (2026-12-14): no circled 01/02/03. The <ol> already
+              // carries the order for assistive tech and the sentences read in
+              // sequence; the numbered badges were template decoration.
               <li key={title}>
-                <span className="em-cine-caption__step-number" aria-hidden="true">0{index + 1}</span>
                 <span>
                   <strong>{title}</strong>
                   <span>{detail}</span>

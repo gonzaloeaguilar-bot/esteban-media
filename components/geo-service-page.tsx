@@ -81,6 +81,8 @@ export type GeoServicePageContent = {
    * states its own answer here instead.
    */
   answerFirst?: string;
+  /** Fold the answer after its first two sentences into a native "Read more" (art pass 4). */
+  answerFold?: boolean;
   /** Question-shaped H2 for the answer-first block; defaults to the generated one. */
   answerQuestion?: string;
   /**
@@ -360,7 +362,7 @@ export function GeoServicePage({
         </Container>
       </section>
 
-      <ServiceAnswerFirst service={content.answerService ?? content.serviceType} answerOverride={content.answerFirst} questionOverride={content.answerQuestion} />
+      <ServiceAnswerFirst service={content.answerService ?? content.serviceType} answerOverride={content.answerFirst} questionOverride={content.answerQuestion} foldAfterLead={content.answerFold} />
       {content.nearMe ? <NearMeAnswer content={content.nearMe} /> : null}
       <ClientReviews locale="en" compact />
       {content.venueLine ? (
