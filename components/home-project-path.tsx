@@ -70,8 +70,8 @@ const copy = {
     production: "Esteban filming a live conference speaker",
     "local-business": "Video production at a local business",
     "ai-agents": "Illustration of three AI agents passing a task along",
-    "seo-landing": "Caro Sells Miami real estate website for Brickell and Miami buyers",
-    "web-commerce": "Current DuPont International Realty Florida website interface",
+    "seo-landing": "The Great Reviewer buying-guide home page with the top pick of the day and its price",
+    "web-commerce": "Front Line Auto repair shop website in Oakland Park, with its menu and call buttons",
   },
     pricingDetail: "These are starting prices. The final price depends on the project scope.",
     pricingAction: "See everything each package includes",
@@ -135,8 +135,8 @@ const copy = {
     production: "Esteban grabando a un conferencista en vivo",
     "local-business": "Producción de video en un negocio local",
     "ai-agents": "Ilustración de tres agentes de IA pasándose una tarea",
-    "seo-landing": "Sitio web inmobiliario de Caro Sells Miami para compradores en Brickell y Miami",
-    "web-commerce": "Interfaz actual del sitio web de DuPont International Realty Florida",
+    "seo-landing": "Página de guías de compra de The Great Reviewer, con la mejor opción del día y su precio",
+    "web-commerce": "Sitio web de Front Line Auto, taller en Oakland Park, con su menú y botones de llamada",
   },
     pricingDetail: "Son precios de partida. El precio final depende del alcance del proyecto.",
     pricingAction: "Ver todo lo que incluye cada paquete",
@@ -207,8 +207,13 @@ const routeVisuals: Record<RouteId, string> = {
   // the concept illustration of the agents on its own black,
   // and two live web-design portfolio sites (lib/portfolio.ts), shown large.
   "ai-agents": "/illustrations/agent-squad-v1.png",
-  "seo-landing": "/portfolio/caro-sells-miami-current-ui.png",
-  "web-commerce": "/portfolio/dupont-realty-international-current-ui.png",
+  // Art direction pass 3 (2026-12-14, defect A): the Caro and DuPont captures
+  // opened on a Miami tower and an ocean balcony, so both cards read as real
+  // estate (and the tower repeated the Real estate card). Each now shows the
+  // interface of a live client site from lib/portfolio.ts (web-design): a
+  // buying-guide site built to be found, and a local shop's site.
+  "seo-landing": "/portfolio/great-reviewer-current-ui.png",
+  "web-commerce": "/portfolio/front-line-auto.jpg",
 };
 
 const digitalRouteLinks: Record<Exclude<RouteId, "real-estate" | "editing" | "production" | "local-business">, Record<AudienceLocale, Array<{ title: string; detail: string; price: string }>>> = {

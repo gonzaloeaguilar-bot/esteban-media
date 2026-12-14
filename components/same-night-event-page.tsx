@@ -234,14 +234,14 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       />
 
       {/* Hero: what it is, what you get tonight and the action, inside the first phone screen. */}
-      <section className="border-b border-em-line pb-12 pt-6 sm:pb-14 sm:pt-10 lg:pb-14" data-section="same-night-hero">
+      <section className="em-hero-short-sec border-b border-em-line pb-12 pt-6 sm:pb-14 sm:pt-10 lg:pb-14" data-section="same-night-hero">
         <Container size="xl">
           <nav aria-label={locale === "es" ? "Migas de pan" : "Breadcrumbs"} className="mb-5 text-xs text-em-muted sm:mb-8 sm:text-sm">
             <Link href={home}>{c.breadcrumbHome}</Link> / <Link href={services}>{c.breadcrumbServices}</Link> /{" "}
             <span aria-current="page">{c.crumb}</span>
           </nav>
           <div className="grid gap-10 lg:grid-cols-[1.15fr_.85fr] lg:items-center">
-            <div>
+            <div className="em-hero-short">
               <p className="text-sm font-medium text-em-accent-ink">{c.eyebrow}</p>
               <h1 className="mt-3 max-w-4xl font-serif em-display">{c.h1}</h1>
               <p className="mt-4 max-w-2xl text-lg leading-7 text-em-body sm:mt-6 sm:leading-8" data-answer-first>
@@ -260,7 +260,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                   ))}
                 </ul>
               </div>
-              <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <div className="em-hero-short__actions mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
                 <a
                   href={whatsappHref(site.phone.e164, c.whatsappMessage)}
                   target="_blank"
@@ -311,7 +311,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                 </div>
                 {/* Below the screen, not over the guests (art direction pass 2). */}
                 <figcaption className="mt-[10px] flex items-center gap-2 rounded-[1.4rem] bg-em-cream p-3 text-sm font-medium text-em-ink">
-                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-[#1f7a4d] text-white">
+                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-em-accent-ink text-white">
                     <Check className="size-4" aria-hidden="true" />
                   </span>
                   {c.phoneCaption}
@@ -536,7 +536,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                 source="same-night-included"
                 benefits={c.included.map((item) => ({
                   ...item,
-                  glyph: <Check className="size-5 text-[#1f7a4d]" />,
+                  glyph: <Check className="size-5 text-em-accent-ink" />,
                 }))}
               />
             </div>

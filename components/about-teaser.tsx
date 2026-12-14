@@ -147,7 +147,7 @@ export function AboutTeaser() {
                     aria-hidden="true"
                   />
                   <div>
-                    <p className="text-xs font-medium uppercase tracking-wide text-[#5a6066]">
+                    <p className="text-sm font-medium text-[#5a6066]">
                       {item.label}
                     </p>
                     <p className="mt-1 text-sm leading-6 text-[#252a2d]">

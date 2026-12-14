@@ -84,7 +84,7 @@ export default function PricingPage() {
         }}
       />
 
-      <section className="pt-12 pb-2 sm:pt-16">
+      <section className="em-hero-short-sec pt-12 pb-2 sm:pt-16">
         <Container size="xl">
           <nav aria-label="Breadcrumbs" className="mb-8 text-sm text-em-muted">
             <ol className="flex flex-wrap items-center gap-2">
@@ -103,6 +103,12 @@ export default function PricingPage() {
           <h1 className="max-w-3xl text-balance font-serif em-display">
             What it costs to work together
           </h1>
+          {/* Short landscape only (pass 3, 2026-12-14): with the phone on its
+              side the packages start below the first screen, so the page's
+              one action is a jump to them. Hidden at every other size. */}
+          <a href="#packages" className="em-hero-short__jump hidden min-h-12 items-center rounded-full bg-em-accent-ink px-6 text-sm font-medium text-white hover:bg-em-accent-ink-hover">
+            See the packages
+          </a>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-em-body sm:text-lg">
             Editing one video starts {priceSentence("en", "arranque").toLowerCase()}, and a production day at
             your business {priceSentence("en", "presencia-local").toLowerCase()}. Every project gets a written quote.

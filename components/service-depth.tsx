@@ -271,7 +271,7 @@ export function ServiceAnswerFirst({
       data-section={sectionId}
     >
       <Container size="xl">
-        <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">{copy.eyebrow}</p>
+        <p className="text-sm font-medium text-[#9f3c27]">{copy.eyebrow}</p>
         <h2 id={`${sectionId}-heading`} className="mt-3 max-w-3xl font-serif text-3xl sm:text-4xl">
           {questionOverride ?? copy.question(locale === "es" ? esServicePhrase(inSentence(service)) : enServicePhrase(inSentence(service)))}
         </h2>
@@ -409,7 +409,7 @@ export function ServiceFaqs({
       data-section={sectionId}
     >
       <Container size="xl">
-        <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">
+        <p className="text-sm font-medium text-[#9f3c27]">
           {eyebrow}
         </p>
         <h2 id={`${sectionId}-heading`} className="mt-4 max-w-3xl font-serif text-4xl leading-tight">
@@ -511,7 +511,7 @@ export function ServiceInquiryRail({
           </div>
 
           <div className="rounded-xl border border-white/15 bg-white/10 p-5 shadow-2xl shadow-black/20 sm:p-6">
-            <p className="text-xs font-medium uppercase tracking-[0.14em] text-[#f0b384]">
+            <p className="text-sm font-medium text-em-cream/80">
               {t.copyLabel}
             </p>
             <p className="mt-4 rounded-lg border border-white/12 bg-black/20 p-4 text-sm leading-6 text-white">

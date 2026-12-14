@@ -226,7 +226,7 @@ export function GeoServicePage({
         suppressHydrationWarning
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <section className="border-b border-em-line py-8 sm:py-16 lg:py-20">
+      <section className="em-hero-short-sec border-b border-em-line py-8 sm:py-16 lg:py-20">
         <Container size="xl">
           <nav aria-label="Breadcrumbs" className="mb-5 sm:mb-8 text-sm text-em-muted">
             <ol className="flex flex-wrap items-center gap-2">
@@ -248,7 +248,7 @@ export function GeoServicePage({
             </ol>
           </nav>
           <div className="grid gap-10 lg:grid-cols-[1fr_.76fr] lg:items-center">
-            <div>
+            <div className="em-hero-short">
               <p className="text-sm font-medium text-em-accent-ink">
                 {content.eyebrow}
               </p>
@@ -258,7 +258,7 @@ export function GeoServicePage({
               <p className="mt-6 max-w-2xl text-lg leading-8 text-em-body">
                 {content.lead ?? content.description}
               </p>
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="em-hero-short__actions mt-8 flex flex-wrap gap-3">
                 <Link
                   href={content.contactSource ? `/contact?source=${encodeURIComponent(content.contactSource)}` : "/contact"}
                   data-cta={`geo_service_contact_${content.path.split("/").pop()}`}

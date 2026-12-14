@@ -59,7 +59,7 @@ export function PublishedProjectProof({
     >
       <span className={`flex flex-col justify-between ${compact ? "order-2 p-4" : "order-2 min-h-56 p-6 sm:order-1"}`}>
         <span>
-          <span className="block text-xs font-medium uppercase tracking-[0.14em] text-[#9f3c27]">
+          <span className="block text-sm font-medium text-[#9f3c27]">
             {resolved.eyebrow}
           </span>
           <span className={`${compact ? "mt-2" : "mt-4"} block font-serif ${compact ? "text-xl" : "text-3xl"} leading-tight text-[#101214]`}>

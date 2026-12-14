@@ -23,10 +23,15 @@ const content: GeoServicePageContent = {
   lead: "Send your clips and a clear goal. Esteban turns them into a focused Reel, TikTok or Short with legible captions and one final action.",
   locationLabel: "Fort Lauderdale / South Florida / Remote",
   proofTitle: "A published example",
+  // Art direction pass 3 (2026-12-14, defect 4): the ML Colombia poster is a
+  // soft 1280x720 frame and led the page at the desktop fold. Homeowners is
+  // a sharp 1280x720 poster and is exactly this service: a social video
+  // Esteban edited from footage the agency 300 Bees supplied
+  // (lib/portfolio.ts + messages/en.json "homeowners").
   proofText:
-    "Watch the published 24-second ML Colombia video from Esteban’s own brand. Send your clips and goals so he can recommend an edit for your project.",
-  proofHref: "/portfolio/ml-colombia",
-  proofLabel: "Watch ML Colombia social video",
+    "Watch the published Homeowners social video, edited by Esteban from footage the agency 300 Bees supplied. Send your clips and goals so he can recommend an edit for your project.",
+  proofHref: "/portfolio/homeowners",
+  proofLabel: "Watch the Homeowners social video",
   primaryCta: "Ask about Reels editing",
   contactSource: "reels-editor-fort-lauderdale",
   secondaryHref: "/resources/remote-editing-handoff-checklist",
@@ -221,8 +226,8 @@ const content: GeoServicePageContent = {
     heading: "Look at the edit before asking for a quote.",
     intro: "These are published projects. They show the work itself, not a promised performance result for a new project.",
     projects: [
-      // The ML Colombia frame already leads this page's proof card above; the
-      // rail repeated it (art direction pass 2, 2026-12-13). Different real
+      // The proof card above leads with Homeowners (pass 3, 2026-12-14); the
+      // rail used to repeat the lead proof (art direction pass 2). Different real
       // work here, described as lib/portfolio + messages/en.json describe it.
       {
         href: "/portfolio/great-reviewer-iphone-18",
