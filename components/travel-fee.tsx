@@ -46,10 +46,10 @@ export function TravelFeeTable({ locale }: { locale: Locale }) {
   return (
     <section data-section="travel-fee" className="border-t border-em-line py-12 sm:py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="text-2xl font-semibold tracking-tight">{c.heading}</h2>
+        <h2 className="em-h2">{c.heading}</h2>
         <p className="mt-3 max-w-3xl text-base leading-7 text-em-body">{c.lead}</p>
         <div className="mt-5 overflow-x-auto">
-          <table className="w-full min-w-[32rem] border-collapse text-left text-sm">
+          <table className="em-row-cards w-full border-collapse text-left text-sm sm:min-w-[32rem]">
             <caption className="sr-only">{c.heading}</caption>
             <thead>
               <tr>{c.cols.map((h) => <th key={h} scope="col" className="border-b border-em-line p-3 font-semibold">{h}</th>)}</tr>
@@ -58,8 +58,8 @@ export function TravelFeeTable({ locale }: { locale: Locale }) {
               {rows(locale).map((r) => (
                 <tr key={r.id}>
                   <th scope="row" className="border-b border-em-line p-3 font-medium">{r.miles}</th>
-                  <td className="border-b border-em-line p-3">{r.fee}</td>
-                  <td className="border-b border-em-line p-3">{r.cities}</td>
+                  <td data-label={c.cols[1]} className="border-b border-em-line p-3">{r.fee}</td>
+                  <td data-label={c.cols[2]} className="border-b border-em-line p-3">{r.cities}</td>
                 </tr>
               ))}
             </tbody>

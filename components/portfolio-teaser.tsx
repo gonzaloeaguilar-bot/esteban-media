@@ -85,7 +85,7 @@ export function PortfolioTeaser({ locale, source = "home_portfolio" }: Portfolio
 
   return (
     <section
-      className="border-y border-em-line bg-em-ink py-10 text-em-cream sm:py-14"
+      className="border-y border-em-line bg-em-ink pb-8 pt-10 text-em-cream sm:pb-10 sm:pt-14"
       aria-labelledby={`selected-work-${locale}`}
     >
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">

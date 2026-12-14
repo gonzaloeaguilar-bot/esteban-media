@@ -112,7 +112,7 @@ export function HomeCaseStudies({ locale }: { locale: Locale }) {
   const c = copy[locale];
   return (
     <section
-      className="border-b border-em-line bg-em-card py-12 text-em-ink sm:py-16"
+      className="border-b border-em-line bg-em-card pb-10 pt-12 text-em-ink sm:pb-12 sm:pt-16"
       aria-labelledby={c.id}
       data-section="home_case_studies"
     >

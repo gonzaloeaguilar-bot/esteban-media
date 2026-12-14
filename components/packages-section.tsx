@@ -180,7 +180,6 @@ export function PackagesSection({
                         style={{ objectPosition: pkg.image.sceneFocal ?? pkg.image.focal }}
                       />
                       <span className="em-pk-card__credit">
-                        <span className="em-pkcard__number">{pkg.number}</span>
                         <span className="em-pkcard__word">{copy.packages.packageWord}</span>
                         <span className="em-pkcard__name" id={`${anchor}-name`}>
                           {pkg.name}

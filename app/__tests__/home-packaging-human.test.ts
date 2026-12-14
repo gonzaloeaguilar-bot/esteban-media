@@ -95,30 +95,19 @@ for (const locale of ["en", "es"] as const) {
       expect(css).toContain(".em-route-card__visual{position:absolute;z-index:0;inset:0;width:auto");
       expect(css).toContain(".em-route-card__copy{position:relative;z-index:2");
       expect(css).toContain(".em-route-card__plus{position:absolute;z-index:3");
-      expect(component).toContain('"web-commerce": "/portfolio/gains-from-geebs-scroll-current.png"');
-      expect(component).toContain('src="/illustrations/agent-squad-v1.png"');
+      // Art direction pass 2 (2026-12-13, defect 1): the AI, SEO/GEO and
+      // website cards were a thin strip of mock interface (agent office, fake
+      // ChatGPT window, scrolling capture) over an empty black panel. Each now
+      // carries one real image edge to edge, and the mock overlays are gone.
+      expect(component).toContain('"ai-agents": "/illustrations/agent-squad-v1.png"');
+      expect(component).toContain('"seo-landing": "/portfolio/caro-sells-miami-current-ui.png"');
+      expect(component).toContain('"web-commerce": "/portfolio/dupont-realty-international-current-ui.png"');
       expect(component).not.toContain('"ai-agents": "/portfolio/ai-lead-automation.jpg"');
-      expect(component).toContain('className="em-route-card__companion-stage em-route-card__agent-office"');
-      expect(component).toContain('className="em-route-card__ai-partners"');
-      expect(component).toContain('OpenAI');
-      expect(component).toContain('Anthropic');
-      expect(component).toContain('className="em-route-card__answer-chat"');
-      expect(component).toContain('ChatGPT');
-      expect(component).toContain('className="em-route-card__answer-composer"');
-      expect(component).toContain('Message ChatGPT');
-      expect(component).toContain('How do people find my business?');
-      expect(component).toContain('className="em-route-card__agent-jobs"');
-      expect(component).toContain("Scout");
-      expect(component).toContain("Write");
-      expect(component).toContain("Run");
-      expect(component).toContain('className="em-route-card__agent-route"');
-      expect(component).toContain("em-route-card__agent-office");
-      expect(component).toContain("em-route-card__agent-courier");
-      expect(component).toContain("em-route-card__chat-workspace");
-      expect(component).toContain("em-route-card__site-loop");
-      expect(component).toContain("em-route-card__site-loop-cta");
-      expect(component).toContain("Get coached by Kris");
-      expect(component).toContain('width={1440} height={6155}');
+      for (const gone of ["em-route-card__agent-office", "em-route-card__chat-workspace", "em-route-card__site-loop", "Message ChatGPT", "Get coached by Kris"]) {
+        expect(component).not.toContain(gone);
+      }
+      const cinema = read("app/cinema.css");
+      expect(cinema).toMatch(/\.em-route-card__visual--ai-agents,\s*\.em-route-card__visual--seo-landing,\s*\.em-route-card__visual--web-commerce\) > img \{[^}]*display: block !important;[^}]*opacity: 1 !important/);
       expect(component).not.toContain("kris is thinking...");
       expect(css).toContain(".em-route-card__geebs-chat");
       expect(css).toContain("@keyframes em-companion-orbit");

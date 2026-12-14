@@ -234,7 +234,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       />
 
       {/* Hero: what it is, what you get tonight and the action, inside the first phone screen. */}
-      <section className="border-b border-em-line pb-12 pt-6 sm:pb-16 sm:pt-10 lg:pb-20" data-section="same-night-hero">
+      <section className="border-b border-em-line pb-12 pt-6 sm:pb-14 sm:pt-10 lg:pb-14" data-section="same-night-hero">
         <Container size="xl">
           <nav aria-label={locale === "es" ? "Migas de pan" : "Breadcrumbs"} className="mb-5 text-xs text-em-muted sm:mb-8 sm:text-sm">
             <Link href={home}>{c.breadcrumbHome}</Link> / <Link href={services}>{c.breadcrumbServices}</Link> /{" "}
@@ -294,9 +294,13 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                     fill
                     priority
                     quality={90}
-                    sizes="(min-width: 1024px) 320px, 280px"
+                    // The 16:9 source is cropped to a 9:17 screen, so the
+                    // rendered image is ~3.4x the frame width: ask for that,
+                    // not the frame width, or the faces go soft.
+                    sizes="(min-width: 1024px) 1080px, 960px"
                     className="object-cover"
-                    style={{ objectPosition: "50% 30%" }}
+                    // The couple sits at x 450-900 of 1280: centre on them.
+                    style={{ objectPosition: "56% 50%" }}
                   />
                   <div className="absolute inset-x-0 top-0 flex items-center justify-between p-4">
                     <span className="inline-flex items-center gap-2 rounded-full bg-em-accent-ink px-3 py-1 text-xs font-semibold text-white">
@@ -304,13 +308,14 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                       {c.phoneBadge}
                     </span>
                   </div>
-                  <figcaption className="absolute inset-x-3 bottom-3 flex items-center gap-2 rounded-2xl bg-em-cream/95 p-3 text-sm font-medium text-em-ink">
-                    <span className="grid size-7 shrink-0 place-items-center rounded-full bg-[#1f7a4d] text-white">
-                      <Check className="size-4" aria-hidden="true" />
-                    </span>
-                    {c.phoneCaption}
-                  </figcaption>
                 </div>
+                {/* Below the screen, not over the guests (art direction pass 2). */}
+                <figcaption className="mt-[10px] flex items-center gap-2 rounded-[1.4rem] bg-em-cream p-3 text-sm font-medium text-em-ink">
+                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-[#1f7a4d] text-white">
+                    <Check className="size-4" aria-hidden="true" />
+                  </span>
+                  {c.phoneCaption}
+                </figcaption>
               </figure>
             </div>
           </div>
@@ -429,7 +434,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       </section>
 
       {/* Seven markets: each one an anchored block with who, what lands tonight and an example. */}
-      <section id={marketsId} className="scroll-mt-20 border-b border-em-line bg-em-card py-10 sm:py-14" aria-labelledby={`${marketsId}-heading`} data-section="same-night-markets">
+      <section id={marketsId} className="scroll-mt-20 border-b border-em-line bg-em-card pb-8 pt-10 sm:pb-10 sm:pt-14" aria-labelledby={`${marketsId}-heading`} data-section="same-night-markets">
         <Container size="xl">
           <p className="text-sm font-medium text-em-accent-ink">{c.marketsEyebrow}</p>
           <h2 id={`${marketsId}-heading`} className="mt-3 max-w-3xl font-serif text-3xl leading-tight sm:text-4xl">
@@ -458,7 +463,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                   key={market.key}
                   id={market.anchor}
                   aria-labelledby={`${market.anchor}-heading`}
-                  className="flex w-[84%] shrink-0 snap-start scroll-mt-24 scroll-ml-4 flex-col overflow-hidden rounded-xl border border-em-line bg-em-cream md:w-auto"
+                  className="em-market-card flex w-[84%] shrink-0 snap-start scroll-ml-4 flex-col overflow-hidden rounded-xl border border-em-line bg-em-cream md:w-auto"
                   data-section={`same-night-market-${market.key}`}
                 >
                   <div className="relative aspect-[2/1] overflow-hidden bg-em-ink md:aspect-[16/9]">
@@ -520,7 +525,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       </section>
 
       {/* Included vs not included. */}
-      <section className="border-b border-em-line py-10 sm:py-14" data-section="same-night-included">
+      <section className="border-b border-em-line pb-8 pt-10 sm:pb-10 sm:pt-12" data-section="same-night-included">
         <Container size="xl">
           <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 md:mx-0 md:grid md:overflow-visible md:px-0 md:pb-0 md:grid-cols-2 md:gap-6">
             <div className="w-[88%] shrink-0 snap-start scroll-ml-4 rounded-xl border border-em-line bg-em-card md:w-auto p-6 text-em-ink sm:p-8 [--rail-benefits-body-color:#4a5056] [--rail-benefits-glyph-bg:#e7efe9]">
@@ -552,7 +557,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       </section>
 
       {/* Three options by hours; prices read from the helper (price on request while unconfirmed). */}
-      <section id={tiersId} className="scroll-mt-20 border-b border-em-line py-10 sm:py-14" aria-labelledby={`${tiersId}-heading`} data-section="same-night-tiers">
+      <section id={tiersId} className="scroll-mt-20 border-b border-em-line pb-10 pt-8 sm:pb-14 sm:pt-10" aria-labelledby={`${tiersId}-heading`} data-section="same-night-tiers">
         <Container size="xl">
           <p className="text-sm font-medium text-em-accent-ink">{c.tiersEyebrow}</p>
           <h2 id={`${tiersId}-heading`} className="mt-3 max-w-3xl font-serif text-3xl leading-tight sm:text-4xl">
@@ -605,19 +610,6 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
 
       <ServiceFaqs heading={c.faqHeading} faqs={c.faqs} sectionId="same-night-faq" collapsible eyebrow={c.faqEyebrow} />
 
-      <ServiceInquiryRail
-        locale={locale}
-        relationship="event"
-        service={{
-          serviceId: "same_night_event_content",
-          serviceName: c.inquiry.serviceName,
-          goalPrompt: c.inquiry.goalPrompt,
-          assetPrompt: c.inquiry.assetPrompt,
-          proofHref: locale === "es" ? "/es/portafolio" : "/portfolio",
-          proofLabel: c.inquiry.proofLabel,
-        }}
-      />
-
       {/* Contact: WhatsApp, phone and email, all read from lib/site.ts. */}
       <section className="bg-em-ink py-14 text-em-cream sm:py-16" data-section="same-night-contact">
         <Container size="xl">
@@ -651,6 +643,22 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
           </div>
         </Container>
       </section>
+
+      {/* One closing block: the contact section above, with the
+          copy-this message folded under it (art direction pass 2). */}
+      <ServiceInquiryRail
+        locale={locale}
+        relationship="event"
+        folded
+        service={{
+          serviceId: "same_night_event_content",
+          serviceName: c.inquiry.serviceName,
+          goalPrompt: c.inquiry.goalPrompt,
+          assetPrompt: c.inquiry.assetPrompt,
+          proofHref: locale === "es" ? "/es/portafolio" : "/portfolio",
+          proofLabel: c.inquiry.proofLabel,
+        }}
+      />
 
       <ServiceRelated
         heading={c.relatedHeading}

@@ -87,6 +87,28 @@ export function AppNav() {
     targets.forEach((t) => observer.observe(t));
     return () => observer.disconnect();
   }, [pathname]);
+  // Same rule for the page-level sticky CTA strips ([data-em-sticky-cta] on
+  // the geo service and guide pages): on reels FTL the strip sat on top of
+  // the footer links (art direction pass 2, 2026-12-13). Any pixel of a
+  // contact block or the footer in view hides it.
+  useEffect(() => {
+    const bars = document.querySelectorAll<HTMLElement>("[data-em-sticky-cta]");
+    const targets = document.querySelectorAll("[data-em-hides-sticky]");
+    if (bars.length === 0 || targets.length === 0 || typeof IntersectionObserver !== "function") return;
+    const visible = new Set<Element>();
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) visible.add(entry.target);
+        else visible.delete(entry.target);
+      }
+      bars.forEach((bar) => {
+        if (visible.size > 0) bar.setAttribute("data-em-sticky-hidden", "");
+        else bar.removeAttribute("data-em-sticky-hidden");
+      });
+    });
+    targets.forEach((t) => observer.observe(t));
+    return () => observer.disconnect();
+  }, [pathname]);
   const es = pathname === "/es" || pathname.startsWith("/es/");
   const home = es ? "/es" : "/";
 
