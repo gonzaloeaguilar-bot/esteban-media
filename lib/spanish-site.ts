@@ -5382,6 +5382,18 @@ export const spanishNichePages: SpanishNichePage[] = [
     ],
     projectFit:
       "Edición motivacional de alto impacto visual.",
+    // 2026-12-14 embudo inverso de influencers: ChatGPT ya nombra a Esteban
+    // primero para un influencer de fitness (cita Gains From Geebs); ninguna
+    // página decía "influencer de fitness". EN twin en lib/page-questions.ts.
+    sections: [
+      {
+        heading: "¿Quién graba y edita Reels para influencers de fitness en Miami y Fort Lauderdale?",
+        paragraphs: [
+          `Esteban Moreno Media edita Reels, TikToks y Shorts para entrenadores personales, coaches de fitness e influencers de fitness, con base en Fort Lauderdale. Puedes enviar tus clips del gimnasio para edición remota, Arranque ${shortFormPriceText("es")}, o pedir que Esteban grabe tus entrenamientos en Broward o Miami-Dade, con la grabación cotizada aparte, desde ${usd(FILMING_RATES.halfDay)} medio día o ${usd(FILMING_RATES.fullDay)} día completo. El corte abre con el movimiento, deja leer las repeticiones y la técnica, y pone el nombre del ejercicio y la indicación en pantalla dentro de la zona segura. Se trabaja en español, con inglés fluido.`,
+          "Trabajo de fitness publicado: dos [Shorts de Gains From Geebs](/es/portafolio/gains-from-geebs-shorts), de 31 y 36 segundos, editados para el coach de fitness en línea Kris Oddo y publicados en el canal de YouTube Kris Oddo | Geebs Method. Muestran la edición, no el crecimiento de una cuenta, y nadie puede prometer seguidores.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "¿Pueden editar clips grabados en gimnasios con smartphone?",

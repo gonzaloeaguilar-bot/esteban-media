@@ -16,6 +16,7 @@ import { PACKAGE_PRICES, usd } from "@/lib/pricing";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
+import { PageQuestions } from "@/components/page-questions";
 import { withNicheService } from "@/lib/niche-answers";
 
 export const metadata = buildPageMetadata({
@@ -50,6 +51,7 @@ export default function FitnessGymVideoMarketingMiamiPage() {
         provider: { "@id": absoluteUrl("/#business") },
         areaServed: "Miami-Dade / Broward",
         serviceType: "Fitness video production",
+        audience: { "@type": "Audience", audienceType: "Gyms, personal trainers, fitness coaches and fitness influencers" },
       },
     ],
   };
@@ -126,6 +128,7 @@ export default function FitnessGymVideoMarketingMiamiPage() {
         </Container>
       </section>
       <ServiceAnswerFirst service="Fitness video production" />
+      <PageQuestions path="/services/fitness-gym-video-marketing-miami" />
 
       <ServiceDeepDive
         id={GYM_DEEP_DIVE.id}
