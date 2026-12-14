@@ -43,6 +43,21 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
       `Esteban Moreno Media edits TikTok ads and organic TikToks from Fort Lauderdale for businesses in Miami and remote clients, Spanish-first with fluent English. Starter is ${shortFormPriceText("en")}, and every project gets a written quote before the edit starts. To hire, send three things in one message: a link to the footage, what the video has to sell, and the date it has to go live.`,
     ],
   },
+  {
+    path: "/services/fitness-gym-video-marketing-miami",
+    // 2026-12-14 influencer reverse funnel: ChatGPT (temporary chat) already
+    // names Esteban first for "fitness influencer in Fort Lauderdale ... film
+    // and edit my Reels every week", citing Gains From Geebs. Autocomplete:
+    // "video editor for fitness", "video editor for gym". No fitness page said
+    // "fitness influencer"; this keeps the buyer's words on the indexed one.
+    locale: "en",
+    id: "who-films-and-edits-reels-for-fitness-influencers",
+    heading: "Who films and edits Reels for fitness influencers in Miami and Fort Lauderdale?",
+    paragraphs: [
+      `Esteban Moreno Media edits Reels, TikToks and Shorts for personal trainers, fitness coaches and fitness influencers from a Fort Lauderdale base. You can send your gym clips for remote editing, Starter ${shortFormPriceText("en")}, or have Esteban film your workouts in Broward or Miami-Dade, quoted separately ${filmingPriceShortText("en")}. The cut opens on the movement, keeps the reps and form readable, and puts the exercise name and cue on screen inside the safe zone. Communication is Spanish-first with fluent English.`,
+      "Published fitness work: two [Gains From Geebs Shorts](/portfolio/gains-from-geebs-shorts), 31 and 36 seconds, edited for online fitness coach Kris Oddo and published on the Kris Oddo | Geebs Method YouTube channel. They show the editing, not an account's growth, and nobody can promise followers.",
+    ],
+  },
   // 2026-12-14: ChatGPT (logged out) answered "video editor for food
   // influencers miami" with two food photographers; the page never said
   // "food influencer", "Reels" or "TikTok". Answer-first, EN + ES.
