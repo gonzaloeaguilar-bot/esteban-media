@@ -241,10 +241,11 @@ const logGuide: PlatformGuideCopy = {
 
 const instagramGuide: PlatformGuideCopy = {
   slug: PLATFORM_GUIDE_ES_SLUGS["instagram-reels-reach-what-instagram-says"],
-  metadataTitle: "Alcance en Reels: Qué Dice Instagram",
-  title: "Alcance de los Reels: lo que Instagram ha dicho de verdad",
+  // 2026-12-14 influencer reverse funnel: autocomplete "why are my reels not getting views" / "por que mis reels no tienen alcance"; YouTube Help threads "stopped getting views on YouTube shorts" / "Mis Shorts Están Recibiendo CERO Views". Titles use the creator's words.
+  metadataTitle: "¿Por Qué Mis Reels No Tienen Alcance?",
+  title: "¿Por qué mis Reels no tienen alcance? Lo que Instagram ha dicho de verdad",
   description:
-    "Lo que dicen las páginas de Instagram sobre cómo se eligen los Reels, qué hace con el contenido republicado o con marca de agua y qué cambiar en tu edición.",
+    "¿Por qué mis Reels no tienen alcance? Lo que dicen las páginas de Instagram sobre cómo elige los Reels, el contenido republicado y qué cambiar en tu edición.",
   eyebrow: "Guía para creadores / Alcance en Instagram",
   answer:
     "Instagram dice que los Reels vienen sobre todo de cuentas que no sigues y se ordenan según qué tan probable es que cada espectador los vea, les dé me gusta, los reenvíe o visite el audio. No publica pesos, así que cualquier multiplicador exacto es una afirmación de terceros. Lo que controlas es el material original, una exportación limpia y los primeros segundos, y todo eso vive en la edición.",
@@ -368,8 +369,9 @@ const tiktokGuide: PlatformGuideCopy = {
 
 const youtubeGuide: PlatformGuideCopy = {
   slug: PLATFORM_GUIDE_ES_SLUGS["youtube-shorts-reach-what-youtube-says"],
-  metadataTitle: "Alcance en Shorts: Qué Dice YouTube",
-  title: "Alcance de los YouTube Shorts: lo que YouTube ha dicho de verdad",
+  // 2026-12-14 influencer reverse funnel: autocomplete "why are my reels not getting views" / "por que mis reels no tienen alcance"; YouTube Help threads "stopped getting views on YouTube shorts" / "Mis Shorts Están Recibiendo CERO Views". Titles use the creator's words.
+  metadataTitle: "¿Por Qué Mis Shorts No Tienen Vistas?",
+  title: "¿Por qué mis Shorts no tienen vistas? Lo que YouTube ha dicho de verdad",
   description:
     "Lo que dicen las páginas de YouTube sobre cómo se cuentan las vistas de Shorts desde 2026, dónde los encuentran los espectadores y qué políticas pueden limitar los ingresos.",
   eyebrow: "Guía para creadores / Alcance en YouTube Shorts",
