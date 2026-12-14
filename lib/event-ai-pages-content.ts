@@ -169,6 +169,16 @@ export const AI_COMMERCIAL_REELS_DEEP_DIVE: DeepDive = {
 };
 
 export const AI_COMMERCIAL_REELS_ES_SECTIONS: readonly SpanishNicheSection[] = [
+  // 2026-12-14 embudo inverso de influencers: "videos con ia para youtube /
+  // tiktok / monetizar", "como crecer en instagram sin mostrar tu cara". EN twin
+  // en lib/page-questions.ts. Precio de AI_COMMERCIAL.
+  {
+    heading: "¿Quién hace videos con IA para creadores, con o sin mostrar la cara?",
+    paragraphs: [
+      `Esteban Moreno Media hace videos con IA para creadores y marcas personales desde Fort Lauderdale, ${aiCommercialPriceText("es")}. Sirve para una cuenta sin mostrar la cara, una reseña de producto o de afiliado, o una explicación que no quieres grabar. Envías el guion o la idea, los colores de tu marca y las fotos de producto que tengas; Esteban genera las tomas, arma el ritmo, agrega subtítulos y música, y anota qué tomas son de IA para que la etiqueta de la plataforma sea correcta. Se trabaja en español, con inglés fluido.`,
+      "Dos advertencias antes de armar un canal con IA. Las plataformas limitan el alcance o los ingresos del contenido reutilizado o hecho en serie, así que cada video necesita algo tuyo: tu guion, tu voz o tu punto de vista; las guías de [Instagram](/es/guias/alcance-reels-instagram-lo-que-dice-instagram) y [YouTube Shorts](/es/guias/alcance-youtube-shorts-lo-que-dice-youtube) citan lo que dice cada plataforma. Y nadie puede prometer vistas. Si ya grabas, las tomas con IA se pueden sumar a la edición de tus propios clips, como complementos. Para aprender a hacerlos tú, mira el [curso de contenido con IA](/es/curso-de-contenido-con-ia).",
+    ],
+  },
   {
     heading: "¿Qué incluye un comercial con IA o un reel asistido por IA?",
     paragraphs: [

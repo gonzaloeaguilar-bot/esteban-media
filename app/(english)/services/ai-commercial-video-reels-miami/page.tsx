@@ -17,6 +17,7 @@ import {
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
+import { PageQuestions } from "@/components/page-questions";
 import { CourseTeaser } from "@/components/ai-content-course-page";
 import { COURSE_TEASER } from "@/lib/ai-content-course";
 import { CaseStudyRail } from "@/components/case-study-rail";
@@ -141,6 +142,7 @@ export default function AiCommercialVideoReelsMiamiPage() {
       </section>
 
       <ServiceAnswerFirst service="AI commercial video reels in Miami" />
+      <PageQuestions path="/services/ai-commercial-video-reels-miami" />
       <CaseStudyRail ids={["dupont-ai-commercial"]} locale="en" source="ai_commercial_service_case" heading="What did an AI commercial do for a South Florida realtor?" />
 
       <ServiceDeepDive
