@@ -24,7 +24,7 @@ export function PricingAnswer({ locale }: { locale: Locale }) {
   const name = (id: PackageId) => pk.find((p) => p.id === id)!.name;
   const price = (id: PackageId) => priceSentence(locale, id).toLowerCase();
   const link = (id: PackageId) => (
-    <Link href={packageRoutes[id][locale]} className="underline underline-offset-4 hover:text-[#9f3c27]">
+    <Link href={packageRoutes[id][locale]} className="underline underline-offset-4 hover:text-em-accent-ink">
       {name(id)}
     </Link>
   );
@@ -35,7 +35,7 @@ export function PricingAnswer({ locale }: { locale: Locale }) {
   return (
     <section className="py-8 sm:py-10" data-section="pricing_answer">
       <Container size="xl">
-        <div className="max-w-3xl space-y-8 text-base leading-7 text-[#252a2d]">
+        <div className="max-w-3xl space-y-8 text-base leading-7 text-em-body">
           <div>
             <h2 className="font-serif text-2xl sm:text-3xl">
               {es ? "¿Cuánto cuesta trabajar con Esteban Moreno Media?" : "How much does it cost to work with Esteban Moreno Media?"}
@@ -75,7 +75,7 @@ export function PricingAnswer({ locale }: { locale: Locale }) {
                 por semana: {weekly}. Si falta grabar, se suma un día de producción. La edición de un video toma como
                 mínimo {days} días desde que llega el material completo, así que conviene pedirla con tiempo. Antes de
                 escribir, puedes estimar tu número con la{" "}
-                <Link href="/es/calculadora" className="underline underline-offset-4 hover:text-[#9f3c27]">
+                <Link href="/es/calculadora" className="underline underline-offset-4 hover:text-em-accent-ink">
                   calculadora de presupuesto
                 </Link>
                 . Después, la cotización por escrito fija el alcance, los entregables, las revisiones y la fecha de
@@ -88,7 +88,7 @@ export function PricingAnswer({ locale }: { locale: Locale }) {
                 is also sold weekly: {weekly}. If footage still has to be shot, a production day is added. Editing one
                 video takes at least {days} days from the moment the full footage arrives, so it pays to ask early.
                 Before you write, you can estimate your number with the{" "}
-                <Link href="/calculator" className="underline underline-offset-4 hover:text-[#9f3c27]">
+                <Link href="/calculator" className="underline underline-offset-4 hover:text-em-accent-ink">
                   budget calculator
                 </Link>
                 . After that, the written quote fixes the scope, deliverables, revisions and delivery date before work

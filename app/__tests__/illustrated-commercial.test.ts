@@ -39,9 +39,12 @@ describe.each(["en", "es"] as const)("illustrated commercial content (%s)", loca
       expect(html).toContain(escape(scene.preparation));
       return createHash("sha256").update(readFileSync(`public${scene.image}`)).digest("hex");
     });
-    expect(new Set(hashes).size).toBe(4); // audit + operations-automation offers retired 2026-11-29
+    // 2026-12-13: filming services and the product demo carry real stills, so
+    // no file repeats across the cards (was 4 distinct files for 8 cards).
+    expect(new Set(hashes).size).toBe(hashes.length);
     expect(html).toContain("<noscript>");
     expect(html).toContain(locale === "es" ? "Ilustraciones conceptuales creadas con IA." : "Concept illustrations created with AI.");
+    expect(html).toContain(locale === "es" ? "Las fotos son de trabajos reales." : "Photos are from real shoots.");
   });
 
   it("serves all plan prices, terms and exact quote messages before JavaScript", () => {

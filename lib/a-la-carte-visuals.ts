@@ -1,6 +1,20 @@
 import type { Locale } from "@/lib/packages";
 
-/** Concept art and preparation guidance; service names, prices and URLs remain in packages.ts. */
+/**
+ * Art and preparation guidance; service names, prices and URLs remain in packages.ts.
+ *
+ * 2026-12-13 (art direction, defect 5): the three filming services and the
+ * product demo all showed the same AI tripod render, which read as placeholder
+ * art. Each now carries a real still from work already on the site (`photo`).
+ * Only the services with no real footage keep a concept illustration, and no
+ * file is used twice.
+ */
+const PHOTOS = {
+  grabacion: "/portfolio/local-business-camera-work.jpg",
+  multicam: "/portfolio/event-conference-filming.jpg",
+  yate: "/private-events/yacht-party-miami-skyline-cover.jpg",
+  kickstarter: "/portfolio/sony-a7iv-unboxing.png",
+} as const;
 const scenes = {
   ia: {
     image: "ai-content", kind: "create",
@@ -57,5 +71,11 @@ const scenes = {
 export function aLaCarteVisual(id: string, locale: Locale) {
   const scene = scenes[id as keyof typeof scenes];
   if (!scene) throw new Error(`Missing à la carte scene: ${id}`);
-  return { image: `/illustrations/carte-${scene.image}.webp`, kind: scene.kind, preparation: scene[locale] };
+  const photo = PHOTOS[id as keyof typeof PHOTOS];
+  return {
+    image: photo ?? `/illustrations/carte-${scene.image}.webp`,
+    photo: Boolean(photo),
+    kind: scene.kind,
+    preparation: scene[locale],
+  };
 }

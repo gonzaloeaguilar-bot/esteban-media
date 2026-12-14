@@ -20,6 +20,7 @@ import {
 } from "@/components/service-depth";
 import { Container } from "@/components/ui/container";
 import { ContactCta } from "@/components/contact-cta";
+import { KeepReading } from "@/components/keep-reading";
 import { absoluteUrl } from "@/lib/site";
 import { PACKAGE_PRICES, REAL_ESTATE_PLANS, usd } from "@/lib/pricing";
 import { NicheAnswers } from "@/components/niche-answers";
@@ -141,8 +142,16 @@ export function buildGeoServiceSchema(content: GeoServicePageContent) {
 export function GeoServicePage({
   content,
   showcase,
+  foldDetail = false,
 }: {
   content: GeoServicePageContent;
+  /**
+   * Opt-in (2026-12-13): fold the answer sections between the reviews and the
+   * contact block behind one native <details>. The text stays in the served
+   * HTML for crawlers; only the phone scroll gets shorter. Pages that do not
+   * pass it render exactly as before.
+   */
+  foldDetail?: boolean;
   /**
    * Optional proof strip rendered under the scope section, above the FAQ.
    *
@@ -166,68 +175,112 @@ export function GeoServicePage({
     linkLabel: content.proofLabel,
   });
 
+  const detail = (
+    <>
+      <OwnerFactAnswers path={content.path} />
+
+      <ServiceCraft
+        heading={content.craftHeading}
+        cards={content.craft}
+        sectionId={`${content.path.split("/").pop()}-craft`}
+      />
+      {content.depth && content.depth.length > 0 ? (
+        <section
+          className="border-b border-em-line py-12 sm:py-16 lg:py-20"
+          data-section="service-depth"
+        >
+          <Container size="xl">
+            <div className="mx-auto max-w-4xl space-y-10">
+              <div className="border-b border-em-line pb-6">
+                <p className="text-sm font-medium text-em-accent-ink">
+                  Scope and technical criteria
+                </p>
+                <h2 className="mt-3 font-serif text-3xl sm:text-4xl">
+                  {content.depthHeading ?? `${content.serviceName}: questions to settle first.`}
+                </h2>
+              </div>
+              {content.depth.map((entry) => (
+                <article key={entry.question} className="space-y-4">
+                  <h3 className="font-serif text-2xl sm:text-3xl">{entry.question}</h3>
+                  <p className="text-base leading-8 text-em-body">{entry.body}</p>
+                </article>
+              ))}
+            </div>
+          </Container>
+        </section>
+      ) : null}
+
+      {showcase}
+
+      <ServiceFaqs heading={content.faqHeading} faqs={content.faqs} />
+      <ServiceRelated heading={content.relatedHeading} services={content.related} />
+      <NicheAnswers path={content.path} fact={content.description} />
+      <PriorityLinks path={content.path} locale="en" />
+    </>
+  );
+
   return (
-    <main className="bg-[#f6f1ea] text-[#101214]">
+    <main className="bg-em-cream text-em-ink">
       <script
         type="application/ld+json"
         suppressHydrationWarning
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <section className="border-b border-[#ddd4c8] py-8 sm:py-16 lg:py-20">
+      <section className="border-b border-em-line py-8 sm:py-16 lg:py-20">
         <Container size="xl">
-          <nav aria-label="Breadcrumbs" className="mb-5 sm:mb-8 text-sm text-[#5a6066]">
+          <nav aria-label="Breadcrumbs" className="mb-5 sm:mb-8 text-sm text-em-muted">
             <ol className="flex flex-wrap items-center gap-2">
               <li>
-                <Link href="/" className="hover:text-[#9f3c27]">
+                <Link href="/" className="hover:text-em-accent-ink">
                   Home
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
               <li>
-                <Link href="/services" className="hover:text-[#9f3c27]">
+                <Link href="/services" className="hover:text-em-accent-ink">
                   Services
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
-              <li aria-current="page" className="text-[#252a2d]">
+              <li aria-current="page" className="text-em-body">
                 {content.serviceName}
               </li>
             </ol>
           </nav>
           <div className="grid gap-10 lg:grid-cols-[1fr_.76fr] lg:items-center">
             <div>
-              <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">
+              <p className="text-sm font-medium text-em-accent-ink">
                 {content.eyebrow}
               </p>
               <h1 className="mt-4 max-w-4xl font-serif em-display">
                 {content.title}
               </h1>
-              <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
+              <p className="mt-6 max-w-2xl text-lg leading-8 text-em-body">
                 {content.lead ?? content.description}
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
                   href={content.contactSource ? `/contact?source=${encodeURIComponent(content.contactSource)}` : "/contact"}
                   data-cta={`geo_service_contact_${content.path.split("/").pop()}`}
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[var(--em-accent-ink)] px-6 text-sm font-medium text-white hover:bg-[var(--em-accent-ink-hover)]"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-em-accent-ink px-6 text-sm font-medium text-white hover:bg-em-accent-ink-hover"
                 >
                   {content.primaryCta}
                   <ArrowRight className="size-4" aria-hidden="true" />
                 </Link>
                 <Link
                   href={content.secondaryHref}
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#101214] px-6 text-sm font-medium hover:bg-[#101214] hover:text-[#f6f1ea]"
+                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-em-ink px-6 text-sm font-medium hover:bg-em-ink hover:text-em-cream"
                 >
                   {content.secondaryLabel}
                 </Link>
               </div>
               {content.spanishVersion ? (
-                <p className="mt-4 text-sm text-[#252a2d]" lang="es">
+                <p className="mt-4 text-sm text-em-body" lang="es">
                   <Link
                     href={content.spanishVersion.href}
                     hrefLang="es-US"
                     data-cta={`geo_service_spanish_version_${content.path.split("/").pop()}`}
-                    className="inline-flex min-h-11 items-center gap-2 font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]"
+                    className="inline-flex min-h-11 items-center gap-2 font-medium text-em-accent-ink underline decoration-em-accent-bright underline-offset-4 hover:text-em-accent-ink"
                   >
                     {content.spanishVersion.label}
                     <ArrowRight className="size-4" aria-hidden="true" />
@@ -240,20 +293,20 @@ export function GeoServicePage({
                   target="_blank"
                   rel="noopener noreferrer"
                   data-cta={`geo_service_local_proof_${content.path.split("/").pop()}`}
-                  className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]"
+                  className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-em-accent-ink underline decoration-em-accent-bright underline-offset-4 hover:text-em-accent-ink"
                 >
                   {content.localProof.label}
                   <ArrowRight className="size-4" aria-hidden="true" />
                 </a>
               ) : null}
-              <p className="mt-5 text-sm leading-6 text-[#252a2d]" data-section="service-price-line">
+              <p className="mt-5 text-sm leading-6 text-em-body" data-section="service-price-line">
                 <span className="font-medium">
                   From {usd(startingVideo)} per video
                   {isRealEstate ? `, monthly plans from ${usd(startingPlan)}` : ""}.
                 </span>{" "}
                 <a
                   href="#service-pricing"
-                  className="inline-flex min-h-11 items-center font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4"
+                  className="inline-flex min-h-11 items-center font-medium text-em-accent-ink underline decoration-em-accent-bright underline-offset-4"
                 >
                   All starting prices
                 </a>
@@ -263,15 +316,15 @@ export function GeoServicePage({
             {publishedProof ? (
               <PublishedProjectProof proof={publishedProof} />
             ) : (
-              <aside className="rounded-lg border border-[#ddd4c8] bg-[#fbf6ef] p-6">
-                <MapPin className="size-8 text-[#e85d3e]" aria-hidden="true" />
+              <aside className="rounded-lg border border-em-line bg-em-card p-6">
+                <MapPin className="size-8 text-em-accent-bright" aria-hidden="true" />
                 <h2 className="mt-5 font-serif text-3xl">{content.proofTitle}</h2>
-                <p className="mt-4 text-sm leading-6 text-[#252a2d]">
+                <p className="mt-4 text-sm leading-6 text-em-body">
                   {content.proofText}
                 </p>
                 <Link
                   href={content.proofHref}
-                  className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]"
+                  className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-em-accent-ink underline decoration-em-accent-bright underline-offset-4 hover:text-em-accent-ink"
                 >
                   {content.proofLabel}
                   <ArrowRight className="size-4" aria-hidden="true" />
@@ -285,13 +338,13 @@ export function GeoServicePage({
       {content.decisionRail ? <ServiceDecisionRail content={content.decisionRail} /> : null}
       {content.proofRail ? <ServiceProofRail content={content.proofRail} /> : null}
 
-      <section className="scroll-mt-24 border-b border-[#ddd4c8] py-8" id="service-pricing" data-section="service-pricing">
+      <section className="scroll-mt-24 border-b border-em-line py-8" id="service-pricing" data-section="service-pricing">
         <Container size="xl">
           <div className="mx-auto max-w-4xl">
             <h2 className="font-serif text-2xl sm:text-3xl">
               {content.pricingQuestion}
             </h2>
-            <p className="mt-2 max-w-2xl text-sm leading-6 text-[#252a2d]">
+            <p className="mt-2 max-w-2xl text-sm leading-6 text-em-body">
               Starting prices for every package, read from the same figures
               published on the pricing page. Final cost is always a scoped
               quote.
@@ -311,58 +364,24 @@ export function GeoServicePage({
       {content.nearMe ? <NearMeAnswer content={content.nearMe} /> : null}
       <ClientReviews locale="en" compact />
       {content.venueLine ? (
-        <section className="border-b border-[#ddd4c8] bg-[#fbf6ef] py-6" data-section="service-venues">
+        <section className="border-b border-em-line bg-em-card py-6" data-section="service-venues">
           <Container size="xl">
-            <p className="mx-auto max-w-4xl text-sm leading-6 text-[#252a2d]">
-              <span className="font-semibold text-[#101214]">Where Esteban has filmed or edited for:</span>{" "}
+            <p className="mx-auto max-w-4xl text-sm leading-6 text-em-body">
+              <span className="font-semibold text-em-ink">Where Esteban has filmed or edited for:</span>{" "}
               {renderFormattedText(content.venueLine)}
             </p>
           </Container>
         </section>
       ) : null}
-      <OwnerFactAnswers path={content.path} />
-
-      <ServiceCraft
-        heading={content.craftHeading}
-        cards={content.craft}
-        sectionId={`${content.path.split("/").pop()}-craft`}
-      />
-      {content.depth && content.depth.length > 0 ? (
-        <section
-          className="border-b border-[#ddd4c8] py-12 sm:py-16 lg:py-20"
-          data-section="service-depth"
-        >
-          <Container size="xl">
-            <div className="mx-auto max-w-4xl space-y-10">
-              <div className="border-b border-[#ddd4c8] pb-6">
-                <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">
-                  Scope and technical criteria
-                </p>
-                <h2 className="mt-3 font-serif text-3xl sm:text-4xl">
-                  {content.depthHeading ?? `${content.serviceName}: questions to settle first.`}
-                </h2>
-              </div>
-              {content.depth.map((entry) => (
-                <article key={entry.question} className="space-y-4">
-                  <h3 className="font-serif text-2xl sm:text-3xl">{entry.question}</h3>
-                  <p className="text-base leading-8 text-[#252a2d]">{entry.body}</p>
-                </article>
-              ))}
-            </div>
-          </Container>
-        </section>
-      ) : null}
-
-      {showcase}
-
-      <ServiceFaqs heading={content.faqHeading} faqs={content.faqs} />
-      <ServiceRelated heading={content.relatedHeading} services={content.related} />
-      <NicheAnswers path={content.path} fact={content.description} />
-      <PriorityLinks path={content.path} locale="en" />
+      {foldDetail ? (
+        <KeepReading id="service-detail" className="em-fold" title="How it works, questions and related services" destinations="Scope, examples, comparisons, common questions and related services.">
+          {detail}
+        </KeepReading>
+      ) : detail}
       <ContactCta locale="en" />
       {/* The page ends on the human close: the quote rail renders last, so
           no answer block, directory or second contact pitch follows it. */}
-      <ServiceInquiryRail service={content.inquiry} />
+      <ServiceInquiryRail service={content.inquiry} narrow />
       <GeoServiceStickyCta content={content} />
     </main>
   );
@@ -371,12 +390,12 @@ export function GeoServicePage({
 
 function GeoServiceStickyCta({ content }: { content: GeoServicePageContent }) {
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 border-t border-[#ddd4c8] bg-[#f6f1ea]/95 px-3 py-2 backdrop-blur sm:hidden">
+    <div data-em-sticky-cta className="fixed bottom-0 left-0 right-0 z-40 border-t border-em-line bg-em-cream/95 px-3 py-2 backdrop-blur sm:hidden">
       <div className="mx-auto flex max-w-lg items-center justify-between gap-2">
         <Link
           href="/contact"
           data-cta={`geo_service_sticky_${content.path.split("/").pop()}`}
-          className="inline-flex min-h-11 flex-1 items-center justify-center rounded-full bg-[var(--em-accent-ink)] px-4 text-sm font-semibold text-white"
+          className="inline-flex min-h-11 flex-1 items-center justify-center rounded-full bg-em-accent-ink px-4 text-sm font-semibold text-white"
         >
           {content.primaryCta}
         </Link>

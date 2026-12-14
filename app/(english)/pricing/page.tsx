@@ -18,6 +18,7 @@ import { pageLastModified } from "@/lib/page-lastmod";
 import { absoluteUrl } from "@/lib/site";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { SubQuestions } from "@/components/sub-questions";
+import { KeepReading } from "@/components/keep-reading";
 import { AssistantsSection } from "@/components/assistants-section";
 
 const PATH = "/pricing";
@@ -74,7 +75,7 @@ export default function PricingPage() {
   };
 
   return (
-    <main className="bg-[#f6f1ea] text-[#101214]">
+    <main className="bg-em-cream text-em-ink">
       <script
         type="application/ld+json"
         suppressHydrationWarning
@@ -85,15 +86,15 @@ export default function PricingPage() {
 
       <section className="pt-12 pb-2 sm:pt-16">
         <Container size="xl">
-          <nav aria-label="Breadcrumbs" className="mb-8 text-sm text-[#5a6066]">
+          <nav aria-label="Breadcrumbs" className="mb-8 text-sm text-em-muted">
             <ol className="flex flex-wrap items-center gap-2">
               <li>
-                <Link href="/" className="hover:text-[#9f3c27]">
+                <Link href="/" className="hover:text-em-accent-ink">
                   Home
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
-              <li aria-current="page" className="text-[#252a2d]">
+              <li aria-current="page" className="text-em-body">
                 Pricing
               </li>
             </ol>
@@ -102,51 +103,57 @@ export default function PricingPage() {
           <h1 className="max-w-3xl text-balance font-serif em-display">
             What it costs to work together
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#40474d] sm:text-lg">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-em-body sm:text-lg">
             Editing one video starts {priceSentence("en", "arranque").toLowerCase()}, and a production day at
-            your business {priceSentence("en", "presencia-local").toLowerCase()}. Filming only, without editing, is {filmingPriceText("en")}. Every package below shows a starting price so you know the ballpark
-            before you write to me. The final number depends on how much video
-            you need, whether I film on location, and how fast you need it — so
-            you always get a written quote for your own project.
+            your business {priceSentence("en", "presencia-local").toLowerCase()}. Every project gets a written quote.
           </p>
-          <PageUpdated path={PATH} locale="en" className="mt-3 text-xs text-[#5a6066]" />
-          <p className="mt-3 max-w-2xl text-sm text-[#5a6066]">
-            Want a number for your specific project right now? Use the{" "}
-            <Link href="/calculator" className="underline hover:text-[#9f3c27]">
-              budget calculator
-            </Link>
-            , see{" "}
-            <Link href="/services" className="underline hover:text-[#9f3c27]">
-              every service
-            </Link>
-            , compare the{" "}
-            <Link href="/guides/reels-video-editing-prices-south-florida" className="underline hover:text-[#9f3c27]">
-              South Florida Reels editing price index
-            </Link>
-            , or review the{" "}
-            <Link
-              href="/services/white-label-video-editing-for-agencies"
-              className="underline hover:text-[#9f3c27]"
-            >
-              white-label editing terms for agencies
-            </Link>
-            .
-          </p>
+          <PageUpdated path={PATH} locale="en" className="mt-3 text-xs text-em-muted" />
         </Container>
       </section>
 
       <PackagesSection locale="en" />
-      <PricingAnswer locale="en" />
-      <SubQuestions page="pricing" locale="en" />
-      <FilmingAddOns locale="en" source="pricing_hub" />
-      <OfferPacks locale="en" source="pricing_hub" />
-      <CompetitorComparison locale="en" source="pricing_hub" />
-      <RetainerAddOns locale="en" focus="all" source="pricing_hub" />
-      <AssistantsSection locale="en" source="pricing_hub" />
+      {/* Everything below the packages folds behind one native <details>
+          (art direction 2026-12-13: the page was 31.5 phone screens). The
+          text stays in the served HTML, so crawlers and answer engines read
+          it exactly as before; collapsed is not removed. */}
+      <KeepReading id="pricing-detail" className="em-fold" title="Price details, comparisons and answers" destinations="Filming rates, add-ons, travel fees, how we compare and common questions.">
+        <Container size="xl">
+          <p className="max-w-2xl pt-6 text-base leading-relaxed text-em-body">Filming only, without editing, is {filmingPriceText("en")}. Every package shows a starting price so you know the ballpark before you write to me. The final number depends on how much video you need, whether I film on location, and how fast you need it.</p>
+            <p className="mt-3 max-w-2xl text-sm text-em-muted">
+              Want a number for your specific project right now? Use the{" "}
+              <Link href="/calculator" className="underline hover:text-em-accent-ink">
+                budget calculator
+              </Link>
+              , see{" "}
+              <Link href="/services" className="underline hover:text-em-accent-ink">
+                every service
+              </Link>
+              , compare the{" "}
+              <Link href="/guides/reels-video-editing-prices-south-florida" className="underline hover:text-em-accent-ink">
+                South Florida Reels editing price index
+              </Link>
+              , or review the{" "}
+              <Link
+                href="/services/white-label-video-editing-for-agencies"
+                className="underline hover:text-em-accent-ink"
+              >
+                white-label editing terms for agencies
+              </Link>
+              .
+            </p>
+        </Container>
+        <PricingAnswer locale="en" />
+        <SubQuestions page="pricing" locale="en" />
+        <FilmingAddOns locale="en" source="pricing_hub" />
+        <OfferPacks locale="en" source="pricing_hub" />
+        <TravelFeeTable locale="en" />
+        <CompetitorComparison locale="en" source="pricing_hub" />
+        <RetainerAddOns locale="en" focus="all" source="pricing_hub" />
+        <AssistantsSection locale="en" source="pricing_hub" />
+      </KeepReading>
       <ClientReviews locale="en" compact />
       <ContactCta locale="en" />
       <ClosingCredits locale="en" />
-    <TravelFeeTable locale="en" />
     </main>
   );
 }

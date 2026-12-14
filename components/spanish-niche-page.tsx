@@ -1602,8 +1602,8 @@ export function SpanishNichePage({
   const depthSections = page.sections?.filter((section) => section !== priceSection) ?? [];
   const sectionArticles = depthSections.map((section) => (
     <article key={section.heading} className="space-y-4">
-      <h3 className="font-serif text-2xl sm:text-3xl text-[#101214]">{section.heading}</h3>
-      <div className="space-y-4 text-base leading-8 text-[#252a2d]">
+      <h3 className="font-serif text-2xl sm:text-3xl text-em-ink">{section.heading}</h3>
+      <div className="space-y-4 text-base leading-8 text-em-body">
         {section.paragraphs.map((paragraph, index) => (
           <p key={index}>{renderFormattedText(paragraph)}</p>
         ))}
@@ -1617,7 +1617,7 @@ export function SpanishNichePage({
   ));
 
   return (
-    <main className="bg-[#f6f1ea] text-[#101214]">
+    <main className="bg-em-cream text-em-ink">
       <script
         type="application/ld+json"
         suppressHydrationWarning
@@ -1625,36 +1625,36 @@ export function SpanishNichePage({
           __html: JSON.stringify(withNicheService(`/es/${page.slug}`, jsonLd)),
         }}
       />
-      <section className="border-b border-[#ddd4c8] py-8 sm:py-16 lg:py-20">
+      <section className="border-b border-em-line py-8 sm:py-16 lg:py-20">
         <Container size="xl">
-          <nav aria-label="Migas de pan" className="em-crumbs mb-6 sm:mb-8 text-sm text-[#5a6066]">
+          <nav aria-label="Migas de pan" className="em-crumbs mb-6 sm:mb-8 text-sm text-em-muted">
             <ol className="flex flex-wrap items-center gap-2">
               <li>
-                <Link href="/es" className="hover:text-[#9f3c27]">
+                <Link href="/es" className="hover:text-em-accent-ink">
                   Inicio
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
               <li>
-                <Link href="/es/servicios" className="hover:text-[#9f3c27]">
+                <Link href="/es/servicios" className="hover:text-em-accent-ink">
                   Servicios
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
-              <li aria-current="page" className="text-[#252a2d]">
+              <li aria-current="page" className="text-em-body">
                 {page.title}
               </li>
             </ol>
           </nav>
           <div className="grid gap-10 lg:grid-cols-[1fr_.8fr] lg:items-center">
             <div>
-              <p className="text-xs font-medium uppercase text-[#5a6066]">
+              <p className="text-sm font-medium text-em-muted">
                 {page.eyebrow}
               </p>
               <h1 className="mt-3 sm:mt-4 max-w-4xl font-serif em-display">
                 {page.h1}
               </h1>
-              <p className="mt-4 sm:mt-6 max-w-2xl text-lg leading-7 sm:leading-8 text-[#252a2d]">
+              <p className="mt-4 sm:mt-6 max-w-2xl text-lg leading-7 sm:leading-8 text-em-body">
                 {renderFormattedText(page.lead)}
               </p>
               {/* NicheAnswers carries the visible date when the page has an entry;
@@ -1662,12 +1662,12 @@ export function SpanishNichePage({
                   /es/drone-real-estate-miami) the JSON-LD had a dateModified the
                   page never showed. */}
               {nicheEntry(`/es/${page.slug}`, page.description) ? null : (
-                <PageUpdated path={`/es/${page.slug}`} locale="es" className="mt-3 text-xs text-[#5a6066]" />
+                <PageUpdated path={`/es/${page.slug}`} locale="es" className="mt-3 text-xs text-em-muted" />
               )}
               {isPendingConfirmation ? (
                 <p
                   role="note"
-                  className="mt-6 max-w-2xl rounded-lg border border-[#c84a2c] bg-[#fbf6ef] p-4 text-sm leading-6 text-[#252a2d]"
+                  className="mt-6 max-w-2xl rounded-lg border border-em-accent bg-em-card p-4 text-sm leading-6 text-em-body"
                 >
                   <strong>Estado:</strong> esta es una ruta educativa heredada. No
                   presenta fotografía ni drone como servicios disponibles.
@@ -1677,7 +1677,7 @@ export function SpanishNichePage({
                 <Link
                   href={contactHref}
                   data-cta={`${inquiryService?.serviceId ?? "es_niche"}_contact`}
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[var(--em-accent-ink)] px-6 text-sm font-medium text-white hover:bg-[var(--em-accent-ink-hover)]"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-em-accent-ink px-6 text-sm font-medium text-white hover:bg-em-accent-ink-hover"
                 >
                   {isPendingConfirmation
                     ? "Consultar servicios confirmados"
@@ -1687,7 +1687,7 @@ export function SpanishNichePage({
                 <Link
                   href="/es/servicios"
                   data-cta={`${inquiryService?.serviceId ?? "es_niche"}_services`}
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#101214] px-6 text-sm font-medium hover:bg-[#101214] hover:text-[#f6f1ea]"
+                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-em-ink px-6 text-sm font-medium hover:bg-em-ink hover:text-em-cream"
                 >
                   Ver servicios
                 </Link>
@@ -1695,7 +1695,7 @@ export function SpanishNichePage({
                   <Link
                     href="/es/paquetes-de-boda"
                     data-cta="es_wedding_packages_hero"
-                    className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#101214] px-6 text-sm font-medium hover:bg-[#101214] hover:text-[#f6f1ea]"
+                    className="inline-flex min-h-12 items-center justify-center rounded-full border border-em-ink px-6 text-sm font-medium hover:bg-em-ink hover:text-em-cream"
                   >
                     Ver paquetes de boda
                   </Link>
@@ -1703,7 +1703,7 @@ export function SpanishNichePage({
                   <Link
                     href="/es/guias"
                     data-cta={`${inquiryService?.serviceId ?? "es_niche"}_guides`}
-                    className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#101214] px-6 text-sm font-medium hover:bg-[#101214] hover:text-[#f6f1ea]"
+                    className="inline-flex min-h-12 items-center justify-center rounded-full border border-em-ink px-6 text-sm font-medium hover:bg-em-ink hover:text-em-cream"
                   >
                     Ver guías de video
                   </Link>
@@ -1719,30 +1719,30 @@ export function SpanishNichePage({
             {page.heroMedia ? (
               <figure>
                 <Image src={page.heroMedia.src} alt={page.heroMedia.alt} width={1280} height={720} className="h-auto w-full rounded-xl" priority />
-                <figcaption className="mt-3 text-sm leading-6 text-[#5a6066]">{page.heroMedia.caption}</figcaption>
-                <p className="mt-4 text-sm leading-6 text-[#252a2d]">{renderFormattedText(page.projectFit)}</p>
+                <figcaption className="mt-3 text-sm leading-6 text-em-muted">{page.heroMedia.caption}</figcaption>
+                <p className="mt-4 text-sm leading-6 text-em-body">{renderFormattedText(page.projectFit)}</p>
               </figure>
             ) : (
             <Cartel as="aside" className="overflow-hidden p-6">
-              <Icon className="size-7 text-[#e85d3e]" aria-hidden="true" />
+              <Icon className="size-7 text-em-accent-bright" aria-hidden="true" />
               <h2 className="mt-5 font-serif text-3xl">
                 {isPendingConfirmation
                   ? "¿Qué explica esta página?"
                   : (page.fitQuestion ?? "¿Para qué proyecto encaja?")}
               </h2>
-              <p className="mt-4 text-sm leading-6 text-[#252a2d]">
+              <p className="mt-4 text-sm leading-6 text-em-body">
                 {renderFormattedText(page.projectFit)}
               </p>
-              <dl className="mt-6 grid gap-px overflow-hidden rounded-[4px] border border-[#ddd4c8] bg-[#ddd4c8]">
+              <dl className="mt-6 grid gap-px overflow-hidden rounded-[4px] border border-em-line bg-em-line">
                 <Figure
                   label={isPendingConfirmation ? "Tema" : "Servicio"}
                   value={page.keyword}
-                  className="bg-[#fbf6ef]"
+                  className="bg-em-card"
                 />
                 <Figure
                   label="Zona"
                   value={page.location}
-                  className="bg-[#fbf6ef]"
+                  className="bg-em-card"
                 />
               </dl>
             </Cartel>
@@ -1773,11 +1773,11 @@ export function SpanishNichePage({
       {hasArranqueWeekly ? <ArranqueWeeklySection locale="es" /> : null}
 
       {priceSection ? (
-        <section className="border-t border-[#ddd4c8] py-12 sm:py-16" id="precio" data-section="es_niche_price">
+        <section className="border-t border-em-line py-12 sm:py-16" id="precio" data-section="es_niche_price">
           <Container size="xl">
             <div className="mx-auto max-w-4xl space-y-4">
               <h2 className="font-serif text-3xl sm:text-4xl">{priceSection.heading}</h2>
-              <div className="space-y-4 text-base leading-8 text-[#252a2d]">
+              <div className="space-y-4 text-base leading-8 text-em-body">
                 {priceSection.paragraphs.map((paragraph, index) => (
                   <p key={index}>{renderFormattedText(paragraph)}</p>
                 ))}
@@ -1808,7 +1808,7 @@ export function SpanishNichePage({
       </section>
 
       {depthSections.length > 0 ? (
-        <section className="border-t border-[#ddd4c8] py-12 sm:py-16 lg:py-20">
+        <section className="border-t border-em-line py-12 sm:py-16 lg:py-20">
           <Container size="xl">
             <div className="mx-auto max-w-4xl space-y-12">
               {page.sectionsDisclosure ? (
@@ -1817,8 +1817,8 @@ export function SpanishNichePage({
                 </KeepReading>
               ) : (
                 <>
-              <div className="border-b border-[#ddd4c8] pb-6">
-                <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">
+              <div className="border-b border-em-line pb-6">
+                <p className="text-sm font-medium text-em-accent-ink">
                   Guía de alcance y criterios técnicos
                 </p>
                 <h2 className="mt-3 font-serif text-3xl sm:text-4xl">
@@ -1834,24 +1834,24 @@ export function SpanishNichePage({
       ) : null}
 
       {linkContext ? (
-        <section className="border-t border-[#ddd4c8] py-12 sm:py-16">
+        <section className="border-t border-em-line py-12 sm:py-16">
           <Container size="xl">
             <div className="grid gap-8 lg:grid-cols-[.72fr_1fr]">
               <div>
-                <p className="text-xs font-medium uppercase text-[#5a6066]">
+                <p className="text-sm font-medium text-em-muted">
                   Prueba publicada y contexto
                 </p>
                 <h2 className="mt-4 font-serif text-4xl leading-tight">
                   Revisa trabajo real antes de hablar del proyecto.
                 </h2>
-                <p className="mt-4 text-sm leading-6 text-[#252a2d]">
+                <p className="mt-4 text-sm leading-6 text-em-body">
                   {renderFormattedText(linkContext.note)}
                 </p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <Link
                     href={linkContext.areaHref}
                     data-cta={`${inquiryService?.serviceId ?? "es_niche"}_area`}
-                    className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#101214] px-5 text-sm font-medium hover:bg-[#101214] hover:text-[#f6f1ea]"
+                    className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-em-ink px-5 text-sm font-medium hover:bg-em-ink hover:text-em-cream"
                   >
                     {linkContext.areaLabel}
                     <ArrowRight className="size-4" aria-hidden="true" />
@@ -1859,7 +1859,7 @@ export function SpanishNichePage({
                   <Link
                     href={contactHref}
                     data-cta={`${inquiryService?.serviceId ?? "es_niche"}_contact`}
-                    className="inline-flex min-h-11 items-center justify-center rounded-full bg-[var(--em-accent-ink)] px-5 text-sm font-medium text-white hover:bg-[var(--em-accent-ink-hover)]"
+                    className="inline-flex min-h-11 items-center justify-center rounded-full bg-em-accent-ink px-5 text-sm font-medium text-white hover:bg-em-accent-ink-hover"
                   >
                     {isPendingConfirmation
                       ? "Consultar servicios confirmados"
@@ -1874,7 +1874,7 @@ export function SpanishNichePage({
                   approved still falls back to a text card rather than a media
                   card with an empty frame. */}
               <div
-                className="em-on-dark em-cartel rounded-[18px] bg-[#101214] p-5 sm:p-6"
+                className="em-on-dark em-cartel rounded-[18px] bg-em-ink p-5 sm:p-6"
                 data-em-reveal
                 data-rail-spotlight
               >
@@ -1904,9 +1904,9 @@ export function SpanishNichePage({
         />
       ) : null}
 
-      <section className="border-y border-[#ddd4c8] bg-[#101214] py-12 text-[#f6f1ea] sm:py-16">
+      <section className="border-y border-em-line bg-em-ink py-12 text-em-cream sm:py-16">
         <Container size="xl">
-          <p className="text-xs font-medium uppercase text-[#ffb49e]">
+          <p className="text-sm font-medium text-em-on-dark-accent">
             Servicios relacionados
           </p>
           <h2 className="mt-4 max-w-3xl font-serif text-4xl leading-tight">
@@ -1938,7 +1938,7 @@ export function SpanishNichePage({
         <Container size="xl">
           <div className="grid gap-8 lg:grid-cols-[.8fr_1fr]">
             <div>
-              <p className="text-xs font-medium uppercase text-[#5a6066]">
+              <p className="text-sm font-medium text-em-muted">
                 Preguntas frecuentes
               </p>
               <h2 className="mt-4 font-serif text-4xl leading-tight">
@@ -1959,7 +1959,7 @@ export function SpanishNichePage({
                     <h3 className="font-serif text-2xl">{faq.question}</h3>
                     <span aria-hidden="true" className="em-qa__pm" />
                   </summary>
-                  <p className="mt-3 text-sm leading-6 text-[#252a2d]">
+                  <p className="mt-3 text-sm leading-6 text-em-body">
                     {renderFormattedText(faq.answer)}
                   </p>
                 </Cartel>
@@ -1974,13 +1974,13 @@ export function SpanishNichePage({
           <Cartel className="p-6 sm:p-8">
             <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
               <div>
-                <p className="text-xs font-medium uppercase text-[#5a6066]">
+                <p className="text-sm font-medium text-em-muted">
                   Siguiente paso
                 </p>
                 <h2 className="mt-3 font-serif text-4xl">
                   Cuéntame qué quieres lograr.
                 </h2>
-                <p className="mt-3 max-w-2xl text-sm leading-6 text-[#252a2d]">
+                <p className="mt-3 max-w-2xl text-sm leading-6 text-em-body">
                   Envía la meta, la zona y el material que ya tienes por correo,
                   llamada o Instagram. Esteban te responde con un siguiente paso
                   concreto y una cotización por escrito antes de empezar.
@@ -1990,7 +1990,7 @@ export function SpanishNichePage({
                 <a
                   href={`mailto:${site.email}`}
                   data-cta={`${inquiryService?.serviceId ?? "es_niche"}_closing_email`}
-                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[var(--em-accent-ink)] px-5 text-sm font-medium text-white hover:bg-[var(--em-accent-ink-hover)]"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-em-accent-ink px-5 text-sm font-medium text-white hover:bg-em-accent-ink-hover"
                 >
                   <Mail className="size-4" aria-hidden="true" />
                   Email
@@ -1998,7 +1998,7 @@ export function SpanishNichePage({
                 <a
                   href={site.phone.href}
                   data-cta={`${inquiryService?.serviceId ?? "es_niche"}_closing_phone`}
-                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#101214] px-5 text-sm font-medium hover:bg-[#101214] hover:text-[#f6f1ea]"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-em-ink px-5 text-sm font-medium hover:bg-em-ink hover:text-em-cream"
                 >
                   <Phone className="size-4" aria-hidden="true" />
                   Llamar
@@ -2008,7 +2008,7 @@ export function SpanishNichePage({
                   data-cta={`${inquiryService?.serviceId ?? "es_niche"}_closing_instagram`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#101214] px-5 text-sm font-medium hover:bg-[#101214] hover:text-[#f6f1ea]"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-em-ink px-5 text-sm font-medium hover:bg-em-ink hover:text-em-cream"
                 >
                   <Send className="size-4" aria-hidden="true" />
                   Instagram

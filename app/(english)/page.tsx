@@ -88,13 +88,15 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <main className="em-home bg-[#f7f5f1] text-[#101214]">
+    <main className="em-home bg-em-paper text-em-ink">
       <SignalIntro locale="en" />
       <HeroVideo />
       <PortfolioTeaser locale="en" />
+      {/* Chooser right after the finished work (art direction 2026-12-13):
+          "Choose a package" in the hero used to land seven screens down. */}
+      <HomeProjectPath locale="en" />
       <HomeAiWork locale="en" />
       <HomeCaseStudies locale="en" />
-      <HomeProjectPath locale="en" />
       <PersonalCraftExperience locale="en" />
       {/* Proof and contact now sit TOGETHER right at the decision, not one
           compact mention above the chooser plus a full repeat three screens
@@ -102,7 +104,6 @@ export default function Home() {
           reviews are the convincing, so they belong where the choice is
           made, once. */}
       <ClientReviews locale="en" compact />
-      <CameraKitMethod locale="en" />
       {/* One contact moment, not two near-duplicates (owner, 2026-10-13,
           looking at the live page: "these 2 sections are basically the
           same"). ContactCta now carries HomeContactStrip's calm, guided
@@ -111,6 +112,9 @@ export default function Home() {
           native <details>. ClosingCredits below stays as the quiet closing
           tap. */}
       <ContactCta locale="en" />
+      {/* The gear bench follows the contact block, as one compact row on
+          phones (art direction 2026-12-13). */}
+      <CameraKitMethod locale="en" />
       <KeepReading id="more" className="em-fold" title="Package add-ons, answers and background" destinations="Optional services, common questions and more about Esteban.">
         {/* showGuide=false: the four packages and their prices already sit
             at the chooser's PriceSheet. This keeps the à la carte add-ons,

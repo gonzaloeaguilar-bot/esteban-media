@@ -319,7 +319,7 @@ export function PackagesSection({
             {copy.process.steps.map((step, i) => (
               <li key={step.title}>
                 <span className="em-pk-steps__n" aria-hidden="true">
-                  {String(i + 1).padStart(2, "0")}
+                  {locale === "es" ? `Paso ${i + 1}` : `Step ${i + 1}`}
                 </span>
                 <span className="em-pk-steps__title">{step.title}</span>
                 <span className="em-pk-steps__body">{step.body}</span>

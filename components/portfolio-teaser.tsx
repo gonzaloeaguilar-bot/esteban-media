@@ -85,7 +85,7 @@ export function PortfolioTeaser({ locale, source = "home_portfolio" }: Portfolio
 
   return (
     <section
-      className="border-y border-[#ddd4c8] bg-[#101214] py-10 text-[#f6f1ea] sm:py-14"
+      className="border-y border-em-line bg-em-ink py-10 text-em-cream sm:py-14"
       aria-labelledby={`selected-work-${locale}`}
     >
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -102,7 +102,7 @@ export function PortfolioTeaser({ locale, source = "home_portfolio" }: Portfolio
                   say three. It names what is actually in the strip. */}
               {isSpanish ? "Mira el trabajo terminado." : "See the finished work."}
             </h2>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-[#c9c1b8]">
+            <p className="mt-4 max-w-2xl text-base leading-7 text-em-cream/80">
               {isSpanish
                 ? `Primero, el Reel de The Great Reviewer. Después, ${REELS_IN_DISPLAY_ORDER.length} Reels inmobiliarios y más trabajo de contenido, eventos, edición, narrativa y animación. Desliza para verlo todo.`
                 : `First: The Great Reviewer reel. Then ${REELS_IN_DISPLAY_ORDER.length} property Reels and more content, events, editing, narrative and animation. Swipe to see all of it.`}
@@ -125,7 +125,7 @@ export function PortfolioTeaser({ locale, source = "home_portfolio" }: Portfolio
 
             next/image is preserved through the kit's `media` slot, which
             exists precisely so a consumer keeps its framework's optimised
-            image. Swapping to a bare <img> here would have traded LCP on the
+            image. Swapping to a bare img element here would have traded LCP on the
             most-visited page of the site for a tidier diff. */}
         <div className="em-on-dark em-cartel mt-8" data-em-reveal>
           <HomePortfolioRail

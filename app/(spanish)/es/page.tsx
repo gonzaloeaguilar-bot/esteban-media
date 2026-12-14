@@ -51,13 +51,15 @@ function NicheIndexItem({ page }: { page: (typeof nicheLinks)[number] }) {
 
 export default function SpanishHomePage() {
   return (
-    <main className="em-home bg-[#f7f5f1] text-[#101214]">
+    <main className="em-home bg-em-paper text-em-ink">
       <SignalIntro locale="es" />
       <HeroVideo locale="es" />
       <PortfolioTeaser locale="es" />
+      {/* Chooser right after the finished work (art direction 2026-12-13):
+          "Choose a package" in the hero used to land seven screens down. */}
+      <HomeProjectPath locale="es" />
       <HomeAiWork locale="es" />
       <HomeCaseStudies locale="es" />
-      <HomeProjectPath locale="es" />
       <PersonalCraftExperience locale="es" />
       {/* La prueba y el contacto van JUNTOS justo en la decisión, no una
           mención breve antes del selector y una repetición completa tres
@@ -65,7 +67,6 @@ export default function SpanishHomePage() {
           mitad del encargo — las reseñas son lo que convence, van donde se
           decide, una sola vez. */}
       <ClientReviews locale="es" compact />
-      <CameraKitMethod locale="es" />
       {/* Un solo momento de contacto, no dos casi idénticos (dueño,
           2026-10-13, viendo la página en vivo: "these 2 sections are
           basically the same"). ContactCta ahora lleva la forma calmada de
@@ -73,6 +74,9 @@ export default function SpanishHomePage() {
           directos) como el pedido visible, con el formulario más largo
           como profundidad voluntaria dentro de un <details> nativo. */}
       <ContactCta locale="es" />
+      {/* The gear bench follows the contact block, as one compact row on
+          phones (art direction 2026-12-13). */}
+      <CameraKitMethod locale="es" />
       <KeepReading
         id="mas"
         className="em-fold"
@@ -104,12 +108,12 @@ export default function SpanishHomePage() {
                     ? "/es/editor-de-video-miami"
                   : `/es/servicios#${service.id}`;
               return (
-                <Link key={service.id} href={href} className="min-h-11 inline-flex items-center text-[#6a625a] underline underline-offset-4 hover:text-[#a93e29]">
+                <Link key={service.id} href={href} className="min-h-11 inline-flex items-center text-em-muted underline underline-offset-4 hover:text-em-accent-ink">
                   {service.shortName}
                 </Link>
               );
             })}
-            <Link href="/es/editor-de-reels-fort-lauderdale" className="min-h-11 inline-flex items-center text-[#6a625a] underline underline-offset-4 hover:text-[#a93e29]">
+            <Link href="/es/editor-de-reels-fort-lauderdale" className="min-h-11 inline-flex items-center text-em-muted underline underline-offset-4 hover:text-em-accent-ink">
               Editor de video y Reels en Fort Lauderdale
             </Link>
           </nav>
@@ -118,7 +122,7 @@ export default function SpanishHomePage() {
 
       {/* Every niche page stays linked from the home — the internal-link graph
           does not change — but as a compact index, not 71 display cards. */}
-      <section className="bg-[#0b0c0d] py-12 text-[#f6f1ea] sm:py-16">
+      <section className="bg-[#0b0c0d] py-12 text-em-cream sm:py-16">
         <Container size="xl">
           <SectionIntro
             eyebrow="Servicios y ubicaciones"
@@ -185,7 +189,7 @@ function SectionIntro({
       </h2>
       <p
         className={`mt-4 text-base leading-7 ${
-          inverted ? "text-[#c9c1b8]" : "text-[#252a2d]"
+          inverted ? "text-em-cream/80" : "text-em-body"
         }`}
       >
         {lead}

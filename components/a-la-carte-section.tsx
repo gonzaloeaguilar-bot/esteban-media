@@ -43,7 +43,7 @@ export function ALaCarteSection({ locale }: { locale: Locale }) {
       <div className="em-carte-intro">
         <p className="em-pk-eyebrow em-eyebrow">{copy.eyebrow}</p>
         <h2 id="em-pk-carte-title" className="em-pk-title em-h2">{copy.title}</h2>
-        <p className="em-pk-lead">{copy.lead} {es ? "Toca una ilustración para saber qué enviarme." : "Tap an illustration to see what to send me."}</p>
+        <p className="em-pk-lead">{copy.lead} {es ? "Toca una imagen para saber qué enviarme." : "Tap an image to see what to send me."}</p>
       </div>
       <ul className="em-carte-grid" role="list">
         {copy.items.map(item => {
@@ -58,7 +58,7 @@ export function ALaCarteSection({ locale }: { locale: Locale }) {
           return <li key={item.id} className="em-carte-card" data-service={item.id} data-kind={scene.kind}>
             <h3 id={`carte-${item.id}-title`} className="sr-only">{item.title}</h3>
             <RailDisclosure source={`carte-${item.id}`} className="em-carte-disclosure" summary={<>
-              <span className="em-carte-art" aria-hidden="true">
+              <span className="em-carte-art" aria-hidden="true" data-photo={scene.photo ? "true" : undefined}>
                 <Image src={scene.image} alt="" width={1536} height={1024} sizes="(min-width: 1024px) 400px, (min-width: 600px) 50vw, 44vw" />
                 <span className="em-carte-effect"><i /><i /><i /></span>
               </span>
@@ -82,7 +82,7 @@ export function ALaCarteSection({ locale }: { locale: Locale }) {
           </li>;
         })}
       </ul>
-      <p className="em-carte-credit">{es ? "Ilustraciones conceptuales creadas con IA." : "Concept illustrations created with AI."}</p>
+      <p className="em-carte-credit">{es ? "Las fotos son de trabajos reales. Ilustraciones conceptuales creadas con IA." : "Photos are from real shoots. Concept illustrations created with AI."}</p>
     </Container>
     <noscript><style>{`@layer base{.em-carte .rail-disclosure__panel[hidden]{display:block!important}}.em-carte-hint{display:none!important}.em-carte .rail-disclosure__toggle{pointer-events:none;cursor:default}`}</style></noscript>
   </section>;

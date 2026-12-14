@@ -18,6 +18,9 @@ const content: GeoServicePageContent = {
   title: "Reel editor and short-form video editor in Fort Lauderdale for the clips you already have.",
   description:
     "Send existing clips and a clear goal; Esteban turns them into a focused Reel, TikTok, or Short with one message, legible captions, and one final action. The edit can stay remote, while a local shoot is scoped separately only when new footage is needed.",
+  // Two-sentence visible opening (art direction 2026-12-13); the full
+  // description still feeds metadata, schema and the answer sections.
+  lead: "Send your clips and a clear goal. Esteban turns them into a focused Reel, TikTok or Short with legible captions and one final action.",
   locationLabel: "Fort Lauderdale / South Florida / Remote",
   proofTitle: "A published example",
   proofText:
@@ -266,6 +269,7 @@ export default function ReelsEditorFortLauderdalePage() {
     <>
       <GeoServicePage
         content={content}
+        foldDetail
         showcase={
           <>
             <FoodCreatorChoice locale="en" sourcePage="fort-lauderdale-reels" />

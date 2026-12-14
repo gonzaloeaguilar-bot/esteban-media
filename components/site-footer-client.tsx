@@ -153,7 +153,7 @@ export function SiteFooterClient(props: FooterProps) {
   }));
 
   return (
-    <footer className="em-site-footer bg-[#101214] text-[#f6f1ea]">
+    <footer data-em-hides-sticky className="em-site-footer bg-[#101214] text-[#f6f1ea]">
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:px-8">
         <div>
           <p className="max-w-sm font-serif text-4xl leading-none">

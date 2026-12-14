@@ -112,7 +112,7 @@ export function HomeAiWork({ locale }: { locale: Locale }) {
   const c = copy[locale];
   return (
     <section
-      className="border-b border-[#ddd4c8] bg-[#f7f5f1] py-12 text-[#101214] sm:py-16"
+      className="border-b border-em-line bg-em-paper py-12 text-em-ink sm:py-16"
       aria-labelledby={c.id}
       data-section="home_ai_work"
     >
@@ -122,13 +122,13 @@ export function HomeAiWork({ locale }: { locale: Locale }) {
           <h2 id={c.id} className="mt-3 em-h2">
             {c.heading}
           </h2>
-          <p className="mt-4 text-base leading-7 text-[#4a4540]">{c.lead}</p>
+          <p className="mt-4 text-base leading-7 text-em-body">{c.lead}</p>
         </div>
 
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
           {c.cards.map((card) => (
             <Cartel key={card.id} as="article" interactive className="overflow-hidden">
-              <div className="relative aspect-video w-full bg-[#101214]">
+              <div className="relative aspect-video w-full bg-em-ink">
                 <Image
                   src={card.image}
                   alt={card.alt}
@@ -136,18 +136,18 @@ export function HomeAiWork({ locale }: { locale: Locale }) {
                   sizes="(min-width: 640px) 50vw, 100vw"
                   className="object-cover"
                 />
-                <span className="absolute left-3 top-3 rounded-full bg-[#101214]/85 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[#f6f1ea]">
+                <span className="absolute left-3 top-3 rounded-full bg-em-ink/85 px-3 py-1 text-xs font-semibold text-em-cream">
                   {card.tag}
                 </span>
               </div>
               <div className="p-5 sm:p-6">
                 <h3 className="font-serif text-xl leading-snug">{card.title}</h3>
-                <p className="mt-2 text-base leading-7 text-[#4a4540]">{card.line}</p>
+                <p className="mt-2 text-base leading-7 text-em-body">{card.line}</p>
                 <Link
                   href={card.href}
                   data-cta={`home_ai_work_${card.id}`}
                   data-section="home_ai_work"
-                  className="mt-4 inline-flex min-h-12 items-center gap-2 text-sm font-semibold text-[#101214] underline-offset-4 hover:underline after:absolute after:inset-0 after:content-[''] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e85d3e]"
+                  className="mt-4 inline-flex min-h-12 items-center gap-2 text-sm font-semibold text-em-ink underline-offset-4 hover:underline after:absolute after:inset-0 after:content-[''] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-em-accent-bright"
                 >
                   {card.cta}
                   <ArrowRight className="size-4" aria-hidden="true" />
@@ -157,7 +157,7 @@ export function HomeAiWork({ locale }: { locale: Locale }) {
           ))}
         </div>
 
-        <p className="mt-10 text-sm font-semibold uppercase tracking-wide text-[#6b645c]">{c.photosLabel}</p>
+        <p className="mt-10 text-sm font-semibold text-em-muted">{c.photosLabel}</p>
         <ul className="mt-3 grid gap-3 sm:grid-cols-2">
           {c.photos.map((item) => (
             <li key={item.id}>
@@ -165,11 +165,11 @@ export function HomeAiWork({ locale }: { locale: Locale }) {
                 href={item.href}
                 data-cta={`home_ai_work_${item.id}`}
                 data-section="home_ai_work"
-                className="flex min-h-12 items-center justify-between gap-4 rounded-[4px] border border-[#ddd4c8] bg-[#fbf6ef] px-5 py-4 transition-colors hover:border-[#e85d3e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e85d3e]"
+                className="flex min-h-12 items-center justify-between gap-4 rounded-[4px] border border-em-line bg-em-card px-5 py-4 transition-colors hover:border-em-accent-bright focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-em-accent-bright"
               >
                 <span>
                   <span className="block font-semibold">{item.title}</span>
-                  <span className="mt-1 block text-sm leading-6 text-[#4a4540]">{item.line}</span>
+                  <span className="mt-1 block text-sm leading-6 text-em-body">{item.line}</span>
                 </span>
                 <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
               </Link>

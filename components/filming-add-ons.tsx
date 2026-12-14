@@ -14,7 +14,7 @@ import { site } from "@/lib/site";
 export function FilmingAddOns({ locale, source }: { locale: "en" | "es"; source: string }) {
   const es = locale === "es";
   return (
-    <section className="bg-white py-10 text-[#101214] sm:py-14" data-section={`filming_add_ons_${source}`}>
+    <section className="bg-white py-10 text-em-ink sm:py-14" data-section={`filming_add_ons_${source}`}>
       <Container size="xl">
         <div className="max-w-3xl">
           <h2 className="font-serif text-3xl">
@@ -25,7 +25,7 @@ export function FilmingAddOns({ locale, source }: { locale: "en" | "es"; source:
               ? "La grabación de medio día o día completo incluye el material en bruto. Cada extra tiene precio publicado y se suma a la grabación de medio día o día completo, sin cotización aparte."
               : "Half-day and full-day filming includes the raw footage. Every add-on has a published price and stacks on a half-day or full-day shoot, with no separate quote."}
           </p>
-          <ul className="mt-6 divide-y divide-[#ddd4c8]">
+          <ul className="mt-6 divide-y divide-em-line">
             {ON_SITE_PRODUCTION_RATES.addOns.map((a) => (
               <li key={a.id} className="py-3">
                 <p className="flex flex-wrap items-baseline justify-between gap-x-4 font-medium">
@@ -36,7 +36,7 @@ export function FilmingAddOns({ locale, source }: { locale: "en" | "es"; source:
             ))}
           </ul>
           <a
-            className="mt-6 inline-flex min-h-11 items-center rounded-full bg-[var(--em-accent-ink)] px-5 py-3 text-white"
+            className="mt-6 inline-flex min-h-11 items-center rounded-full bg-em-accent-ink px-5 py-3 text-white"
             href={whatsappHref(site.phone.e164, es ? "Hola Esteban, quiero cotizar una grabación con extras." : "Hi Esteban, I'd like a quote for a shoot with add-ons.")}
             target="_blank"
             rel="noopener noreferrer"

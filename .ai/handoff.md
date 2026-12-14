@@ -1216,3 +1216,8 @@ Configuration-gated conversion-observability implementation is present locally, 
 - Updated existing surfaces only: homepage search/OG/X copy now leads with `Video Editor in Fort Lauderdale` and preserves the factual Spanish-first/intermediate-English boundary; server-rendered home closing links include the dedicated Fort Lauderdale Reels page; that page's title, service/schema name, service description, and answer label consistently name `Reels Editor in Fort Lauderdale`; sitewide entity description removes the unsupported "fast quote" wording.
 - Page ledger: `pnpm lastmod:update` updated `/` and `/services/reels-editor-fort-lauderdale` to 2026-11-29. Local verification: `pnpm test` (237 files / 4,117 tests), `pnpm typecheck`, `pnpm lint` (0 errors, 27 pre-existing warnings), `pnpm build`, `pnpm rail-adoption:check` (3 tests), `git diff --check`; generated raw HTML includes both revised title/description pairs.
 - Local-only branch: `feat/soflo-geo-ten-fixes-20261129`; no commit, PR, deployment, production check, or business outcome. Required next verifier: `cto-qa-lead` should review the exact diff and raw output; after authorized release, read canonical production HTML and compare the same GSC rows at T+28.
+
+## 2026-12-13 — unslop key pages (PR #1017)
+- Tokens em-* in globals.css (@theme); sentence-case labels; app bar hides with `data-em-sticky-cta`, under 500px height, and over the footer.
+- Pricing + reels FTL fold detail behind KeepReading / GeoServicePage `foldDetail`; comparison tables use `.em-stack-table` below 640px.
+- Next: fold /es/editor-de-reels-fort-lauderdale (31.5 screens). Vault: esteban-unslop-key-pages-2026-12-13.
