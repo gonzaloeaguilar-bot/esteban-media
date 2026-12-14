@@ -44,8 +44,8 @@
   "hash": "076c3ee0824a902b"
  },
  "/case-studies/dupont-ai-commercial": {
-  "date": "2026-11-27",
-  "hash": "790707f3d203e9f0"
+  "date": "2026-12-14",
+  "hash": "a81292ac0f0f613a"
  },
  "/case-studies/dupont-realty-international": {
   "date": "2026-10-24",
@@ -176,8 +176,8 @@
   "hash": "076c3ee0824a902b"
  },
  "/es/casos-de-estudio/dupont-ai-commercial": {
-  "date": "2026-11-27",
-  "hash": "790707f3d203e9f0"
+  "date": "2026-12-14",
+  "hash": "13cff93602c2132e"
  },
  "/es/casos-de-estudio/dupont-realty-international": {
   "date": "2026-10-24",
@@ -591,6 +591,10 @@
   "date": "2026-12-06",
   "hash": "56a4fd8297624830"
  },
+ "/es/guias/cuanto-cuesta-un-video-de-producto-con-ia": {
+  "date": "2026-12-14",
+  "hash": "5e77a67249064a24"
+ },
  "/es/guias/cuanto-cuesta-un-video-para-restaurante-miami": {
   "date": "2026-12-06",
   "hash": "e1a560e5b066162f"
@@ -876,8 +880,8 @@
   "hash": "87febc8be49aad91"
  },
  "/es/portafolio/great-reviewer-iphone-18": {
-  "date": "2026-10-24",
-  "hash": "3a2f6ec006b93280"
+  "date": "2026-12-14",
+  "hash": "a377e739bb3f7255"
  },
  "/es/portafolio/great-reviewer-website": {
   "date": "2026-10-24",
@@ -1391,6 +1395,10 @@
   "date": "2026-12-13",
   "hash": "b5a930c9f9171cb7"
  },
+ "/guides/how-much-does-an-ai-product-video-cost": {
+  "date": "2026-12-14",
+  "hash": "9747e36b2d948397"
+ },
  "/guides/how-much-does-product-photography-cost": {
   "date": "2026-10-07",
   "hash": "ef7697908d825358"
@@ -1648,8 +1656,8 @@
   "hash": "7c2110aa758f99bf"
  },
  "/portfolio/great-reviewer-iphone-18": {
-  "date": "2026-12-06",
-  "hash": "dd65da88ea45802e"
+  "date": "2026-12-14",
+  "hash": "036b1762cdabcfec"
  },
  "/portfolio/great-reviewer-website": {
   "date": "2026-10-24",

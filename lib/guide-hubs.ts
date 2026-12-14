@@ -15,7 +15,16 @@
 // publishes (FTC: a material connection is disclosed where viewers notice it).
 
 import type { GuidePair, GuideSection } from "@/lib/guides";
-import { ARRANQUE_WEEKLY_TERMS as T, PACKAGE_PRICES, PRICING_BANDS, SHORT_FORM, shortFormWeeklyText, usd } from "@/lib/pricing";
+import {
+  AI_COMMERCIAL,
+  AI_SERVICES,
+  ARRANQUE_WEEKLY_TERMS as T,
+  PACKAGE_PRICES,
+  PRICING_BANDS,
+  SHORT_FORM,
+  shortFormWeeklyText,
+  usd,
+} from "@/lib/pricing";
 
 function from(id: keyof typeof PACKAGE_PRICES): string {
   const price = PACKAGE_PRICES[id];
@@ -29,10 +38,22 @@ const [oneWeekly, twoWeekly] = SHORT_FORM.weekly;
 const local = from("presencia-local");
 const growth = from("crecimiento");
 
+// 2026-12-14 (buyer search replay 2026-12-13, row L3, LUMI): "how much do 3 AI product
+// videos cost for a product launch" got a price answer that named no provider; Google
+// cited cost guides from other sites. Every figure below is AI_COMMERCIAL / AI_SERVICES /
+// SHORT_FORM in lib/pricing.ts; no bundle total is published, so none is printed
+// (guide-citable-depth forbids derived figures).
+const aiFrom = usd(AI_COMMERCIAL.from);
+const aiLen = AI_COMMERCIAL.lengthSeconds;
+const aiVoice = usd(AI_SERVICES.voiceoverPerVideo);
+const aiBroll = usd(AI_SERVICES.bRollPerVideo);
+const aiAnim = usd(AI_SERVICES.animationFrom);
+
 export const GUIDE_HUB_IDS = [
   "food-account-start-guide",
   "short-form-editor-cost-guide",
   "influencer-start-guide",
+  "ai-product-video-cost-guide",
 ] as const;
 
 // "What should a business film on a phone for Reels?" deepens the existing
@@ -527,6 +548,135 @@ export const guideHubPairs: readonly GuidePair[] = [
         { question: "¿Necesito una cámara para empezar?", answer: "No. Un celular reciente grabando en vertical basta. La buena luz y el sonido claro importan más que la cámara." },
         { question: "¿Tengo que declarar un producto gratis?", answer: "Sí. La guía de la FTC trata un producto gratis como un pago: dilo con claridad en el video y en pantalla, no solo en el texto." },
         { question: "¿Cuánto cuesta la edición para un creador que empieza?", answer: `El Arranque de Esteban cuesta desde ${once} por video, o ${shortFormWeeklyText("es")} con un mínimo de ${T.minimumWeeks} semanas.` },
+      ],
+    },
+  },
+  {
+    id: "ai-product-video-cost-guide",
+    en: {
+      slug: "how-much-does-an-ai-product-video-cost",
+      metadataTitle: "AI Product Video Cost: 1, 3 or 5 Videos",
+      title: "How much does an AI product video cost?",
+      description: `AI product videos from Esteban Moreno Media start at ${aiFrom} each, ${aiLen} seconds, no footage needed. What 3 launch videos cost and when to film instead.`,
+      eyebrow: "AI video costs",
+      answer: `An AI product video from Esteban Moreno Media starts at ${aiFrom} per video for a ${aiLen} second commercial made entirely with AI, with no footage needed, and each video in a launch set of three starts at that same ${aiFrom}. If you already have footage of the product, editing it starts at ${once} per video, with AI voiceover (${aiVoice}) or AI b-roll (${aiBroll}) added per video.`,
+      proof: {
+        href: "/portfolio/great-reviewer-iphone-18",
+        title: "The Great Reviewer: iPhone 18 Pro Max content video",
+        description: "A published product content video edited from real footage, the alternative to an AI-made video. Nothing published confirms its price.",
+      },
+      heroProof: {
+        href: "/case-studies/dupont-ai-commercial",
+        title: "AI commercial for DuPont International Realty",
+        description: "An 18-second commercial Esteban made entirely with AI for a real estate brokerage. It is not a product video, and nothing published confirms what it cost.",
+      },
+      sections: [
+        {
+          heading: "How much does one AI product video cost?",
+          paragraphs: [
+            `With Esteban Moreno Media, one AI product video starts at ${aiFrom}. That is a ${aiLen} second commercial made entirely with AI from your brief, logo and offer, with AI visuals, motion graphics, captions and a voiceover, delivered vertical for Reels, TikTok and Shorts. No filming is needed, which is why brands use it before the product has been photographed or filmed. A person writes the hook and checks every claim and price before delivery. See the [AI commercial page](/services/ai-commercial-video-reels-miami) for how the work runs.`,
+          ],
+        },
+        {
+          heading: "How much do 3 AI product videos cost for a launch?",
+          paragraphs: [
+            `Each of the three AI product videos starts at the same ${aiFrom}; no bundle price or discount is published. The written quote sets the final figure once the scope is clear, for example whether each video sells a different product or tests a different hook for the same one.`,
+          ],
+          table: {
+            caption: "AI product video prices, Esteban Moreno Media",
+            headers: ["Option", "Starting price", "What it is"],
+            rows: [
+              ["AI product video", aiFrom, `${aiLen} seconds, made entirely with AI, per video`],
+              ["Edit of your own footage", once, "Per video, from footage you supply"],
+              ["AI voiceover on an edit", aiVoice, "Per video"],
+              ["AI b-roll on an edit", aiBroll, "Per video"],
+              ["Animation", aiAnim, "From, per project scope"],
+            ],
+          },
+        },
+        {
+          heading: "Is an AI product video or an edit of real product footage the better choice?",
+          paragraphs: [
+            "An AI product video sells a mood, a season or an offer. It is the wrong choice when the buyer needs to inspect the item: a product's label, texture and size should be filmed, not generated, because AI visuals can invent details. If the video has to show the real product, it is built from your footage or photos and checked against them.",
+            `Editing your own product footage starts at ${once} per video. AI add-ons on that edit are priced line by line: voiceover at ${aiVoice} per video, AI b-roll at ${aiBroll} per video and animation from ${aiAnim}. For still images of the product, see [AI product photography](/services/ai-product-photography-miami).`,
+          ],
+        },
+        {
+          heading: "What changes the price of an AI product video?",
+          paragraphs: [
+            "Four things move the quote: how many products are in scope, whether footage or photos of the product already exist, how far the AI work goes, and how many variations you need for testing ads. Rush work is priced by the same rules as every other edit, and a starting price does not confirm availability for your date.",
+            "AI use is named in the delivery note, and Meta, TikTok and YouTube ask the account that publishes realistic AI content to apply their AI label. Send the brief through [contact](/contact) and Esteban replies with a written quote before any work begins.",
+          ],
+        },
+      ],
+      faqs: [
+        { question: "How much does an AI product video cost?", answer: `From ${aiFrom} per ${aiLen} second video made entirely with AI, with no footage needed.` },
+        { question: "How much do 3 AI product videos cost?", answer: `Each starts at ${aiFrom}; no bundle price is published, so a written quote sets the total.` },
+        { question: "Can AI show my real product?", answer: "Only when it is checked against photos or footage of the product. When buyers need to see the real label, texture or size, film or photograph it." },
+        { question: "What does editing my own product footage cost?", answer: `From ${once} per video, with AI voiceover at ${aiVoice} or AI b-roll at ${aiBroll} per video if you want them.` },
+      ],
+    },
+    es: {
+      slug: "cuanto-cuesta-un-video-de-producto-con-ia",
+      metadataTitle: "Video de producto con IA: precio",
+      title: "¿Cuánto cuesta un video de producto con IA?",
+      description: `Videos de producto con IA de Esteban Moreno Media desde ${aiFrom} cada uno, ${aiLen} segundos, sin grabar. Cuánto cuestan 3 y cuándo conviene grabar.`,
+      eyebrow: "Precios de video con IA",
+      answer: `Un video de producto con IA de Esteban Moreno Media cuesta desde ${aiFrom} por video, un comercial de ${aiLen} segundos hecho completamente con IA y sin necesidad de material grabado, y cada video de un lanzamiento de tres parte del mismo ${aiFrom}. Si ya tienes material del producto, editarlo cuesta desde ${once} por video, y la locución con IA (${aiVoice}) o el b-roll con IA (${aiBroll}) se suman por video.`,
+      proof: {
+        href: "/es/portafolio/great-reviewer-iphone-18",
+        title: "The Great Reviewer: video de contenido del iPhone 18 Pro Max",
+        description: "Un video de contenido de producto publicado, editado con material real, la alternativa a un video hecho con IA. Nada publicado confirma su precio.",
+      },
+      heroProof: {
+        href: "/es/casos-de-estudio/dupont-ai-commercial",
+        title: "Comercial con IA para DuPont International Realty",
+        description: "Un comercial de 18 segundos que Esteban hizo completamente con IA para una inmobiliaria. No es un video de producto y nada publicado confirma cuánto costó.",
+      },
+      sections: [
+        {
+          heading: "¿Cuánto cuesta un video de producto con IA?",
+          paragraphs: [
+            `Con Esteban Moreno Media, un video de producto con IA cuesta desde ${aiFrom}. Es un comercial de ${aiLen} segundos hecho completamente con IA a partir de tu idea, tu logo y tu oferta, con visuales de IA, gráficos en movimiento, subtítulos y locución, entregado en vertical para Reels, TikTok y Shorts. No hace falta grabar, por eso las marcas lo usan antes de tener fotos o video del producto. Una persona escribe el gancho y revisa cada afirmación y cada precio antes de la entrega. La página de [reels comerciales con IA](/es/reels-comerciales-con-ia-miami) explica cómo se trabaja.`,
+          ],
+        },
+        {
+          heading: "¿Cuánto cuestan 3 videos de producto con IA para un lanzamiento?",
+          paragraphs: [
+            `Cada uno de los tres videos de producto con IA parte del mismo ${aiFrom}; no hay un precio ni un descuento por paquete publicado. La cotización por escrito fija la cifra final cuando el alcance está claro, por ejemplo si cada video vende un producto distinto o prueba un gancho distinto para el mismo.`,
+          ],
+          table: {
+            caption: "Precios de video de producto con IA, Esteban Moreno Media",
+            headers: ["Opción", "Precio inicial", "Qué es"],
+            rows: [
+              ["Video de producto con IA", aiFrom, `${aiLen} segundos, hecho completamente con IA, por video`],
+              ["Edición de tu propio material", once, "Por video, con el material que envías"],
+              ["Locución con IA en una edición", aiVoice, "Por video"],
+              ["B-roll con IA en una edición", aiBroll, "Por video"],
+              ["Animación", aiAnim, "Desde, según el alcance"],
+            ],
+          },
+        },
+        {
+          heading: "¿Conviene un video con IA o editar material real del producto?",
+          paragraphs: [
+            "Un video de producto con IA vende un ambiente, una temporada o una oferta. Es la opción equivocada cuando el comprador necesita inspeccionar el artículo: la etiqueta, la textura y la talla de un producto se graban, no se generan, porque los visuales de IA pueden inventar detalles. Si el video tiene que mostrar el producto real, se arma con tu material o tus fotos y se revisa contra ellos.",
+            `Editar tu propio material del producto cuesta desde ${once} por video. Los complementos de IA sobre esa edición se cotizan línea por línea: locución a ${aiVoice} por video, b-roll con IA a ${aiBroll} por video y animación desde ${aiAnim}. Para imágenes fijas del producto, mira la [fotografía de producto con IA](/es/fotografia-de-producto-con-ia-miami).`,
+          ],
+        },
+        {
+          heading: "¿Qué cambia el precio de un video de producto con IA?",
+          paragraphs: [
+            "Cuatro cosas mueven la cotización: cuántos productos entran en el alcance, si ya existen fotos o video del producto, hasta dónde llega el trabajo de IA y cuántas variaciones necesitas para probar anuncios. El trabajo urgente se cotiza con las mismas reglas que cualquier otra edición, y un precio inicial no confirma disponibilidad para tu fecha.",
+            "El uso de IA se indica en la nota de entrega, y Meta, TikTok y YouTube piden que la cuenta que publica contenido realista hecho con IA aplique su etiqueta de IA. Manda la idea por [contacto](/es/contacto) y Esteban responde con una cotización por escrito antes de empezar.",
+          ],
+        },
+      ],
+      faqs: [
+        { question: "¿Cuánto cuesta un video de producto con IA?", answer: `Desde ${aiFrom} por un video de ${aiLen} segundos hecho completamente con IA, sin necesidad de material grabado.` },
+        { question: "¿Cuánto cuestan 3 videos de producto con IA?", answer: `Cada uno parte de ${aiFrom}; no hay precio por paquete publicado, así que la cotización por escrito fija el total.` },
+        { question: "¿La IA puede mostrar mi producto real?", answer: "Solo si se revisa contra fotos o video del producto. Cuando el comprador necesita ver la etiqueta, la textura o la talla reales, se graba o se fotografía." },
+        { question: "¿Cuánto cuesta editar mi propio material del producto?", answer: `Desde ${once} por video, con locución con IA a ${aiVoice} o b-roll con IA a ${aiBroll} por video si los quieres.` },
       ],
     },
   },
