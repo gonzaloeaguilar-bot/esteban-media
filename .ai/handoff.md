@@ -1,3 +1,14 @@
+## 2026-12-14 — Art direction pass 3 fixes (branch feat/art-round-3, worktree ../esteban-media-art3)
+
+- Home chooser: "SEO, GEO and landing pages" now shows The Great Reviewer site UI (`/portfolio/great-reviewer-current-ui.png`), "Websites and ecommerce" shows the Front Line Auto site (`/portfolio/front-line-auto.jpg`); 8 cards, 8 distinct images (DOM probe).
+- Home + /es length: camera bench moved into the KeepReading fold; AI-edited photo list and the closing hub links folded into native `<details>` (text still in served HTML). 390 px: home 10,624 px = 12.59 screens, /es 10,757 = 12.75 (was 13.8).
+- "01/02/03" step counters removed from PersonalCraftExperience (live has them, build does not: `|01|` text check).
+- Reels FTL lead proof: ML Colombia (soft, edge-variance 154) -> Homeowners (sharp, 381), copy from messages/en.json (300 Bees supplied footage).
+- Short landscape (`orientation: landscape and max-height: 500px`): hero h1 35px, actions ordered before the lead via flex `order` (DOM order unchanged). Pricing/precios get a landscape-only "See the packages" jump link (no data-cta). First screen at 844x390 now holds a button on pricing, instant and reels.
+- Sentence case: ES hub labels, camera bench eyebrows, about-teaser labels, published-project/service-depth eyebrows, "Copy this".
+- Accents on tokens: Parties price -> cream; home contact WhatsApp -> accent-ink + white; instant toast/included checks -> accent-ink.
+- Not touched: hero video, REC viewfinder, Canon T5i card, second reviews block on reels.
+
 ## 2026-12-13 — AI content course waitlist pages (branch feat/curso-ia-10, PR #1016, not merged)
 
 - New pair: `/es/curso-de-contenido-con-ia` + `/ai-content-course` (hreflang). The owner asked for it in a voice note: a ~$10 course on making AI content for your own brand. **The course does not exist yet**, so the pages only take notify-me requests (WhatsApp prefill + email); no checkout, Course schema without offers.

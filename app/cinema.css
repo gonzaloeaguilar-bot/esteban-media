@@ -3177,11 +3177,13 @@ iframe.em-funnel__video { border: 0; }
   object-position: 50% 18% !important;
   image-rendering: pixelated;
 }
-.em-route-card .em-route-card__visual.em-route-card__visual--seo-landing > img { object-position: 50% 50% !important; }
-.em-route-card .em-route-card__visual.em-route-card__visual--web-commerce > img { object-position: 50% 50% !important; }
-/* The Caro site's name plaque sits mid-frame; a deeper fade keeps it from
-   printing through the card title. */
-.em-route-card .em-route-card__visual.em-route-card__visual--seo-landing::after {
+/* Pass 3 (2026-12-14): both cards are site UI now (The Great Reviewer,
+   Front Line Auto). Anchor the crop top-left so the logo, menu and headline
+   stay in frame; the copy sits on the bottom fade. */
+.em-route-card .em-route-card__visual.em-route-card__visual--seo-landing > img { object-position: 8% 0% !important; }
+.em-route-card .em-route-card__visual.em-route-card__visual--web-commerce > img { object-position: 18% 0% !important; }
+/* A deeper fade keeps the site's own text from printing through the card title. */
+.em-route-card .em-route-card__visual:is(.em-route-card__visual--seo-landing, .em-route-card__visual--web-commerce)::after {
   background: linear-gradient(180deg, rgba(9, 11, 12, 0) 20%, rgba(9, 11, 12, 0.7) 52%, rgba(9, 11, 12, 0.92) 100%) !important;
 }
 .em-camera-kit__method li { grid-template-columns: 1fr !important; }
@@ -3226,3 +3228,57 @@ iframe.em-funnel__video { border: 0; }
   }
   .em-camera-kit__card:not([open]) .em-camera-kit__card-body { align-content: start; }
 }
+
+/* ---- Art direction pass 3 (2026-12-14) ---------------------------------- */
+
+/* Defect B: in short landscape (a phone on its side, 844x390) the 60 px serif
+   H1 ran to three lines and pushed every action below the first screen on
+   pricing, instant and reels. Below 500 px of height the H1 is capped near
+   34 px, the hero padding tightens, and the primary actions move up to sit
+   right under the headline (visual order only: the DOM keeps headline,
+   answer, actions, so the answer-first sentence is still first in the HTML). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .em-hero-short-sec { padding-top: 14px !important; }
+  .em-hero-short-sec nav { margin-bottom: 8px !important; }
+  .em-hero-short-sec h1 {
+    font-size: clamp(28px, 4.2vw, 36px) !important;
+    line-height: 1.08 !important;
+    margin-top: 6px !important;
+  }
+  .em-hero-short-sec h1 + p { margin-top: 8px !important; }
+  .em-hero-short { display: flex; flex-direction: column; }
+  .em-hero-short > * { order: 3; }
+  .em-hero-short > :has(+ h1) { order: 0; }
+  .em-hero-short > h1 { order: 1; }
+  .em-hero-short > .em-hero-short__actions { order: 2; margin-top: 12px !important; margin-bottom: 6px; }
+  .em-hero-short-sec .em-hero-short__jump { display: inline-flex !important; margin-top: 10px; }
+}
+
+/* Defect C: tracked capitals left on the camera bench. Sentence case, like
+   every other eyebrow on the site. */
+.em-camera-kit__eyebrow { letter-spacing: 0.01em !important; font-size: 13px !important; }
+.em-camera-kit__unboxing small { text-transform: none !important; letter-spacing: 0.01em !important; font-size: 13px !important; }
+
+/* Extra accents (pass 3): the Parties card price was a gold #ffdf7d that is in
+   no brand token. Cream on the card's dark fade, like the other card copy. */
+.em-route-card__price-badge { color: var(--em-cream) !important; }
+
+/* Home closing hub links folded under one row (pass 3). */
+.em-close__fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 15px;
+  font-weight: 600;
+  border-bottom: 1px solid currentColor;
+  border-bottom-color: color-mix(in srgb, currentColor 22%, transparent);
+}
+.em-close__fold > summary::-webkit-details-marker { display: none; }
+.em-close__fold-mark { font-size: 20px; line-height: 1; transition: transform 200ms ease; }
+.em-close__fold[open] .em-close__fold-mark { transform: rotate(45deg); }
+.em-close__fold > p { margin-top: 14px; }
+@media (prefers-reduced-motion: reduce) { .em-close__fold-mark { transition: none; } }

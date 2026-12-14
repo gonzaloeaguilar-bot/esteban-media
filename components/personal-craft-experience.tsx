@@ -141,17 +141,11 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
               className="mt-7 divide-y divide-em-line border-y border-em-line"
               aria-label={c.eyebrow}
             >
-              {c.steps.map((step, index) => (
+              {c.steps.map((step) => (
                 <li
                   key={step.title}
                   className="flex items-start gap-4 py-4 sm:py-5"
                 >
-                  <span
-                    className="mt-0.5 shrink-0 font-mono text-xs font-bold text-em-accent-ink"
-                    aria-hidden="true"
-                  >
-                    0{index + 1}
-                  </span>
                   <div className="min-w-0 flex-1">
                     <h3 className="font-serif text-lg sm:text-xl font-semibold tracking-tight text-em-ink">
                       {step.title}

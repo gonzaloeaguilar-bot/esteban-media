@@ -100,8 +100,13 @@ for (const locale of ["en", "es"] as const) {
       // ChatGPT window, scrolling capture) over an empty black panel. Each now
       // carries one real image edge to edge, and the mock overlays are gone.
       expect(component).toContain('"ai-agents": "/illustrations/agent-squad-v1.png"');
-      expect(component).toContain('"seo-landing": "/portfolio/caro-sells-miami-current-ui.png"');
-      expect(component).toContain('"web-commerce": "/portfolio/dupont-realty-international-current-ui.png"');
+      // Pass 3 (2026-12-14, defect A): the Caro and DuPont captures showed a
+      // tower and a balcony, so both read as real estate. Site UI instead, and
+      // no image may repeat across the chooser.
+      expect(component).toContain('"seo-landing": "/portfolio/great-reviewer-current-ui.png"');
+      expect(component).toContain('"web-commerce": "/portfolio/front-line-auto.jpg"');
+      expect(component).not.toContain("caro-sells-miami-current-ui.png");
+      expect(component).not.toContain("dupont-realty-international-current-ui.png");
       expect(component).not.toContain('"ai-agents": "/portfolio/ai-lead-automation.jpg"');
       for (const gone of ["em-route-card__agent-office", "em-route-card__chat-workspace", "em-route-card__site-loop", "Message ChatGPT", "Get coached by Kris"]) {
         expect(component).not.toContain(gone);

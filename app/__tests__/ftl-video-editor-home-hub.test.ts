@@ -13,7 +13,9 @@ describe("Fort Lauderdale video editor intent routing from Spanish home closing 
     );
 
     expect(html).toContain('href="/es/produccion-de-video-fort-lauderdale"');
-    expect(html).toContain("editor de video Fort Lauderdale");
+    // 2026-12-14 (art direction pass 3): sentence-case label, same destination.
+    expect(html).toContain("Editor de video en Fort Lauderdale");
+    expect(html).not.toMatch(/>editor de|>video para|>video de/);
   });
 
   it("routes English home readers with existing clips to the dedicated Fort Lauderdale Reels owner", () => {
