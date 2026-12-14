@@ -7,7 +7,7 @@ import { RETAINER_TERMS, SOCIAL_RETAINERS, usd } from "@/lib/pricing";
 /**
  * The monthly content plan as the home page's one flagship offer.
  *
- * Owner ask (Gonzalo, 2026-12-14, "Draft the PR"), from the 2026-12-06 gap plan
+ * Owner ask (2026-12-14), from the 2026-12-06 gap plan
  * against a done-for-you short-form agency: lead with ONE offer (film once a
  * month, then edit, publish and review all month) instead of only a chooser of
  * many services, and say who it is for. Adapted, not copied: no view
