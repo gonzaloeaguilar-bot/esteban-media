@@ -19,6 +19,7 @@ import { ScriptAndOverlayKit } from "@/components/script-and-overlay-kit";
 import { VideoStrategyAssessment } from "@/components/video-strategy-assessment";
 import { FootageHandoffChecklist } from "@/components/footage-handoff-checklist";
 import { CaptionGuideOffer } from "@/components/caption-guide-offer";
+import { CaptionLineSplitter } from "@/components/caption-line-splitter";
 import { CaptionGuideNextStep } from "@/components/caption-guide-next-step";
 import { ToolLinks } from "@/components/tool-answer-page";
 import { TOOL_LINKS_BY_GUIDE_ID } from "@/lib/tool-answer-pages";
@@ -920,6 +921,12 @@ export function GuideDetailPage({ guide }: { guide: Guide }) {
             {guide.id === "caption-styles-reels-guide" && (
               <div className="my-10">
                 <CaptionTypographyPresets locale={locale} />
+              </div>
+            )}
+
+            {guide.id === "caption-styles-reels-guide" && (
+              <div className="my-10">
+                <CaptionLineSplitter locale={locale} />
               </div>
             )}
 
