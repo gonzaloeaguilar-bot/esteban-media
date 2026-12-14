@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import { Check, Copy, MessageCircle } from "lucide-react";
 
 import {
@@ -36,6 +37,9 @@ const COPY = {
     srtHint: "Add the video length to get an SRT file with rough timings to fine-tune in your editor.",
     ctaTitle: "Rather have Esteban caption it?",
     whatsapp: "Send it on WhatsApp",
+    reelsHref: "/services/reels-editor-fort-lauderdale",
+    reelsLabel: "Reels editor in Fort Lauderdale",
+    reelsLead: "Need the whole Reel edited, not only the captions? See the",
     // Static on purpose: the site script adds "(via X)" to the link once on load,
     // and a message that changed with every keystroke would drop that tag.
     message: "Hi Esteban, I split my script with your caption tool and I want you to subtitle the video.",
@@ -57,6 +61,9 @@ const COPY = {
     srtHint: "Agrega la duración del video para obtener un archivo SRT con tiempos aproximados que ajustas en tu editor.",
     ctaTitle: "¿Prefieres que Esteban lo subtitule?",
     whatsapp: "Enviarlo por WhatsApp",
+    reelsHref: "/es/editor-de-reels-fort-lauderdale",
+    reelsLabel: "editor de Reels en Fort Lauderdale",
+    reelsLead: "¿Necesitas editar el Reel completo, no solo los subtítulos? Mira el",
     message: "Hola Esteban, dividí mi guion con tu herramienta de subtítulos y quiero que subtitules el video.",
   },
 } as const;
@@ -200,6 +207,17 @@ export function CaptionLineSplitter({ locale }: { locale: Locale }) {
       <div className="mt-8 border-t border-[#ddd4c8] pt-6">
         <h3 className="font-serif text-2xl leading-tight text-[#101214]">{c.ctaTitle}</h3>
         <p className="mt-2 max-w-2xl font-medium leading-7 text-[#101214]">{captionGuidePriceLine(locale)}</p>
+        <p className="mt-2 max-w-2xl leading-7 text-[#3f4548]">
+          {c.reelsLead}{" "}
+          <Link
+            href={c.reelsHref}
+            data-cta="caption_splitter_reels_ftl"
+            className="font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[var(--em-accent-ink)]"
+          >
+            {c.reelsLabel}
+          </Link>
+          .
+        </p>
         <a
           href={whatsappHref(site.phone.e164, c.message)}
           target="_blank"

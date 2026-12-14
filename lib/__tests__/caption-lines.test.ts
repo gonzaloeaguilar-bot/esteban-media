@@ -66,3 +66,12 @@ describe("caption line splitter (free tool on the caption-styles guides)", () =>
     expect(readFileSync("components/guide-pages.tsx", "utf8")).toContain("<CaptionLineSplitter locale={locale} />");
   });
 });
+
+describe("caption tool links the Fort Lauderdale Reels pages", () => {
+  it("points EN to the English page and ES to the Spanish page", () => {
+    const en = renderToStaticMarkup(React.createElement(CaptionLineSplitter, { locale: "en" }));
+    const es = renderToStaticMarkup(React.createElement(CaptionLineSplitter, { locale: "es" }));
+    expect(en).toContain('href="/services/reels-editor-fort-lauderdale"');
+    expect(es).toContain('href="/es/editor-de-reels-fort-lauderdale"');
+  });
+});
