@@ -33,6 +33,11 @@ const HUBS: Record<Locale, { href: string; label: string }[]> = {
     { href: "/real-estate", label: "Real estate video and photos" },
     { href: "/services/drone-videography-fort-lauderdale", label: "Drone videography in Fort Lauderdale" },
     { href: "/services/quinceanera-and-small-business-video-hialeah", label: "Quinceañera and small-business video in Hialeah" },
+    // GEO/AEO plan (2026-12-14): Perplexity names Esteban first for social media
+    // management and AI-written answers cite the home page most, but Google AI Mode
+    // did not name him for these. The home linked neither page.
+    { href: "/services/social-media-management-fort-lauderdale-miami", label: "Social media management in Fort Lauderdale and Miami" },
+    { href: "/services/ai-commercial-video-reels-miami", label: "AI video ads in Miami" },
   ],
   // Art direction pass 3 (2026-12-14): these were raw lowercase search
   // phrases ("editor de reels Fort Lauderdale"); now sentence-case labels.
@@ -46,6 +51,11 @@ const HUBS: Record<Locale, { href: string; label: string }[]> = {
     { href: "/es/editor-de-reels-miami", label: "Editor de Reels en Miami" },
     { href: "/es/eventos", label: "Video para eventos en Florida" },
     { href: "/es/video-para-quinceaneras-y-negocios-hialeah", label: "Video de quinceañera en Hialeah" },
+    // Plan GEO y AEO (2026-12-14): Google IA no nombró a Esteban para redes sociales en
+    // español con precio ni para videos de bienes raíces en Miami en español.
+    { href: "/es/manejo-de-redes-sociales-fort-lauderdale-miami", label: "Manejo de redes sociales en Fort Lauderdale y Miami" },
+    { href: "/es/bienes-raices", label: "Videos para agentes de bienes raíces en español" },
+    { href: "/es/reels-comerciales-con-ia-miami", label: "Anuncios en video con IA en Miami" },
   ],
 };
 
