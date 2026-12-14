@@ -1,3 +1,11 @@
+## 2026-12-13 — AI content course waitlist pages (branch feat/curso-ia-10, PR #1016, not merged)
+
+- New pair: `/es/curso-de-contenido-con-ia` + `/ai-content-course` (hreflang). The owner asked for it in a voice note: a ~$10 course on making AI content for your own brand. **The course does not exist yet**, so the pages only take notify-me requests (WhatsApp prefill + email); no checkout, Course schema without offers.
+- Price: `COURSE_AI_CONTENT = { price: 10, status: "waitlist" }` + `courseLaunchPriceText()` in `lib/pricing.ts`. Copy and the demand note are in `lib/ai-content-course.ts`; renderer `components/ai-content-course-page.tsx` (+ `CourseTeaser` on the EN/ES AI commercial pages); loop `components/course-loop-video.tsx`; styles `app/ai-content-course.css` (Hallmark stamp, `.emc-*`).
+- GOTCHA: rail-kit `--rail-muted` defaults to white-on-dark; on cream the RailBenefits body text was invisible. Overridden inside `.emc-benefits`. The site's motion layer adds `rail-reveal` to sections, so full-page screenshots need a scroll pass first.
+- Sitemap 599 -> 601, freeze sha 3ab5a210..., demand entry (follow-up 2027-01-13). Guard: `app/__tests__/ai-content-course.test.ts`.
+- When the course goes on sale: flip `status`, add the real checkout, revisit schema (Offer) and the "Todavía no está disponible" copy. If it is dropped: noindex/301 both URLs.
+
 ## 2026-12-08 — Portuguese page removed; yacht party/charter split kept (branch fix/remove-pt-page)
 
 - Removed `/pt/guias/editor-de-video-freelance-vs-agencia-de-pos-producao`, `app/(portuguese)/layout.tsx`, its copy/renderer/test, the pt-BR hreflang alternates, the sitemap entry, the freeze approval (sitemap 597 -> 596) and the 2027-01-07 GSC follow-up. Reason: nobody at Esteban Moreno Media reads Portuguese, so the team cannot review it or answer Portuguese leads; the daily "Production SEO verify" also failed on `lang=pt-BR; expected en-US`. The site is English + Spanish only again.

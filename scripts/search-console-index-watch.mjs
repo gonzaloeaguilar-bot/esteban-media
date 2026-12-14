@@ -77,6 +77,9 @@ export const WATCH_URLS = [
   // New owner-requested same-night event content pair (2026-12-13); recheck 2027-01-13.
   "https://estebanmorenomedia.com/services/same-night-event-content",
   "https://estebanmorenomedia.com/es/contenido-instantaneo-para-eventos",
+  // Owner-requested AI content course waitlist pair (2026-12-13); recheck 2027-01-13.
+  "https://estebanmorenomedia.com/ai-content-course",
+  "https://estebanmorenomedia.com/es/curso-de-contenido-con-ia",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.

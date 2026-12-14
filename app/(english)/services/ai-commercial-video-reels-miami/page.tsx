@@ -17,6 +17,8 @@ import {
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
+import { CourseTeaser } from "@/components/ai-content-course-page";
+import { COURSE_TEASER } from "@/lib/ai-content-course";
 import { CaseStudyRail } from "@/components/case-study-rail";
 import { withNicheService } from "@/lib/niche-answers";
 import { AI_COMMERCIAL, aiCommercialPriceText, usd } from "@/lib/pricing";
@@ -183,6 +185,9 @@ export default function AiCommercialVideoReelsMiamiPage() {
           </div>
         </Container>
       </section>
+
+      {/* Waitlist teaser for the owner-requested AI content course (2026-12-13). */}
+      <CourseTeaser locale="en" teaser={COURSE_TEASER.en} />
 
       <ServiceFaqs
         heading="Common questions before you start."

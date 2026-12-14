@@ -1207,3 +1207,27 @@ export function instantEventTierPriceText(tier: InstantEventTierId, locale: "en"
   if (!INSTANT_EVENT_CONTENT.pricesConfirmed) return INSTANT_EVENT_PRICE_ON_REQUEST[locale];
   return usd(INSTANT_EVENT_CONTENT.tiers[tier].price);
 }
+
+/**
+ * AI content course ("Curso de contenido con IA"), owner-stated 2026-12-13 in
+ * Esteban's WhatsApp voice note, approved by the operator: a small, low-cost
+ * online course, about $10, teaching people to make AI content (AI models,
+ * visuals and videos) for their OWN brand: what can be done, real results, how
+ * to use them and the prompts. It will be promoted on Esteban's social channels
+ * for about 15 days.
+ *
+ * THE COURSE DOES NOT EXIST YET. `status: "waitlist"` means the pages are an
+ * early-access list: no checkout, no Offer with availability in schema, and the
+ * price is only ever shown as the launch price ("US$10 al lanzamiento").
+ * Flip `status` only when the course is actually on sale.
+ */
+export const COURSE_AI_CONTENT = {
+  price: 10,
+  status: "waitlist" as "waitlist" | "on-sale",
+} as const;
+
+/** "US$10 al lanzamiento" / "$10 at launch", read from COURSE_AI_CONTENT. */
+export function courseLaunchPriceText(locale: "en" | "es"): string {
+  const price = usd(COURSE_AI_CONTENT.price);
+  return locale === "es" ? `US${price} al lanzamiento` : `${price} at launch`;
+}
