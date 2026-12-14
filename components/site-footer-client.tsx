@@ -156,6 +156,9 @@ export function SiteFooterClient(props: FooterProps) {
 
   return (
     <footer data-em-hides-sticky className="em-site-footer bg-[#101214] text-[#f6f1ea]">
+      {/* Seasonal garland (lib/seasons.ts, app/seasons.css): hidden unless
+          <html data-season> is set; decoration only. */}
+      <span className="em-season-band em-season-band--footer" aria-hidden="true" />
       <div className="mx-auto grid w-full max-w-7xl gap-x-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:gap-y-10 lg:px-8">
         <div className="mb-8 lg:mb-0">
           <p className="max-w-sm font-serif text-4xl leading-none">

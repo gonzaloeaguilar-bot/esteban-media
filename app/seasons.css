@@ -345,3 +345,151 @@ html[data-season="thanksgiving"] .em-season-band {
 html[data-season="thanksgiving"] .em-season-badge::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 .8C14 3 14.6 9.6 8 15.2C1.4 9.6 2 3 8 .8Z' transform='rotate(-30 8 8)' fill='%23d9822b' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
 }
+
+/* ===================================================================== *
+ * More touches (2026-12-14): the phone shortcut bar's icons, a
+ * small mark before section eyebrows, and the garland along the top of the
+ * footer. All read the same calendar, so they change with every season.
+ * `--em-season-mark` is each season's small mark; Christmas swaps in a
+ * different one per shortcut (hat, gift bow, ornament, star, snowflake).
+ * ===================================================================== */
+
+html[data-season="christmas"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 .8L10 5.9H15.4L11 9.1L12.7 14.3L8 11.1L3.3 14.3L5 9.1L.6 5.9H6Z' fill='%23e0b12e' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+html[data-season="new-year"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 0L9.6 6.4L16 8L9.6 9.6L8 16L6.4 9.6L0 8L6.4 6.4Z' fill='%23e0b12e' stroke='%23fff' stroke-width='.7'/%3E%3C/svg%3E");
+}
+
+html[data-season="valentines"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 14.5C-1.5 8.6 1.2 0.5 8 4.8C14.8 0.5 17.5 8.6 8 14.5Z' fill='%23e0405e' stroke='%23fff' stroke-width='.9'/%3E%3C/svg%3E");
+}
+
+html[data-season="easter"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg fill='%23f4b6c2' stroke='%23fff' stroke-width='.7'%3E%3Ccircle cx='8' cy='3.6' r='3'/%3E%3Ccircle cx='12.2' cy='6.7' r='3'/%3E%3Ccircle cx='10.6' cy='11.6' r='3'/%3E%3Ccircle cx='5.4' cy='11.6' r='3'/%3E%3Ccircle cx='3.8' cy='6.7' r='3'/%3E%3C/g%3E%3Ccircle cx='8' cy='8' r='2.3' fill='%23f2c14e'/%3E%3C/svg%3E");
+}
+
+html[data-season="mothers-day"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg fill='%23f4b6c2' stroke='%23fff' stroke-width='.7'%3E%3Ccircle cx='8' cy='3.6' r='3'/%3E%3Ccircle cx='12.2' cy='6.7' r='3'/%3E%3Ccircle cx='10.6' cy='11.6' r='3'/%3E%3Ccircle cx='5.4' cy='11.6' r='3'/%3E%3Ccircle cx='3.8' cy='6.7' r='3'/%3E%3C/g%3E%3Ccircle cx='8' cy='8' r='2.3' fill='%23f2c14e'/%3E%3C/svg%3E");
+}
+
+html[data-season="fathers-day"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M6 .6H10L11 3.4L9.4 4.6L11.6 12.4L8 15.4L4.4 12.4L6.6 4.6L5 3.4Z' fill='%23c9a227' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+html[data-season="independence-day"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 .8L10 5.9H15.4L11 9.1L12.7 14.3L8 11.1L3.3 14.3L5 9.1L.6 5.9H6Z' fill='%23b22234' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+html[data-season="hispanic-heritage"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M2 1.5H14V11L8 15L2 11Z' fill='%23f2c14e' stroke='%23fff' stroke-width='.8'/%3E%3Ccircle cx='8' cy='6' r='1.6' fill='%23fff'/%3E%3C/svg%3E");
+}
+
+html[data-season="halloween"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cellipse cx='8' cy='9.6' rx='6.6' ry='5.4' fill='%23e8822a' stroke='%23fff' stroke-width='.8'/%3E%3Cpath d='M8 5V14.4M4.6 5.8Q3 9.6 4.6 13.6M11.4 5.8Q13 9.6 11.4 13.6' stroke='%23c46518' stroke-width='.7' fill='none'/%3E%3Crect x='7.2' y='1.4' width='1.6' height='3.4' rx='.6' fill='%235a4a2a'/%3E%3C/svg%3E");
+}
+
+html[data-season="thanksgiving"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 .8C14 3 14.6 9.6 8 15.2C1.4 9.6 2 3 8 .8Z' transform='rotate(-30 8 8)' fill='%23d9822b' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+/* Shortcut bar (phones): a small mark on the corner of each icon. The bar is
+   dark, so the marks carry a white edge. */
+html[data-season] .em-appnav .rail-bottomnav__icon::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  right: -9px;
+  width: 13px;
+  height: 13px;
+  pointer-events: none;
+  background: var(--em-season-mark) no-repeat center / contain;
+  transform-origin: 50% 0;
+}
+
+html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(1) .rail-bottomnav__icon::after {
+  top: -10px;
+  right: -7px;
+  width: 18px;
+  height: 16px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='21' viewBox='0 0 24 21'%3E%3Cpath d='M3 15.5C4.5 7.5 10.5 2 19 3.8C17.2 7 16.4 10.5 16.6 15.5Z' fill='%23d8402f'/%3E%3Crect x='1' y='14' width='17.5' height='5.2' rx='2.6' fill='%23fff' stroke='%23d9d2c6' stroke-width='.6'/%3E%3Ccircle cx='19.6' cy='4.4' r='2.9' fill='%23fff' stroke='%23d9d2c6' stroke-width='.6'/%3E%3C/svg%3E");
+  transform: rotate(14deg);
+}
+
+html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(2) .rail-bottomnav__icon::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cellipse cx='4.8' cy='7.4' rx='3.9' ry='2.7' transform='rotate(-22 4.8 7.4)' fill='%23d8402f' stroke='%23fff' stroke-width='.7'/%3E%3Cellipse cx='11.2' cy='7.4' rx='3.9' ry='2.7' transform='rotate(22 11.2 7.4)' fill='%23d8402f' stroke='%23fff' stroke-width='.7'/%3E%3Cpath d='M7 9L5 14.6M9 9L11 14.6' stroke='%23d8402f' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='8.2' r='1.9' fill='%23b33223' stroke='%23fff' stroke-width='.6'/%3E%3C/svg%3E");
+}
+
+html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(3) .rail-bottomnav__icon::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect x='6.4' y='1.2' width='3.2' height='2.6' rx='.6' fill='%23e0b12e'/%3E%3Ccircle cx='8' cy='9.6' r='5.6' fill='%23d8402f' stroke='%23fff' stroke-width='.8'/%3E%3Ccircle cx='5.9' cy='7.6' r='1.3' fill='%23fff' fill-opacity='.55'/%3E%3C/svg%3E");
+}
+
+html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(5) .rail-bottomnav__icon::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg stroke='%23fff' stroke-width='1.3' stroke-linecap='round' fill='none'%3E%3Cpath d='M8 1V15M2 4.5L14 11.5M2 11.5L14 4.5'/%3E%3Cpath d='M6.3 2.6L8 4L9.7 2.6M6.3 13.4L8 12L9.7 13.4'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Section eyebrows ("First, the work", "Find your starting point", the
+   review band, the service-page heroes and the guide labels): one small mark before the
+   words, inline, so nothing overlaps. */
+html[data-season] :is(.em-eyebrow, .rail-eyebrow, .rail__eyebrow, .em-season-eyebrow)::before {
+  content: "";
+  display: inline-block;
+  width: 0.95em;
+  height: 0.95em;
+  margin-inline-end: 0.45em;
+  vertical-align: -0.12em;
+  background: var(--em-season-mark) no-repeat center / contain;
+}
+
+/* The garland along the top of the footer: the header's band, on every page. */
+html[data-season] .em-site-footer {
+  position: relative;
+}
+
+html[data-season] .em-season-band.em-season-band--footer {
+  top: 0;
+}
+
+@media (forced-colors: active), print {
+  html[data-season] .em-appnav .rail-bottomnav__icon::after,
+  html[data-season] :is(.em-eyebrow, .rail-eyebrow, .rail__eyebrow, .em-season-eyebrow)::before {
+    display: none;
+  }
+}
+
+/* Small movement, only with motion allowed: the shortcut marks sway like a
+   hanging ornament and the eyebrow mark breathes. */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-season] .em-appnav .rail-bottomnav__icon::after {
+    animation: em-season-sway 3.2s ease-in-out infinite alternate;
+  }
+
+  html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(1) .rail-bottomnav__icon::after {
+    animation: none;
+  }
+
+  html[data-season] :is(.em-eyebrow, .rail-eyebrow, .rail__eyebrow, .em-season-eyebrow)::before {
+    animation: em-season-breathe 2.6s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes em-season-sway {
+  from {
+    transform: rotate(-9deg);
+  }
+  to {
+    transform: rotate(9deg);
+  }
+}
+
+@keyframes em-season-breathe {
+  from {
+    opacity: 0.55;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}

@@ -293,7 +293,7 @@ function QueryInsights({ locale }: { locale: GuideLocale }) {
   return (
     <section className="border-b border-[#ddd4c8] bg-[#fbf6ef] py-12 sm:py-16">
       <Container size="xl">
-        <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">
+        <p className="em-season-eyebrow text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">
           {copy.eyebrow}
         </p>
         <div className="mt-3 grid gap-5 lg:grid-cols-[0.78fr_1.22fr] lg:items-end">
@@ -358,7 +358,7 @@ function QuoteIntentQuestions({ locale }: { locale: GuideLocale }) {
   return (
     <section className="border-b border-[#ddd4c8] py-12 sm:py-16" data-section="quote-intent-questions">
       <Container size="xl">
-        <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">
+        <p className="em-season-eyebrow text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">
           {copy.eyebrow}
         </p>
         <div className="mt-3 grid gap-5 lg:grid-cols-[0.72fr_1.28fr] lg:items-start">

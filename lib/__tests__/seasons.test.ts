@@ -139,7 +139,7 @@ describe("season styles", () => {
       .filter((sel) => sel && !/^(from|to)$/.test(sel) && !/^(media|keyframes)/.test(sel));
     for (const sel of selectors) {
       if (sel === ".em-season-band" || sel === ".em-season-snow") continue; // hidden defaults
-      for (const part of sel.split(",")) {
+      for (const part of sel.split(/,(?![^(]*\))/)) {
         expect(part.trim()).toMatch(/^html\[data-season/);
       }
     }
@@ -182,6 +182,16 @@ describe("season styles", () => {
     expect(snow).toBeLessThan(hero.indexOf('className="em-cine__credit"'));
     const shown = [...css.matchAll(/html\[data-season="([a-z-]+)"\] \.em-season-snow \{/g)].map((m) => m[1]);
     expect(shown.join()).toBe("christmas");
+  });
+
+  it("gives every season a small mark for the shortcut bar and eyebrows", () => {
+    for (const id of SEASON_IDS) {
+      expect(css).toContain(`html[data-season="${id}"] {\n  --em-season-mark: url("data:image/svg+xml,`);
+    }
+    expect(css).toContain("html[data-season] .em-appnav .rail-bottomnav__icon::after {");
+    expect(css).toContain("html[data-season] :is(.em-eyebrow, .rail-eyebrow, .rail__eyebrow, .em-season-eyebrow)::before {");
+    const footer = readFileSync(join(process.cwd(), "components/site-footer-client.tsx"), "utf8");
+    expect(footer).toContain('className="em-season-band em-season-band--footer" aria-hidden="true"');
   });
 
   it("loads no image files", () => {

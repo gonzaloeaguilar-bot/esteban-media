@@ -5,6 +5,10 @@
 - Tool: budget calculator already exists (/calculator, /es/calculadora), so `components/caption-line-splitter.tsx` + `lib/caption-lines.ts` on the caption-styles guide pair (no new URL): two-line captions, 24/32/42 chars, optional timing + SRT copy, subtitling price, WhatsApp (static text so the via tag survives), link to the FTL Reels page.
 - Reels FTL: answer-first leads with price (ES lead keeps the phrases pinned by one-owner-per-query and es-us-spanish-money-pages tests), turnaround FAQ, Homeowners proof on ES.
 - page-lastmod updated with node + scripts/page-lastmod.mjs. `pnpm text-parity` baseline is stale against main (hundreds of unrelated diffs); not refreshed here. prospect-auditor-verifier test fetches a live third-party site and fails behind the cloud proxy.
+## 2026-12-14 — Seasonal touches round 2 (branch feat/seasonal-touches-2, draft PR, not merged)
+
+- Gonzalo's ask: seasonal versions of the phone shortcut-bar icons, more small details/animations on the home and most-visited pages, all date-driven.
+- `--em-season-mark` per season in `app/seasons.css`; shortcut bar (`.em-appnav .rail-bottomnav__icon::after`) gets a corner mark (Christmas: hat on Home, bow on Packages, ornament on Search, star on Work, snowflake on Talk); eyebrows (`.em-eyebrow`, `.rail-eyebrow`, `.rail__eyebrow`, new hook `.em-season-eyebrow` on the geo-service hero eyebrow and two guide eyebrows) get an inline mark; the header band is repeated along the top of the footer (`.em-season-band--footer`). Marks sway / breathe only under `prefers-reduced-motion: no-preference`.
 
 ## 2026-12-14 — Seasonal touches, whole year (branch feat/seasonal-touches, draft PR, not merged)
 
