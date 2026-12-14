@@ -5,6 +5,7 @@ import {
   CARE_AND_PRODUCTION_PLANS,
   CELEBRATION_FILM_BUNDLES,
   SHORT_FORM,
+  SOCIAL_RETAINERS,
   TURNKEY_PRODUCTION_BUNDLES,
   YACHT_PRODUCTION,
   chatbotPriceText,
@@ -3409,6 +3410,14 @@ export const MORTGAGE_BROKER_DEPTH: NicheWave8Depth = {
   ],
   faqHeading: "Questions before a loan officer sends footage.",
   faqs: [
+    // 2026-12-13 buyer search replay: "social media management for mortgage broker
+    // Weston FL", "bilingual social media manager for loan officer South Florida"
+    // and "who makes Just Funded posts" named Esteban in 0 of 5 AI answers. Answer
+    // first, prices from SOCIAL_RETAINERS in lib/pricing.ts.
+    {
+      question: "Who manages social media for mortgage brokers and loan officers in Weston, Broward and Miami?",
+      answer: `Esteban Moreno Media, based in Fort Lauderdale, manages bilingual social media for mortgage brokers and loan officers in Weston, the rest of Broward and Miami-Dade, from ${usd(SOCIAL_RETAINERS.youFilm.usd)} a month if you film on your phone or from ${usd(SOCIAL_RETAINERS.weFilm.usd)} a month if Esteban films one session a month. Each month covers ${SOCIAL_RETAINERS.youFilm.postsPerMonth.replace("-", " to ")} posts on ${SOCIAL_RETAINERS.youFilm.platforms} platforms, such as Just Funded and Just Closed posts, loan officer spotlights and short educational Reels, in Spanish, English or both, planned, edited and published for you. The NMLS number and every disclosure come from you and your compliance team. Plan details are on the [social media management](/services/social-media-management-fort-lauderdale-miami) page.`,
+    },
     // 2026-12-12: a Weston mortgage brokerage asked info@ for these by name.
     {
       question: "Do you make Just Funded and Just Closed posts for mortgage brokers?",

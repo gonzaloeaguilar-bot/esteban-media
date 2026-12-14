@@ -102,6 +102,11 @@ const content: GeoServicePageContent = {
       answer: `With Esteban Moreno Media, from ${YOU_FILM} a month if you film on your phone, or from ${WE_FILM} a month if Esteban films one session a month. Both include ${POSTS} posts a month on ${PLATFORMS} platforms.`,
     },
     {
+      // 2026-12-13 buyer search replay: mortgage social media searches named Esteban in 0 of 5 AI answers.
+      question: "Do you manage social media for mortgage brokers and loan officers in Weston and Broward?",
+      answer: `Yes, on the same two plans: from ${YOU_FILM} a month if you film on your phone, or from ${WE_FILM} a month if Esteban films one session a month in Broward or Miami-Dade. The ${POSTS} posts a month can include branded Just Funded and Just Closed posts, loan officer spotlights and short educational Reels, in Spanish, English or both. Your NMLS number and every disclosure are supplied and approved by you and your compliance team, borrower names and photos are used only with written permission, and rates or loan terms stay off posts unless compliance approves them. More for loan officers on the [mortgage broker video](/services/mortgage-broker-video-marketing-miami) page.`,
+    },
+    {
       question: "Do you film at my business in Miami?",
       answer: `Yes, on the plan from ${WE_FILM} a month: one session a month, up to ${SESSION_HOURS} hours and up to 2 locations in Broward or Miami-Dade.`,
     },

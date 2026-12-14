@@ -239,10 +239,13 @@ export const EVENT_INTERVIEW_FAQS = [
 export const AI_COMMERCIAL_REELS_FAQS = [
   // 2026-12-12: a national property restoration brand asked info@ for this exact
   // format (AI educational Reels with cross-sections), as a paid trial.
+  // 2026-12-13 buyer search replay: "AI 3D animated educational reels for water damage
+  // restoration company", "agency that makes AI generated educational videos for home
+  // services brand Florida" and the franchise wording did not name Esteban, so this
+  // answer now leads with who, where and the price (AI_COMMERCIAL in lib/pricing.ts).
   {
-    question: "Can you make AI educational Reels that show what happens inside a wall or floor?",
-    answer:
-      "Yes. You send the concept, brand assets and technical notes, for example how water travels after a basement floods or where mold grows behind drywall. The Reel uses AI-generated cutaways and cross-sections, motion graphics, captions and a voiceover to explain one idea at a time. AI visuals can invent details, so the visuals are checked against your technical guidance before delivery, and the Reel is published with the platform's AI label.",
+    question: "Who makes AI educational Reels for restoration and home services companies in South Florida?",
+    answer: `Esteban Moreno Media, based in Fort Lauderdale, makes AI educational Reels for restoration, water damage, mold, roofing and other home services companies, from ${aiCommercialFrom} per video, with no filming needed. You send the concept, brand assets and technical notes, for example how water travels after a pipe bursts or where mold grows behind drywall. The Reel uses AI-generated cutaways and cross-sections, motion graphics, captions and a voiceover to explain one idea at a time. AI visuals can invent details, so they are checked against your technical guidance before delivery, and the Reel is published with the platform's AI label.`,
   },
   {
     question: "How does Esteban Moreno Media disclose the use of AI in commercial Reels?",
