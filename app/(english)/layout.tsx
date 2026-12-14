@@ -5,6 +5,7 @@ import "../globals.css";
 import "../../vendor/web-kit/brand-moment/moment.css";
 import "../../vendor/web-kit/reading-path/reading-path.css";
 import "../cinema.css";
+import "../seasons.css";
 
 export const metadata = englishRootMetadata;
 

@@ -77,6 +77,11 @@ export function HeroVideo({ locale = "en" }: HeroVideoProps) {
               <source src="/about/esteban-on-set.mp4" type="video/mp4" />
             </video>
 
+            {/* Seasonal snowfall (app/seasons.css): hidden unless
+                <html data-season="christmas"> and motion is allowed. Sits
+                over the footage, under the HUD and the credit. */}
+            <span className="em-season-snow" aria-hidden="true" />
+
             <div className="em-cine__hud" aria-hidden="true">
               <span className="em-cine__corner em-cine__corner--tl" />
               <span className="em-cine__corner em-cine__corner--tr" />

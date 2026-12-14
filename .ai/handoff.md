@@ -1,3 +1,11 @@
+## 2026-12-14 — Seasonal touches, whole year (branch feat/seasonal-touches, draft PR, not merged)
+
+- Owner ask (Gonzalo): small holiday details like Amazon's, all year. Calendar + resolver in `lib/seasons.ts` (10 seasons, first match wins); inline boot `SEASON_BOOT_SCRIPT` in `components/site-chrome.tsx` sets `<html data-season>` from today's date in America/New_York before the header paints. Styles in `app/seasons.css` (imported by both root layouts): a band hanging under the header (`.em-season-band`, absolute, top:100%, takes no space) + a mark on the "e" chip (`.em-season-badge::after`) + chip colour and header border (Christmas keeps the brand-red chip, gold border: the no-green brand test). Inline SVG data URIs only, no images or libraries; Christmas lights twinkle only under `prefers-reduced-motion: no-preference`; hidden in forced-colors and print.
+- Christmas also adds a light snowfall over the home hero footage (`.em-season-snow` in components/hero-video.tsx, z 1: over footage, under HUD and credit; two transform-only tiled layers; only under `prefers-reduced-motion: no-preference`). Added on Gonzalo's ask "Pon una ligera nieve en el Hero".
+- No copy, price, schema or layout change; no lastmod. Preview any season: `?season=<id>` (kept per tab), `?season=off`, `?season=auto`.
+- Guard: `lib/__tests__/seasons.test.ts` (dates incl. Easter/nth-Sunday rules, Miami timezone, preview param, every selector scoped to `html[data-season`, chip contrast >= 4.5 with white).
+- Obsidian notes not updated from the cloud session (no access).
+
 ## 2026-12-14 — Art direction pass 4 fixes (branch feat/art-round-4, worktree ../esteban-media-art4)
 
 - Home + /es "How it works" fold (hero caption, not the video): circled 01/02/03 removed (`em-cine-caption__step-number` gone from TSX + CSS; test pinned to its absence).
