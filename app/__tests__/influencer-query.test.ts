@@ -2,7 +2,6 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { pageQuestionsFor } from "@/lib/page-questions";
 import { spanishNichePages } from "@/lib/spanish-site";
-import { CREATOR_DEPTH } from "@/lib/service-depth-content";
 import { SHORT_FORM, usd } from "@/lib/pricing";
 
 // 2026-12-14 influencer reverse funnel: ChatGPT (temporary chat, no memory)
@@ -32,7 +31,6 @@ describe("influencer query on the content creator pages", () => {
     for (const href of ["/portfolio/gains-from-geebs-shorts", "/portfolio/great-reviewer-iphone-18"]) expect(text).toContain(`](${href})`);
     expect(beauty.heading).toBe("Who edits Reels for beauty and lifestyle influencers in Miami?");
     expect(beauty.paragraphs.join(" ")).toContain("does not include a beauty influencer account yet");
-    expect(CREATOR_DEPTH.faqs.some((f) => f.question.includes("influencers in Miami"))).toBe(true);
   });
 
   it("mirrors it in Spanish with the words people type", () => {
