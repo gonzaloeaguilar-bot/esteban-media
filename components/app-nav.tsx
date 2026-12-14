@@ -91,10 +91,19 @@ export function AppNav() {
   // the geo service and guide pages): on reels FTL the strip sat on top of
   // the footer links (art direction pass 2, 2026-12-13). Any pixel of a
   // contact block or the footer in view hides it.
+  //
+  // Art pass 5 (2026-12-14): a hero button marked [data-em-sticky-twin] has
+  // the same label as the strip, so while it is on screen the strip stays
+  // down too: the first screen never shows the same action twice.
   useEffect(() => {
     const bars = document.querySelectorAll<HTMLElement>("[data-em-sticky-cta]");
-    const targets = document.querySelectorAll("[data-em-hides-sticky]");
-    if (bars.length === 0 || targets.length === 0 || typeof IntersectionObserver !== "function") return;
+    const targets = Array.from(document.querySelectorAll("[data-em-hides-sticky], [data-em-sticky-twin]"));
+    if (bars.length === 0) return;
+    const show = () => bars.forEach((bar) => bar.removeAttribute("data-em-sticky-hidden"));
+    if (targets.length === 0 || typeof IntersectionObserver !== "function") {
+      show();
+      return;
+    }
     const visible = new Set<Element>();
     const observer = new IntersectionObserver((entries) => {
       for (const entry of entries) {

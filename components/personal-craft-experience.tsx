@@ -27,6 +27,7 @@ const copy = {
         detail: "Same person on the shoot, the edit, and the final files you publish.",
       },
     ],
+    howLabel: "How we work together",
     action: "Pick what you need",
     detail: "More about services & work",
     detailText: "Need more than one piece—like filming, editing, and a site that works together? Browse all services or watch recent client projects.",
@@ -54,6 +55,7 @@ const copy = {
         detail: "La misma persona en el rodaje, la edición y los archivos listos para publicar.",
       },
     ],
+    howLabel: "Cómo trabajamos juntos",
     action: "Elegir lo que necesitas",
     detail: "Ver servicios y portafolio",
     detailText: "¿Necesitas varias piezas a la vez—grabación, edición y un sitio conectado? Explora todos los servicios o mira proyectos recientes.",
@@ -137,8 +139,17 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
               {c.lead}
             </p>
 
+            {/* Art pass 5 (2026-12-14): folded. The contact block two sections
+                down lists the same three moments, and the open list cost ~300px
+                of a phone page held to 11.5 screens (scripts/page-height-gate.mjs).
+                Native <details>: the steps stay in the served HTML. */}
+            <details className="group mt-6 border-y border-em-line">
+              <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 py-2 text-base font-semibold text-em-ink [&::-webkit-details-marker]:hidden">
+                {c.howLabel}
+                <span className="text-xl font-normal leading-none text-em-accent-ink transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
             <ol
-              className="mt-7 divide-y divide-em-line border-y border-em-line"
+              className="divide-y divide-em-line border-t border-em-line"
               aria-label={c.eyebrow}
             >
               {c.steps.map((step) => (
@@ -157,6 +168,7 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
                 </li>
               ))}
             </ol>
+            </details>
 
             {/* Actions & voluntary depth */}
             <div className="mt-7 flex flex-wrap items-center gap-4">

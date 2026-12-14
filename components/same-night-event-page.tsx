@@ -302,7 +302,10 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                     // The couple sits at x 450-900 of 1280: centre on them.
                     style={{ objectPosition: "56% 50%" }}
                   />
-                  <div className="absolute inset-x-0 top-0 flex items-center justify-between p-4">
+                  {/* Art pass 5 (2026-12-14): bottom of the screen, not the top.
+                      At 390x844 the top-left badge landed exactly under the
+                      floating app bar at the bottom of the first screen. */}
+                  <div className="absolute inset-x-0 bottom-0 flex items-center justify-between p-4">
                     <span className="inline-flex items-center gap-2 rounded-full bg-em-accent-ink px-3 py-1 text-xs font-semibold text-white">
                       <span className="inline-flex size-2 rounded-full bg-white" aria-hidden="true" />
                       {c.phoneBadge}
@@ -422,10 +425,9 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                   }`}
                   aria-hidden="true"
                 />
-                <span className="text-sm font-semibold text-em-accent-ink" aria-hidden="true">
-                  {locale === "es" ? `Paso ${index + 1}` : `Step ${index + 1}`}
-                </span>
-                <h3 className="mt-2 font-serif text-2xl">{step.title}</h3>
+                {/* Art pass 5 (2026-12-14): no "Paso 1-4" label; the timeline
+                    dots and the <ol> carry the order, the title is the step. */}
+                <h3 className="-mt-1 font-serif text-2xl md:mt-0">{step.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-em-body">{step.detail}</p>
               </li>
             ))}

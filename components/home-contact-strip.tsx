@@ -58,7 +58,8 @@ export function HomeContactStrip({ locale }: { locale: Locale }) {
           <h2 id={`home-contact-${locale}`} className="mt-2 em-h2 em-h2--sub">{c.heading}</h2>
           <p className="mt-2 text-base leading-7 text-[#4d5358]">{c.detail}</p>
           <ol className="mt-4 flex flex-col gap-2 text-sm text-[#4d5358] sm:flex-row sm:flex-wrap sm:gap-x-5" aria-label={locale === "es" ? "Qué pasa después" : "What happens next"}>
-            {c.steps.map((step, index) => <li key={step} className="flex items-center gap-2"><span className="grid size-6 shrink-0 place-items-center rounded-full bg-white text-xs font-semibold text-[#9d3d2b]">{index + 1}</span>{step}</li>)}
+            {/* Art pass 5 (2026-12-14): plain marker, no 1/2/3 badge; the <ol> keeps the order. */}
+            {c.steps.map((step) => <li key={step} className="flex items-center gap-2"><span className="size-1.5 shrink-0 rounded-full bg-[#9d3d2b]" aria-hidden="true" />{step}</li>)}
           </ol>
         </div>
         <div className="grid gap-3 sm:grid-cols-3 lg:min-w-[680px]">

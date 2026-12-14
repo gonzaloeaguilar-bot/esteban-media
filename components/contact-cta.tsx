@@ -195,12 +195,12 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
   return (
     <section
       aria-labelledby={`contact-heading-${locale}`}
-      className="bg-em-ink py-12 text-em-cream sm:py-20"
+      className="bg-em-ink py-10 text-em-cream sm:py-20"
       data-em-hides-sticky
       data-section="home-contact-cta"
     >
       <Container size="xl">
-        <div className="grid gap-10 lg:grid-cols-[1.1fr_.9fr] lg:items-start lg:gap-16">
+        <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-start lg:gap-16">
           <div className="max-w-2xl">
             <p className="em-eyebrow em-eyebrow--inverted">{c.eyebrow}</p>
             <h2 id={`contact-heading-${locale}`} className="mt-3 em-h2">
@@ -225,11 +225,11 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
               className="mt-6 flex flex-col gap-3 text-base leading-7 text-em-cream/80"
               aria-label={locale === "es" ? "Qué pasa después" : "What happens next"}
             >
-              {c.steps.map((step, index) => (
+              {c.steps.map((step) => (
                 <li key={step} className="flex items-center gap-3">
-                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-white/12 text-sm font-semibold text-em-cream">
-                    {index + 1}
-                  </span>
+                  {/* Art pass 5 (2026-12-14): a plain marker, not a 1/2/3
+                      badge. The <ol> keeps the order for every reader. */}
+                  <span className="size-2 shrink-0 rounded-full bg-em-accent-bright" aria-hidden="true" />
                   <span>{step}</span>
                 </li>
               ))}
@@ -305,7 +305,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                 first thing a visitor meets. Native <details>, so it is
                 still in the server-rendered HTML with JS off — collapsed,
                 not removed. */}
-            <details className="group mt-7 rounded-xl border border-white/15 bg-white/5 open:bg-white/[0.06]">
+            <details className="group mt-5 rounded-xl border border-white/15 bg-white/5 open:bg-white/[0.06]">
               <summary className="flex min-h-12 cursor-pointer select-none items-center justify-between gap-2 rounded-xl px-5 py-3 text-sm font-medium text-white marker:content-none">
                 {c.buildBrief}
                 <ArrowRight className="size-4 transition group-open:rotate-90" aria-hidden="true" />

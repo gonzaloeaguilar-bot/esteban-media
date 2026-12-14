@@ -725,3 +725,20 @@ body:has(.em-sheet-details[open])::after{content:"";position:fixed;inset:0;backg
   .em-camera-kit__card:not([open]) .em-camera-kit__card-body{padding:8px}
   .em-camera-kit__card:not([open]) .em-camera-kit__card-body strong{font-size:13px;line-height:1.25}
 }
+
+/* Art pass 5 (2026-12-14), defect 5. One disclosure style on /pricing: every
+   fold uses the site's own summary (no native triangle, a "+" that turns into
+   an "x" when open), like .em-plan-every above. "See everything included"
+   used the browser's black triangle. */
+.em-plan-details>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0;font-size:16px;font-weight:600;cursor:pointer;list-style:none}
+.em-plan-details>summary::-webkit-details-marker{display:none}
+.em-plan-details>summary::after{content:"+";font-size:20px;font-weight:400;color:#9f3c27;transition:transform .2s}
+.em-plan-details[open]>summary::after{transform:rotate(45deg)}
+.em-plan-every>summary::after{color:#9f3c27}
+/* The plan card's "Explore Essential" row read as a modal header: a filled
+   beige bar with a close "x" inside a card that is not a popup. Inside a plan
+   card it is now the same plain collapsible row as the folds around it. */
+.em-visual-plan .em-art-invitation{background:#fffdf9;border-block:0;border-top:1px solid #e6ddd2;padding:8px 22px;min-height:44px;font-size:15px;color:#101214}
+.em-visual-plan .em-art-invitation>svg:first-child{display:none}
+.em-visual-plan .em-art-plus{color:#9f3c27}
+@media(hover:hover) and (pointer:fine){.em-visual-plan .em-art-disclosure .rail-disclosure__toggle:hover .em-art-invitation{background:#fffdf9;text-decoration:underline;text-underline-offset:4px}}

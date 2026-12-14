@@ -1060,7 +1060,7 @@ function ReelsPriceIndex({ locale }: { locale: GuideLocale }) {
 function CaptionGuideStickyCta({ locale }: { locale: GuideLocale }) {
   const isEs = locale === "es";
   return (
-    <div data-em-sticky-cta className="fixed bottom-0 left-0 right-0 z-40 border-t border-[#ddd4c8] bg-[#f6f1ea]/95 px-3 py-2 backdrop-blur sm:hidden">
+    <div data-em-sticky-cta className="fixed bottom-0 left-0 right-0 z-40 border-t border-[#ddd4c8] bg-[#f6f1ea]/95 px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom,0px))] backdrop-blur sm:hidden">
       <div className="mx-auto flex max-w-lg items-center justify-between gap-2">
         <Link
           href={isEs ? "/es/contacto?source=caption-guide#video-brief" : "/contact?source=caption-guide#video-brief"}

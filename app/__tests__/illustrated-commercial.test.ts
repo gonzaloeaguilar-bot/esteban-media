@@ -37,8 +37,11 @@ describe.each(["en", "es"] as const)("illustrated commercial content (%s)", loca
         expect(html).toContain(escape(`${quoteCtaLabel(locale)}: ${item.title}`));
       }
       expect(html).toContain(escape(scene.preparation));
+      // Art pass 5 (2026-12-14): a service with no real asset carries no
+      // image at all (AI photo enhancement), never a clay render.
+      if (!scene.image) return null;
       return createHash("sha256").update(readFileSync(`public${scene.image}`)).digest("hex");
-    });
+    }).filter((h): h is string => h !== null);
     // 2026-12-13: filming services and the product demo carry real stills, so
     // no file repeats across the cards (was 4 distinct files for 8 cards).
     expect(new Set(hashes).size).toBe(hashes.length);
