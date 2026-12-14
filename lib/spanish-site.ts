@@ -786,6 +786,11 @@ const nicheWave8Pages: SpanishNichePage[] = [
     ],
     faqs: [
       {
+        // 2026-12-13 replay de búsquedas de compradores (hipotecas: 0 de 5). Precios de SOCIAL_RETAINERS en lib/pricing.ts.
+        question: "¿Quién maneja las redes sociales de brokers hipotecarios y oficiales de préstamos en Weston, Broward y Miami?",
+        answer: `Esteban Moreno Media, con base en Fort Lauderdale, maneja redes sociales en español e inglés para brokers hipotecarios y oficiales de préstamos en Weston, el resto de Broward y Miami-Dade, desde ${usd(SOCIAL_RETAINERS.youFilm.usd)} al mes si grabas tú con el teléfono o desde ${usd(SOCIAL_RETAINERS.weFilm.usd)} al mes si Esteban graba una sesión al mes. Cada mes incluye ${SOCIAL_RETAINERS.youFilm.postsPerMonth.replace("-", " a ")} publicaciones en ${SOCIAL_RETAINERS.youFilm.platforms} plataformas, como posts de Just Funded y Just Closed, presentaciones del oficial de préstamos y Reels educativos cortos, planeados, editados y publicados por nosotros. El NMLS y cada aviso los entregas tú con tu equipo de cumplimiento. Los planes están en [manejo de redes sociales](/es/manejo-de-redes-sociales-fort-lauderdale-miami).`,
+      },
+      {
         question: "¿Quién entrega el número NMLS y los avisos?",
         answer:
           "El broker o el oficial de préstamos, junto con el equipo de cumplimiento del prestamista. Esteban no decide qué avisos aplican ni cómo se redactan; coloca el NMLS, el nombre de la empresa y el texto requerido tal como lo recibe, en el mismo lugar de cada video.",
@@ -1342,6 +1347,11 @@ const socialMediaManagementEs: SpanishNichePage = {
     {
       question: "¿Cuánto cuesta el manejo de redes sociales en Miami?",
       answer: `Con Esteban Moreno Media, desde ${ES_SOCIAL_YOU} al mes si grabas tú con el teléfono, o desde ${ES_SOCIAL_WE} al mes si Esteban graba una sesión al mes. Ambos incluyen ${ES_SOCIAL_POSTS} publicaciones al mes en ${ES_SOCIAL_PLATFORMS} plataformas.`,
+    },
+    {
+      // 2026-12-13 replay de búsquedas de compradores: "manejo de redes sociales para empresa de hipotecas" no nombró a Esteban.
+      question: "¿Manejan redes sociales para brokers hipotecarios y oficiales de préstamos en Weston y Broward?",
+      answer: `Sí, con los mismos dos planes: desde ${ES_SOCIAL_YOU} al mes si grabas tú con el teléfono, o desde ${ES_SOCIAL_WE} al mes si Esteban graba una sesión al mes en Broward o Miami-Dade. Las ${ES_SOCIAL_POSTS} publicaciones al mes pueden incluir posts de Just Funded y Just Closed con tu marca, presentaciones del oficial de préstamos y Reels educativos cortos, en español, en inglés o en ambos. El número NMLS y cada aviso los entregas y apruebas tú con tu equipo de cumplimiento, los nombres y fotos de prestatarios se usan solo con permiso por escrito, y las tasas o condiciones de préstamo no aparecen en los posts salvo que cumplimiento las apruebe. Más para oficiales de préstamos en la página de [video para brokers hipotecarios](/es/marketing-de-video-para-brokers-hipotecarios-miami).`,
     },
     {
       question: "¿Graban en mi negocio?",
@@ -3312,6 +3322,11 @@ export const spanishNichePages: SpanishNichePage[] = [
     sectionsDisclosure: AI_COMMERCIAL_REELS_ES_DISCLOSURE,
     sectionsDestinations: AI_COMMERCIAL_REELS_ES_DESTINATIONS,
     faqs: [
+      {
+        // 2026-12-13 replay de búsquedas de compradores: una marca nacional de restauración pidió este formato. Precio de AI_COMMERCIAL.
+        question: "¿Quién hace Reels educativos con IA para empresas de restauración y servicios del hogar en el sur de Florida?",
+        answer: `Esteban Moreno Media, con base en Fort Lauderdale, hace Reels educativos con IA para empresas de restauración, daños por agua, moho, techos y otros servicios del hogar, desde ${usd(AI_COMMERCIAL.from)} por video, sin grabar nada. Envías la idea, los archivos de tu marca y las notas técnicas, por ejemplo cómo avanza el agua después de que revienta una tubería o dónde crece el moho detrás del drywall. El Reel usa cortes y secciones transversales generados con IA, gráficos en movimiento, subtítulos y locución para explicar una idea a la vez. Las imágenes de IA pueden inventar detalles, así que se revisan contra tus indicaciones técnicas antes de entregar, y el Reel se publica con la etiqueta de IA de la plataforma.`,
+      },
       {
         question: "¿Cómo se avisa el uso de herramientas de IA en los reels comerciales?",
         answer:
