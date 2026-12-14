@@ -195,7 +195,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
   return (
     <section
       aria-labelledby={`contact-heading-${locale}`}
-      className="bg-em-ink py-16 text-em-cream sm:py-20"
+      className="bg-em-ink py-12 text-em-cream sm:py-20"
       data-em-hides-sticky
       data-section="home-contact-cta"
     >

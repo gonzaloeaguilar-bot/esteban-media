@@ -309,11 +309,11 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                     </span>
                   </div>
                 </div>
-                {/* Below the screen, not over the guests (art direction pass 2). */}
-                <figcaption className="mt-[10px] flex items-center gap-2 rounded-[1.4rem] bg-em-cream p-3 text-sm font-medium text-em-ink">
-                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-em-accent-ink text-white">
-                    <Check className="size-4" aria-hidden="true" />
-                  </span>
+                {/* Below the screen, not over the guests (art direction pass 2).
+                    Art pass 4 (2026-12-14): a plain caption, not a fake
+                    notification card with a check badge. Nothing arrives on
+                    this page, so it should not look like an alert that did. */}
+                <figcaption className="mt-3 px-2 pb-1 text-center text-sm text-em-cream/80">
                   {c.phoneCaption}
                 </figcaption>
               </figure>

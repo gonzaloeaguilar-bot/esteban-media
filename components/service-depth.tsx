@@ -193,6 +193,14 @@ const answerFirstCopy = {
   },
 } as const;
 
+/** First two sentences stay visible; the remainder folds. */
+export function splitAnswerLead(answer: string): { lead: string; rest: string } {
+  const sentences = answer.match(/[^.!?]+[.!?]+(?:\s+|$)/g);
+  if (!sentences || sentences.length <= 2) return { lead: answer, rest: "" };
+  const lead = sentences.slice(0, 2).join("").trim();
+  return { lead, rest: answer.slice(answer.indexOf(lead) + lead.length).trim() };
+}
+
 function isPhotographyService(service: string): boolean {
   return /photograph|headshot|portrait|fotograf|fotógraf|retrato|fotos? con ia|imágenes? con ia/i.test(service);
 }
@@ -247,10 +255,18 @@ export function ServiceAnswerFirst({
   sectionId = "answer-first",
   answerOverride,
   questionOverride,
+  foldAfterLead = false,
 }: {
   service: string;
   locale?: "en" | "es";
   sectionId?: string;
+  /**
+   * Art pass 4 (2026-12-14): keep the first two sentences visible and put the
+   * rest behind a native <details> "Read more". The full answer stays in the
+   * served HTML (collapsed, not unmounted), so crawlers and GEO tests still
+   * read every word. Opt-in per page.
+   */
+  foldAfterLead?: boolean;
   /**
    * A page-specific answer in the page's own words. The generic answer is
    * the same paragraph on every service page; pages whose work differs in
@@ -275,7 +291,23 @@ export function ServiceAnswerFirst({
         <h2 id={`${sectionId}-heading`} className="mt-3 max-w-3xl font-serif text-3xl sm:text-4xl">
           {questionOverride ?? copy.question(locale === "es" ? esServicePhrase(inSentence(service)) : enServicePhrase(inSentence(service)))}
         </h2>
-        <p className="mt-4 max-w-3xl text-base leading-8 text-[#252a2d]">{answerOverride ?? copy.answer(service)}</p>
+        {(() => {
+          const answer = answerOverride ?? copy.answer(service);
+          const { lead, rest } = foldAfterLead ? splitAnswerLead(answer) : { lead: answer, rest: "" };
+          return (
+            <>
+              <p className="mt-4 max-w-3xl text-base leading-8 text-[#252a2d]">{lead}</p>
+              {rest ? (
+                <details className="group mt-2 max-w-3xl">
+                  <summary className="inline-flex min-h-11 cursor-pointer list-none items-center text-sm font-medium text-[#9f3c27] underline decoration-[#e8836b] underline-offset-4 marker:hidden">
+                    {locale === "es" ? "Leer más" : "Read more"}
+                  </summary>
+                  <p className="mt-2 text-base leading-8 text-[#252a2d]">{rest}</p>
+                </details>
+              ) : null}
+            </>
+          );
+        })()}
       </Container>
     </section>
   );

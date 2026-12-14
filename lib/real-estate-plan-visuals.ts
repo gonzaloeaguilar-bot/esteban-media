@@ -1,23 +1,33 @@
 import type { RealEstatePlan } from "@/lib/pricing";
 
-/** Concept scenes describe plan volume, not actual properties or promised results. */
+/**
+ * One real frame per plan, each from a different listing reel Esteban edited
+ * (lib/real-estate-reels.ts, titles verified against the posters). They show
+ * the kind of property content a plan produces, not a specific listing, sale
+ * or result.
+ *
+ * Art pass 4 (2026-12-14): replaced the AI "concept illustration" houses
+ * (rule: real assets before generated ones). `objectPosition` picks the 3:2
+ * crop of each vertical 720x1280 frame; `illustratedProperties` and
+ * `includedDrone` still tie each plan to its source counts.
+ */
 export const REAL_ESTATE_PLAN_VISUALS: Record<RealEstatePlan["id"], {
-  image: string; illustratedProperties: number; includedDrone: boolean;
+  image: string; objectPosition: string; illustratedProperties: number; includedDrone: boolean;
   en: { line: string; alt: string }; es: { line: string; alt: string };
 }> = {
   essential: {
-    image: "/illustrations/property.webp", illustratedProperties: 1, includedDrone: false,
-    en: { line: "One listing. A steady start.", alt: "Concept illustration of one property with a camera and listing photographs" },
-    es: { line: "Una propiedad. Un buen comienzo.", alt: "Ilustración conceptual de una propiedad con cámara y fotografías del inmueble" },
+    image: "/real-estate-reels/reel-02.jpg", objectPosition: "50% 55%", illustratedProperties: 1, includedDrone: false,
+    en: { line: "One listing. A steady start.", alt: "An agent in a primary suite with a pool view, a frame from a listing reel Esteban edited" },
+    es: { line: "Una propiedad. Un buen comienzo.", alt: "Una agente en una suite principal con vista a la piscina, fotograma de un reel inmobiliario que Esteban editó" },
   },
   plus: {
-    image: "/illustrations/property-plus.webp", illustratedProperties: 2, includedDrone: false,
-    en: { line: "Two listings. More to share.", alt: "Concept illustration of two properties and a phone filming real estate content" },
-    es: { line: "Dos propiedades. Más para compartir.", alt: "Ilustración conceptual de dos propiedades y un celular grabando contenido inmobiliario" },
+    image: "/real-estate-reels/reel-04.jpg", objectPosition: "50% 35%", illustratedProperties: 2, includedDrone: false,
+    en: { line: "Two listings. More to share.", alt: "An agent on a waterfront condo balcony, a frame from a listing reel Esteban edited" },
+    es: { line: "Dos propiedades. Más para compartir.", alt: "Una agente en el balcón de un condominio frente al agua, fotograma de un reel inmobiliario que Esteban editó" },
   },
   premium: {
-    image: "/illustrations/property-premium.webp", illustratedProperties: 3, includedDrone: true,
-    en: { line: "Three listings. Drone included.", alt: "Concept illustration of three properties with a drone for aerial photography" },
-    es: { line: "Tres propiedades. Dron incluido.", alt: "Ilustración conceptual de tres propiedades con un dron para fotografía aérea" },
+    image: "/real-estate-reels/reel-05.jpg", objectPosition: "50% 75%", illustratedProperties: 3, includedDrone: true,
+    en: { line: "Three listings. Drone included.", alt: "A waterfront tower seen from above, a frame from a listing reel Esteban edited" },
+    es: { line: "Tres propiedades. Dron incluido.", alt: "Una torre frente al agua vista desde el aire, fotograma de un reel inmobiliario que Esteban editó" },
   },
 };

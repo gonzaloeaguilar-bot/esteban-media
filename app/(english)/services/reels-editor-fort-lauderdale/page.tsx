@@ -48,6 +48,9 @@ const content: GeoServicePageContent = {
   serviceType: "Short form video editing",
   areaServed: "South Florida, from Palm Beach through the Keys / Remote",
   answerService: "Reels editor in Fort Lauderdale",
+  // Art pass 4 (2026-12-14): ~180 words read as a wall on the phone; the
+  // first two sentences stay visible, the rest folds (still in the HTML).
+  answerFold: true,
   answerFirst:
     `Esteban Moreno Media provides Instagram Reels editing for Fort Lauderdale businesses. As a reel editor and short-form video editor, Esteban works from the clips you already have. If you need a short-form video editor in Fort Lauderdale, reels editing with Esteban Moreno Media starts with the clips you already have. Send the original files, one idea per video and the platform it will run on, and Esteban cuts them into Reels, TikToks or Shorts with captions inside the safe zones and one clear action at the end. The editing is remote and the conversation runs in Spanish first, with fluent English available. Editing starts from ${usd(SHORT_FORM.perVideoFrom)} a video with the Starter package, and every project gets a written quote. When the footage cannot show the offer yet, a local shoot in South Florida is scoped separately, never assumed.`,
   craftHeading: "What Fort Lauderdale Reels need from the edit.",

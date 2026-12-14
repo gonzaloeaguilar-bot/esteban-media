@@ -72,10 +72,10 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
       data-section="personal-craft-experience"
     >
       <Container size="xl">
-        <div className="grid gap-10 lg:grid-cols-[minmax(0,0.88fr)_minmax(0,1.12fr)] lg:items-center lg:gap-14 xl:gap-16">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,0.88fr)_minmax(0,1.12fr)] lg:items-center lg:gap-14 xl:gap-16">
           {/* Visual column: Authentic on-set production video */}
           <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-            <div className="group relative aspect-[4/3] sm:aspect-[4/5] overflow-hidden rounded-2xl bg-[#141618] shadow-2xl shadow-black/15 ring-1 ring-black/10">
+            <div className="group relative aspect-[16/10] sm:aspect-[4/5] overflow-hidden rounded-2xl bg-[#141618] shadow-2xl shadow-black/15 ring-1 ring-black/10">
               <video
                 autoPlay
                 muted
