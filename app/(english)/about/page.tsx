@@ -7,6 +7,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
+import { AboutPriceStrip } from "@/components/about-price-strip";
 import { AboutStudioProof } from "@/components/about-studio-proof";
 import { AboutWhoIs } from "@/components/about-who-is";
 import { ClientReviews } from "@/components/client-reviews";
@@ -141,6 +142,7 @@ export default function AboutPage() {
           </div>
         </Container>
       </section>
+      <AboutPriceStrip locale="en" />
       <ClientReviews locale="en" askForReview />
       <AboutWhoIs locale="en" path="/about" />
       <AboutStudioProof locale="en" />

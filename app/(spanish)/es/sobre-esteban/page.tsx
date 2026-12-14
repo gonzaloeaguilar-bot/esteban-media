@@ -8,6 +8,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
+import { AboutPriceStrip } from "@/components/about-price-strip";
 import { AboutStudioProof } from "@/components/about-studio-proof";
 import { AboutWhoIs } from "@/components/about-who-is";
 import { OnSetMedia } from "@/components/on-set-media";
@@ -161,6 +162,7 @@ export default function SpanishAboutPage() {
           </div>
         </Container>
       </section>
+      <AboutPriceStrip locale="es" />
       <AboutWhoIs locale="es" path="/es/sobre-esteban" />
       <AboutStudioProof locale="es" />
       {/* Los enlaces de directorio que antes abrían esta página, conservados
