@@ -25,8 +25,8 @@ const TARGET_PAGES = [
     contactLink: "/contact",
     companionSlug: "como-enviar-archivos-pesados-de-video-para-edicion",
     companionPath: "/es/guias/como-enviar-archivos-pesados-de-video-para-edicion",
-    metadataTitle: "Send Large Videos to an Editor",
-    companionMetadataTitle: "Enviar videos pesados a un editor",
+    metadataTitle: "Fastest Way to Send Large Video Files",
+    companionMetadataTitle: "Cómo enviar videos pesados a un editor",
   },
   {
     locale: "en" as const,
