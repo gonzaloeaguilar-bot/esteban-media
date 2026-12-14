@@ -1221,3 +1221,6 @@ Configuration-gated conversion-observability implementation is present locally, 
 - Tokens em-* in globals.css (@theme); sentence-case labels; app bar hides with `data-em-sticky-cta`, under 500px height, and over the footer.
 - Pricing + reels FTL fold detail behind KeepReading / GeoServicePage `foldDetail`; comparison tables use `.em-stack-table` below 640px.
 - Next: fold /es/editor-de-reels-fort-lauderdale (31.5 screens). Vault: esteban-unslop-key-pages-2026-12-13.
+
+## 2026-12-14 art direction pass 2 (PR #1020)
+See vault esteban-media-hot.md top entry. Branch feat/art-round-2, head c57b106f, not merged.
