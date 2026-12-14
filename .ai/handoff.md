@@ -1,3 +1,8 @@
+## 2026-12-14 — Seasonal touches round 2 (branch feat/seasonal-touches-2, draft PR, not merged)
+
+- Gonzalo's ask: seasonal versions of the phone shortcut-bar icons, more small details/animations on the home and most-visited pages, all date-driven.
+- `--em-season-mark` per season in `app/seasons.css`; shortcut bar (`.em-appnav .rail-bottomnav__icon::after`) gets a corner mark (Christmas: hat on Home, bow on Packages, ornament on Search, star on Work, snowflake on Talk); eyebrows (`.em-eyebrow`, `.rail-eyebrow`, `.rail__eyebrow`, new hook `.em-season-eyebrow` on the geo-service hero eyebrow and two guide eyebrows) get an inline mark; the header band is repeated along the top of the footer (`.em-season-band--footer`). Marks sway / breathe only under `prefers-reduced-motion: no-preference`.
+
 ## 2026-12-14 — Seasonal touches, whole year (branch feat/seasonal-touches, draft PR, not merged)
 
 - Owner ask (Gonzalo): small holiday details like Amazon's, all year. Calendar + resolver in `lib/seasons.ts` (10 seasons, first match wins); inline boot `SEASON_BOOT_SCRIPT` in `components/site-chrome.tsx` sets `<html data-season>` from today's date in America/New_York before the header paints. Styles in `app/seasons.css` (imported by both root layouts): a band hanging under the header (`.em-season-band`, absolute, top:100%, takes no space) + a mark on the "e" chip (`.em-season-badge::after`) + chip colour and header border (Christmas keeps the brand-red chip, gold border: the no-green brand test). Inline SVG data URIs only, no images or libraries; Christmas lights twinkle only under `prefers-reduced-motion: no-preference`; hidden in forced-colors and print.
