@@ -40,15 +40,11 @@ const oswald = localFont({
   preload: false,
 });
 
-const instrumentSerif = localFont({
-  src: "../app/fonts/instrument-serif-latin.woff2",
-  variable: "--font-price",
-  weight: "400",
-  display: "swap",
-  preload: false,
-});
+// Instrument Serif is no longer loaded site-wide (art direction 2026-12-13,
+// defect 7): prices now set in Newsreader, the one serif. The (card) route
+// keeps its own loader.
 
-export const siteBodyClassName = `${geistSans.variable} ${geistMono.variable} ${newsreader.variable} ${oswald.variable} ${instrumentSerif.variable} antialiased`;
+export const siteBodyClassName = `${geistSans.variable} ${geistMono.variable} ${newsreader.variable} ${oswald.variable} antialiased`;
 
 // The web-kit brand moment, decided before first paint. Vendored unmodified
 // (vendor/web-kit/SOURCE.txt), compiled in as a string (boot.generated.ts,

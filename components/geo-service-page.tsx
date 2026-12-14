@@ -381,7 +381,7 @@ export function GeoServicePage({
       <ContactCta locale="en" />
       {/* The page ends on the human close: the quote rail renders last, so
           no answer block, directory or second contact pitch follows it. */}
-      <ServiceInquiryRail service={content.inquiry} narrow />
+      <ServiceInquiryRail service={content.inquiry} narrow folded />
       <GeoServiceStickyCta content={content} />
     </main>
   );

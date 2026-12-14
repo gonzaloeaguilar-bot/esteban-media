@@ -454,6 +454,7 @@ export function ServiceInquiryRail({
   // Accented Spanish everywhere since loop round 3: 25 routes still printed
   // "Envia el proyecto en un mensaje util." without its accents.
   accentedSpanish = true,
+  folded = false,
 }: {
   service: ServiceInquiry;
   sectionId?: string;
@@ -465,6 +466,13 @@ export function ServiceInquiryRail({
   relationship?: "service" | "event" | "digital";
   /** Spanish copy with accents; see inquiryCopy.esAccented. */
   accentedSpanish?: boolean;
+  /**
+   * Fold the whole rail behind one native <details> row. For pages where a
+   * full contact block already sits right above it (art direction pass 2,
+   * 2026-12-13: two closing contact blocks back to back read as one page
+   * ending twice). Every link stays in the served HTML.
+   */
+  folded?: boolean;
 }) {
   const t = locale === "es" && accentedSpanish ? inquiryCopy.esAccented : inquiryCopy[locale];
   const relationshipCopy = {
@@ -483,22 +491,17 @@ export function ServiceInquiryRail({
   const mailSubject = t.mailSubject(service);
   const mailBody = `${message}\n\n${t.mailBodySuffix}`;
 
-  return (
-    <section
-      id={sectionId}
-      className="border-b border-[#ddd4c8] bg-[#101214] py-12 text-[#f6f1ea] sm:py-16"
-      aria-labelledby={`${sectionId}-heading`}
-      data-section={sectionId}
-    >
-      <Container size="xl">
+  const body = (
         <div className={`grid gap-8 lg:grid-cols-[1fr_.92fr] lg:items-center${narrow ? " mx-auto max-w-4xl" : ""}`}>
           <div>
             <p className="text-sm font-medium text-[#f0b384]">
               {t.eyebrow}
             </p>
-            <h2 id={`${sectionId}-heading`} className="mt-4 max-w-3xl font-serif text-4xl leading-tight sm:text-5xl">
-              {t.heading}
-            </h2>
+            {folded ? null : (
+              <h2 id={`${sectionId}-heading`} className="mt-4 max-w-3xl font-serif text-4xl leading-tight sm:text-5xl">
+                {t.heading}
+              </h2>
+            )}
             <p className="mt-5 max-w-2xl text-base leading-7 text-[#eadfd3]">
               {t.lead}
             </p>
@@ -558,6 +561,40 @@ export function ServiceInquiryRail({
             </Link>
           </div>
         </div>
+  );
+
+  if (folded) {
+    return (
+      <section
+        id={sectionId}
+        className="em-inquiry-fold border-b border-[#ddd4c8] bg-[#101214] text-[#f6f1ea]"
+        aria-labelledby={`${sectionId}-heading`}
+        data-section={sectionId}
+      >
+        <Container size="xl">
+          <details className={`border-t border-white/12${narrow ? " mx-auto max-w-4xl" : ""}`}>
+            <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4">
+              <h2 id={`${sectionId}-heading`} className="font-serif text-xl leading-snug sm:text-2xl">
+                {t.heading}
+              </h2>
+              <span aria-hidden="true" className="em-inquiry-fold__mark text-2xl leading-none text-[#f0b384]">+</span>
+            </summary>
+            <div className="pb-12">{body}</div>
+          </details>
+        </Container>
+      </section>
+    );
+  }
+
+  return (
+    <section
+      id={sectionId}
+      className="border-b border-[#ddd4c8] bg-[#101214] py-12 text-[#f6f1ea] sm:py-16"
+      aria-labelledby={`${sectionId}-heading`}
+      data-section={sectionId}
+    >
+      <Container size="xl">
+        {body}
       </Container>
     </section>
   );

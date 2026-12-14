@@ -221,11 +221,14 @@ const content: GeoServicePageContent = {
     heading: "Look at the edit before asking for a quote.",
     intro: "These are published projects. They show the work itself, not a promised performance result for a new project.",
     projects: [
+      // The ML Colombia frame already leads this page's proof card above; the
+      // rail repeated it (art direction pass 2, 2026-12-13). Different real
+      // work here, described as lib/portfolio + messages/en.json describe it.
       {
-        href: "/portfolio/ml-colombia",
-        title: "ML Colombia social video",
-        description: "A published 24-second social piece from Esteban's own brand.",
-        eyebrow: "Published social work",
+        href: "/portfolio/great-reviewer-iphone-18",
+        title: "The Great Reviewer: iPhone 18 Pro Max content video",
+        description: "A published content video produced and edited for The Great Reviewer.",
+        eyebrow: "Published content video",
         linkLabel: "Watch the published video",
       },
       {

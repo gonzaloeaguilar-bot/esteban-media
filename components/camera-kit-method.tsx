@@ -318,9 +318,10 @@ export function CameraKitMethod({ locale }: { locale: Locale }) {
             <span aria-hidden="true">+</span>
           </summary>
           <ol>
+            {/* The ordered list carries the order; the big decorative 01/02/03
+                markers were removed (art direction pass 2, 2026-12-13). */}
             {c.steps.map(([number, title, detail]) => (
               <li key={number}>
-                <span>{number}</span>
                 <div>
                   <h3>{title}</h3>
                   <p>{detail}</p>

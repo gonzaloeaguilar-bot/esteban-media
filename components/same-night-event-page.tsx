@@ -294,9 +294,13 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                     fill
                     priority
                     quality={90}
-                    sizes="(min-width: 1024px) 320px, 280px"
+                    // The 16:9 source is cropped to a 9:17 screen, so the
+                    // rendered image is ~3.4x the frame width: ask for that,
+                    // not the frame width, or the faces go soft.
+                    sizes="(min-width: 1024px) 1080px, 960px"
                     className="object-cover"
-                    style={{ objectPosition: "50% 30%" }}
+                    // The couple sits at x 450-900 of 1280: centre on them.
+                    style={{ objectPosition: "56% 50%" }}
                   />
                   <div className="absolute inset-x-0 top-0 flex items-center justify-between p-4">
                     <span className="inline-flex items-center gap-2 rounded-full bg-em-accent-ink px-3 py-1 text-xs font-semibold text-white">
@@ -304,13 +308,14 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                       {c.phoneBadge}
                     </span>
                   </div>
-                  <figcaption className="absolute inset-x-3 bottom-3 flex items-center gap-2 rounded-2xl bg-em-cream/95 p-3 text-sm font-medium text-em-ink">
-                    <span className="grid size-7 shrink-0 place-items-center rounded-full bg-[#1f7a4d] text-white">
-                      <Check className="size-4" aria-hidden="true" />
-                    </span>
-                    {c.phoneCaption}
-                  </figcaption>
                 </div>
+                {/* Below the screen, not over the guests (art direction pass 2). */}
+                <figcaption className="mt-[10px] flex items-center gap-2 rounded-[1.4rem] bg-em-cream p-3 text-sm font-medium text-em-ink">
+                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-[#1f7a4d] text-white">
+                    <Check className="size-4" aria-hidden="true" />
+                  </span>
+                  {c.phoneCaption}
+                </figcaption>
               </figure>
             </div>
           </div>
@@ -458,7 +463,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
                   key={market.key}
                   id={market.anchor}
                   aria-labelledby={`${market.anchor}-heading`}
-                  className="flex w-[84%] shrink-0 snap-start scroll-mt-24 scroll-ml-4 flex-col overflow-hidden rounded-xl border border-em-line bg-em-cream md:w-auto"
+                  className="em-market-card flex w-[84%] shrink-0 snap-start scroll-ml-4 flex-col overflow-hidden rounded-xl border border-em-line bg-em-cream md:w-auto"
                   data-section={`same-night-market-${market.key}`}
                 >
                   <div className="relative aspect-[2/1] overflow-hidden bg-em-ink md:aspect-[16/9]">
@@ -605,19 +610,6 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
 
       <ServiceFaqs heading={c.faqHeading} faqs={c.faqs} sectionId="same-night-faq" collapsible eyebrow={c.faqEyebrow} />
 
-      <ServiceInquiryRail
-        locale={locale}
-        relationship="event"
-        service={{
-          serviceId: "same_night_event_content",
-          serviceName: c.inquiry.serviceName,
-          goalPrompt: c.inquiry.goalPrompt,
-          assetPrompt: c.inquiry.assetPrompt,
-          proofHref: locale === "es" ? "/es/portafolio" : "/portfolio",
-          proofLabel: c.inquiry.proofLabel,
-        }}
-      />
-
       {/* Contact: WhatsApp, phone and email, all read from lib/site.ts. */}
       <section className="bg-em-ink py-14 text-em-cream sm:py-16" data-section="same-night-contact">
         <Container size="xl">
@@ -651,6 +643,22 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
           </div>
         </Container>
       </section>
+
+      {/* One closing block: the contact section above, with the
+          copy-this message folded under it (art direction pass 2). */}
+      <ServiceInquiryRail
+        locale={locale}
+        relationship="event"
+        folded
+        service={{
+          serviceId: "same_night_event_content",
+          serviceName: c.inquiry.serviceName,
+          goalPrompt: c.inquiry.goalPrompt,
+          assetPrompt: c.inquiry.assetPrompt,
+          proofHref: locale === "es" ? "/es/portafolio" : "/portfolio",
+          proofLabel: c.inquiry.proofLabel,
+        }}
+      />
 
       <ServiceRelated
         heading={c.relatedHeading}

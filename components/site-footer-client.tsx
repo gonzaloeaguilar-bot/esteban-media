@@ -87,7 +87,9 @@ export const spanishGroups = [
       { href: "/es/servicios#edicion", label: "Edición" },
       {
         href: "/es/edicion-de-video-promocional-para-restaurantes-miami",
-        label: "Video para restaurantes",
+        // Was a second "Video para restaurantes" (art direction pass 2): this
+        // route is the promo-editing service, the other one is filming.
+        label: "Edición de promos para restaurantes",
       },
       { href: "/es/contenido-instantaneo-para-eventos", label: "Contenido instantáneo para eventos" },
       { href: "/es/curso-de-contenido-con-ia", label: "Curso de contenido con IA" },
@@ -154,8 +156,8 @@ export function SiteFooterClient(props: FooterProps) {
 
   return (
     <footer data-em-hides-sticky className="em-site-footer bg-[#101214] text-[#f6f1ea]">
-      <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:px-8">
-        <div>
+      <div className="mx-auto grid w-full max-w-7xl gap-x-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:gap-y-10 lg:px-8">
+        <div className="mb-8 lg:mb-0">
           <p className="max-w-sm font-serif text-4xl leading-none">
             {isSpanish
               ? "Historias locales, editadas con una mirada tranquila."
@@ -253,10 +255,17 @@ function FooterList({
   // footer; one column of 18 links was two phone screens tall on a phone and
   // left two thirds of a desktop footer empty.
   const long = items.length > 8;
+  // Each group is a native <details> (art direction pass 2, 2026-12-13): on a
+  // phone the footer was four screens of links; folded it is four rows. From
+  // lg up the groups render open (::details-content in cinema.css). The links
+  // are in the served HTML either way.
   return (
-    <div className={long ? "lg:col-span-4 lg:border-t lg:border-white/10 lg:pt-8" : undefined}>
-      <h2 className="text-xs font-medium uppercase text-[#9f978e]">{title}</h2>
-      <ul className={long ? "mt-4 grid grid-cols-2 gap-x-4 text-sm sm:gap-x-6 lg:grid-cols-4" : "mt-4 space-y-2 text-sm"}>
+    <details className={`em-footer-group border-t border-white/10 lg:border-t-0${long ? " lg:col-span-4 lg:border-t lg:border-white/10 lg:pt-8" : ""}`}>
+      <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 lg:min-h-0 lg:cursor-default">
+        <h2 className="text-sm font-medium text-[#9f978e]">{title}</h2>
+        <span aria-hidden="true" className="em-footer-group__mark text-xl leading-none text-[#9f978e] lg:hidden">+</span>
+      </summary>
+      <ul className={long ? "mt-2 grid grid-cols-2 gap-x-4 pb-4 text-sm sm:gap-x-6 lg:mt-4 lg:grid-cols-4 lg:pb-0" : "mt-2 space-y-2 pb-4 text-sm lg:mt-4 lg:pb-0"}>
         {items.map((item) => (
           <li key={`${item.label}|${item.href}`}>
             <Link
@@ -268,6 +277,6 @@ function FooterList({
           </li>
         ))}
       </ul>
-    </div>
+    </details>
   );
 }

@@ -2204,7 +2204,7 @@ a.em-pk-carte__item:active .em-pk-carte__go,
 .em-film-strip__title {
   margin: 0 0 clamp(20px, 4vw, 36px);
   padding-inline: clamp(16px, 5vw, 48px);
-  font-family: var(--font-serif, Georgia, serif);
+  font-family: var(--font-newsreader),Georgia,serif;
   font-size: clamp(28px, 6vw, 48px);
   line-height: 1.05;
 }
@@ -3153,4 +3153,76 @@ iframe.em-funnel__video { border: 0; }
   font-size: 14px;
   letter-spacing: 0.01em;
   line-height: 1.4;
+}
+
+/* Chooser cards with interface media (art direction pass 2, 2026-12-13,
+   defect 1). AI agents, SEO/GEO and websites showed a ~110px strip of UI over
+   a flat black copy panel: 60-70% of each card was empty. Every card now
+   carries one image edge to edge, like the photo cards: the agents
+   illustration (contained on its own black so no robot is cut), and the
+   Caro Sells Miami and DuPont Realty sites shown large. The mock-up
+   overlays (fake chat, scrolling capture, partner chips) are gone. */
+.em-route-card .em-route-card__visual:is(.em-route-card__visual--ai-agents, .em-route-card__visual--seo-landing, .em-route-card__visual--web-commerce)::before {
+  content: none !important;
+}
+.em-route-card .em-route-card__visual:is(.em-route-card__visual--ai-agents, .em-route-card__visual--seo-landing, .em-route-card__visual--web-commerce) > img {
+  display: block !important;
+  opacity: 1 !important;
+  object-fit: cover !important;
+  filter: none !important;
+}
+.em-route-card .em-route-card__visual--ai-agents { background: #000 !important; }
+.em-route-card .em-route-card__visual.em-route-card__visual--ai-agents > img {
+  object-fit: contain !important;
+  object-position: 50% 18% !important;
+  image-rendering: pixelated;
+}
+.em-route-card .em-route-card__visual.em-route-card__visual--seo-landing > img { object-position: 50% 50% !important; }
+.em-route-card .em-route-card__visual.em-route-card__visual--web-commerce > img { object-position: 50% 50% !important; }
+/* The Caro site's name plaque sits mid-frame; a deeper fade keeps it from
+   printing through the card title. */
+.em-route-card .em-route-card__visual.em-route-card__visual--seo-landing::after {
+  background: linear-gradient(180deg, rgba(9, 11, 12, 0) 20%, rgba(9, 11, 12, 0.7) 52%, rgba(9, 11, 12, 0.92) 100%) !important;
+}
+.em-camera-kit__method li { grid-template-columns: 1fr !important; }
+
+/* Event-type chips on the same-night pages (anchor-landing gate, 2026-12-13).
+   A chip jump used to stop 134-172 px down (html scroll-padding 76 px plus
+   scroll-mt-24), so the chip row and the section above showed through the
+   glass header. The card now lands at the top of the viewport: its own photo
+   sits under the bar and its heading starts below it. */
+.em-market-card { scroll-margin-top: -76px; }
+
+/* Folded inquiry rail under a contact block: one quiet row, marker turns. */
+.em-inquiry-fold summary::-webkit-details-marker { display: none; }
+.em-inquiry-fold .em-inquiry-fold__mark { transition: transform 200ms ease; }
+.em-inquiry-fold details[open] .em-inquiry-fold__mark { transform: rotate(45deg); }
+@media (prefers-reduced-motion: reduce) { .em-inquiry-fold .em-inquiry-fold__mark { transition: none; } }
+
+/* Sticky CTA strip steps aside over the footer and contact blocks. */
+[data-em-sticky-cta] { transition: transform 220ms ease, opacity 220ms ease; }
+[data-em-sticky-cta][data-em-sticky-hidden] { transform: translateY(110%); opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { [data-em-sticky-cta] { transition: none; } }
+
+/* Footer link groups fold on phones, stay open from lg up. */
+.em-footer-group summary::-webkit-details-marker { display: none; }
+.em-footer-group[open] .em-footer-group__mark { transform: rotate(45deg); }
+@media (min-width: 1024px) {
+  .em-footer-group::details-content { content-visibility: visible; height: auto; display: block; }
+  .em-footer-group > summary { pointer-events: none; }
+}
+
+/* Gear bench on a phone (art direction pass 2, 2026-12-13, defect 6): the
+   desktop summary grid kept its 220px image row under a 96px phone image, so
+   each closed card was 60% empty cream, and two-line names made the cards
+   uneven. Rows now fit their content and the three cards share one height. */
+@media (max-width: 639px) {
+  .em-camera-kit__cards { align-items: stretch !important; }
+  .em-camera-kit__card:not([open]) { display: flex; flex-direction: column; }
+  .em-camera-kit__card:not([open]) > summary {
+    grid-template-rows: auto 1fr !important;
+    flex: 1 1 auto;
+    height: auto !important;
+  }
+  .em-camera-kit__card:not([open]) .em-camera-kit__card-body { align-content: start; }
 }

@@ -8,7 +8,7 @@ import Link from "next/link";
 
 import { ClientReviews } from "@/components/client-reviews";
 import { ContactCta } from "@/components/contact-cta";
-import { ClosingCredits, PackagesSection } from "@/components/packages-section";
+import { PackagesSection } from "@/components/packages-section";
 import { PageUpdated } from "@/components/page-updated";
 import { PricingAnswer, pricingHubExtraFaq } from "@/components/pricing-answer";
 import { Container } from "@/components/ui/container";
@@ -152,8 +152,10 @@ export default function PricingPage() {
         <AssistantsSection locale="en" source="pricing_hub" />
       </KeepReading>
       <ClientReviews locale="en" compact />
+      {/* One closing (art direction pass 2, 2026-12-13): the contact form
+          above already offers WhatsApp, call and email, so the second
+          "Ready to start?" block that followed it is gone. */}
       <ContactCta locale="en" />
-      <ClosingCredits locale="en" />
     </main>
   );
 }
