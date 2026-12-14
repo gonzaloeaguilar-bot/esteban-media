@@ -267,10 +267,11 @@ const logGuide: PlatformGuideCopy = {
 
 const instagramGuide: PlatformGuideCopy = {
   slug: "instagram-reels-reach-what-instagram-says",
-  metadataTitle: "Instagram Reels Reach: What It Says",
-  title: "Instagram Reels reach: what Instagram has actually said",
+  // 2026-12-14 influencer reverse funnel: autocomplete "why are my reels not getting views" / "por que mis reels no tienen alcance"; YouTube Help threads "stopped getting views on YouTube shorts" / "Mis Shorts Están Recibiendo CERO Views". Titles use the creator's words.
+  metadataTitle: "Why Are My Reels Not Getting Views?",
+  title: "Why are my Reels not getting views? What Instagram has actually said",
   description:
-    "What Instagram's own pages say about how Reels are chosen, what it does to reposted or watermarked content, and what to change in your edit. Sources linked.",
+    "Why are my Reels not getting views? What Instagram's own pages say about how Reels are chosen, reposted or watermarked content, and what to change in the edit.",
   eyebrow: "Creator guide / Instagram reach",
   answer:
     "Instagram says Reels come mostly from accounts you do not follow and are ordered by how likely each viewer is to watch, like, reshare or visit the audio. It publishes no weights, so any exact multiplier is a third-party claim. The part you control is original footage, a clean export and the first seconds, which all live in the edit.",
@@ -394,8 +395,9 @@ const tiktokGuide: PlatformGuideCopy = {
 
 const youtubeGuide: PlatformGuideCopy = {
   slug: "youtube-shorts-reach-what-youtube-says",
-  metadataTitle: "YouTube Shorts Reach: What It Says",
-  title: "YouTube Shorts reach: what YouTube has actually said",
+  // 2026-12-14 influencer reverse funnel: autocomplete "why are my reels not getting views" / "por que mis reels no tienen alcance"; YouTube Help threads "stopped getting views on YouTube shorts" / "Mis Shorts Están Recibiendo CERO Views". Titles use the creator's words.
+  metadataTitle: "Why Are My Shorts Not Getting Views?",
+  title: "Why are my Shorts not getting views? What YouTube has actually said",
   description:
     "What YouTube's own pages say about how Shorts views are counted since 2026, where viewers find Shorts, and which content policies can limit earnings. Sources linked.",
   eyebrow: "Creator guide / YouTube Shorts reach",
