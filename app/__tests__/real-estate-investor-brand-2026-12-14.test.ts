@@ -19,7 +19,7 @@ describe("real estate investor personal brand answer", () => {
       expect(html).toContain(Q[locale]);
       const starter = PACKAGE_PRICES.arranque.kind === "from" ? usd(PACKAGE_PRICES.arranque.amount) : "";
       for (const f of [usd(FILMING_RATES.halfDay), starter, usd(SHORT_FORM.weekly[0].pricePerWeek)]) expect(html).toContain(f);
-      const ld = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map((m) => m[1]).join(" ");
+      const ld = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]).join(" ");
       expect(ld).toContain(Q[locale].replace("¿", "¿"));
     });
   }
