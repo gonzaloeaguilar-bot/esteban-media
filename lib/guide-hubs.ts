@@ -422,6 +422,8 @@ export const guideHubPairs: readonly GuidePair[] = [
       ],
       faqs: [
         { question: "¿Cuánto cuesta editar un reel?", answer: `El Arranque de Esteban cuesta desde ${once} por video, con una ronda de cambios, usando el material que tú envías.` },
+        // 2026-12-14: autocomplete (hl=es) "cuanto cobra un editor de video por reel".
+        { question: "¿Cuánto cobra un editor de video por reel?", answer: `Esteban Moreno Media cobra desde ${once} por reel con el Arranque, o ${shortFormWeeklyText("es")} si publicas cada semana. Las tarifas publicadas del mercado van de ${market} por video corto; compara cuántos cambios, qué duración y cuántas versiones incluye cada precio.` },
         { question: "¿Cuánto cuesta el plan semanal?", answer: `${shortFormWeeklyText("es")}, con pago semanal y un mínimo de ${T.minimumWeeks} semanas; después puedes cancelar antes de la semana siguiente.` },
         { question: "¿Cuánto cuesta un editor de video por mes?", answer: `${usd(oneWeekly.pricePerWeek)} por semana por ${oneWeekly.videosPerWeek} video con un mínimo de ${T.minimumWeeks} semanas, Crecimiento desde ${growth} al mes con plan y reporte, o planes inmobiliarios desde ${reEssentialPrice} al mes.` },
         { question: "¿La grabación está incluida?", answer: `No. Los precios de edición suponen que tú pones el material. La grabación se cotiza con Presencia Local, desde ${local} al mes.` },
