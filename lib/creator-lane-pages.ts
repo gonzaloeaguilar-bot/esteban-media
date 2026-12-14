@@ -826,7 +826,7 @@ export const creatorEsPages: CreatorEsPage[] = [
       "¿Cuántos clips por semana quieren?",
       "¿Quién aprueba los clips antes de publicarse?",
     ],
-    projectFit: `Esteban no ha publicado un proyecto de iglesia; el ejemplo más cercano es la película de [Diana & Jack](/es/portafolio/diana-jack), un evento largo condensado en una pieza corta. Para el servicio completo, mira la [edición de clips de prédicas para iglesias en Miami](/es/edicion-de-clips-de-predicas-para-iglesias-miami). La versión en inglés está en [Church video editing](${EN_PATH.church}).`,
+    projectFit: `Esteban no ha publicado un proyecto de iglesia; el ejemplo más cercano es la película de [Diana & Jack](/es/portafolio/diana-jack), un evento largo condensado en una pieza corta. Para el servicio completo, mira la [edición de clips de prédicas para iglesias en Miami](/es/editor-de-videos-cristianos-youtube). La versión en inglés está en [Church video editing](${EN_PATH.church}).`,
     sectionsHeading: "¿Cómo funciona la edición de video para iglesias?",
     sections: [
       {

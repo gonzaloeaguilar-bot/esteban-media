@@ -64,7 +64,6 @@ const copy = {
 
 export function PersonalCraftExperience({ locale }: { locale: Locale }) {
   const c = copy[locale];
-  const prefix = locale === "es" ? "/es" : "";
 
   return (
     <section
@@ -192,13 +191,13 @@ export function PersonalCraftExperience({ locale }: { locale: Locale }) {
                   <p className="m-0">{c.detailText}</p>
                   <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
                     <Link
-                      href={`${prefix}/services`}
+                      href={locale === "es" ? "/es/servicios" : "/services"}
                       className="inline-flex items-center gap-1 font-medium text-[#9d3d2b] underline decoration-[#d16a55] underline-offset-4 transition hover:text-[#7f2f20]"
                     >
                       {c.services} →
                     </Link>
                     <Link
-                      href={`${prefix}/portfolio`}
+                      href={locale === "es" ? "/es/portafolio" : "/portfolio"}
                       className="inline-flex items-center gap-1 font-medium text-[#9d3d2b] underline decoration-[#d16a55] underline-offset-4 transition hover:text-[#7f2f20]"
                     >
                       {c.portfolio} →

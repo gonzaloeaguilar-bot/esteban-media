@@ -1460,7 +1460,7 @@ const spanishInquiryServices: Record<string, ServiceInquiry> = {
     serviceName: "el subtitulado bilingüe de un video",
     goalPrompt: "publicar el mismo video con subtítulos en español y en inglés",
     assetPrompt: "el video terminado, en español, en inglés o en ambos idiomas",
-    proofHref: "/es/guias/mejores-estilos-de-subtitulos-para-instagram-reels",
+    proofHref: "/es/guias/mejores-estilos-de-subtitulos-para-reels",
     proofLabel: "Ver la guía de estilos de subtítulos",
   },
   "contratar-editor-de-video-remoto": {

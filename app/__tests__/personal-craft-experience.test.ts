@@ -16,8 +16,8 @@ describe("personal craft experience", () => {
     expect(html).toContain('data-section="personal-craft-experience"');
     expect(html).toContain("<details");
     expect(html).toContain('href="#start"');
-    expect(html).toContain(`href="${locale === "es" ? "/es" : ""}/services"`);
-    expect(html).toContain(`href="${locale === "es" ? "/es" : ""}/portfolio"`);
+    expect(html).toContain(`href="${locale === "es" ? "/es/servicios" : "/services"}"`);
+    expect(html).toContain(`href="${locale === "es" ? "/es/portafolio" : "/portfolio"}"`);
     expect((html.match(/<li/g) ?? [])).toHaveLength(3);
     expect(html).toMatch(locale === "es" ? /Un proyecto, un socio creativo/ : /One project, one creative partner/);
     expect(html).not.toContain("Scene 01 //");
