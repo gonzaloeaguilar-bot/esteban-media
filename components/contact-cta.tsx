@@ -225,11 +225,15 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
               className="mt-6 flex flex-col gap-3 text-base leading-7 text-em-cream/80"
               aria-label={locale === "es" ? "Qué pasa después" : "What happens next"}
             >
-              {c.steps.map((step) => (
+              {c.steps.map((step, index) => (
                 <li key={step} className="flex items-center gap-3">
-                  {/* Art pass 5 (2026-12-14): a plain marker, not a 1/2/3
-                      badge. The <ol> keeps the order for every reader. */}
-                  <span className="size-2 shrink-0 rounded-full bg-em-accent-bright" aria-hidden="true" />
+                  {/* OWNER-REQUIRED numerals (2026-10-13: "guided experience
+                      first like 3 steps"). Exempt from the decorative-numbering
+                      rule: art pass 5 removed them and the owner decision put
+                      them back (2026-12-14). Do not strip in a later pass. */}
+                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-white/12 text-sm font-semibold text-em-cream">
+                    {index + 1}
+                  </span>
                   <span>{step}</span>
                 </li>
               ))}
