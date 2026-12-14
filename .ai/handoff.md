@@ -1,3 +1,12 @@
+## 2026-12-14 — Case pages by niche, draft (branch feat/niche-case-pages, not merged)
+
+- New pairs, **noindex, not in the sitemap, not linked** until Esteban confirms: `/case-studies/industry/{real-estate,restaurants,auto-dealers-and-repair-shops,fitness-coaches,weddings}` and `/es/casos-de-estudio/sector/{bienes-raices,restaurantes,concesionarios-y-talleres,entrenadores-fitness,bodas}`.
+- Data `lib/niche-cases.ts`, renderer `components/niche-case-page.tsx` (ServiceFaqs, FAQPage + CollectionPage + BreadcrumbList JSON-LD). Examples are read from published case studies / portfolio messages; prices from lib/pricing.ts, labelled as today's starting prices, never what a client paid.
+- Each example carries `result`, `pricePaid`, `namePermission` = "pending"; the page shows dashed "Pendiente: Esteban confirma" boxes. `isNichePublishable` needs `confirmed` + nothing pending.
+- To publish a niche: fill the three fields, flip `confirmed`, add both paths to the sitemap + freeze, add `<NicheCaseLink niche=... />` to the two service pages in `service` (kept out of this PR so live pages' dates do not move), `pnpm lastmod:update`.
+- GOTCHA: a line like `id: "real-estate",` in any lib file is read by scripts/page-lastmod.mjs as a content block for every page whose slug is `real-estate` (/real-estate, /pricing/real-estate). The niche id is `realtors` for that reason.
+- Guard: `app/__tests__/niche-cases.test.ts`. No restoration, mortgage or event (non-wedding) niche: the site has no published client work for them yet.
+
 ## 2026-12-14 — Art direction pass 4 fixes (branch feat/art-round-4, worktree ../esteban-media-art4)
 
 - Home + /es "How it works" fold (hero caption, not the video): circled 01/02/03 removed (`em-cine-caption__step-number` gone from TSX + CSS; test pinned to its absence).
