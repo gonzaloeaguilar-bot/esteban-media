@@ -3,8 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import { Check, X } from "lucide-react";
 
+import { FoundViaField, foundViaPayload } from "@/components/found-via-field";
 import { trackFunnelEvent, trackLeadSubmit } from "@/lib/analytics-events";
 import type { AudienceLocale } from "@/lib/audience-lanes";
+import type { FoundVia } from "@/lib/lead-responder";
 import { whatsappHref } from "@/lib/packages";
 import { site } from "@/lib/site";
 
@@ -100,6 +102,8 @@ export function HomePathFunnel({
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [sentReach, setSentReach] = useState("");
+  const [foundVia, setFoundVia] = useState<FoundVia | "">("");
+  const [foundQuery, setFoundQuery] = useState("");
   const panelRef = useRef<HTMLDivElement>(null);
   const triggerFocusTarget = useRef<HTMLElement | null>(null);
   const startedRef = useRef(false);
@@ -111,6 +115,8 @@ export function HomePathFunnel({
     setName("");
     setEmail("");
     setPhone("");
+    setFoundVia("");
+    setFoundQuery("");
     document.body.style.overflow = "hidden";
     if (!startedRef.current) {
       startedRef.current = true;
@@ -153,6 +159,7 @@ export function HomePathFunnel({
           phone: trimmedPhone,
           projectType: laneId,
           notes: `Lane: ${laneLabel}`,
+          ...foundViaPayload(foundVia, foundQuery),
         }),
       });
       if (!response.ok) throw new Error("lead request failed");
@@ -169,7 +176,7 @@ export function HomePathFunnel({
       }
       trackFunnelEvent("form_submit", { form_id: "home_path_funnel", lane: laneId, locale });
       trackFunnelEvent("lead", { form_id: "home_path_funnel", lead_source: "home-path-funnel", lead_type: "home-path-funnel", lane: laneId, locale });
-      trackLeadSubmit("home-path-funnel", locale);
+      trackLeadSubmit("home-path-funnel", locale, foundVia || "not_answered");
       setSentReach(trimmedReach);
       setStep("done");
     } catch {
@@ -261,6 +268,16 @@ export function HomePathFunnel({
                 minLength={7}
               />
             </label>
+            <FoundViaField
+              className="mb-5"
+              locale={locale}
+              idPrefix="home-path-funnel"
+              foundVia={foundVia}
+              foundQuery={foundQuery}
+              onFoundViaChange={setFoundVia}
+              onFoundQueryChange={setFoundQuery}
+              controlClassName="mt-1.5 min-h-12 w-full rounded-xl border border-[#d9cfc3] bg-white px-3 text-base text-[#101214] focus:border-[#9d3d2b] focus:outline-none"
+            />
             <button type="submit" className="em-funnel-primary" data-cta="home_path_funnel_send">
               {c.send}
             </button>

@@ -1,3 +1,5 @@
+import React from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 
 import { FoundViaField, foundViaPayload } from "@/components/found-via-field";
@@ -13,6 +15,7 @@ import {
 } from "@/lib/first-touch";
 import {
   FOUND_VIA_OPTIONS,
+  FOUND_VIA_QUICK_CHOICES,
   formatLeadSummary,
   isFoundVia,
   type LeadPayload,
@@ -53,15 +56,15 @@ describe("self-reported source: how did you find us", () => {
     expect(isFoundVia("made-up")).toBe(false);
   });
 
-  it("is optional: empty answer adds nothing to the payload", () => {
+  it("an empty answer adds nothing to the payload", () => {
     expect(foundViaPayload("", "ignored")).toEqual({});
     expect(foundViaPayload("linkedin", "ignored")).toEqual({ foundVia: "linkedin" });
   });
 
-  it("renders the question in English and Spanish", () => {
+  it("renders the question in English and Spanish as required one-tap chips", () => {
     const render = (locale: "en" | "es") =>
-      JSON.stringify(
-        FoundViaField({
+      renderToStaticMarkup(
+        React.createElement(FoundViaField, {
           locale,
           idPrefix: "t",
           foundVia: "",
@@ -70,11 +73,37 @@ describe("self-reported source: how did you find us", () => {
           onFoundQueryChange: () => {},
         }),
       );
-    expect(render("en")).toContain("How did you find us?");
-    expect(render("en")).toContain("LinkedIn");
-    expect(render("en")).toContain("A directory (Yelp, Clutch, Thumbtack)");
-    expect(render("es")).toContain("¿Cómo nos encontraste?");
-    expect(render("es")).toContain("Un directorio (Yelp, Clutch, Thumbtack)");
+    const en = render("en");
+    const es = render("es");
+    expect(en).toContain("How did you find us?");
+    expect(en).toContain("Yelp or a directory");
+    expect(en).toContain("Gemini");
+    expect(es).toContain("¿Cómo nos encontraste?");
+    expect(es).toContain("Yelp o un directorio");
+    // One radio per quick choice, every value valid, the group required once.
+    const values = [...en.matchAll(/type="radio" name="foundVia" value="([a-z_]+)"/g)].map((m) => m[1]);
+    expect(values).toEqual([...FOUND_VIA_QUICK_CHOICES]);
+    expect(values.every(isFoundVia)).toBe(true);
+    expect((en.match(/required=""/g) ?? []).length).toBe(1);
+    expect(en).toContain("<fieldset");
+    expect(en).toContain("<legend");
+    expect(en).not.toContain("(optional)");
+  });
+
+  it("can still be rendered optional where a form opts out", () => {
+    const html = renderToStaticMarkup(
+      React.createElement(FoundViaField, {
+        locale: "en",
+        idPrefix: "t",
+        foundVia: "",
+        foundQuery: "",
+        onFoundViaChange: () => {},
+        onFoundQueryChange: () => {},
+        required: false,
+      }),
+    );
+    expect(html).not.toContain('required=""');
+    expect(html).toContain("(optional)");
   });
 
   it("goes to the lead summary, the stored notes and the database column", () => {

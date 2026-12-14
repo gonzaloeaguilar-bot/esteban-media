@@ -133,17 +133,6 @@ export function WebsiteProjectIntake({ locale, source = "website-design-intake" 
           placeholder={isSpanish ? "¿Qué debe resolver tu sitio?" : "What should your website solve?"}
         />
       </div>
-      <div className="sm:col-span-2">
-        <button
-          type="submit"
-          disabled={submitState === "submitting"}
-          className="min-h-12 w-full rounded-full bg-[var(--em-accent-ink)] px-5 text-sm font-medium text-white transition hover:bg-[var(--em-accent-ink-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#101214] disabled:cursor-wait disabled:opacity-70 sm:w-auto"
-        >
-          {submitState === "submitting"
-            ? isSpanish ? "Enviando…" : "Sending…"
-            : isSpanish ? "Enviar proyecto" : "Send project"}
-        </button>
-      </div>
       <FoundViaField
         locale={locale}
         idPrefix="website-intake"
@@ -156,6 +145,17 @@ export function WebsiteProjectIntake({ locale, source = "website-design-intake" 
         labelClassName="text-sm font-medium text-[#252a2d]"
         controlClassName="mt-1.5 min-h-11 w-full rounded-lg border border-[#b9afa2] bg-white px-3 text-base text-[#101214] placeholder:text-[#5a6066] focus:border-[#c84a2c] focus:outline-none disabled:opacity-70"
       />
+      <div className="sm:col-span-2">
+        <button
+          type="submit"
+          disabled={submitState === "submitting"}
+          className="min-h-12 w-full rounded-full bg-[var(--em-accent-ink)] px-5 text-sm font-medium text-white transition hover:bg-[var(--em-accent-ink-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#101214] disabled:cursor-wait disabled:opacity-70 sm:w-auto"
+        >
+          {submitState === "submitting"
+            ? isSpanish ? "Enviando…" : "Sending…"
+            : isSpanish ? "Enviar proyecto" : "Send project"}
+        </button>
+      </div>
       {submitState === "error" && (
         <p role="alert" className="sm:col-span-2 text-sm text-[#9f3c27]">
           {isSpanish
