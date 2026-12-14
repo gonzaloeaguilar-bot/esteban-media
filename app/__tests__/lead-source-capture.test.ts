@@ -81,9 +81,11 @@ describe("self-reported source: how did you find us", () => {
     expect(es).toContain("¿Cómo nos encontraste?");
     expect(es).toContain("Yelp o un directorio");
     // One radio per quick choice, every value valid, the group required once.
-    const values = [...en.matchAll(/type="radio" name="foundVia" value="([a-z_]+)"/g)].map((m) => m[1]);
+    const radios = en.match(/<input[^>]*type="radio"[^>]*>/g) ?? [];
+    const values = radios.map((tag) => tag.match(/value="([a-z_]+)"/)?.[1]);
     expect(values).toEqual([...FOUND_VIA_QUICK_CHOICES]);
     expect(values.every(isFoundVia)).toBe(true);
+    expect(radios.every((tag) => tag.includes('name="foundVia"'))).toBe(true);
     expect((en.match(/required=""/g) ?? []).length).toBe(1);
     expect(en).toContain("<fieldset");
     expect(en).toContain("<legend");

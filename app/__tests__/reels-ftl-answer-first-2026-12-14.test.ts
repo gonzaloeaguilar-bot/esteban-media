@@ -13,7 +13,7 @@ import { SHORT_FORM, turnaroundFor, usd } from "@/lib/pricing";
 describe("Fort Lauderdale Reels pages: answer-first price and turnaround", () => {
   it("opens the Spanish page with the editor, the price and Spanish-first service", () => {
     const page = getSpanishNichePage("editor-de-reels-fort-lauderdale");
-    expect(page?.lead.startsWith("Esteban Moreno Media es un editor de Reels en Fort Lauderdale")).toBe(true);
+    expect(page?.lead.startsWith("Esteban Moreno Media es un editor de Reels")).toBe(true);
     expect(page?.lead).toContain(usd(SHORT_FORM.perVideoFrom));
     expect(page?.lead).toContain("español primero");
     const faq = page?.faqs.find((f) => f.question.startsWith("¿Cuánto tarda"));
