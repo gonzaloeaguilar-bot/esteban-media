@@ -1,3 +1,9 @@
+## 2026-12-14 — Monthly content plan on both home pages (branch feat/home-monthly-plan, draft PR, not merged)
+
+- Gonzalo's ask ("Draft the PR"), from the 2026-12-06 gap plan against a done-for-you short-form agency: lead with one flagship offer. New `components/home-monthly-plan.tsx` (EN + ES), placed after `PortfolioTeaser` and before `HomeProjectPath` on `/` and `/es`: film once a month, edit, publish, review; "who it is for" (realtors, restaurants, clinics, bilingual / LatAm brands) in a native `<details>`, each line linking to a published case study or page; terms line; link to the social media management page.
+- Figures only from `SOCIAL_RETAINERS.weFilm` + `RETAINER_TERMS`. Only the we-film price ($1,600) is printed, because it is already a home JSON-LD Offer; the phone-filmed plan stays on the social pages. No view, result, follower or guarantee claim; no review ask.
+- Guard: `app/__tests__/home-monthly-plan.test.ts`. `config/page-lastmod.json` moved for `/` and `/es` only.
+
 ## 2026-12-14 — Case pages by niche, hidden (branch feat/niche-case-pages, PR #1030)
 
 - New pairs, **noindex, not in the sitemap, not linked** until Esteban confirms: `/case-studies/industry/{real-estate,restaurants,auto-dealers-and-repair-shops,fitness-coaches,weddings}` and `/es/casos-de-estudio/sector/{bienes-raices,restaurantes,concesionarios-y-talleres,entrenadores-fitness,bodas}`.
