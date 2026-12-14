@@ -375,8 +375,31 @@ export function buildGoogleAnalyticsScript({
         return AI_SOURCE_NAMES.indexOf(tail) > -1 ? tail : null;
       }
 
+      // Names the non-AI channels that send real leads (Google search, Yelp,
+      // Instagram, Facebook, Bing) for the WhatsApp suffix. Only the label is
+      // new: contact_source keeps its existing values (google, bing,
+      // instagram, referral:<host>) so GA4 reports stay comparable.
+      // A direct visit returns null and is never decorated.
+      function contactSourceChannelLabel(source) {
+        if (!source) {
+          return null;
+        }
+        if (source === 'google') return 'Google';
+        if (source === 'bing') return 'Bing';
+        if (source === 'instagram') return 'Instagram';
+        if (source.indexOf('referral:') === 0) {
+          var host = source.slice(9);
+          if (host.indexOf('yelp.') > -1) return 'Yelp';
+          if (host === 'facebook.com' || host.slice(-13) === '.facebook.com') return 'Facebook';
+          if (host === 'instagram.com' || host.slice(-14) === '.instagram.com') return 'Instagram';
+        }
+        return null;
+      }
+
       // Carries the first-touch channel into the WhatsApp message itself, so
       // Esteban reads where the lead came from in the chat, not only in GA4.
+      // Most leads arrive by WhatsApp and email, not the form, so this suffix
+      // is the only place the channel survives into the conversation.
       function decorateWhatsappLinks() {
         if (typeof document.querySelectorAll !== 'function') {
           return;
@@ -384,12 +407,11 @@ export function buildGoogleAnalyticsScript({
 
         var source = firstTouchContactSource();
         var aiName = contactSourceAiName(source);
-        if (!aiName) {
+        var labels = { chatgpt: 'ChatGPT', gemini: 'Gemini', perplexity: 'Perplexity', copilot: 'Copilot', claude: 'Claude' };
+        var label = aiName ? (labels[aiName] || aiName) : contactSourceChannelLabel(source);
+        if (!label) {
           return;
         }
-
-        var labels = { chatgpt: 'ChatGPT', gemini: 'Gemini', perplexity: 'Perplexity', copilot: 'Copilot', claude: 'Claude' };
-        var label = labels[aiName] || aiName;
         var spanish = document.documentElement && String(document.documentElement.lang || '').toLowerCase().indexOf('es') === 0;
         var suffix = spanish ? ' (v\u00eda ' + label + ')' : ' (via ' + label + ')';
         var anchors = document.querySelectorAll('a[href^="https://wa.me/"], a[href^="https://api.whatsapp.com/"]');

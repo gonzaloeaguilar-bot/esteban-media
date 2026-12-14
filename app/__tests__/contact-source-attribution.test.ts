@@ -204,10 +204,46 @@ describe("contact-source attribution on the direct-contact path", () => {
     expect(text).toContain("(vía ChatGPT)");
   });
 
-  it("never decorates a non-AI visit or a link that is already attributed", () => {
+  it("names the lead channels that are not AI (Google, Yelp, Instagram, Facebook, Bing)", () => {
+    const cases: Array<[string, string, string]> = [
+      ["https://www.google.com/", "en", "(via Google)"],
+      ["https://www.bing.com/", "en", "(via Bing)"],
+      ["https://www.yelp.com/biz/esteban-moreno-media", "en", "(via Yelp)"],
+      ["https://m.yelp.com/", "en", "(via Yelp)"],
+      ["https://l.instagram.com/", "en", "(via Instagram)"],
+      ["https://m.facebook.com/", "en", "(via Facebook)"],
+      ["https://www.google.com/", "es", "(vía Google)"],
+    ];
+    for (const [referrer, lang, suffix] of cases) {
+      const anchor = new FakeElement("https://wa.me/13054974478?text=Hola.");
+      runScript({ referrer, lang, anchors: [anchor] });
+      const text = new URL(anchor.getAttribute("href")!).searchParams.get("text");
+      expect(text, referrer).toBe(`Hola. ${suffix}`);
+    }
+  });
+
+  it("keeps contact_source values unchanged for non-AI channels", () => {
+    const { events, clickWhatsapp } = runScript({
+      referrer: "https://www.yelp.com/biz/esteban-moreno-media",
+      clickHref: "https://wa.me/13054974478?text=Hola.",
+    });
+    events.length = 0;
+    clickWhatsapp();
+    const intent = events.find((event) => event.name === "contact_intent");
+    expect(intent!.params.contact_source).toBe("referral:yelp.com");
+    expect(intent!.params.ai_source).toBeUndefined();
+  });
+
+  it("never decorates a direct visit, an unknown referrer or a link that is already attributed", () => {
     const plain = new FakeElement("https://wa.me/13054974478?text=Hola.");
-    runScript({ referrer: "https://www.google.com/", anchors: [plain] });
+    runScript({ referrer: "", anchors: [plain] });
     expect(decodeURIComponent(plain.getAttribute("href")!)).toBe(
+      "https://wa.me/13054974478?text=Hola.",
+    );
+
+    const unknown = new FakeElement("https://wa.me/13054974478?text=Hola.");
+    runScript({ referrer: "https://example.org/some-blog", anchors: [unknown] });
+    expect(decodeURIComponent(unknown.getAttribute("href")!)).toBe(
       "https://wa.me/13054974478?text=Hola.",
     );
 
