@@ -57,10 +57,10 @@ export function SiteHeaderClient({ shortName }: { shortName: string }) {
   }, [isMenuOpen]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#ddd4c8] bg-[#f6f1ea]/92 backdrop-blur">
+    <header className="em-site-header sticky top-0 z-40 border-b border-[#ddd4c8] bg-[#f6f1ea]/92 backdrop-blur">
       <div className="mx-auto flex min-h-16 w-full max-w-7xl items-center justify-between gap-2 px-3 sm:px-6 lg:px-8">
         <Link href={isSpanish ? "/es" : "/"} className="flex min-h-11 min-w-0 items-center gap-2">
-          <span className="grid size-8 shrink-0 place-items-center rounded-md bg-[var(--em-accent-ink)] font-serif text-lg italic text-white">
+          <span className="em-season-badge grid size-8 shrink-0 place-items-center rounded-md bg-[var(--em-accent-ink)] font-serif text-lg italic text-white">
             e
           </span>
           <span className="min-w-0">
@@ -146,6 +146,10 @@ export function SiteHeaderClient({ shortName }: { shortName: string }) {
           </button>
         </div>
       </div>
+
+      {/* Seasonal touch (lib/seasons.ts, app/seasons.css). Empty and hidden
+          unless <html data-season> is set; decoration only. */}
+      <span className="em-season-band" aria-hidden="true" />
 
       {isMenuOpen ? (
         <nav

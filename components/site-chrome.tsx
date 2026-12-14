@@ -10,6 +10,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SheetEnhance } from "@/components/sheet-enhance";
 import { siteEntityGraphJsonLd } from "@/lib/entity-schema";
+import { SEASON_BOOT_SCRIPT } from "@/lib/seasons";
 
 const geistSans = localFont({
   src: "../app/fonts/geist-sans-latin.woff2",
@@ -72,6 +73,12 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
       <script
         suppressHydrationWarning
         dangerouslySetInnerHTML={{ __html: BRAND_MOMENT_BOOT }}
+      />
+      {/* Seasonal touches: sets <html data-season> from today's date in Miami
+          before the header paints, so a season never flashes in late. */}
+      <script
+        suppressHydrationWarning
+        dangerouslySetInnerHTML={{ __html: SEASON_BOOT_SCRIPT }}
       />
       <script
         type="application/ld+json"
