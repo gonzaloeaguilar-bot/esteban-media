@@ -1289,3 +1289,8 @@ Configuration-gated conversion-observability implementation is present locally, 
 
 ## 2026-12-14 art direction pass 2 (PR #1020)
 See vault esteban-media-hot.md top entry. Branch feat/art-round-2, head c57b106f, not merged.
+
+## 2026-12-14 — influencer reverse funnel batch (draft PRs)
+- Research: `/mnt/project-files/esteban-media/influencer-funnel/` (personas, autocomplete EN/ES, creator phrasing, ChatGPT/Perplexity runs). ChatGPT temporary chat: 8th for "video editor for influencers in Miami", 1st in Spanish and fitness, 5th for beauty/lifestyle.
+- PR (this): content creator page EN/ES retitled "Video Editor for Influencers in Miami" / "Editor de Reels para Influencers"; answer-first influencer + beauty/lifestyle questions (no beauty influencer account in portfolio, said plainly); guard test `app/__tests__/influencer-query.test.ts`.
+- Sibling draft PRs the same day: exact price-per-reel questions, reach guides retitled with the phrase people type, AI videos for creators, "fitness influencer" on the trainer page. No new URLs.

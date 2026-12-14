@@ -32,6 +32,32 @@ const allInEn = priceSentence("en", "todo-incluido").toLowerCase();
 const allInEs = priceSentence("es", "todo-incluido").toLowerCase();
 
 export const PAGE_QUESTIONS: readonly PageQuestion[] = [
+  // 2026-12-14 influencer reverse funnel: ChatGPT (temporary chat, no memory)
+  // named Esteban 8th for "video editor for influencers in Miami" and 5th for
+  // a beauty and lifestyle influencer; the page never said "influencer" in its
+  // title, H1 or an answer. Google autocomplete: "video editor for
+  // influencers", "hire video editor for instagram reels". The answer covers
+  // what ChatGPT asks next: niche, who films, posts a week, budget.
+  {
+    path: "/services/content-creator-video-editing-miami",
+    locale: "en",
+    id: "who-edits-videos-for-influencers-in-miami",
+    heading: "Who edits videos for influencers in Miami?",
+    paragraphs: [
+      `Esteban Moreno Media is a video editor for influencers in Miami, based in Fort Lauderdale. Esteban edits Reels, TikToks and Shorts for fitness, beauty, lifestyle, food and travel creators, and for professionals who are the face of their business. You film and send the original clips for remote editing, or Esteban films with you in Broward or Miami-Dade, quoted separately ${filmingPriceShortText("en")}. Communication is Spanish-first with fluent English.`,
+      `Editing your own clips is Starter, ${shortFormPriceText("en")}. For a quote, send your niche, whether you need filming, how many Reels you post a week, and a link to your original files. Published creator work includes two [Gains From Geebs Shorts](/portfolio/gains-from-geebs-shorts) edited for fitness coach Kris Oddo and a [product review reel for The Great Reviewer](/portfolio/great-reviewer-iphone-18). Nobody can promise followers; the edit's job is to make each idea clear in the first seconds.`,
+    ],
+  },
+  {
+    path: "/services/content-creator-video-editing-miami",
+    locale: "en",
+    id: "who-edits-reels-for-beauty-and-lifestyle-influencers-in-miami",
+    heading: "Who edits Reels for beauty and lifestyle influencers in Miami?",
+    paragraphs: [
+      "Esteban edits get ready with me (GRWM) videos, makeup tutorials and product reviews from your phone clips. The cut keeps the steps that change the look, holds close-ups long enough to read the product, puts product and shade names on screen inside the safe zone, and matches color from clip to clip so skin tones stay consistent. Send the original files, not copies downloaded from the app, with the product list, and mark which products were gifted or paid so the disclosure is in the video.",
+      "To be clear about proof: the portfolio does not include a beauty influencer account yet. The closest published work is [ML Colombia](/portfolio/ml-colombia), the CBD cosmetics brand Esteban founded and ran for about six years, where he led the digital content, and the [Great Reviewer product reel](/portfolio/great-reviewer-iphone-18). Pricing is the same Starter editing as any other creator.",
+    ],
+  },
   // Row 109: autocomplete "tiktok editor for hire".
   {
     path: "/services/tiktok-ad-video-editor-miami",

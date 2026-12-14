@@ -474,6 +474,7 @@ export type SpanishNicheSection = {
 // import, kept away from the shared pricing import so an edit there cannot drop it.
 import { filmingHourlyText as survivorFilmingText } from "@/lib/pricing";
 import { SUBTITLING_PRICES } from "@/lib/pricing";
+import { filmingPriceShortText } from "@/lib/pricing";
 import { RETAINER_ADD_ONS, RETAINER_TERMS, SOCIAL_RETAINERS } from "@/lib/pricing";
 import { CREATOR_LANE_PAIRS, creatorEsPages } from "@/lib/creator-lane-pages";
 import { TOOL_PAGE_PAIRS } from "@/lib/tool-answer-pages";
@@ -6999,12 +7000,12 @@ export const spanishNichePages: SpanishNichePage[] = [
   },
   {
     slug: "edicion-de-video-para-creadores-de-contenido-miami",
-    title: "Edición de video para creadores de contenido en Miami",
-    metadataTitle: "Edición para Creadores de Contenido",
+    title: "Editor de video para influencers en Miami",
+    metadataTitle: "Editor de Reels para Influencers",
     description:
-      "Edición vertical, subtítulos incrustados y ritmo de publicación para creadores e influencers: una sesión de grabación convertida en varias publicaciones.",
+      "¿Buscas editor de reels en Miami? Edición de Reels, TikToks y Shorts para influencers y creadores: tú grabas o Esteban graba contigo, en español o inglés.",
     eyebrow: "Creadores / Influencers / Marca personal",
-    h1: "Edición y ritmo de publicación para creadores.",
+    h1: "Editor de video para influencers en Miami",
     lead:
       "Tú grabas; Esteban corta las publicaciones verticales, incrusta los subtítulos y convierte una sola sesión en varias piezas con un orden de publicación. Envía los archivos originales y una línea por clip indicando plataforma y cuenta, y recibes las exportaciones listas en los formatos que piden las redes.",
     keyword: "edición de video para creadores de contenido",
@@ -7026,6 +7027,23 @@ export const spanishNichePages: SpanishNichePage[] = [
     projectFit:
       "Esta ruta parte de material propio y entrega piezas verticales listas para publicar. No fija cantidad de videos, calendario ni fecha de entrega sin antes revisar la sesión.",
     sections: [
+      // 2026-12-14 influencer reverse funnel: autocomplete (hl=es) "busco
+      // editor de reels", "busco editor de videos para tiktok"; ChatGPT asks
+      // niche, who films, posts a week and budget. EN twin in lib/page-questions.ts.
+      {
+        heading: "¿Buscas editor de reels para tu contenido de influencer en Miami?",
+        paragraphs: [
+          `Esteban Moreno Media es un editor de video para influencers en Miami, con base en Fort Lauderdale. Esteban edita Reels de Instagram, TikToks y Shorts de YouTube para creadores de fitness, belleza y estilo de vida, comida y viajes, y para profesionales que son la cara de su propio negocio. Hay dos formas de trabajar: tú grabas y envías los clips originales, y la edición es remota; o Esteban graba contigo en Broward o Miami-Dade, con la grabación cotizada aparte, ${filmingPriceShortText("es")}. Se trabaja en español, con inglés fluido.`,
+          `Editar lo que grabaste es Arranque, ${shortFormPriceText("es")}. Para cotizar, envía cuatro cosas en un mensaje: tu nicho, si grabas tú o necesitas grabación, cuántos Reels publicas por semana y un enlace con los archivos originales de dos o tres videos. Entre el trabajo publicado para creadores están dos [Shorts de Gains From Geebs](/es/portafolio/gains-from-geebs-shorts) editados para el coach de fitness Kris Oddo y un [Reel de reseña de producto para The Great Reviewer](/es/portafolio/great-reviewer-iphone-18). Nadie puede prometer seguidores; el trabajo de la edición es que cada idea se entienda en los primeros segundos.`,
+        ],
+      },
+      {
+        heading: "¿Quién edita Reels para influencers de belleza y estilo de vida en Miami?",
+        paragraphs: [
+          "Esteban edita videos de arréglate conmigo (GRWM), tutoriales de maquillaje y reseñas de productos a partir de los clips de tu celular. El corte se queda con los pasos que cambian el look, deja los primeros planos el tiempo suficiente para leer el producto, pone el nombre del producto y del tono en pantalla dentro de la zona segura e iguala el color entre clips para que el tono de piel se vea igual. Envía los archivos originales, no copias descargadas de la aplicación, con la lista de productos, y marca cuáles fueron regalados o pagados para que la declaración quede en el video.",
+          "Para ser claros con la prueba: el portafolio todavía no incluye una cuenta de influencer de belleza. Lo más cercano publicado es [ML Colombia](/es/portafolio/ml-colombia), la marca de cosméticos con CBD que Esteban fundó y dirigió durante unos seis años, donde lideró el contenido digital, y el [Reel de reseña de producto de The Great Reviewer](/es/portafolio/great-reviewer-iphone-18). El precio es el mismo Arranque que para cualquier creador.",
+        ],
+      },
       {
         heading: "¿Cómo se planea una sesión que rinda varias publicaciones?",
         paragraphs: [
@@ -7065,6 +7083,11 @@ export const spanishNichePages: SpanishNichePage[] = [
         question: "¿Por qué los subtítulos van en el centro del encuadre?",
         answer:
           "Porque la aplicación dibuja el nombre de usuario, la descripción, la barra de audio y toda la columna de botones encima del video. Un texto que en el editor se ve perfecto puede quedar tapado en el teléfono. Mantener la tipografía dentro de la banda central, con suficiente contraste y peso, es la diferencia entre una pieza legible y una que nadie pudo leer.",
+      },
+      {
+        question: "¿Editas Reels y TikToks para influencers en Miami?",
+        answer:
+          "Sí. Esteban edita Reels de Instagram, TikToks y Shorts de YouTube para influencers en Miami y Fort Lauderdale, desde fitness y belleza hasta comida, viajes y marcas personales. Puedes enviar tus propios clips para edición remota o pedir que Esteban grabe contigo en Broward o Miami-Dade, con la grabación cotizada aparte. Se trabaja en español, con inglés fluido.",
       },
       {
         question: "¿Una sola sesión puede cubrir una semana de publicaciones?",
