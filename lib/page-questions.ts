@@ -43,6 +43,19 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
       `Esteban Moreno Media edits TikTok ads and organic TikToks from Fort Lauderdale for businesses in Miami and remote clients, Spanish-first with fluent English. Starter is ${shortFormPriceText("en")}, and every project gets a written quote before the edit starts. To hire, send three things in one message: a link to the footage, what the video has to sell, and the date it has to go live.`,
     ],
   },
+  // 2026-12-14: ChatGPT (logged out) answered "video editor for food
+  // influencers miami" with two food photographers; the page never said
+  // "food influencer", "Reels" or "TikTok". Answer-first, EN + ES.
+  {
+    path: "/services/food-and-places-creator-video-editing-miami",
+    locale: "en",
+    id: "who-edits-videos-for-food-influencers-in-miami",
+    heading: "Who edits videos for food influencers in Miami?",
+    paragraphs: [
+      "Esteban Moreno Media is a video editor for food influencers in Miami, based in Fort Lauderdale. Esteban edits Instagram Reels and TikToks from the clips you film at restaurants, cafés and bars: a hook in the first seconds, the dish, venue and neighborhood on screen, burned-in captions inside the safe zone, and a 9:16 export with a cover frame taken from your footage. Editing is remote, so you send the original files after a visit and keep filming. Communication is Spanish-first with fluent English.",
+      `Editing your own phone clips is Starter, ${shortFormPriceText("en")}. Published food work includes the [Bar Door Monkey Miami venue promo](/portfolio/bar-door-monkey) and social campaigns for two Miami restaurants, [Juanchis Burguer](/portfolio/juanchis-burguer) and [Portosole](/portfolio/portosole). Those were made for the venues, not for an influencer account, so they show the editing rather than an account's results.`,
+    ],
+  },
   // Row 111: autocomplete "how to edit food videos", "video editing for restaurant".
   {
     path: "/services/food-and-places-creator-video-editing-miami",

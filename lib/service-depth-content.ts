@@ -1315,6 +1315,7 @@ export const FOOD_PLACES_CREATOR_DEPTH: Depth = {
     { question: "Can you edit phone footage remotely?", answer: `Yes. Send original phone files, not copies downloaded from a social app. The Starter package covers remote editing: ${priceSentence("en", "arranque").toLowerCase()}. Format, volume and timing are confirmed for your project.` },
     { question: "Does a launch month include filming?", answer: "The Growth package includes a content plan, publishing calendar, editing and a monthly report. On-location filming is scoped separately, project by project, across Broward and Miami-Dade from Esteban's Fort Lauderdale base." },
     { question: "Are these examples from recommendation accounts?", answer: "No. Bar Door Monkey Miami is a published venue promo with videography and editing; ML Colombia is a published social piece. They show editing work, not a food recommendation account or its results." },
+    { question: "Do you edit Reels and TikToks for food influencers in Miami?", answer: "Yes. Esteban edits Instagram Reels and TikToks for food influencers and places creators in Miami and Fort Lauderdale from your original files, with the dish, venue and neighborhood on screen and captions inside the safe zone. Editing is remote, and communication is Spanish-first with fluent English." },
   ],
   relatedHeading: "Which other editing service fits your project?",
   related: [
