@@ -1,0 +1,495 @@
+/*
+ * Seasonal touches (calendar and boot script: lib/seasons.ts).
+ *
+ * Everything here hangs off `html[data-season="…"]`, which the boot script
+ * sets before first paint from today's date in Miami. With no attribute the
+ * site renders exactly as before: every rule below is scoped to a season.
+ *
+ * Two decorations per season, both CSS backgrounds made of inline SVG, so no
+ * image request, no new library, and nothing a screen reader announces:
+ *   1. `.em-season-band` - a thin strip hanging under the sticky header.
+ *   2. `.em-season-badge::after` - a small mark on the "e" logo chip.
+ * Plus an accent: the chip colour and the header's bottom border.
+ *
+ * The band sits outside the header box (top: 100%) and takes no space, so no
+ * page gets taller and nothing moves. The one animation (Christmas lights)
+ * runs only when the visitor has not asked for reduced motion.
+ */
+
+.em-season-band {
+  display: none;
+}
+
+html[data-season] .em-season-band {
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 18px;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-position: center top;
+}
+
+html[data-season] .em-season-badge {
+  position: relative;
+  transition: background-color 0.3s ease;
+}
+
+html[data-season] .em-season-badge::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 15px;
+  height: 15px;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+/* Hats sit on the chip's top-left corner, tilted, instead of a corner mark. */
+html[data-season="christmas"] .em-season-badge::after,
+html[data-season="halloween"] .em-season-badge::after {
+  top: -12px;
+  right: auto;
+  left: -7px;
+  width: 24px;
+  height: 21px;
+  transform: rotate(-16deg);
+}
+
+@media (forced-colors: active), print {
+  html[data-season] .em-season-band,
+  html[data-season] .em-season-badge::after,
+  html[data-season] .em-season-snow {
+    display: none;
+  }
+}
+
+/* ---- Christmas / Navidad: string of lights, Santa hat, gold border ------
+   The chip keeps the brand red: the brand has no green UI surface
+   (app/__tests__/no-off-brand-green.test.ts). Green appears only as one
+   depicted bulb inside the artwork. */
+
+html[data-season="christmas"] .em-site-header {
+  border-bottom-color: #c9a227;
+}
+
+html[data-season="christmas"] .em-season-band {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='18' viewBox='0 0 90 18'%3E%3Cpath d='M0 1.5Q15 9 30 1.5Q45 9 60 1.5Q75 9 90 1.5' fill='none' stroke='%233a4a3f' stroke-width='1.1'/%3E%3Crect x='13.7' y='4.6' width='2.6' height='2.4' rx='.6' fill='%233a4a3f'/%3E%3Cellipse cx='15' cy='10.2' rx='2.6' ry='3.5' fill='%23d8402f'/%3E%3Crect x='43.7' y='4.6' width='2.6' height='2.4' rx='.6' fill='%233a4a3f'/%3E%3Cellipse cx='45' cy='10.2' rx='2.6' ry='3.5' fill='%232e8b57'/%3E%3Crect x='73.7' y='4.6' width='2.6' height='2.4' rx='.6' fill='%233a4a3f'/%3E%3Cellipse cx='75' cy='10.2' rx='2.6' ry='3.5' fill='%23e0a526'/%3E%3C/svg%3E");
+}
+
+html[data-season="christmas"] .em-season-band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+  background-repeat: repeat-x;
+  background-position: center top;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='18' viewBox='0 0 90 18'%3E%3Ccircle cx='15' cy='10.2' r='5.5' fill='%23ff7a5c' fill-opacity='.45'/%3E%3Ccircle cx='45' cy='10.2' r='5.5' fill='%2366d199' fill-opacity='.45'/%3E%3Ccircle cx='75' cy='10.2' r='5.5' fill='%23ffd166' fill-opacity='.5'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-season="christmas"] .em-season-band::after {
+    animation: em-season-twinkle 2.8s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes em-season-twinkle {
+  from {
+    opacity: 0.15;
+  }
+  to {
+    opacity: 0.9;
+  }
+}
+
+/* Light snowfall over the home hero's footage (components/hero-video.tsx).
+   Two tiled layers of tiny white dots drift down by exactly one tile, so the
+   loop is seamless; transform-only, so it composites without repaint. Above
+   the footage and its shade (z 1), under the HUD (z 2) and the credit (z 4),
+   so it never covers the heading or the buttons. Only with motion allowed:
+   under reduced motion there is no snow at all. */
+.em-season-snow {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-season="christmas"] .em-season-snow {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0.75;
+  }
+
+  html[data-season="christmas"] .em-season-snow::before,
+  html[data-season="christmas"] .em-season-snow::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    will-change: transform;
+  }
+
+  html[data-season="christmas"] .em-season-snow::before {
+    top: -180px;
+    height: calc(100% + 180px);
+    background-size: 180px 180px;
+    background-image:
+      radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.9) 0 1.1px, transparent 1.7px),
+      radial-gradient(circle at 64% 8%, rgba(255, 255, 255, 0.75) 0 1px, transparent 1.6px),
+      radial-gradient(circle at 42% 68%, rgba(255, 255, 255, 0.85) 0 1.2px, transparent 1.8px),
+      radial-gradient(circle at 88% 52%, rgba(255, 255, 255, 0.7) 0 0.9px, transparent 1.5px);
+    animation: em-season-snow-near 16s linear infinite;
+  }
+
+  html[data-season="christmas"] .em-season-snow::after {
+    top: -260px;
+    height: calc(100% + 260px);
+    background-size: 260px 260px;
+    background-image:
+      radial-gradient(circle at 30% 40%, rgba(255, 255, 255, 0.55) 0 1.7px, transparent 2.4px),
+      radial-gradient(circle at 78% 14%, rgba(255, 255, 255, 0.5) 0 1.5px, transparent 2.2px),
+      radial-gradient(circle at 56% 86%, rgba(255, 255, 255, 0.45) 0 1.8px, transparent 2.5px);
+    animation: em-season-snow-far 28s linear infinite;
+  }
+}
+
+@keyframes em-season-snow-near {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 180px, 0);
+  }
+}
+
+@keyframes em-season-snow-far {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 260px, 0);
+  }
+}
+
+html[data-season="christmas"] .em-season-badge::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='21' viewBox='0 0 24 21'%3E%3Cpath d='M3 15.5C4.5 7.5 10.5 2 19 3.8C17.2 7 16.4 10.5 16.6 15.5Z' fill='%23d8402f'/%3E%3Crect x='1' y='14' width='17.5' height='5.2' rx='2.6' fill='%23fff' stroke='%23d9d2c6' stroke-width='.6'/%3E%3Ccircle cx='19.6' cy='4.4' r='2.9' fill='%23fff' stroke='%23d9d2c6' stroke-width='.6'/%3E%3C/svg%3E");
+}
+
+/* ---- New Year and Three Kings / Año Nuevo y Reyes: confetti, sparkle ---- */
+
+html[data-season="new-year"] .em-site-header {
+  border-bottom-color: #c9a227;
+}
+
+html[data-season="new-year"] .em-season-badge {
+  background-color: #1d2a44;
+}
+
+html[data-season="new-year"] .em-season-band {
+  height: 12px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='12' viewBox='0 0 72 12'%3E%3Crect x='4' y='2' width='5' height='2' rx='1' transform='rotate(25 6.5 3)' fill='%23c9a227'/%3E%3Ccircle cx='17' cy='7' r='1.6' fill='%23e85d3e'/%3E%3Crect x='26' y='3' width='5' height='2' rx='1' transform='rotate(-30 28.5 4)' fill='%238fa3bf'/%3E%3Ccircle cx='38' cy='9' r='1.4' fill='%23c9a227'/%3E%3Crect x='47' y='5' width='5' height='2' rx='1' transform='rotate(40 49.5 6)' fill='%23e85d3e'/%3E%3Ccircle cx='60' cy='3.5' r='1.5' fill='%238fa3bf'/%3E%3Crect x='65' y='7' width='5' height='2' rx='1' transform='rotate(-15 67.5 8)' fill='%23c9a227'/%3E%3C/svg%3E");
+}
+
+html[data-season="new-year"] .em-season-badge::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 0L9.6 6.4L16 8L9.6 9.6L8 16L6.4 9.6L0 8L6.4 6.4Z' fill='%23e0b12e' stroke='%23fff' stroke-width='.7'/%3E%3C/svg%3E");
+}
+
+/* ---- Valentine's / San Valentín: small hearts, rose chip ---------------- */
+
+html[data-season="valentines"] .em-site-header {
+  border-bottom-color: #c8324b;
+}
+
+html[data-season="valentines"] .em-season-badge {
+  background-color: #9b2246;
+}
+
+html[data-season="valentines"] .em-season-band {
+  height: 12px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='12' viewBox='0 0 56 12'%3E%3Cpath d='M14 10C8 6.2 9.4 1.2 14 4C18.6 1.2 20 6.2 14 10Z' fill='%23c8324b'/%3E%3Cpath d='M42 9C37.5 6 38.6 2.2 42 4.4C45.4 2.2 46.5 6 42 9Z' fill='%23e98aa0'/%3E%3C/svg%3E");
+}
+
+html[data-season="valentines"] .em-season-badge::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 14.5C-1.5 8.6 1.2 0.5 8 4.8C14.8 0.5 17.5 8.6 8 14.5Z' fill='%23e0405e' stroke='%23fff' stroke-width='.9'/%3E%3C/svg%3E");
+}
+
+/* ---- Holy Week and Easter / Semana Santa y Pascua: spring flowers ------- */
+
+html[data-season="easter"] .em-site-header {
+  border-bottom-color: #a993cf;
+}
+
+html[data-season="easter"] .em-season-badge {
+  background-color: #5b4a8b;
+}
+
+html[data-season="easter"] .em-season-band {
+  height: 12px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='12' viewBox='0 0 64 12'%3E%3Cg fill='%23b9a4e0'%3E%3Ccircle cx='16' cy='3.4' r='2'/%3E%3Ccircle cx='19.2' cy='5.8' r='2'/%3E%3Ccircle cx='18' cy='9.4' r='2'/%3E%3Ccircle cx='14' cy='9.4' r='2'/%3E%3Ccircle cx='12.8' cy='5.8' r='2'/%3E%3C/g%3E%3Ccircle cx='16' cy='6.6' r='1.5' fill='%23f2c14e'/%3E%3Cg fill='%23f4b6c2'%3E%3Ccircle cx='48' cy='3.4' r='2'/%3E%3Ccircle cx='51.2' cy='5.8' r='2'/%3E%3Ccircle cx='50' cy='9.4' r='2'/%3E%3Ccircle cx='46' cy='9.4' r='2'/%3E%3Ccircle cx='44.8' cy='5.8' r='2'/%3E%3C/g%3E%3Ccircle cx='48' cy='6.6' r='1.5' fill='%23f2c14e'/%3E%3C/svg%3E");
+}
+
+html[data-season="easter"] .em-season-badge::after,
+html[data-season="mothers-day"] .em-season-badge::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg fill='%23f4b6c2' stroke='%23fff' stroke-width='.7'%3E%3Ccircle cx='8' cy='3.6' r='3'/%3E%3Ccircle cx='12.2' cy='6.7' r='3'/%3E%3Ccircle cx='10.6' cy='11.6' r='3'/%3E%3Ccircle cx='5.4' cy='11.6' r='3'/%3E%3Ccircle cx='3.8' cy='6.7' r='3'/%3E%3C/g%3E%3Ccircle cx='8' cy='8' r='2.3' fill='%23f2c14e'/%3E%3C/svg%3E");
+}
+
+/* ---- Mother's Day / Día de las Madres: flowers and a heart -------------- */
+
+html[data-season="mothers-day"] .em-site-header {
+  border-bottom-color: #d77a9a;
+}
+
+html[data-season="mothers-day"] .em-season-badge {
+  background-color: #8a2f5b;
+}
+
+html[data-season="mothers-day"] .em-season-band {
+  height: 12px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='12' viewBox='0 0 64 12'%3E%3Cg fill='%23e98aa0'%3E%3Ccircle cx='16' cy='3.4' r='2'/%3E%3Ccircle cx='19.2' cy='5.8' r='2'/%3E%3Ccircle cx='18' cy='9.4' r='2'/%3E%3Ccircle cx='14' cy='9.4' r='2'/%3E%3Ccircle cx='12.8' cy='5.8' r='2'/%3E%3C/g%3E%3Ccircle cx='16' cy='6.6' r='1.5' fill='%23f7d77a'/%3E%3Cpath d='M48 10C42.5 6.5 43.8 1.8 48 4.4C52.2 1.8 53.5 6.5 48 10Z' fill='%23c8487a'/%3E%3C/svg%3E");
+}
+
+/* ---- Father's Day / Día del Padre: neckties, navy chip ------------------ */
+
+html[data-season="fathers-day"] .em-site-header {
+  border-bottom-color: #3d5a80;
+}
+
+html[data-season="fathers-day"] .em-season-badge {
+  background-color: #1d3557;
+}
+
+html[data-season="fathers-day"] .em-season-band {
+  height: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='14' viewBox='0 0 60 14'%3E%3Cpath d='M13.5 1H16.5L17.3 3.2L16 4L17.6 11L15 13.4L12.4 11L14 4L12.7 3.2Z' fill='%233d5a80'/%3E%3Cpath d='M43.5 1H46.5L47.3 3.2L46 4L47.6 11L45 13.4L42.4 11L44 4L42.7 3.2Z' fill='%23c9a227'/%3E%3C/svg%3E");
+}
+
+html[data-season="fathers-day"] .em-season-badge::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M6 .6H10L11 3.4L9.4 4.6L11.6 12.4L8 15.4L4.4 12.4L6.6 4.6L5 3.4Z' fill='%23c9a227' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+/* ---- Fourth of July / 4 de Julio: red and blue stars, navy chip -------- */
+
+html[data-season="independence-day"] .em-site-header {
+  border-bottom-color: #b22234;
+}
+
+html[data-season="independence-day"] .em-season-badge {
+  background-color: #1d3557;
+}
+
+html[data-season="independence-day"] .em-season-band {
+  height: 12px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='12' viewBox='0 0 56 12'%3E%3Cpath d='M14 1.5L15.3 5.2H19.2L16 7.5L17.2 11.2L14 8.9L10.8 11.2L12 7.5L8.8 5.2H12.7Z' fill='%23b22234'/%3E%3Cpath d='M42 1.5L43.3 5.2H47.2L44 7.5L45.2 11.2L42 8.9L38.8 11.2L40 7.5L36.8 5.2H40.7Z' fill='%233c5a99'/%3E%3C/svg%3E");
+}
+
+html[data-season="independence-day"] .em-season-badge::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 .8L10 5.9H15.4L11 9.1L12.7 14.3L8 11.1L3.3 14.3L5 9.1L.6 5.9H6Z' fill='%23b22234' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+/* ---- Hispanic Heritage Month / Mes de la Herencia Hispana: papel picado - */
+
+html[data-season="hispanic-heritage"] .em-site-header {
+  border-bottom-color: #e0a526;
+}
+
+html[data-season="hispanic-heritage"] .em-season-band {
+  height: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='14' viewBox='0 0 100 14'%3E%3Cpath d='M0 1H100' stroke='%235a6066' stroke-width='.8'/%3E%3Cpath d='M4 1H16V9L10 12L4 9Z' fill='%23e85d3e'/%3E%3Cpath d='M24 1H36V9L30 12L24 9Z' fill='%23f2c14e'/%3E%3Cpath d='M44 1H56V9L50 12L44 9Z' fill='%232a9d8f'/%3E%3Cpath d='M64 1H76V9L70 12L64 9Z' fill='%23d63384'/%3E%3Cpath d='M84 1H96V9L90 12L84 9Z' fill='%23f08a24'/%3E%3C/svg%3E");
+}
+
+html[data-season="hispanic-heritage"] .em-season-badge::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M2 1.5H14V11L8 15L2 11Z' fill='%23f2c14e' stroke='%23fff' stroke-width='.8'/%3E%3Ccircle cx='8' cy='6' r='1.6' fill='%23fff'/%3E%3C/svg%3E");
+}
+
+/* ---- Halloween: pumpkins and bats, witch hat, night-purple chip -------- */
+
+html[data-season="halloween"] .em-site-header {
+  border-bottom-color: #e8822a;
+}
+
+html[data-season="halloween"] .em-season-badge {
+  background-color: #2b2235;
+}
+
+html[data-season="halloween"] .em-season-band {
+  height: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='14' viewBox='0 0 72 14'%3E%3Cellipse cx='18' cy='8.6' rx='5' ry='4.2' fill='%23e8822a'/%3E%3Cpath d='M18 8.6V12.8M15 5.2Q18 7 21 5.2' stroke='%23c46518' stroke-width='.7' fill='none'/%3E%3Crect x='17.3' y='2.6' width='1.4' height='2.4' rx='.5' fill='%234d6b3a'/%3E%3Cpath d='M46 6C47.5 4 49.5 4.2 50.5 5.6C51.2 4.6 52.8 4.6 53.5 5.6C54.5 4.2 56.5 4 58 6C56.4 6 55.4 7 55 8C54 7 53 7.2 52 8.4C51 7.2 50 7 49 8C48.6 7 47.6 6 46 6Z' fill='%232b2235'/%3E%3C/svg%3E");
+}
+
+html[data-season="halloween"] .em-season-badge::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='21' viewBox='0 0 24 21'%3E%3Cellipse cx='11' cy='17.4' rx='10.4' ry='2.8' fill='%232b2235' stroke='%23fff' stroke-width='.6'/%3E%3Cpath d='M5.8 16.6L11.5 1.5C13 4 15.5 4.6 17.5 4L15.6 16.6Z' fill='%232b2235' stroke='%23fff' stroke-width='.6'/%3E%3Crect x='6' y='13.6' width='9.6' height='2.4' fill='%23e8822a'/%3E%3C/svg%3E");
+}
+
+/* ---- Thanksgiving / Acción de Gracias: autumn leaves, brown chip ------- */
+
+html[data-season="thanksgiving"] .em-site-header {
+  border-bottom-color: #c46518;
+}
+
+html[data-season="thanksgiving"] .em-season-badge {
+  background-color: #7a3e12;
+}
+
+html[data-season="thanksgiving"] .em-season-band {
+  height: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='14' viewBox='0 0 64 14'%3E%3Cpath d='M16 1.5C20.5 3 21 8 16 12.5C11 8 11.5 3 16 1.5Z' transform='rotate(-25 16 7)' fill='%23d9822b'/%3E%3Cpath d='M48 1.5C52.5 3 53 8 48 12.5C43 8 43.5 3 48 1.5Z' transform='rotate(30 48 7)' fill='%23a8381d'/%3E%3C/svg%3E");
+}
+
+html[data-season="thanksgiving"] .em-season-badge::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 .8C14 3 14.6 9.6 8 15.2C1.4 9.6 2 3 8 .8Z' transform='rotate(-30 8 8)' fill='%23d9822b' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+/* ===================================================================== *
+ * More touches (2026-12-14): the phone shortcut bar's icons, a
+ * small mark before section eyebrows, and the garland along the top of the
+ * footer. All read the same calendar, so they change with every season.
+ * `--em-season-mark` is each season's small mark; Christmas swaps in a
+ * different one per shortcut (hat, gift bow, ornament, star, snowflake).
+ * ===================================================================== */
+
+html[data-season="christmas"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 .8L10 5.9H15.4L11 9.1L12.7 14.3L8 11.1L3.3 14.3L5 9.1L.6 5.9H6Z' fill='%23e0b12e' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+html[data-season="new-year"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 0L9.6 6.4L16 8L9.6 9.6L8 16L6.4 9.6L0 8L6.4 6.4Z' fill='%23e0b12e' stroke='%23fff' stroke-width='.7'/%3E%3C/svg%3E");
+}
+
+html[data-season="valentines"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 14.5C-1.5 8.6 1.2 0.5 8 4.8C14.8 0.5 17.5 8.6 8 14.5Z' fill='%23e0405e' stroke='%23fff' stroke-width='.9'/%3E%3C/svg%3E");
+}
+
+html[data-season="easter"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg fill='%23f4b6c2' stroke='%23fff' stroke-width='.7'%3E%3Ccircle cx='8' cy='3.6' r='3'/%3E%3Ccircle cx='12.2' cy='6.7' r='3'/%3E%3Ccircle cx='10.6' cy='11.6' r='3'/%3E%3Ccircle cx='5.4' cy='11.6' r='3'/%3E%3Ccircle cx='3.8' cy='6.7' r='3'/%3E%3C/g%3E%3Ccircle cx='8' cy='8' r='2.3' fill='%23f2c14e'/%3E%3C/svg%3E");
+}
+
+html[data-season="mothers-day"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg fill='%23f4b6c2' stroke='%23fff' stroke-width='.7'%3E%3Ccircle cx='8' cy='3.6' r='3'/%3E%3Ccircle cx='12.2' cy='6.7' r='3'/%3E%3Ccircle cx='10.6' cy='11.6' r='3'/%3E%3Ccircle cx='5.4' cy='11.6' r='3'/%3E%3Ccircle cx='3.8' cy='6.7' r='3'/%3E%3C/g%3E%3Ccircle cx='8' cy='8' r='2.3' fill='%23f2c14e'/%3E%3C/svg%3E");
+}
+
+html[data-season="fathers-day"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M6 .6H10L11 3.4L9.4 4.6L11.6 12.4L8 15.4L4.4 12.4L6.6 4.6L5 3.4Z' fill='%23c9a227' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+html[data-season="independence-day"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 .8L10 5.9H15.4L11 9.1L12.7 14.3L8 11.1L3.3 14.3L5 9.1L.6 5.9H6Z' fill='%23b22234' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+html[data-season="hispanic-heritage"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M2 1.5H14V11L8 15L2 11Z' fill='%23f2c14e' stroke='%23fff' stroke-width='.8'/%3E%3Ccircle cx='8' cy='6' r='1.6' fill='%23fff'/%3E%3C/svg%3E");
+}
+
+html[data-season="halloween"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cellipse cx='8' cy='9.6' rx='6.6' ry='5.4' fill='%23e8822a' stroke='%23fff' stroke-width='.8'/%3E%3Cpath d='M8 5V14.4M4.6 5.8Q3 9.6 4.6 13.6M11.4 5.8Q13 9.6 11.4 13.6' stroke='%23c46518' stroke-width='.7' fill='none'/%3E%3Crect x='7.2' y='1.4' width='1.6' height='3.4' rx='.6' fill='%235a4a2a'/%3E%3C/svg%3E");
+}
+
+html[data-season="thanksgiving"] {
+  --em-season-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M8 .8C14 3 14.6 9.6 8 15.2C1.4 9.6 2 3 8 .8Z' transform='rotate(-30 8 8)' fill='%23d9822b' stroke='%23fff' stroke-width='.8'/%3E%3C/svg%3E");
+}
+
+/* Shortcut bar (phones): a small mark on the corner of each icon. The bar is
+   dark, so the marks carry a white edge. */
+html[data-season] .em-appnav .rail-bottomnav__icon::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  right: -9px;
+  width: 13px;
+  height: 13px;
+  pointer-events: none;
+  background: var(--em-season-mark) no-repeat center / contain;
+  transform-origin: 50% 0;
+}
+
+html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(1) .rail-bottomnav__icon::after {
+  top: -10px;
+  right: -7px;
+  width: 18px;
+  height: 16px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='21' viewBox='0 0 24 21'%3E%3Cpath d='M3 15.5C4.5 7.5 10.5 2 19 3.8C17.2 7 16.4 10.5 16.6 15.5Z' fill='%23d8402f'/%3E%3Crect x='1' y='14' width='17.5' height='5.2' rx='2.6' fill='%23fff' stroke='%23d9d2c6' stroke-width='.6'/%3E%3Ccircle cx='19.6' cy='4.4' r='2.9' fill='%23fff' stroke='%23d9d2c6' stroke-width='.6'/%3E%3C/svg%3E");
+  transform: rotate(14deg);
+}
+
+html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(2) .rail-bottomnav__icon::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cellipse cx='4.8' cy='7.4' rx='3.9' ry='2.7' transform='rotate(-22 4.8 7.4)' fill='%23d8402f' stroke='%23fff' stroke-width='.7'/%3E%3Cellipse cx='11.2' cy='7.4' rx='3.9' ry='2.7' transform='rotate(22 11.2 7.4)' fill='%23d8402f' stroke='%23fff' stroke-width='.7'/%3E%3Cpath d='M7 9L5 14.6M9 9L11 14.6' stroke='%23d8402f' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='8.2' r='1.9' fill='%23b33223' stroke='%23fff' stroke-width='.6'/%3E%3C/svg%3E");
+}
+
+html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(3) .rail-bottomnav__icon::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect x='6.4' y='1.2' width='3.2' height='2.6' rx='.6' fill='%23e0b12e'/%3E%3Ccircle cx='8' cy='9.6' r='5.6' fill='%23d8402f' stroke='%23fff' stroke-width='.8'/%3E%3Ccircle cx='5.9' cy='7.6' r='1.3' fill='%23fff' fill-opacity='.55'/%3E%3C/svg%3E");
+}
+
+html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(5) .rail-bottomnav__icon::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg stroke='%23fff' stroke-width='1.3' stroke-linecap='round' fill='none'%3E%3Cpath d='M8 1V15M2 4.5L14 11.5M2 11.5L14 4.5'/%3E%3Cpath d='M6.3 2.6L8 4L9.7 2.6M6.3 13.4L8 12L9.7 13.4'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Section eyebrows ("First, the work", "Find your starting point", the
+   review band, the service-page heroes and the guide labels): one small mark before the
+   words, inline, so nothing overlaps. */
+html[data-season] :is(.em-eyebrow, .rail-eyebrow, .rail__eyebrow, .em-season-eyebrow)::before {
+  content: "";
+  display: inline-block;
+  width: 0.95em;
+  height: 0.95em;
+  margin-inline-end: 0.45em;
+  vertical-align: -0.12em;
+  background: var(--em-season-mark) no-repeat center / contain;
+}
+
+/* The garland along the top of the footer: the header's band, on every page. */
+html[data-season] .em-site-footer {
+  position: relative;
+}
+
+html[data-season] .em-season-band.em-season-band--footer {
+  top: 0;
+}
+
+@media (forced-colors: active), print {
+  html[data-season] .em-appnav .rail-bottomnav__icon::after,
+  html[data-season] :is(.em-eyebrow, .rail-eyebrow, .rail__eyebrow, .em-season-eyebrow)::before {
+    display: none;
+  }
+}
+
+/* Small movement, only with motion allowed: the shortcut marks sway like a
+   hanging ornament and the eyebrow mark breathes. */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-season] .em-appnav .rail-bottomnav__icon::after {
+    animation: em-season-sway 3.2s ease-in-out infinite alternate;
+  }
+
+  html[data-season="christmas"] .em-appnav .rail-bottomnav__item:nth-child(1) .rail-bottomnav__icon::after {
+    animation: none;
+  }
+
+  html[data-season] :is(.em-eyebrow, .rail-eyebrow, .rail__eyebrow, .em-season-eyebrow)::before {
+    animation: em-season-breathe 2.6s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes em-season-sway {
+  from {
+    transform: rotate(-9deg);
+  }
+  to {
+    transform: rotate(9deg);
+  }
+}
+
+@keyframes em-season-breathe {
+  from {
+    opacity: 0.55;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}

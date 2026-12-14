@@ -1,4 +1,4 @@
-## 2026-12-14 — Case pages by niche, draft (branch feat/niche-case-pages, not merged)
+## 2026-12-14 — Case pages by niche, hidden (branch feat/niche-case-pages, PR #1030)
 
 - New pairs, **noindex, not in the sitemap, not linked** until Esteban confirms: `/case-studies/industry/{real-estate,restaurants,auto-dealers-and-repair-shops,fitness-coaches,weddings}` and `/es/casos-de-estudio/sector/{bienes-raices,restaurantes,concesionarios-y-talleres,entrenadores-fitness,bodas}`.
 - Data `lib/niche-cases.ts`, renderer `components/niche-case-page.tsx` (ServiceFaqs, FAQPage + CollectionPage + BreadcrumbList JSON-LD). Examples are read from published case studies / portfolio messages; prices from lib/pricing.ts, labelled as today's starting prices, never what a client paid.
@@ -6,6 +6,19 @@
 - To publish a niche: fill the three fields, flip `confirmed`, add both paths to the sitemap + freeze, add `<NicheCaseLink niche=... />` to the two service pages in `service` (kept out of this PR so live pages' dates do not move), `pnpm lastmod:update`.
 - GOTCHA: a line like `id: "real-estate",` in any lib file is read by scripts/page-lastmod.mjs as a content block for every page whose slug is `real-estate` (/real-estate, /pricing/real-estate). The niche id is `realtors` for that reason.
 - Guard: `app/__tests__/niche-cases.test.ts`. No restoration, mortgage or event (non-wedding) niche: the site has no published client work for them yet.
+
+## 2026-12-14 — Seasonal touches round 2 (branch feat/seasonal-touches-2, draft PR, not merged)
+
+- Gonzalo's ask: seasonal versions of the phone shortcut-bar icons, more small details/animations on the home and most-visited pages, all date-driven.
+- `--em-season-mark` per season in `app/seasons.css`; shortcut bar (`.em-appnav .rail-bottomnav__icon::after`) gets a corner mark (Christmas: hat on Home, bow on Packages, ornament on Search, star on Work, snowflake on Talk); eyebrows (`.em-eyebrow`, `.rail-eyebrow`, `.rail__eyebrow`, new hook `.em-season-eyebrow` on the geo-service hero eyebrow and two guide eyebrows) get an inline mark; the header band is repeated along the top of the footer (`.em-season-band--footer`). Marks sway / breathe only under `prefers-reduced-motion: no-preference`.
+
+## 2026-12-14 — Seasonal touches, whole year (branch feat/seasonal-touches, draft PR, not merged)
+
+- Owner ask (Gonzalo): small holiday details like Amazon's, all year. Calendar + resolver in `lib/seasons.ts` (10 seasons, first match wins); inline boot `SEASON_BOOT_SCRIPT` in `components/site-chrome.tsx` sets `<html data-season>` from today's date in America/New_York before the header paints. Styles in `app/seasons.css` (imported by both root layouts): a band hanging under the header (`.em-season-band`, absolute, top:100%, takes no space) + a mark on the "e" chip (`.em-season-badge::after`) + chip colour and header border (Christmas keeps the brand-red chip, gold border: the no-green brand test). Inline SVG data URIs only, no images or libraries; Christmas lights twinkle only under `prefers-reduced-motion: no-preference`; hidden in forced-colors and print.
+- Christmas also adds a light snowfall over the home hero footage (`.em-season-snow` in components/hero-video.tsx, z 1: over footage, under HUD and credit; two transform-only tiled layers; only under `prefers-reduced-motion: no-preference`). Added on Gonzalo's ask "Pon una ligera nieve en el Hero".
+- No copy, price, schema or layout change; no lastmod. Preview any season: `?season=<id>` (kept per tab), `?season=off`, `?season=auto`.
+- Guard: `lib/__tests__/seasons.test.ts` (dates incl. Easter/nth-Sunday rules, Miami timezone, preview param, every selector scoped to `html[data-season`, chip contrast >= 4.5 with white).
+- Obsidian notes not updated from the cloud session (no access).
 
 ## 2026-12-14 — Art direction pass 4 fixes (branch feat/art-round-4, worktree ../esteban-media-art4)
 

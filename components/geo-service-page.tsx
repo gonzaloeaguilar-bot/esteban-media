@@ -251,7 +251,7 @@ export function GeoServicePage({
           </nav>
           <div className="grid gap-10 lg:grid-cols-[1fr_.76fr] lg:items-center">
             <div className="em-hero-short">
-              <p className="text-sm font-medium text-em-accent-ink">
+              <p className="em-season-eyebrow text-sm font-medium text-em-accent-ink">
                 {content.eyebrow}
               </p>
               <h1 className="mt-4 max-w-4xl font-serif em-display">
