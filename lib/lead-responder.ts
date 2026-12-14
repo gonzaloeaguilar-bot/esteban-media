@@ -122,6 +122,23 @@ export const FOUND_VIA_OPTIONS = [
 
 export type FoundVia = (typeof FOUND_VIA_OPTIONS)[number];
 
+/**
+ * The one-tap chips the forms show (2026-12-14), in this order. GA4 90d: Gemini
+ * (29 sessions) and ChatGPT (13) are the AI assistants that actually send
+ * visits, so they get their own chips; the rest of FOUND_VIA_OPTIONS stays
+ * valid for old payloads and the API.
+ */
+export const FOUND_VIA_QUICK_CHOICES = [
+  "google_search",
+  "chatgpt",
+  "gemini",
+  "other_ai",
+  "instagram",
+  "directory",
+  "referral",
+  "other",
+] as const satisfies readonly FoundVia[];
+
 /** Chosen only for event work; this is a project-scope fact, not analytics PII. */
 export const EVENT_DELIVERY_PREFERENCES = ["original-files", "edited-clips", "both"] as const;
 export type EventDeliveryPreference = (typeof EVENT_DELIVERY_PREFERENCES)[number];

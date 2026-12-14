@@ -16,6 +16,7 @@ import {
   type YouTubeSource,
 } from "@/lib/portfolio";
 
+import { PortfolioItemOffer } from "@/components/portfolio-item-offer";
 import { PortfolioVideo } from "@/components/portfolio-video";
 
 export type PortfolioLocale = "en" | "es";
@@ -254,6 +255,14 @@ export function PortfolioGrid({ items, locale }: PortfolioGridProps) {
                               · {copy.credits}
                             </p>
                           ) : null}
+
+                          <PortfolioItemOffer
+                            item={item}
+                            title={copy.title}
+                            locale={locale}
+                            placement="grid"
+                            className="mt-4 border-t border-[#e8dfd3] pt-4"
+                          />
                         </div>
                       </div>
 

@@ -6,12 +6,8 @@ import { ArrowRight, CalendarClock, CheckCircle2, Mail, MessageCircle, Phone, Se
 import { Container } from "@/components/ui/container";
 import { homeContactCopy } from "@/components/home-contact-strip";
 import { trackLeadSubmit } from "@/lib/analytics-events";
-import {
-  FOUND_QUERY_MAX,
-  FOUND_VIA_ASKS_QUERY,
-  isFoundVia,
-  type FoundVia,
-} from "@/lib/lead-responder";
+import { FoundViaField, foundViaPayload } from "@/components/found-via-field";
+import type { FoundVia } from "@/lib/lead-responder";
 import { type Locale, whatsappHref } from "@/lib/packages";
 import { site } from "@/lib/site";
 
@@ -59,22 +55,6 @@ const COPY = {
     summaryLabel: "Project summary",
     summaryPlaceholder: homeContactCopy.en.detail,
     foundViaQuestion: "How did you find me?",
-    optional: "optional",
-    chooseOne: "Choose one",
-    foundViaChoices: [
-      { value: "chatgpt" as FoundVia, label: "ChatGPT" },
-      { value: "other_ai" as FoundVia, label: "Another AI assistant (Gemini, Perplexity…)" },
-      { value: "google_search" as FoundVia, label: "Google search" },
-      { value: "google_maps" as FoundVia, label: "Google Maps" },
-      { value: "instagram" as FoundVia, label: "Instagram" },
-      { value: "linkedin" as FoundVia, label: "LinkedIn" },
-      { value: "directory" as FoundVia, label: "A directory (Yelp, Clutch, Thumbtack)" },
-      { value: "tiktok" as FoundVia, label: "TikTok" },
-      { value: "referral" as FoundVia, label: "Someone recommended you" },
-      { value: "other" as FoundVia, label: "Something else" },
-    ],
-    foundQueryQuestion: "What did you type or ask?",
-    foundQueryPlaceholder: "e.g. videographer for restaurants in Miami",
     submit: "Send project details",
     sending: "Sending…",
     errorMessage: "The form could not be sent. Message Esteban directly and continue there.",
@@ -108,22 +88,6 @@ const COPY = {
     summaryPlaceholder: homeContactCopy.es.detail,
     // hero-project-intake.tsx ES copy.
     foundViaQuestion: "¿Cómo nos encontró?",
-    optional: "opcional",
-    chooseOne: "Elegir una",
-    foundViaChoices: [
-      { value: "chatgpt" as FoundVia, label: "ChatGPT" },
-      { value: "other_ai" as FoundVia, label: "Otra IA (Gemini, Perplexity…)" },
-      { value: "google_search" as FoundVia, label: "Búsqueda en Google" },
-      { value: "google_maps" as FoundVia, label: "Google Maps" },
-      { value: "instagram" as FoundVia, label: "Instagram" },
-      { value: "linkedin" as FoundVia, label: "LinkedIn" },
-      { value: "directory" as FoundVia, label: "Un directorio (Yelp, Clutch, Thumbtack)" },
-      { value: "tiktok" as FoundVia, label: "TikTok" },
-      { value: "referral" as FoundVia, label: "Me lo recomendaron" },
-      { value: "other" as FoundVia, label: "Otro" },
-    ],
-    foundQueryQuestion: "¿Qué escribió o preguntó?",
-    foundQueryPlaceholder: "ej. editor de video para restaurantes en Miami",
     // video-brief-builder.tsx ES copy.
     submit: "Enviar proyecto",
     sending: "Enviando…",
@@ -148,7 +112,6 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
   const [projectSummary, setProjectSummary] = useState("");
   const [foundVia, setFoundVia] = useState<FoundVia | "">("");
   const [foundQuery, setFoundQuery] = useState("");
-  const asksQuery = foundVia !== "" && FOUND_VIA_ASKS_QUERY.has(foundVia);
   const [submitState, setSubmitState] = useState<SubmitState>("idle");
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -166,10 +129,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
           phone,
           email,
           notes: projectSummary,
-          ...(foundVia ? { foundVia } : {}),
-          ...(asksQuery && foundQuery.trim()
-            ? { foundQuery: foundQuery.trim().slice(0, FOUND_QUERY_MAX) }
-            : {}),
+          ...foundViaPayload(foundVia, foundQuery),
         }),
       });
 
@@ -402,47 +362,18 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                         placeholder={c.summaryPlaceholder}
                       />
                     </div>
-                    <div>
-                      <label htmlFor={`homepage-found-via-${locale}`} className="text-sm font-medium text-white">
-                        {c.foundViaQuestion}{" "}
-                        <span className="font-normal text-em-cream/60">({c.optional})</span>
-                      </label>
-                      <select
-                        id={`homepage-found-via-${locale}`}
-                        name="foundVia"
-                        value={foundVia}
-                        onChange={(event) => {
-                          setFoundVia(isFoundVia(event.target.value) ? event.target.value : "");
-                          setFoundQuery("");
-                        }}
-                        className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-[#1b1e21] px-4 text-base text-white focus:border-em-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-em-cream focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
-                      >
-                        <option value="">{c.chooseOne}</option>
-                        {c.foundViaChoices.map((choice) => (
-                          <option key={choice.value} value={choice.value}>
-                            {choice.label}
-                          </option>
-                        ))}
-                      </select>
-                    </div>
-                    {asksQuery && (
-                      <div>
-                        <label htmlFor={`homepage-found-query-${locale}`} className="text-sm font-medium text-white">
-                          {c.foundQueryQuestion}{" "}
-                          <span className="font-normal text-em-cream/60">({c.optional})</span>
-                        </label>
-                        <input
-                          id={`homepage-found-query-${locale}`}
-                          name="foundQuery"
-                          type="text"
-                          maxLength={FOUND_QUERY_MAX}
-                          value={foundQuery}
-                          onChange={(event) => setFoundQuery(event.target.value)}
-                          className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-em-cream focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
-                          placeholder={c.foundQueryPlaceholder}
-                        />
-                      </div>
-                    )}
+                    <FoundViaField
+                      locale={locale}
+                      idPrefix="homepage"
+                      tone="dark"
+                      question={c.foundViaQuestion}
+                      foundVia={foundVia}
+                      foundQuery={foundQuery}
+                      onFoundViaChange={setFoundVia}
+                      onFoundQueryChange={setFoundQuery}
+                      disabled={submitState === "submitting"}
+                      controlClassName="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-em-cream focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
+                    />
                     {submitState === "error" && (
                       <div role="alert" className="rounded-lg border border-[#f7b9aa]/40 bg-white/5 px-4 py-3">
                         <p className="text-sm text-[#f7b9aa]">

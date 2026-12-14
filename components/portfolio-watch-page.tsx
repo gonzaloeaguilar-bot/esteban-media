@@ -9,6 +9,7 @@ import {
 
 import { Container } from "@/components/ui/container";
 import { PageUpdated } from "@/components/page-updated";
+import { PortfolioItemOffer } from "@/components/portfolio-item-offer";
 import { OwnerFactAnswers } from "@/components/owner-fact-answers";
 import { YouTubeFacade } from "@/components/youtube-facade";
 import RailFaq from "@/vendor/rail-kit/RailFaq";
@@ -348,6 +349,14 @@ export function PortfolioWatchPage({ item, locale }: PortfolioWatchPageProps) {
                   {text.language}
                 </Link>
               </div>
+              <PortfolioItemOffer
+                item={item}
+                title={copy.title}
+                locale={locale}
+                placement="watch"
+                tone="dark"
+                className="mt-6 border-t border-white/15 pt-5"
+              />
             </div>
           </div>
         </Container>
