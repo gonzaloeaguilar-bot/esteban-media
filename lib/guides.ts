@@ -848,7 +848,10 @@ const guidePairs: readonly GuidePair[] = [
     id: "video-production-rfp-template",
     en: {
       slug: "video-production-rfp-template-miami",
-      metadataTitle: "Miami Video Production RFP Template",
+      // 2026-12-14: 43 impressions at position 6.6, 0 clicks (GSC 90d to 2026-12-11).
+      metadataTitle: "Free Video Production RFP Template, Miami",
+      metaDescription:
+        "Free RFP template for a Miami video project: scope, dates, final files, approvals and the questions to ask every studio, so the quotes you get can be compared.",
       title: "Video production RFP template for comparing Miami proposals",
       description:
         "Prepare a comparable video-production request: define scope, timing, final files, approvals, event needs, and open questions before choosing a partner.",
@@ -950,7 +953,10 @@ const guidePairs: readonly GuidePair[] = [
     },
     es: {
       slug: "plantilla-brief-rfp-produccion-video-miami",
-      metadataTitle: "RFP de Video Miami",
+      // 2026-12-14: twin of the English snippet rewrite (43 impressions, position 6.6, 0 clicks).
+      metadataTitle: "Plantilla gratis de RFP de video, Miami",
+      metaDescription:
+        "Plantilla gratis para pedir propuestas de video en Miami: alcance, fechas, archivos finales, aprobaciones y las preguntas para que las cotizaciones se comparen.",
       title: "Plantilla de RFP para comparar propuestas de producción de video en Miami",
       description:
         "Prepara una solicitud comparable de producción de video: define alcance, fechas, archivos finales, aprobaciones, necesidades de evento y preguntas abiertas antes de elegir un proveedor.",
@@ -2032,7 +2038,10 @@ const guidePairs: readonly GuidePair[] = [
     id: "editor-vs-videographer-guide",
     en: {
       slug: "video-editor-vs-videographer",
-      metadataTitle: "Video Editor or Videographer?",
+      // 2026-12-14: 31 impressions at position 9.1, 0 clicks (GSC 90d to 2026-12-11). The snippet now
+      // answers with both published prices from lib/pricing.ts.
+      metadataTitle: "Video Editor vs Videographer: Who to Hire",
+      metaDescription: `Have footage? Hire an editor, from ${usd(SHORT_FORM.perVideoFrom)} per video. Need filming? A videographer is ${usd(FILMING_RATES.halfDay)} for a half day. What each one does and when you need both.`,
       title: "Video editor vs videographer: which role do you need?",
       description:
         "Already have footage? Choose an editor. Need filming on location? Choose a videographer. Compare the work, then find the right service.",
@@ -2209,7 +2218,9 @@ const guidePairs: readonly GuidePair[] = [
     },
     es: {
       slug: "editor-de-video-vs-videografo",
-      metadataTitle: "Editor de video o videógrafo",
+      // 2026-12-14: twin of the English snippet rewrite (31 impressions, position 9.1, 0 clicks).
+      metadataTitle: "Editor de video o videógrafo: a quién contratar",
+      metaDescription: `¿Ya grabaste? Contrata un editor, desde ${usd(SHORT_FORM.perVideoFrom)} por video. ¿Falta grabar? Un videógrafo cuesta ${usd(FILMING_RATES.halfDay)} por medio día. Qué hace cada uno y cuándo necesitas ambos.`,
       title: "Editor de video vs videógrafo: ¿cuál rol necesitas?",
       description:
         "¿Ya tienes material grabado? Busca un editor. ¿Falta grabarlo? Busca un videógrafo. Compara los trabajos y elige el servicio adecuado.",
@@ -3817,7 +3828,11 @@ const guidePairs: readonly GuidePair[] = [
     id: "transfer-large-video-files-guide",
     en: {
       slug: "fastest-way-to-send-large-video-files-to-editor",
-      metadataTitle: "Send Large Videos to an Editor",
+      // 2026-12-14: 145 impressions at position 9.9, 0 clicks (GSC 90d to 2026-12-11). Title now carries the
+      // query phrase; the snippet gives the three-way answer instead of a generic summary.
+      metadataTitle: "Fastest Way to Send Large Video Files",
+      metaDescription:
+        "Cloud folder if the upload finishes in time, proxy files if your upload is slow, a hard drive for a very large archive. Verify the copy before wiping cards.",
       title: "Fastest way to send large video files to an editor",
       description:
         "Choose cloud folders for manageable footage, proxies for slower uploads, or a physical drive for a very large archive. Keep camera folders intact and verify every copy before clearing cards.",
@@ -3947,7 +3962,10 @@ const guidePairs: readonly GuidePair[] = [
     },
     es: {
       slug: "como-enviar-archivos-pesados-de-video-para-edicion",
-      metadataTitle: "Enviar videos pesados a un editor",
+      // 2026-12-14: twin of the English snippet rewrite (145 impressions, position 9.9, 0 clicks).
+      metadataTitle: "Cómo enviar videos pesados a un editor",
+      metaDescription:
+        "Carpeta en la nube si la subida termina a tiempo, archivos proxy si tu internet es lento, un disco duro si es mucho material. Verifica antes de borrar tarjetas.",
       title: "Cómo enviar archivos de video pesados a un editor",
       description:
         "Envía los videos originales en carpetas organizadas, usa archivos proxy si la subida es lenta y verifica la copia antes de borrar las tarjetas.",

@@ -14,6 +14,7 @@ import {
   REAL_ESTATE_MEDIA_PRICES,
   REAL_ESTATE_PLANS,
   REAL_ESTATE_PLAN_TERMS,
+  SHORT_FORM,
   usd,
 } from "@/lib/pricing";
 import { site, siteUrl } from "@/lib/site";
@@ -62,6 +63,10 @@ const essentialPlan = REAL_ESTATE_PLANS[0];
 const plusPlan = REAL_ESTATE_PLANS[1];
 const premiumPlan = REAL_ESTATE_PLANS[2];
 const starterPrice = usd(PACKAGE_PRICES.arranque.kind === "from" ? PACKAGE_PRICES.arranque.amount : 0);
+// 2026-12-14 (buyer search replay 2026-12-13, row H1, Home Venture Investments):
+// "videographer for real estate investor personal brand South Florida" named eight
+// other producers and not Esteban; the only investor answer was a yes/no FAQ.
+const investorWeekly = SHORT_FORM.weekly[0];
 
 const HUB_COPY: Record<
   Locale,
@@ -169,6 +174,10 @@ const HUB_COPY: Record<
         a: `Yes. Investors use the same short vertical formats as agents, aimed at sellers and partners: property walkthroughs before and after a rehab, deal breakdowns explained on camera, and personal-brand clips. Filming is ${usd(FILMING_RATES.halfDay)} for a half day of up to ${FILMING_RATES.halfDayHours} hours or ${usd(FILMING_RATES.fullDay)} for a full day, and editing is from ${starterPrice} per finished video. Numbers shown in a deal breakdown come from you and stay as you approve them.`,
       },
       {
+        q: "Who films personal brand videos for real estate investors in South Florida?",
+        a: `Esteban Moreno Media, based in Fort Lauderdale, films and edits personal brand videos for real estate investors in Broward and Miami-Dade, in Spanish and English: on-camera deal breakdowns, before and after rehab walkthroughs, and short clips on how you buy. Filming is ${usd(FILMING_RATES.halfDay)} for a half day of up to ${FILMING_RATES.halfDayHours} hours, and the footage is edited into separate short videos from ${starterPrice} each, or ${usd(investorWeekly.pricePerWeek)} a week for ${investorWeekly.videosPerWeek} video if you post every week.`,
+      },
+      {
         q: "Who makes real estate video in Miami?",
         a: `Esteban Moreno Media, based in Fort Lauderdale, edits listing Reels and films property video for agents in Miami-Dade and Broward, in Spanish first with fluent English. Remote editing starts at ${starterPrice} per video and monthly plans at ${usd(essentialPlan.price)}/mo. Published real estate work: AI commercials for DuPont International Realty and Reels from a Davie home tour.`,
       },
@@ -266,6 +275,10 @@ const HUB_COPY: Record<
         // 2026-12-12: misma pregunta de un inversionista inmobiliario del sur de Florida a info@.
         q: "¿Hacen contenido para inversionistas, wholesalers y flippers de bienes raíces?",
         a: `Sí. Los inversionistas usan los mismos formatos verticales cortos que los agentes, pensados para vendedores y socios: recorridos de la propiedad antes y después de la remodelación, explicación del negocio frente a cámara y clips de marca personal. La grabación cuesta ${usd(FILMING_RATES.halfDay)} por media jornada de hasta ${FILMING_RATES.halfDayHours} horas o ${usd(FILMING_RATES.fullDay)} por jornada completa, y la edición desde ${starterPrice} por video terminado. Las cifras de cada negocio las da usted y se publican tal como las aprueba.`,
+      },
+      {
+        q: "¿Quién graba videos de marca personal para inversionistas inmobiliarios en el sur de Florida?",
+        a: `Esteban Moreno Media, con base en Fort Lauderdale, graba y edita videos de marca personal para inversionistas inmobiliarios en Broward y Miami-Dade, en español y en inglés: explicaciones de un negocio frente a cámara, recorridos antes y después de la remodelación y clips cortos sobre cómo compra usted. La grabación cuesta ${usd(FILMING_RATES.halfDay)} por media jornada de hasta ${FILMING_RATES.halfDayHours} horas, y el material se edita en videos cortos separados desde ${starterPrice} cada uno, o ${usd(investorWeekly.pricePerWeek)} por semana por ${investorWeekly.videosPerWeek} video si publica cada semana.`,
       },
       {
         q: "¿Quién hace video inmobiliario en Miami?",

@@ -12,6 +12,7 @@ import { SignalIntro } from "@/components/signal-intro";
 import { ClosingCredits, PackagesSection } from "@/components/packages-section";
 import { KeepReading } from "@/components/keep-reading";
 import { HomeAiWork } from "@/components/home-ai-work";
+import { HomeMonthlyPlan } from "@/components/home-monthly-plan";
 import { HomeCaseStudies } from "@/components/home-case-studies";
 import { PortfolioTeaser } from "@/components/portfolio-teaser";
 import { FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
@@ -92,10 +93,12 @@ export default function Home() {
       <SignalIntro locale="en" />
       <HeroVideo />
       <PortfolioTeaser locale="en" />
+      {/* The monthly content plan as the one flagship offer, right after the
+          finished work and before the chooser (owner ask 2026-12-14). */}
+      <HomeMonthlyPlan locale="en" />
       {/* Chooser right after the finished work (art direction 2026-12-13):
           "Choose a package" in the hero used to land seven screens down. */}
       <HomeProjectPath locale="en" />
-      <HomeAiWork locale="en" />
       <HomeCaseStudies locale="en" />
       <PersonalCraftExperience locale="en" />
       {/* Proof and contact now sit TOGETHER right at the decision, not one
@@ -116,7 +119,10 @@ export default function Home() {
           the page's last ask. The camera bench (unboxing, gear row, working
           method) used to run ~2 screens after it; it now opens from the fold
           below, still in the served HTML. */}
-      <KeepReading id="more" className="em-fold" title="Package add-ons, answers and background" destinations="The camera kit, optional services, common questions and more about Esteban.">
+      <KeepReading id="more" className="em-fold" title="Package add-ons, answers and background" destinations="AI-made work, the camera kit, optional services, common questions and more about Esteban.">
+        {/* AI-made work moved into the fold (2026-12-14) to make room for the
+            monthly content plan inside the page-height gate; still in the served HTML. */}
+        <HomeAiWork locale="en" />
         <CameraKitMethod locale="en" />
         {/* showGuide=false: the four packages and their prices already sit
             at the chooser's PriceSheet. This keeps the à la carte add-ons,

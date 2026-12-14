@@ -159,7 +159,8 @@ export const guideComparisonPairs: readonly GuidePair[] = [
     id: "restaurant-reels-per-week-guide",
     en: {
       slug: "how-many-reels-should-a-restaurant-post-per-week",
-      metadataTitle: "Reels per Week for a Restaurant",
+      // 2026-12-14: the Spanish twin had 28 impressions at position 6.4, 0 clicks (GSC 90d); both titles ask the question.
+      metadataTitle: "How Many Reels a Week for a Restaurant?",
       title: "How many Reels should a restaurant post per week?",
       description: "How many Reels a restaurant should post a week, what Buffer's study of 2.1 million Instagram posts found, and what weekly editing costs in South Florida.",
       eyebrow: "Restaurant Reels",
@@ -208,9 +209,11 @@ export const guideComparisonPairs: readonly GuidePair[] = [
     },
     es: {
       slug: "cuantos-reels-debe-publicar-un-restaurante-por-semana",
-      metadataTitle: "Reels por Semana para Restaurantes",
+      // 2026-12-14: 28 impressions at position 6.4, 0 clicks (GSC 90d to 2026-12-11).
+      metadataTitle: "¿Cuántos reels por semana para un restaurante?",
       title: "¿Cuántos reels debe publicar un restaurante por semana?",
       description: "Cuántos reels debe publicar un restaurante por semana, qué encontró Buffer en 2.1 millones de publicaciones de Instagram y cuánto cuesta editarlos.",
+      metaDescription: `Buffer midió 2.1 millones de publicaciones: 3 a 5 por semana hizo crecer los seguidores casi el doble que 1 o 2. Editar cuesta ${usd(oneWeekly.pricePerWeek)} por semana por 1 reel.`,
       eyebrow: "Reels para restaurantes",
       answer: `El análisis de Buffer de 2.1 millones de publicaciones de Instagram encontró que publicar de 3 a 5 veces por semana hizo crecer los seguidores casi el doble que 1 o 2. Para un restaurante, empieza con lo que puedas grabar cada semana y sube hacia 3 a 5; editar cuesta ${usd(oneWeekly.pricePerWeek)} por semana por 1 reel o ${usd(twoWeekly.pricePerWeek)} por 2 con Esteban Moreno Media.`,
       proof: {
