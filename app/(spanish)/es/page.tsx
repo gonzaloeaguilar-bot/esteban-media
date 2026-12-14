@@ -62,7 +62,6 @@ export default function SpanishHomePage() {
       {/* Chooser right after the finished work (art direction 2026-12-13):
           "Choose a package" in the hero used to land seven screens down. */}
       <HomeProjectPath locale="es" />
-      <HomeAiWork locale="es" />
       <HomeCaseStudies locale="es" />
       <PersonalCraftExperience locale="es" />
       {/* La prueba y el contacto van JUNTOS justo en la decisión, no una
@@ -85,8 +84,11 @@ export default function SpanishHomePage() {
         id="mas"
         className="em-fold"
         title="Servicios a la carta, respuestas y más sobre Esteban"
-        destinations="El equipo de cámara, opciones adicionales, preguntas frecuentes y más detalles sobre Esteban."
+        destinations="Trabajo hecho con IA, el equipo de cámara, opciones adicionales, preguntas frecuentes y más detalles sobre Esteban."
       >
+      {/* AI-made work moved into the fold (2026-12-14) to make room for the
+          monthly content plan inside the page-height gate; still in the served HTML. */}
+      <HomeAiWork locale="es" />
       <CameraKitMethod locale="es" />
       {/* showGuide=false: los cuatro paquetes y sus precios ya están en el
           PriceSheet del selector. Esto deja los servicios a la carta, el

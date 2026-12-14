@@ -36,7 +36,7 @@ const copy = {
     id: "home-monthly-plan-en",
     eyebrow: "Monthly content plan",
     heading: "One filming day a month. A month of posts, handled.",
-    lead: `From ${WE_FILM} a month, Esteban films at your business once a month, then edits and publishes ${postsIn(" to ")} posts a month on ${PLATFORMS} platforms, in Spanish first with fluent English.`,
+    lead: `From ${WE_FILM} a month, Esteban films at your business once a month, then edits and publishes ${postsIn(" to ")} posts a month on ${PLATFORMS} platforms.`,
     stepsLabel: "How a month works",
     steps: [
       {
@@ -60,7 +60,7 @@ const copy = {
         line: `A monthly report and a ${T.monthlyCallMinutes}-minute call to choose what to film next.`,
       },
     ],
-    forLabel: "Who it is for",
+    forLabel: "Who it is for, and the terms",
     segments: [
       {
         id: "realtors",
@@ -95,7 +95,7 @@ const copy = {
     id: "home-monthly-plan-es",
     eyebrow: "Plan mensual de contenido",
     heading: "Un día de grabación al mes. Un mes de publicaciones, resuelto.",
-    lead: `Desde ${WE_FILM} al mes, Esteban graba en tu negocio una vez al mes y luego edita y publica ${postsIn(" a ")} publicaciones al mes en ${PLATFORMS} plataformas, en español primero y con inglés fluido.`,
+    lead: `Desde ${WE_FILM} al mes, Esteban graba en tu negocio una vez al mes y luego edita y publica ${postsIn(" a ")} publicaciones al mes en ${PLATFORMS} plataformas.`,
     stepsLabel: "Cómo funciona un mes",
     steps: [
       {
@@ -119,7 +119,7 @@ const copy = {
         line: `Un reporte mensual y una llamada de ${T.monthlyCallMinutes} minutos para elegir qué grabar después.`,
       },
     ],
-    forLabel: "Para quién es",
+    forLabel: "Para quién es y condiciones",
     segments: [
       {
         id: "realtors",
@@ -156,7 +156,7 @@ export function HomeMonthlyPlan({ locale }: { locale: Locale }) {
   const c = copy[locale];
   return (
     <section
-      className="border-b border-em-line bg-em-paper py-12 text-em-ink sm:py-16"
+      className="border-b border-em-line bg-em-paper py-10 text-em-ink sm:py-16"
       aria-labelledby={c.id}
       data-section="home_monthly_plan"
     >
@@ -169,18 +169,23 @@ export function HomeMonthlyPlan({ locale }: { locale: Locale }) {
           <p className="mt-4 text-base leading-7 text-em-body">{c.lead}</p>
         </div>
 
-        <h3 className="mt-8 text-sm font-semibold text-em-ink">{c.stepsLabel}</h3>
-        <ol className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" role="list">
+        {/* Phone: one swipe row with the next step peeking (the home page
+            stays inside the 11.5-screen page-height gate). A grid from sm up. */}
+        <ol
+          aria-label={c.stepsLabel}
+          className="-mx-4 mt-6 grid snap-x snap-mandatory auto-cols-[72%] grid-flow-col gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:grid-flow-row sm:auto-cols-auto sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4"
+          role="list"
+        >
           {c.steps.map((step) => (
-            <Cartel key={step.id} as="li" className="h-full p-5">
-              <p className="font-serif text-xl leading-snug">{step.title}</p>
-              <p className="mt-2 text-sm leading-6 text-em-body">{step.line}</p>
+            <Cartel key={step.id} as="li" className="h-full snap-start p-4 sm:p-5">
+              <p className="font-serif text-lg leading-snug sm:text-xl">{step.title}</p>
+              <p className="mt-1 text-sm leading-6 text-em-body">{step.line}</p>
             </Cartel>
           ))}
         </ol>
 
-        {/* Who it is for: kept in a native <details> so the home page does
-            not grow past the art-direction length budget on a phone. */}
+        {/* Who it is for and the terms: a native <details>, still in the
+            served HTML, so the home page stays inside the page-height gate. */}
         <details className="group mt-6 border-y border-em-line">
           <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-em-ink [&::-webkit-details-marker]:hidden">
             <span>{c.forLabel}</span>
@@ -204,14 +209,14 @@ export function HomeMonthlyPlan({ locale }: { locale: Locale }) {
               </li>
             ))}
           </ul>
+          <p className="mb-4 max-w-3xl text-sm leading-6 text-em-body">{c.terms}</p>
         </details>
 
-        <p className="mt-6 max-w-3xl text-sm leading-6 text-em-body">{c.terms}</p>
         <Link
           href={c.ctaHref}
           data-cta="home_monthly_plan_details"
           data-section="home_monthly_plan"
-          className="mt-4 inline-flex min-h-12 items-center gap-2 text-sm font-semibold text-em-ink underline underline-offset-4 hover:text-em-accent-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-em-accent-bright"
+          className="mt-3 inline-flex min-h-12 items-center gap-2 text-sm font-semibold text-em-ink underline underline-offset-4 hover:text-em-accent-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-em-accent-bright"
         >
           {c.cta}
           <ArrowRight className="size-4" aria-hidden="true" />

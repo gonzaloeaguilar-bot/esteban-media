@@ -3,6 +3,7 @@
 - Gonzalo's ask ("Draft the PR"), from the 2026-12-06 gap plan against a done-for-you short-form agency: lead with one flagship offer. New `components/home-monthly-plan.tsx` (EN + ES), placed after `PortfolioTeaser` and before `HomeProjectPath` on `/` and `/es`: film once a month, edit, publish, review; "who it is for" (realtors, restaurants, clinics, bilingual / LatAm brands) in a native `<details>`, each line linking to a published case study or page; terms line; link to the social media management page.
 - Figures only from `SOCIAL_RETAINERS.weFilm` + `RETAINER_TERMS`. Only the we-film price ($1,600) is printed, because it is already a home JSON-LD Offer; the phone-filmed plan stays on the social pages. No view, result, follower or guarantee claim; no review ask.
 - Guard: `app/__tests__/home-monthly-plan.test.ts`. `config/page-lastmod.json` moved for `/` and `/es` only.
+- Page-height gate (11.5 screens at 390x844): main was / 9,561 px, /es 9,645 px; the first version of this section put them at 10,766 / 10,850. Fix: steps are a phone swipe row, terms sit inside the "Who it is for" <details>, and `HomeAiWork` moved into the KeepReading fold (still in the served HTML; the fold summary now names AI-made work). Recheck the gate numbers on CI.
 
 
 ## 2026-12-14 — Four lateral moves from GA4/GSC (branch feat/lateral-moves-2026-12-14, draft PR #1032, not merged)
