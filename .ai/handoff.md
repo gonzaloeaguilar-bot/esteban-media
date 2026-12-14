@@ -1,3 +1,11 @@
+## 2026-12-14 — "Video editor for food influencers Miami" (branch feat/food-influencer-editor-geo, draft PR, not merged)
+
+- Trigger: Gonzalo's screenshot, logged-out ChatGPT for "video editor for food influencers miami" listed Mad Freddy (food content agency, Doral) and Lorenzo Franco (@lollofranco, Instagram). Our page had zero hits for "food influencer", "Reels", "TikTok" or "video editor" in title/H1/copy (repo grep), and no GSC impressions in 90d.
+- EN `/services/food-and-places-creator-video-editing-miami`: title + H1 "Video editor for food influencers in Miami" (old line kept in the lead), Service schema name/alternateName/serviceType/audience, answer-first PageQuestion "Who edits videos for food influencers in Miami?" (Starter price from shortFormPriceText; proof = Bar Door Monkey, Juanchis Burguer, Portosole, labelled as venue work not influencer accounts), one FAQ.
+- ES mirror in lib/spanish-site.ts: h1, lead, new first section + FAQ; metadataTitle "Edición para Influencers de Comida" (37-char limit from the brand-suffix test).
+- llms-base.txt: service line renamed + one Q line. Guard: app/__tests__/food-influencer-query.test.ts. lastmod moved for both routes only.
+- Not checked from the cloud: Bing index (Bing results empty for every query in the cloud browser, control included), ChatGPT/Perplexity rerun (blocked here).
+
 ## 2026-12-14 — Monthly content plan on both home pages (branch feat/home-monthly-plan, draft PR, not merged)
 
 - Gonzalo's ask ("Draft the PR"), from the 2026-12-06 gap plan against a done-for-you short-form agency: lead with one flagship offer. New `components/home-monthly-plan.tsx` (EN + ES), placed after `PortfolioTeaser` and before `HomeProjectPath` on `/` and `/es`: film once a month, edit, publish, review; "who it is for" (realtors, restaurants, clinics, bilingual / LatAm brands) in a native `<details>`, each line linking to a published case study or page; terms line; link to the social media management page.

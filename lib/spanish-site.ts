@@ -1386,11 +1386,11 @@ export const spanishNichePages: SpanishNichePage[] = [
   {
     slug: "edicion-de-video-para-creadores-de-comida-y-lugares-miami",
     title: "Creadores de comida y lugares",
-    metadataTitle: "Creadores de Comida y Lugares Miami",
-    description: "Edición para creadores que recomiendan comida y lugares en Miami y Fort Lauderdale. Envía tus videos o consulta un mes de contenido para lanzar tu cuenta.",
-    eyebrow: "Comida / Lugares / Creadores",
-    h1: "Tú descubres el lugar. Esteban edita la historia.",
-    lead: "Edición para cuentas que recomiendan comida y lugares en Miami y Fort Lauderdale. Envía tus videos o consulta un mes de contenido para lanzar tu cuenta.",
+    metadataTitle: "Edición para Influencers de Comida",
+    description: "Editor de video para influencers de comida y creadores de lugares en Miami y Fort Lauderdale: Reels de Instagram y TikToks editados desde tu celular.",
+    eyebrow: "Comida / Lugares / Influencers",
+    h1: "Editor de video para influencers de comida en Miami",
+    lead: "Tú descubres el lugar. Esteban edita la historia: Reels de Instagram y TikToks para influencers de comida y creadores de lugares en Miami y Fort Lauderdale, editados desde los videos de tu celular. Envía tus videos o consulta un mes de contenido para lanzar tu cuenta.",
     keyword: "Edición para creadores",
     location: "Broward / Miami-Dade / Remoto",
     availability: "confirmed",
@@ -1410,6 +1410,13 @@ export const spanishNichePages: SpanishNichePage[] = [
     ],
     projectFit: `Crecimiento: ${priceSentence("es", "crecimiento")}. Incluye plan de contenido, calendario, edición y reporte mensual. El material disponible y el ritmo que buscas definen la cotización. Esteban tiene su base en Fort Lauderdale; la edición puede ser remota y la grabación se acuerda por proyecto.`,
     sections: [
+      {
+        heading: "¿Quién edita videos para influencers de comida en Miami?",
+        paragraphs: [
+          "Esteban Moreno Media es un editor de video para influencers de comida en Miami, con base en Fort Lauderdale. Esteban edita Reels de Instagram y TikToks a partir de lo que grabas en restaurantes, cafés y bares: un gancho en los primeros segundos, el plato, el local y el barrio en pantalla, subtítulos incrustados dentro de la zona segura y una exportación 9:16 con portada sacada de tus propias tomas. La edición es remota: envías los archivos originales después de la visita y sigues grabando. Se trabaja en español, con inglés fluido.",
+          `Editar lo que grabaste con tu celular es Arranque: ${priceSentence("es", "arranque").toLowerCase()}. Entre el trabajo de comida publicado están el [video promocional de Bar Door Monkey Miami](/es/portafolio/bar-door-monkey) y campañas sociales para dos restaurantes de Miami, [Juanchis Burguer](/es/portafolio/juanchis-burguer) y [Portosole](/es/portafolio/portosole). Se hicieron para los locales, no para la cuenta de un influencer, así que muestran la edición y no los resultados de una cuenta.`,
+        ],
+      },
       {
         heading: "¿Qué edita Esteban para una cuenta de recomendaciones?",
         paragraphs: [
@@ -1450,6 +1457,7 @@ export const spanishNichePages: SpanishNichePage[] = [
       { question: "¿Puedes editar a distancia lo que grabé con el celular?", answer: `Sí. Envía los archivos originales, no videos descargados de una aplicación. Arranque cubre la edición remota: ${priceSentence("es", "arranque").toLowerCase()}. El formato, el volumen y los plazos se confirman para tu proyecto.` },
       { question: "¿El plan mensual incluye ir a grabar?", answer: "Crecimiento incluye plan de contenido, calendario, edición y reporte mensual. La grabación en locación se acuerda por separado, proyecto por proyecto, en Broward y Miami-Dade desde la base de Esteban en Fort Lauderdale." },
       { question: "¿Los ejemplos son de una cuenta de recomendaciones?", answer: "No. Bar Door Monkey Miami es una promoción de un local con videografía y edición; ML Colombia es una pieza social. Muestran trabajo publicado, no una cuenta de recomendaciones ni sus resultados." },
+      { question: "¿Editas Reels y TikToks para influencers de comida en Miami?", answer: "Sí. Esteban edita Reels de Instagram y TikToks para influencers de comida y creadores de lugares en Miami y Fort Lauderdale, a partir de tus archivos originales, con el plato, el local y el barrio en pantalla y subtítulos dentro de la zona segura. La edición es remota y se trabaja en español, con inglés fluido." },
     ],
   },
 
