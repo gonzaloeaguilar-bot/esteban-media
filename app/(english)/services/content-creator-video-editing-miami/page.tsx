@@ -1,4 +1,5 @@
 import { SubQuestions } from "@/components/sub-questions";
+import { PageQuestions } from "@/components/page-questions";
 import Link from "next/link";
 import { ArrowRight, Megaphone } from "lucide-react";
 
@@ -25,9 +26,9 @@ import { RetainerAddOns } from "@/components/retainer-add-ons";
 const path = "/services/content-creator-video-editing-miami";
 
 export const metadata = buildPageMetadata({
-  title: "Content Creator Video Editing Miami",
+  title: "Video Editor for Influencers in Miami",
   description:
-    "Video editing and a steady posting rhythm for creators and influencers: vertical edits, burned-in captions, and one filming block turned into a week of posts.",
+    "Video editor for influencers and creators in Miami and Fort Lauderdale: Reels, TikToks and Shorts from your clips, or filmed with you. Spanish and English.",
   path,
   locale: "en",
 });
@@ -41,12 +42,14 @@ export default function ContentCreatorVideoEditingPage() {
       {
         "@type": "Service",
         "@id": absoluteUrl(`${path}#service`),
-        name: "Content Creator Video Editing Miami",
+        name: "Video Editor for Influencers in Miami",
+        alternateName: ["Content Creator Video Editing Miami", "Reels and TikTok editing for influencers"],
         description:
-          "Vertical video editing, caption work, and publishing cadence support for content creators and influencers, remotely or in South Florida.",
+          "Vertical video editing, caption work, and publishing cadence support for influencers and content creators (fitness, beauty and lifestyle, food, travel and personal brands), remotely or filmed in South Florida.",
         provider: { "@id": absoluteUrl("/#business") },
         areaServed: "Miami-Dade / Broward / Remote",
-        serviceType: "Content creator video editing",
+        serviceType: "Video editing for influencers and content creators",
+        audience: { "@type": "Audience", audienceType: "Influencers and content creators" },
       },
       {
         "@type": "BreadcrumbList",
@@ -57,7 +60,7 @@ export default function ContentCreatorVideoEditingPage() {
           {
             "@type": "ListItem",
             position: 3,
-            name: "Content Creator Video Editing",
+            name: "Video Editor for Influencers",
             item: absoluteUrl(path),
           },
         ],
@@ -89,7 +92,7 @@ export default function ContentCreatorVideoEditingPage() {
               </li>
               <li aria-hidden="true">/</li>
               <li aria-current="page" className="text-[#252a2d]">
-                Content Creator Video Editing
+                Video Editor for Influencers
               </li>
             </ol>
           </nav>
@@ -99,7 +102,7 @@ export default function ContentCreatorVideoEditingPage() {
                 Creators / Influencers / Personal Brands
               </p>
               <h1 className="mt-4 max-w-4xl font-serif em-display">
-                Editing and a posting rhythm for creators.
+                Video editor for influencers in Miami
               </h1>
               {/* Answer first: what this is, and what to do next. */}
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
@@ -146,6 +149,7 @@ export default function ContentCreatorVideoEditingPage() {
         </Container>
       </section>
 
+      <PageQuestions path={path} />
       <OwnerFactAnswers path={path} />
       <ArranqueWeeklySection locale="en" />
       <ServiceCraft

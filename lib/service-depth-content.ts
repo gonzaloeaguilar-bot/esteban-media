@@ -1086,6 +1086,7 @@ export const CREATOR_DEPTH: Depth = {
       answer:
         "The footage is the creator's, and it is worth keeping an original copy somewhere other than the handoff folder, because a repurposed cut later needs the full-quality source rather than the published version. What gets returned from an edit are the finished exports in the formats the platforms need. Anything beyond that, such as open project files, is worth agreeing before the work starts rather than after.",
     },
+    { question: "Do you edit Reels and TikToks for influencers in Miami?", answer: "Yes. Esteban edits Instagram Reels, TikToks and YouTube Shorts for influencers in Miami and Fort Lauderdale, from fitness and beauty to food, travel and personal brands. You can send your own clips for remote editing, or have Esteban film with you in Broward or Miami-Dade, quoted separately. Communication is Spanish-first with fluent English." },
   ],
   relatedHeading: "Related services for creators and personal brands.",
   related: [
