@@ -51,6 +51,11 @@ const faqs = [
     answer:
       "Every project gets its own written quote, based on how much footage you have, the formats you need, and how fast you need it. For a starting range before you write, try the project budget calculator.",
   },
+  {
+    question: "What are the starting prices for video editing and South Florida filming?",
+    answer:
+      `Published starting rates are ${usd(SHORT_FORM.perVideoFrom)} per edited Reels video from client-supplied footage, ${usd(FILMING_RATES.halfDay)} for half-day filming, and ${usd(FILMING_RATES.fullDay)} for full-day filming in South Florida. Combined content, website, and local visibility scopes are quoted per project through the All-In package.`,
+  },
 ] as const;
 
 export default function ContactPage() {
@@ -109,7 +114,7 @@ export default function ContactPage() {
             <summary className="flex min-h-11 cursor-pointer items-center font-medium text-[#9f3c27] underline underline-offset-4">Planning a project? Read these guides</summary>
             <div className="mt-5 max-w-2xl space-y-3 text-sm leading-6 text-[#3f4548]">
               <p>Start with the <Link href="/guides/write-a-useful-video-brief" className="underline">video brief guide</Link> if you need help describing the audience, platform, timing, and finished format. The <Link href="/guides/prepare-footage-for-video-editing" className="underline">footage preparation guide</Link> helps you gather raw clips before editing starts.</p>
-              <p>For a remote project, read the <Link href="/guides/remote-video-editing-handoff" className="underline">handoff guide</Link> for organizing files and feedback. You can also explore the <Link href="/calculator" className="underline">project budget calculator</Link> and the <Link href="/areas" className="underline">service areas</Link> before you write.</p>
+              <p>For a remote project, read the <Link href="/guides/remote-video-editing-handoff" className="underline">handoff guide</Link> for organizing files and feedback. You can also explore <Link href="/pricing" className="underline">published pricing</Link>, the <Link href="/pricing/all-in" className="underline">All-In package</Link>, the <Link href="/calculator" className="underline">project budget calculator</Link>, and the <Link href="/areas" className="underline">service areas</Link> before you write.</p>
             </div>
           </details>
           <details className="mt-5 border-t border-[#d6ccc0] pt-5">
