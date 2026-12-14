@@ -484,6 +484,25 @@ html.rail-anim:not([data-brand-moment]) .em-cine__eyebrow {
   padding: clamp(28px, 7vw, 56px) 0 44px;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
+/* Art pass 5 (2026-12-14), iOS: the hero stage ends 78px (+ home-indicator
+   inset) above the bottom of the phone screen, so the italic line below the
+   film started inside the bottom ~90px, where iOS 26 Safari floats its glass
+   address bar. Only the space BELOW the hero changes: the band's top padding
+   now covers that allowance, so the line starts at or below the first
+   screen's edge. svh-based like the stage itself (hero untouched). */
+@media (max-width: 1023px) and (min-height: 521px) {
+  /* iOS 26 Safari: 100svh excludes the floating toolbar but the page paints
+     under it, so the hero ends (100lvh - 100svh) short of the visible bottom.
+     Add that gap back; it is 0 in browsers where svh == lvh. */
+  .em-cine-caption { padding-top: calc(86px + (100lvh - 100svh) + env(safe-area-inset-bottom, 0px)); }
+  /* Measured in the iOS 26 simulator (art pass 5): without viewport-fit=cover
+     the glass toolbar and home-indicator band (~56px) sit below 100lvh, so the
+     lead still started under the bar. iOS Safari only. */
+  @supports (-webkit-touch-callout: none) {
+    .em-cine-caption { padding-top: calc(142px + (100lvh - 100svh) + env(safe-area-inset-bottom, 0px)); }
+  }
+}
+
 .em-cine-caption__lead {
   margin: 0;
   max-width: 38ch;
@@ -1125,7 +1144,9 @@ a.em-pk-carte__item:focus-visible { outline: 2px solid var(--cine-accent-deep); 
 
 .em-pk-steps {
   background: var(--cine-paper);
-  padding: 20px 0 64px;
+  /* Art pass 5 (2026-12-14): 64px -> 40px bottom; the next section brings
+     its own top air (page-height gate, 11.5 phone screens). */
+  padding: 20px 0 40px;
 }
 .em-pk-steps__list {
   position: relative;
@@ -1142,24 +1163,15 @@ a.em-pk-carte__item:focus-visible { outline: 2px solid var(--cine-accent-deep); 
 .em-pk-steps__list li {
   position: relative;
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  column-gap: 16px;
-  align-items: baseline;
+  /* Art pass 5 (2026-12-14): one column; the step label is gone. */
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 4px;
   padding: 14px 0 16px;
   border-bottom: 1px solid var(--cine-line);
 }
 .em-pk-steps__list li:last-child { border-bottom: 0; }
 @media (min-width: 768px) {
   .em-pk-steps__list li { border-bottom: 0; padding: 0; }
-}
-.em-pk-steps__n {
-  grid-row: 1 / span 2;
-  font-family: var(--em-price-font);
-  font-weight: var(--em-price-weight);
-  font-size: 40px;
-  line-height: 1;
-  letter-spacing: var(--em-price-tracking);
-  color: var(--cine-accent-deep);
 }
 .em-pk-steps__title {
   margin-top: 0;
@@ -1203,7 +1215,7 @@ html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(3) { transition
 
 .em-pk-faq {
   background: var(--cine-paper);
-  padding: 8px 0 64px;
+  padding: 8px 0 40px;
 }
 .em-pk-faq__list { margin-top: 20px; max-width: 760px; }
 
@@ -1615,7 +1627,10 @@ html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(3) { transition
 .em-pk-card__scene {
   position: relative;
   display: block;
-  height: clamp(190px, 34svh, 300px);
+  /* Art pass 5 (2026-12-14): 34svh -> 30svh (287 -> 253px at 390x844); four
+     cards, 136px back toward the 11.5-screen budget. Still the largest image
+     on the card. */
+  height: clamp(190px, 30svh, 300px);
   overflow: hidden;
   background: var(--cine-ink-2);
   transition: height 0.45s var(--cine-ease);
@@ -2073,6 +2088,11 @@ header .rail-finder__trigger {
      strip under the footer, with the bar floating on it. */
   body:has(.em-site-footer) { padding-bottom: 0; }
   .em-site-footer { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  /* Art pass 5 (2026-12-14): the kit's .rail-bottomnav__spacer (70px, after
+     the footer) already reserves the bar, so the footer's own 76px counted the
+     same reserve twice: ~150px of empty black under the copyright line. Keep
+     the 76px only where the spacer is hidden (pages with their own sticky). */
+  body:not(:has([data-em-sticky-cta])) .em-site-footer { padding-bottom: 24px; }
 }
 
 /* ----------------------------------------------------------------- motion --
@@ -2646,7 +2666,9 @@ iframe.em-funnel__video { border: 0; }
   margin: 26px 0 0;
   /* Art pass 4 (2026-12-14): 34vh -> 28vh, 287 -> 236 px at 390x844, to
      bring home, /es and pricing under 12 phone screens. */
-  height: clamp(200px, 28vh, 280px);
+  /* Art pass 5 (2026-12-14): 28vh -> 24vh (236 -> 202px at 390x844) so the
+     pages hold 11.5 phone screens (scripts/page-height-gate.mjs). */
+  height: clamp(200px, 24vh, 280px);
   overflow: hidden;
   /* the roll fades gently at the edges instead of obscuring the text */
   -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
@@ -3126,7 +3148,9 @@ iframe.em-funnel__video { border: 0; }
    unreadable website capture is gone; that card keeps its dark scene. */
 .em-route-card > summary {
   min-height: 0;
-  aspect-ratio: 4 / 3;
+  /* Art pass 5 (2026-12-14): 4/3 -> 7/5 on phones (268 -> 256px at 390);
+     nine cards, ~108px toward the 11.5-screen budget. */
+  aspect-ratio: 7 / 5;
   align-items: flex-end;
 }
 @media (min-width: 640px) {
@@ -3159,14 +3183,6 @@ iframe.em-funnel__video { border: 0; }
 .em-route-card .em-route-card__site-loop-image { display: none; }
 .em-route-card .em-route-card__copy { align-self: flex-end; height: auto; min-height: 0; align-content: end; }
 .em-route-card .em-route-card__copy > * { margin: 0; }
-/* Real step labels instead of decorative 01/02/03 (slop gate, 2026-12-13). */
-.em-pk-steps__n {
-  font-family: inherit;
-  font-weight: 600;
-  font-size: 14px;
-  letter-spacing: 0.01em;
-  line-height: 1.4;
-}
 
 /* Chooser cards with interface media (art direction pass 2, 2026-12-13,
    defect 1). AI agents, SEO/GEO and websites showed a ~110px strip of UI over

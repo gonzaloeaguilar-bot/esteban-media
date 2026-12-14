@@ -264,6 +264,9 @@ export function GeoServicePage({
                 <Link
                   href={content.contactSource ? `/contact?source=${encodeURIComponent(content.contactSource)}` : "/contact"}
                   data-cta={`geo_service_contact_${content.path.split("/").pop()}`}
+                  // Art pass 5 (2026-12-14): the sticky bar carries this same
+                  // label, so it stays down while this button is on screen.
+                  data-em-sticky-twin=""
                   className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-em-accent-ink px-6 text-sm font-medium text-white hover:bg-em-accent-ink-hover"
                 >
                   {content.primaryCta}
@@ -392,7 +395,12 @@ export function GeoServicePage({
 
 function GeoServiceStickyCta({ content }: { content: GeoServicePageContent }) {
   return (
-    <div data-em-sticky-cta className="fixed bottom-0 left-0 right-0 z-40 border-t border-em-line bg-em-cream/95 px-3 py-2 backdrop-blur sm:hidden">
+    // Art pass 5 (2026-12-14): one bottom bar, shown only once the hero's own
+    // button (same label, data-em-sticky-twin) has left the screen, so the
+    // first screen never shows the action twice. It starts hidden in the
+    // served HTML; components/app-nav.tsx reveals it. Bottom padding clears
+    // the home indicator and Safari's floating toolbar.
+    <div data-em-sticky-cta data-em-sticky-hidden="" className="fixed bottom-0 left-0 right-0 z-40 border-t border-em-line bg-em-cream/95 px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom,0px))] backdrop-blur sm:hidden">
       <div className="mx-auto flex max-w-lg items-center justify-between gap-2">
         <Link
           href="/contact"

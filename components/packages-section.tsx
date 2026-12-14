@@ -315,11 +315,10 @@ export function PackagesSection({
           </h2>
           <p className="em-pk-lead">{copy.process.lead}</p>
           <ol className="em-pk-steps__list" data-em-reveal>
-            {copy.process.steps.map((step, i) => (
+            {copy.process.steps.map((step) => (
+              // Art pass 5 (2026-12-14): no "Step 1/2/3" label. The <ol> carries
+              // the order; the title is the step.
               <li key={step.title}>
-                <span className="em-pk-steps__n" aria-hidden="true">
-                  {locale === "es" ? `Paso ${i + 1}` : `Step ${i + 1}`}
-                </span>
                 <span className="em-pk-steps__title">{step.title}</span>
                 <span className="em-pk-steps__body">{step.body}</span>
               </li>

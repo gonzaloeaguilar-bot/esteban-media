@@ -48,6 +48,10 @@ const content: GeoServicePageContent = {
   serviceType: "Short form video editing",
   areaServed: "South Florida, from Palm Beach through the Keys / Remote",
   answerService: "Reels editor in Fort Lauderdale",
+  // Art pass 5 (2026-12-14): the generated question read as a keyword
+  // string ("How does Reels editor in Fort Lauderdale with Esteban Moreno
+  // Media work?"). A sentence a person would ask; the city stays in the lede.
+  answerQuestion: "How does Reels editing with Esteban work?",
   // Art pass 4 (2026-12-14): ~180 words read as a wall on the phone; the
   // first two sentences stay visible, the rest folds (still in the HTML).
   answerFold: true,

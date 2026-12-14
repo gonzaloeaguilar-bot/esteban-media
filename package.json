@@ -10,6 +10,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "page-height:check": "node scripts/page-height-gate.mjs --self-test",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -75,6 +76,7 @@
     "@types/three": "^0.186.0",
     "eslint": "^9",
     "eslint-config-next": "15.5.18",
+    "playwright-core": "1.64.1",
     "tailwindcss": "^4",
     "typescript": "^5",
     "vitest": "^2.1.9"
