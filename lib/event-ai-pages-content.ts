@@ -237,6 +237,13 @@ export const EVENT_INTERVIEW_FAQS = [
 ] as const;
 
 export const AI_COMMERCIAL_REELS_FAQS = [
+  // 2026-12-14 GEO/AEO plan: Google AI Mode answered "AI video ads for small business
+  // Miami" without naming Esteban (another AI creative agency won). This answer leads
+  // with who, where and the price from AI_COMMERCIAL in lib/pricing.ts.
+  {
+    question: "Who makes AI video ads for small businesses in Miami?",
+    answer: `Esteban Moreno Media, based in Fort Lauderdale, makes AI video ads for small businesses in Miami and South Florida, from ${aiCommercialFrom} per ${AI_COMMERCIAL.lengthSeconds} second video, with no filming needed. You send the offer, your logo and your brand colors, and the ad is built with AI visuals, motion graphics, captions and a voiceover, delivered vertical for Reels, TikTok and Shorts. A person writes the hook and checks every claim and price before delivery, and the ad goes out with the platform's AI label. Already have footage of your product or space? An AI-assisted edit of your own video is the better fit when buyers need to see the real thing.`,
+  },
   // 2026-12-12: a national property restoration brand asked info@ for this exact
   // format (AI educational Reels with cross-sections), as a paid trial.
   // 2026-12-13 buyer search replay: "AI 3D animated educational reels for water damage
