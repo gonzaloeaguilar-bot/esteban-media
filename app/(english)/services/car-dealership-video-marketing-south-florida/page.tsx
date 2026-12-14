@@ -114,10 +114,10 @@ export default function Page() {
               <CarFront className="size-8 text-[#e85d3e]" aria-hidden="true" />
               <h2 className="mt-5 font-serif text-3xl">What dealership production proof is available?</h2>
               <p className="mt-4 text-sm leading-6 text-[#252a2d]">
-                Review our verified production work and cinematography pacing. Watch our published <Link href="/portfolio/frontline" className="underline decoration-[#e85d3e] underline-offset-4">Watch Verified Automotive Dealership Production Work</Link>.
+                Review our verified production work and cinematography pacing. Watch our published <Link href="/portfolio/front-line-auto" className="underline decoration-[#e85d3e] underline-offset-4">Watch Verified Automotive Dealership Production Work</Link>.
               </p>
               <Link
-                href="/portfolio/frontline"
+                href="/portfolio/front-line-auto"
                 className="group mt-6 inline-flex items-center gap-2 text-sm font-medium text-[#9f3c27]"
               >
                 Watch Verified Automotive Dealership Production Work

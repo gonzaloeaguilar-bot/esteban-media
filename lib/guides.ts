@@ -582,7 +582,7 @@ const guidePairs: readonly GuidePair[] = [
       answer:
         "Envía la meta, el contexto del negocio, dónde se usará el contenido, qué material ya existe, la locación o fecha si aplica, algunas referencias y quién aprueba. No pasa nada si faltan detalles: márcalos para recibir una recomendación.",
       proof: {
-        href: "/es/recursos/plantilla-brief-proyecto-video",
+        href: "/resources/video-project-brief-template",
         title: "Plantilla de brief para proyecto de video",
         description:
           "Una plantilla para convertir estos pasos en un solo mensaje. No publica precio, fecha ni entregables fijos antes de definir el proyecto.",
@@ -599,7 +599,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "¿Qué ejemplos, aprobaciones y fechas conviene incluir?",
           paragraphs: [
             "Envía dos o tres referencias que muestren el tono, ritmo o estructura que te gusta y explica qué te gusta de cada una. Una referencia da dirección; no es una petición para copiar a otro negocio. Si hay texto, precios, detalles de producto, nombres o un llamado a la acción obligatorio, manda la versión aprobada en lugar de pedir que el editor adivine. Menciona límites de música, marca, privacidad, locación o permiso de clientes que afecten lo que se puede grabar o publicar.",
-            "Nombra a una persona que reúna los comentarios y apruebe la dirección final. Incluye la fecha que realmente importa —un evento, lanzamiento, apertura o campaña— sin prometer una entrega antes de entender el trabajo. Con esos datos, Esteban puede confirmar por escrito alcance, formatos, entregables, tiempos y precio. Si te sirve un esquema listo para copiar, usa la [plantilla de brief](/es/recursos/plantilla-brief-proyecto-video).",
+            "Nombra a una persona que reúna los comentarios y apruebe la dirección final. Incluye la fecha que realmente importa —un evento, lanzamiento, apertura o campaña— sin prometer una entrega antes de entender el trabajo. Con esos datos, Esteban puede confirmar por escrito alcance, formatos, entregables, tiempos y precio. Si te sirve un esquema listo para copiar, usa la [plantilla de brief](/es/guias/plantilla-brief-rfp-produccion-video-miami).",
           ],
         },
         {
@@ -974,7 +974,7 @@ const guidePairs: readonly GuidePair[] = [
           heading: "¿Qué debe decir el RFP sobre la meta, la audiencia y los archivos finales?",
           paragraphs: [
             "Empieza con la decisión que debe apoyar el video, quién necesita entenderla y dónde aparecerá cada archivo final. Un video de lanzamiento, resumen de evento, reclutamiento o presentación interna puede requerir tomas, versiones y aprobaciones distintas aunque compartan fecha de grabación.",
-            "Enumera cada pieza solicitada en una matriz sencilla: audiencia, destino, orientación, propósito aproximado y si es una prioridad o una pregunta abierta. Consulta la [guía de costos de video corporativo](/es/guias/cuanto-cuesta-la-produccion-de-video-corporativo-en-miami) para contexto y pide al proveedor marcar cualquier entregable que necesite un alcance separado en vez de asumir que está incluido.",
+            "Enumera cada pieza solicitada en una matriz sencilla: audiencia, destino, orientación, propósito aproximado y si es una prioridad o una pregunta abierta. Consulta la [guía de costos de video corporativo](/es/guias/cuanto-cuesta-la-produccion-de-video-corporativo-miami) para contexto y pide al proveedor marcar cualquier entregable que necesite un alcance separado en vez de asumir que está incluido.",
           ],
           bullets: [
             "Una oración sobre la decisión que debe apoyar el video",
