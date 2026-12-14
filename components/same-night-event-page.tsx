@@ -234,7 +234,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       />
 
       {/* Hero: what it is, what you get tonight and the action, inside the first phone screen. */}
-      <section className="border-b border-em-line pb-12 pt-6 sm:pb-16 sm:pt-10 lg:pb-20" data-section="same-night-hero">
+      <section className="border-b border-em-line pb-12 pt-6 sm:pb-14 sm:pt-10 lg:pb-14" data-section="same-night-hero">
         <Container size="xl">
           <nav aria-label={locale === "es" ? "Migas de pan" : "Breadcrumbs"} className="mb-5 text-xs text-em-muted sm:mb-8 sm:text-sm">
             <Link href={home}>{c.breadcrumbHome}</Link> / <Link href={services}>{c.breadcrumbServices}</Link> /{" "}
@@ -434,7 +434,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       </section>
 
       {/* Seven markets: each one an anchored block with who, what lands tonight and an example. */}
-      <section id={marketsId} className="scroll-mt-20 border-b border-em-line bg-em-card py-10 sm:py-14" aria-labelledby={`${marketsId}-heading`} data-section="same-night-markets">
+      <section id={marketsId} className="scroll-mt-20 border-b border-em-line bg-em-card pb-8 pt-10 sm:pb-10 sm:pt-14" aria-labelledby={`${marketsId}-heading`} data-section="same-night-markets">
         <Container size="xl">
           <p className="text-sm font-medium text-em-accent-ink">{c.marketsEyebrow}</p>
           <h2 id={`${marketsId}-heading`} className="mt-3 max-w-3xl font-serif text-3xl leading-tight sm:text-4xl">
@@ -525,7 +525,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       </section>
 
       {/* Included vs not included. */}
-      <section className="border-b border-em-line py-10 sm:py-14" data-section="same-night-included">
+      <section className="border-b border-em-line pb-8 pt-10 sm:pb-10 sm:pt-12" data-section="same-night-included">
         <Container size="xl">
           <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 md:mx-0 md:grid md:overflow-visible md:px-0 md:pb-0 md:grid-cols-2 md:gap-6">
             <div className="w-[88%] shrink-0 snap-start scroll-ml-4 rounded-xl border border-em-line bg-em-card md:w-auto p-6 text-em-ink sm:p-8 [--rail-benefits-body-color:#4a5056] [--rail-benefits-glyph-bg:#e7efe9]">
@@ -557,7 +557,7 @@ export function SameNightEventPage({ locale, jsonLd }: { locale: Locale; jsonLd:
       </section>
 
       {/* Three options by hours; prices read from the helper (price on request while unconfirmed). */}
-      <section id={tiersId} className="scroll-mt-20 border-b border-em-line py-10 sm:py-14" aria-labelledby={`${tiersId}-heading`} data-section="same-night-tiers">
+      <section id={tiersId} className="scroll-mt-20 border-b border-em-line pb-10 pt-8 sm:pb-14 sm:pt-10" aria-labelledby={`${tiersId}-heading`} data-section="same-night-tiers">
         <Container size="xl">
           <p className="text-sm font-medium text-em-accent-ink">{c.tiersEyebrow}</p>
           <h2 id={`${tiersId}-heading`} className="mt-3 max-w-3xl font-serif text-3xl leading-tight sm:text-4xl">
