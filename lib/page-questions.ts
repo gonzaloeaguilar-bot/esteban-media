@@ -16,7 +16,7 @@
 
 import study from "@/data/studies/miami-restaurant-instagram-2026.json";
 import { priceSentence } from "@/lib/packages";
-import { conversionWebsitePriceText, filmingPriceText, filmingPriceShortText, leadCapturePriceText, localSeoPriceText, shortFormPriceText } from "@/lib/pricing";
+import { aiCommercialPriceText, conversionWebsitePriceText, filmingPriceText, filmingPriceShortText, leadCapturePriceText, localSeoPriceText, shortFormPriceText } from "@/lib/pricing";
 
 export type PageQuestion = {
   path: string;
@@ -378,6 +378,21 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
     heading: "¿Conviene empezar por grabar o por editar?",
     paragraphs: [
       "Empieza por la edición cuando el material ya existe: clips del teléfono, una grabación anterior, webinars grabados o videos de producto que nunca se recortaron. La edición es remota, no necesita visita y muestra rápido qué tipo de tomas faltan. Empieza por grabar cuando el negocio no tiene nada que muestre el servicio real, el espacio, el equipo o el producto en uso. La grabación se reserva por hora o como día de producción, y una sola sesión se puede planear para alimentar semanas de ediciones, con los recortes verticales y horizontales decididos antes de grabar. En ambos casos, el primer mensaje debe listar el material que ya existe, para no pagar por grabar algo que ya tienes.",
+    ],
+  },
+  // 2026-12-14 influencer reverse funnel: YouTube autocomplete "how to make ai
+  // videos for youtube / tiktok / instagram", "how to edit reels with claude";
+  // "como crecer en instagram sin mostrar tu cara"; Workana posts "Editor de
+  // video recurrente para contenido de IA en Reels y TikTok". The AI page only
+  // spoke to small businesses. Price from AI_COMMERCIAL.
+  {
+    path: "/services/ai-commercial-video-reels-miami",
+    locale: "en",
+    id: "ai-videos-for-creators-without-showing-your-face",
+    heading: "Who makes AI videos for creators, with or without showing your face?",
+    paragraphs: [
+      `Esteban Moreno Media makes AI videos for creators and personal brands from Fort Lauderdale, ${aiCommercialPriceText("en")}. It fits a faceless account, a product or affiliate review, or an explainer you do not want to film. You send the script or the idea, your brand colors and any product photos; Esteban generates the shots, sets the pacing, adds captions and music, and notes which shots are AI-made so your platform label is accurate. Communication is Spanish-first with fluent English.`,
+      "Two cautions before you plan a channel around AI. Platforms limit reach or earnings for reused or mass-produced videos, so each one needs something of your own: your script, your voice or your point of view; the [Instagram](/guides/instagram-reels-reach-what-instagram-says) and [YouTube Shorts](/guides/youtube-shorts-reach-what-youtube-says) guides quote what each platform says. And nobody can promise views. If you already film yourself, AI shots can be added on top of an edit of your own clips, priced as add-ons. To learn to make these yourself, see the [AI content course](/ai-content-course).",
     ],
   },
 ];
