@@ -58,15 +58,17 @@ describe("home type system", () => {
     for (const selector of selectors) expect(selector).toMatch(/^\.em-(cine__brand|signal__)/);
   });
 
-  it("sets every price in Instrument Serif, from the one shared token", () => {
-    // Owner choice (PR #318): big Instrument Serif figures, unit small beside.
+  it("sets every price in the one serif, from the one shared token", () => {
+    // PR #318 set prices in Instrument Serif. Art direction 2026-12-13 (defect 7)
+    // counted 8 font families on the home; prices now use Newsreader, the
+    // site's only serif, still big with the unit small beside it.
     const globals = read("app/globals.css");
-    expect(globals).toMatch(/--em-price-font:\s*var\(--font-price\),\s*"Instrument Serif"/);
+    expect(globals).toMatch(/--em-price-font:\s*var\(--font-newsreader\)/);
     // The token must sit where next/font defines --font-price (body), never on
     // :root, where the var() resolves to nothing.
     const bodyBlock = globals.match(/\nbody\s*\{([^}]*)\}/)?.[1] ?? "";
     expect(bodyBlock).toMatch(/--em-price-font:/);
-    expect(read("components/site-chrome.tsx")).toMatch(/localFont\(\{[^}]*instrument-serif-latin\.woff2[^}]*variable:\s*"--font-price"/);
+    expect(read("components/site-chrome.tsx")).not.toMatch(/instrument-serif-latin\.woff2/);
     expect(globals).toMatch(/\.em-price-figure\s*\{[^}]*font-family:\s*var\(--em-price-font\)/);
   });
 

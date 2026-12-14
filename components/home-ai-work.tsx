@@ -125,9 +125,12 @@ export function HomeAiWork({ locale }: { locale: Locale }) {
           <p className="mt-4 text-base leading-7 text-em-body">{c.lead}</p>
         </div>
 
-        <div className="mt-8 grid gap-6 sm:grid-cols-2">
+        {/* Phone: one swipe row with the next card peeking, instead of two
+            full cards stacked (art direction pass 3, 2026-12-14: home under
+            13 screens at 390). Two columns from sm up, as before. */}
+        <div className="-mx-4 mt-6 grid snap-x snap-mandatory auto-cols-[84%] grid-flow-col gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:grid-flow-row sm:auto-cols-auto sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 sm:pb-0">
           {c.cards.map((card) => (
-            <Cartel key={card.id} as="article" interactive className="overflow-hidden">
+            <Cartel key={card.id} as="article" interactive className="snap-start overflow-hidden">
               <div className="relative aspect-video w-full bg-em-ink">
                 <Image
                   src={card.image}
@@ -157,8 +160,14 @@ export function HomeAiWork({ locale }: { locale: Locale }) {
           ))}
         </div>
 
-        <p className="mt-10 text-sm font-semibold text-em-muted">{c.photosLabel}</p>
-        <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+        {/* The two photo services open from one row (pass 3, 2026-12-14);
+            still in the served HTML. */}
+        <details className="group mt-6 border-y border-em-line">
+          <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-em-ink [&::-webkit-details-marker]:hidden">
+            <span>{c.photosLabel}</span>
+            <span aria-hidden="true" className="text-lg leading-none text-em-accent-ink transition-transform group-open:rotate-45 motion-reduce:transition-none">+</span>
+          </summary>
+        <ul className="mb-4 grid gap-3 sm:grid-cols-2">
           {c.photos.map((item) => (
             <li key={item.id}>
               <Link
@@ -176,6 +185,7 @@ export function HomeAiWork({ locale }: { locale: Locale }) {
             </li>
           ))}
         </ul>
+        </details>
       </div>
     </section>
   );

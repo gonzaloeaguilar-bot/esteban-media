@@ -11,7 +11,7 @@
 .em-carte-art{display:block;position:relative;overflow:hidden;background:#f4eade;isolation:isolate}
 .em-carte-art img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;transform-origin:50% 70%}
 .em-carte-copy{display:flex;flex-direction:column;padding:18px 20px 12px;gap:10px;min-height:177px}
-.em-carte-title{font:25px/1.16 var(--font-serif,Georgia,serif);letter-spacing:-.02em}
+.em-carte-title{font:25px/1.16 var(--font-newsreader),Georgia,serif;letter-spacing:-.02em}
 .em-carte-note{font-size:14px;font-weight:400;line-height:1.5;color:#655b53}
 .em-carte-hint{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;font-size:14px;line-height:1.4;color:#5b5046;margin-top:auto}
 .em-carte-hint svg{flex-shrink:0}
@@ -44,7 +44,7 @@
  .em-carte-grid{grid-template-columns:1fr;gap:18px;margin-top:24px}
  .em-carte-disclosure .rail-disclosure__summary{display:grid;grid-template-columns:44% minmax(0,1fr);align-items:center}
  .em-carte-art{border-radius:12px;margin:10px 0 10px 10px}
- .em-carte-copy{padding:15px 14px 7px;gap:6px;min-height:170px}
+ .em-carte-copy{padding:15px 14px 7px;gap:6px;min-height:150px}
  .em-carte-title{font-size:21px;line-height:1.16}
  .em-carte-note{font-size:13px;line-height:1.45}
  .em-carte-hint{font-size:13px;min-height:38px}
@@ -78,3 +78,7 @@
 @keyframes em-carte-scan{from{top:29%;opacity:0}25%{opacity:1}to{top:65%;opacity:0}}
 /* Real stills (2026-12-13): a photo fills its frame; only the concept art is letterboxed. */
 .em-carte-art[data-photo=true] img{object-fit:cover;object-position:50% 40%}
+/* Art pass 5 (2026-12-14): a service with no real image (AI photo
+   enhancement) is a text card: copy takes the whole width, no empty column. */
+.em-carte-card:not(:has(.em-carte-art)) .rail-disclosure__summary{display:block}
+.em-carte-card:not(:has(.em-carte-art)) .em-carte-copy{min-height:0}

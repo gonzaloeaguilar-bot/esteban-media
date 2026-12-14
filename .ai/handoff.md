@@ -1,3 +1,23 @@
+## 2026-12-14 — Art direction pass 4 fixes (branch feat/art-round-4, worktree ../esteban-media-art4)
+
+- Home + /es "How it works" fold (hero caption, not the video): circled 01/02/03 removed (`em-cine-caption__step-number` gone from TSX + CSS; test pinned to its absence).
+- Instant page phone frame: "Reel listo para publicar" is now a plain caption (no check badge, no card), not a fake notification.
+- Pricing: real-estate plans use frames from listing reels Esteban edited (reel-02/04/05, cover crop via `objectPosition` in lib/real-estate-plan-visuals.ts, label "A frame from a listing reel Esteban edited"); a la carte "Product or real estate photography" uses reel-03. AI cards keep labelled renders. `IllustratedScene` takes `photoPosition` (cover, no drawn flight path).
+- Reels FTL "In short": `answerFold: true` keeps 2 sentences visible, rest in native <details> "Read more" (`splitAnswerLead` in service-depth.tsx).
+- /es review band: each English quote gets lang="en" + "Reseña original en inglés" (no translation).
+- Length at 390x844 (local prod build): home 10,009 px = 11.86 screens, /es 10,093 = 11.96, pricing 10,005 = 11.85. Levers: home case-study cards in <details>, pricing rates note + "Every plan includes" in <details>, review roll 34vh->28vh, contact py-16->py-12 on phone, em-fold margin 28->12, personal-craft image 4/3->16/10 on phone, small gaps.
+
+## 2026-12-14 — Art direction pass 3 fixes (branch feat/art-round-3, worktree ../esteban-media-art3)
+
+- Home chooser: "SEO, GEO and landing pages" now shows The Great Reviewer site UI (`/portfolio/great-reviewer-current-ui.png`), "Websites and ecommerce" shows the Front Line Auto site (`/portfolio/front-line-auto.jpg`); 8 cards, 8 distinct images (DOM probe).
+- Home + /es length: camera bench moved into the KeepReading fold; AI-edited photo list and the closing hub links folded into native `<details>` (text still in served HTML). 390 px: home 10,624 px = 12.59 screens, /es 10,757 = 12.75 (was 13.8).
+- "01/02/03" step counters removed from PersonalCraftExperience (live has them, build does not: `|01|` text check).
+- Reels FTL lead proof: ML Colombia (soft, edge-variance 154) -> Homeowners (sharp, 381), copy from messages/en.json (300 Bees supplied footage).
+- Short landscape (`orientation: landscape and max-height: 500px`): hero h1 35px, actions ordered before the lead via flex `order` (DOM order unchanged). Pricing/precios get a landscape-only "See the packages" jump link (no data-cta). First screen at 844x390 now holds a button on pricing, instant and reels.
+- Sentence case: ES hub labels, camera bench eyebrows, about-teaser labels, published-project/service-depth eyebrows, "Copy this".
+- Accents on tokens: Parties price -> cream; home contact WhatsApp -> accent-ink + white; instant toast/included checks -> accent-ink.
+- Not touched: hero video, REC viewfinder, Canon T5i card, second reviews block on reels.
+
 ## 2026-12-13 — AI content course waitlist pages (branch feat/curso-ia-10, PR #1016, not merged)
 
 - New pair: `/es/curso-de-contenido-con-ia` + `/ai-content-course` (hreflang). The owner asked for it in a voice note: a ~$10 course on making AI content for your own brand. **The course does not exist yet**, so the pages only take notify-me requests (WhatsApp prefill + email); no checkout, Course schema without offers.
@@ -1221,3 +1241,6 @@ Configuration-gated conversion-observability implementation is present locally, 
 - Tokens em-* in globals.css (@theme); sentence-case labels; app bar hides with `data-em-sticky-cta`, under 500px height, and over the footer.
 - Pricing + reels FTL fold detail behind KeepReading / GeoServicePage `foldDetail`; comparison tables use `.em-stack-table` below 640px.
 - Next: fold /es/editor-de-reels-fort-lauderdale (31.5 screens). Vault: esteban-unslop-key-pages-2026-12-13.
+
+## 2026-12-14 art direction pass 2 (PR #1020)
+See vault esteban-media-hot.md top entry. Branch feat/art-round-2, head c57b106f, not merged.

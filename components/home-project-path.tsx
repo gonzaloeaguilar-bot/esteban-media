@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ChevronDown, Heart, MapPin, MessageCircle, Plus, Send } from "lucide-react";
+import { ArrowRight, ChevronDown, Heart, MapPin, MessageCircle, Plus, Send, WandSparkles } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { StarterOptions } from "@/components/starter-options";
@@ -69,9 +69,9 @@ const copy = {
     editing: "Vertical video clip for a content creator",
     production: "Esteban filming a live conference speaker",
     "local-business": "Video production at a local business",
-    "ai-agents": "Gains From Geebs AI companion and chatbot interface",
-    "seo-landing": "Search and landing-page signals for a local business",
-    "web-commerce": "Current Gains From Geebs website experience",
+    "ai-agents": "Illustration of three AI agents passing a task along",
+    "seo-landing": "The Great Reviewer buying-guide home page with the top pick of the day and its price",
+    "web-commerce": "Front Line Auto repair shop website in Oakland Park, with its menu and call buttons",
   },
     pricingDetail: "These are starting prices. The final price depends on the project scope.",
     pricingAction: "See everything each package includes",
@@ -134,9 +134,9 @@ const copy = {
     editing: "Video vertical para un creador de contenido",
     production: "Esteban grabando a un conferencista en vivo",
     "local-business": "Producción de video en un negocio local",
-    "ai-agents": "Personaje de IA y chatbot de Gains From Geebs",
-    "seo-landing": "Señales de búsqueda y landing page para un negocio local",
-    "web-commerce": "Experiencia web actual de Gains From Geebs",
+    "ai-agents": "Ilustración de tres agentes de IA pasándose una tarea",
+    "seo-landing": "Página de guías de compra de The Great Reviewer, con la mejor opción del día y su precio",
+    "web-commerce": "Sitio web de Front Line Auto, taller en Oakland Park, con su menú y botones de llamada",
   },
     pricingDetail: "Son precios de partida. El precio final depende del alcance del proyecto.",
     pricingAction: "Ver todo lo que incluye cada paquete",
@@ -202,11 +202,18 @@ const routeVisuals: Record<RouteId, string> = {
   // Owner-supplied camera detail: a crisp, horizontal production still avoids
   // presenting a website screenshot as the local-business service.
   "local-business": "/portfolio/local-business-camera-work.jpg",
-  // The AI route deliberately keeps the companion in the foreground; the
-  // current Gains site is reserved for the website/ecommerce route below.
-  "ai-agents": "/portfolio/gains-from-geebs-chatbot.jpg",
-  "seo-landing": "/portfolio/front-line-auto.jpg",
-  "web-commerce": "/portfolio/gains-from-geebs-scroll-current.png",
+  // Art direction 2026-12-13 (defect 1): these three cards had become a thin
+  // strip of interface over a black slab. Each now fills the card edge to edge:
+  // the concept illustration of the agents on its own black,
+  // and two live web-design portfolio sites (lib/portfolio.ts), shown large.
+  "ai-agents": "/illustrations/agent-squad-v1.png",
+  // Art direction pass 3 (2026-12-14, defect A): the Caro and DuPont captures
+  // opened on a Miami tower and an ocean balcony, so both cards read as real
+  // estate (and the tower repeated the Real estate card). Each now shows the
+  // interface of a live client site from lib/portfolio.ts (web-design): a
+  // buying-guide site built to be found, and a local shop's site.
+  "seo-landing": "/portfolio/great-reviewer-current-ui.png",
+  "web-commerce": "/portfolio/front-line-auto.jpg",
 };
 
 const digitalRouteLinks: Record<Exclude<RouteId, "real-estate" | "editing" | "production" | "local-business">, Record<AudienceLocale, Array<{ title: string; detail: string; price: string }>>> = {
@@ -553,7 +560,7 @@ export function HomeProjectPath({ locale }: { locale: AudienceLocale }) {
 
   return (
     <section id="start" aria-labelledby={`home-path-${locale}`} data-section="home-project-path" className="em-home-project-path bg-em-paper py-10 sm:py-14">
-      <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:max-w-6xl lg:px-8">
+      <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
         <p className="text-sm font-medium text-em-muted">{c.eyebrow}</p>
         <h2 id={`home-path-${locale}`} className="mt-2 font-serif text-4xl leading-tight sm:text-5xl">{c.heading}</h2>
         <p className="mt-2 max-w-2xl text-base leading-7 text-em-muted">{locale === "es" ? "Toca la situación que se parece a tu proyecto. Se abre aquí mismo con todo lo que incluye." : "Tap the situation that matches your project. It opens right here with everything included."}</p>
@@ -593,14 +600,11 @@ export function HomeProjectPath({ locale }: { locale: AudienceLocale }) {
                 <summary data-cta={`home_project_route_${locale}_${route.id}`}>
                   <span className="em-route-card__copy"><span className="em-route-card__eyebrow">{routeText.eyebrow}</span><strong>{routeText.title}</strong><span>{routeText.lead}</span></span>
                   <span className={`em-route-card__visual em-route-card__visual--${route.id}`} aria-hidden="true">
-                    {route.id === "real-estate" ? <><Image className="em-route-card__real-estate-poster" src="/real-estate-reels/brickell-loop-poster.jpg" alt={c.routeVisualAlts[route.id]} fill sizes="(max-width: 639px) 100vw, 1200px" /><video className="em-route-card__real-estate-loop" src="/real-estate-reels/brickell-loop.mp4" autoPlay loop muted playsInline preload="metadata" poster="/real-estate-reels/brickell-loop-poster.jpg" /></> : route.id === "web-commerce" ? <span className="em-route-card__site-loop"><span className="em-route-card__site-loop-page"><Image className="em-route-card__site-loop-image" src={visualSrc} alt={c.routeVisualAlts[route.id]} width={1440} height={6155} sizes="(max-width: 639px) 100vw, 1200px" /></span><span className="em-route-card__site-loop-cta">Get coached by Kris <b>→</b></span></span> : <Image src={visualSrc} alt={c.routeVisualAlts[route.id]} fill sizes="(max-width: 639px) 100vw, 1200px" />}
+                    {route.id === "real-estate" ? <><Image className="em-route-card__real-estate-poster" src="/real-estate-reels/brickell-loop-poster.jpg" alt={c.routeVisualAlts[route.id]} fill sizes="(max-width: 639px) 100vw, 1200px" /><video className="em-route-card__real-estate-loop" src="/real-estate-reels/brickell-loop.mp4" autoPlay loop muted playsInline preload="metadata" poster="/real-estate-reels/brickell-loop-poster.jpg" /></> : <Image src={visualSrc} alt={c.routeVisualAlts[route.id]} fill sizes="(max-width: 639px) 100vw, 1200px" />}
                     {route.id === "real-estate" && <><span className="em-route-card__property-glint" /><span className="em-route-card__property-pin"><span /><MapPin fill="currentColor" /></span></>}
                     {route.id === "editing" && <span className="em-route-card__reel-actions"><span className="em-route-card__reel-like"><span className="em-route-card__reel-heart-burst" aria-hidden="true"><Heart fill="currentColor" /><Heart fill="currentColor" /><Heart fill="currentColor" /><Heart fill="currentColor" /></span><Heart fill="currentColor" /><span className="em-route-card__reel-like-count" aria-hidden="true"><span>+1</span><span>+26</span><span>+183</span><span>+1.2K</span></span></span><MessageCircle /><Send /></span>}
                     {route.id === "production" && <span className="em-route-card__recording" aria-hidden="true"><i />REC<span className="em-route-card__recording-frames"><b /><b /><b /></span></span>}
                     {route.id === "local-business" && <span className="em-route-card__local-signal" aria-hidden="true"><span className="em-route-card__local-signal-spark"><b /><b /></span><i /><i /><i /></span>}
-                    {route.id === "ai-agents" && <span className="em-route-card__companion-stage em-route-card__agent-office" aria-hidden="true"><span className="em-route-card__office-door" /><span className="em-route-card__office-bays"><i /><i /><i /><i /></span><Image className="em-route-card__agent-squad" src="/illustrations/agent-squad-v1.png" alt={c.routeVisualAlts["ai-agents"]} width={1881} height={836} /><span className="em-route-card__agent-courier"><i /><b /></span><span className="em-route-card__agent-jobs"><b>Scout</b><b>Write</b><b>Run</b></span><span className="em-route-card__agent-route"><i /><i /><i /></span><span className="em-route-card__ai-partners"><span className="em-route-card__ai-partner em-route-card__ai-partner--openai"><i />OpenAI</span><span className="em-route-card__ai-partner em-route-card__ai-partner--anthropic"><i>A</i>Anthropic</span></span></span>}
-                    {route.id === "seo-landing" && <span className="em-route-card__search-preview em-route-card__chat-workspace" aria-hidden="true"><span className="em-route-card__chat-sidebar"><i /><i /><i /><i /></span><span className="em-route-card__answer-chat"><span className="em-route-card__answer-chat-head"><i><b /><b /><b /><b /><b /><b /></i><strong>ChatGPT</strong><em>4o</em><span /></span><span className="em-route-card__answer-question">{locale === "es" ? "¿Cómo encuentran mi negocio?" : "How do people find my business?"}</span><span className="em-route-card__answer-reply"><i><b /><b /><b /><b /><b /><b /></i><span>{locale === "es" ? "Haz que el servicio, el lugar y el siguiente paso sean claros." : "Make the service, location, and next step clear."}</span></span><span className="em-route-card__answer-question em-route-card__answer-question--two">{locale === "es" ? "¿Qué hago primero?" : "What should I do first?"}</span><span className="em-route-card__answer-composer">{locale === "es" ? "Pregunta a ChatGPT" : "Message ChatGPT"}<b>↑</b></span></span></span>}
-                    {route.id === "web-commerce" && <span className="em-route-card__site-tab" aria-hidden="true"><b>GFG</b><span>LIVE SITE</span><i /></span>}
                   </span>
                   <Plus className="em-route-card__plus" size={22} aria-hidden="true" />
                 </summary>
@@ -650,7 +654,7 @@ export function HomeProjectPath({ locale }: { locale: AudienceLocale }) {
                   })}</ul></>}
                   {route.id !== "production" && route.id !== "editing" && route.serviceIds.length > 0 && <><p className="em-route-card__label mt-5">{locale === "es" ? "También puedes pedir" : "You can also request"}</p><ul className="em-single-list" role="list">{single.items.filter((item) => route.serviceIds.includes(item.id)).map((item) => {
                     const scene = aLaCarteVisual(item.id, locale); const price = servicePrice(item);
-                    return <li key={item.id}><details className="em-single-item" data-service={item.id} name={`route-service-${locale}-${route.id}`} onToggle={keepChoiceVisible}><summary data-cta={`home_path_${route.id}_${item.id}`}><Image className="em-single-thumb" src={scene.image} alt={c.thumbAlt(item.title)} width={96} height={64} sizes="64px" /><span className="em-single-text"><span className="em-single-title">{item.title}</span><span className="em-single-price">{price}</span>{item.note && <span className="em-single-note">{item.note}</span>}</span><Plus className="em-single-plus" size={18} aria-hidden="true" /></summary><div className="em-single-panel"><p><strong>{c.singleSend}.</strong> {scene.preparation}</p><div className="em-single-actions"><button type="button" className="em-single-ask" onClick={() => openFunnel(route.id, `${routeText.title}: ${item.title}`, price)}>{c.singleAsk}</button>{item.href && <Link href={item.href} className="em-single-service">{c.singleService}</Link>}</div></div></details></li>;
+                    return <li key={item.id}><details className="em-single-item" data-service={item.id} name={`route-service-${locale}-${route.id}`} onToggle={keepChoiceVisible}><summary data-cta={`home_path_${route.id}_${item.id}`}>{scene.image ? <Image className="em-single-thumb" src={scene.image} alt={c.thumbAlt(item.title)} width={96} height={64} sizes="64px" /> : <span className="em-single-thumb em-single-thumb--production" aria-hidden="true"><WandSparkles size={18} /></span>}<span className="em-single-text"><span className="em-single-title">{item.title}</span><span className="em-single-price">{price}</span>{item.note && <span className="em-single-note">{item.note}</span>}</span><Plus className="em-single-plus" size={18} aria-hidden="true" /></summary><div className="em-single-panel"><p><strong>{c.singleSend}.</strong> {scene.preparation}</p><div className="em-single-actions"><button type="button" className="em-single-ask" onClick={() => openFunnel(route.id, `${routeText.title}: ${item.title}`, price)}>{c.singleAsk}</button>{item.href && <Link href={item.href} className="em-single-service">{c.singleService}</Link>}</div></div></details></li>;
                   })}</ul></>}
                   {route.id === "editing" && <><div className="mt-5"><StarterOptions locale={locale} quiet /></div><p className="em-route-card__label mt-5">{creatorFilm.label}</p><ul className="em-path-offers grid grid-cols-1 gap-2.5" role="list" data-lane="creator-filming"><li className="em-path-offer rounded-xl border border-em-line bg-white overflow-hidden"><details className="em-path-offer-details group/offer" name={`route-creator-filming-${locale}`} onToggle={keepChoiceVisible}><summary className="p-3.5 cursor-pointer list-none [&::-webkit-details-marker]:hidden"><p className="em-path-offer-head flex items-baseline justify-between gap-2 m-0"><strong className="em-path-offer-name">{creatorFilm.title}</strong><span className="em-path-offer-price">{`${c.singleFrom} ${usd(ON_LOCATION_CAPTURE.from)}${c.singleHalfDay}`}</span></p><p className="em-path-offer-inc">{creatorFilm.lead}</p><span className="mt-3 pt-2.5 border-t border-em-line flex items-center gap-1 text-xs font-medium text-em-muted">{locale === "es" ? "Ver qué enviar" : "See what to send"}<ChevronDown className="size-3.5 transition-transform group-open/offer:rotate-180" /></span></summary><div className="px-3.5 pb-3.5 pt-2 border-t border-em-line bg-[#fffaf4] text-xs text-em-body"><p className="m-0 text-sm leading-6"><strong>{c.singleSend}.</strong> {aLaCarteVisual("grabacion", locale).preparation}</p><button type="button" className="em-route-choose" onClick={() => openFunnel(route.id, `${routeText.title}: ${creatorFilm.title}`, `${c.singleFrom} ${usd(ON_LOCATION_CAPTURE.from)}${c.singleHalfDay}`)}>{creatorFilm.action}<ArrowRight size={15} /></button></div></details></li></ul><details className="em-route-terms" onToggle={keepChoiceVisible}><summary>{editingProject.title}</summary><p>{editingProject.lead}</p><button type="button" className="em-route-choose" onClick={() => openFunnel(route.id, `${routeText.title}: ${editingProject.title}`, c.singleQuoted)}>{editingProject.action}<ArrowRight size={15} /></button></details></>}
                   {route.id !== "editing" && (

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CalendarClock, Mail, MessageCircle } from "lucide-react";
+import { ClientReviews } from "@/components/client-reviews";
 import { Container } from "@/components/ui/container";
 import { CaptionGuideBriefDisclosure } from "@/components/caption-guide-brief-disclosure";
 import { VideoBriefBuilder } from "@/components/video-brief-builder";
@@ -7,13 +8,14 @@ import { CENTRAL_FLORIDA_CAPTURE_SOURCES } from "@/lib/lead-responder";
 import { whatsappHref } from "@/lib/packages";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
+import { FILMING_RATES, SHORT_FORM, usd } from "@/lib/pricing";
 
 const PEMBROKE_PINES_SOURCE = "pembroke-pines-small-business-video" as const;
 const CAPTION_SAFE_ZONE_SOURCE = "caption-safe-zone" as const;
 const FOOTAGE_HANDOFF_SOURCE = "footage-handoff" as const;
 
 const contactDescriptionEs =
-  "Contacta a Esteban Moreno Media en español para edición de video, contenido con IA y producción en South Florida. Envía tu brief o detalles del proyecto.";
+  `Contacta a Esteban Moreno Media en Fort Lauderdale: edición de Reels desde ${usd(SHORT_FORM.perVideoFrom)} por video, grabación desde ${usd(FILMING_RATES.halfDay)} media jornada. Envía material, meta y fecha.`;
 
 export const metadata = buildPageMetadata({
   title: "Contacto en Español | Esteban Moreno Media Fort Lauderdale",
@@ -51,6 +53,12 @@ const faqs = [
       "¿Cómo se calculan las cotizaciones y presupuestos de cada proyecto?",
     answer:
       "Cada proyecto tiene su propia cotización por escrito, según cuánto material tienes, los formatos que necesitas y qué tan rápido lo necesitas. Si quieres un rango inicial antes de escribir, prueba la calculadora de presupuesto.",
+  },
+  {
+    question:
+      "¿Cuáles son los precios base de edición de video y grabación en South Florida?",
+    answer:
+      `Las tarifas base publicadas son ${usd(SHORT_FORM.perVideoFrom)} por video corto editado con material suministrado por el cliente, ${usd(FILMING_RATES.halfDay)} por media jornada de grabación y ${usd(FILMING_RATES.fullDay)} por jornada completa en South Florida. Los proyectos que combinan contenido, sitio web y presencia local se cotizan a medida con el paquete Todo Incluido.`,
   },
 ] as const;
 
@@ -109,6 +117,9 @@ export default function SpanishContactPage() {
             </a>
             <p>Elige el horario que te funcione. Los detalles de Google Meet llegan después de reservar.</p>
           </div>
+          <p className="mt-4 max-w-2xl text-sm leading-6 text-[#3f4548]" data-section="contact_what_to_send">
+            <span className="font-medium">Qué enviar:</span> un enlace a tu material (carpeta compartida de Google Drive, Dropbox, MASV o Frame.io), dónde se publicará el video, tu meta, tu fecha y cualquier texto que deba aparecer. Envía el enlace por WhatsApp o por correo.
+          </p>
           <p className="mt-3 text-sm text-[#5a6066]">O llama al <a href={site.phone.href} className="inline-flex min-h-11 items-center underline underline-offset-4">{site.phone.display}</a>.</p>
           <section className="mt-6 max-w-2xl border-l-2 border-[#c84a2c] pl-4" aria-labelledby="local-project-heading">
             <h2 id="local-project-heading" className="font-serif text-xl">¿Necesitas grabación en South Florida?</h2>
@@ -137,7 +148,7 @@ export default function SpanishContactPage() {
             <summary className="flex min-h-11 cursor-pointer items-center font-medium text-[#9f3c27] underline underline-offset-4">Guías para preparar tu proyecto</summary>
             <div className="mt-5 max-w-2xl space-y-3 text-sm leading-6 text-[#3f4548]">
               <p>La <Link href="/es/guias/como-escribir-un-brief-util-de-video" className="underline">guía para escribir un brief</Link> te ayuda a explicar el público, la plataforma, la fecha y el formato de entrega. La <Link href="/es/guias/preparar-material-para-edicion-de-video" className="underline">guía para preparar el material</Link> sirve para reunir clips y archivos antes de empezar la edición.</p>
-              <p>Si el trabajo será a distancia, consulta la <Link href="/es/guias/entrega-para-edicion-remota-de-video" className="underline">guía de entrega remota</Link> para organizar archivos y comentarios. También puedes visitar la <Link href="/es/calculadora" className="underline">calculadora de presupuesto</Link> y revisar las <Link href="/es/areas" className="underline">áreas de servicio</Link> antes de escribir.</p>
+              <p>Si el trabajo será a distancia, consulta la <Link href="/es/guias/entrega-para-edicion-remota-de-video" className="underline">guía de entrega remota</Link> para organizar archivos y comentarios. También puedes revisar los <Link href="/es/precios" className="underline">precios publicados</Link>, el paquete <Link href="/es/precios/todo-incluido" className="underline">Todo Incluido</Link>, la <Link href="/es/calculadora" className="underline">calculadora de presupuesto</Link> y las <Link href="/es/areas" className="underline">áreas de servicio</Link> antes de escribir.</p>
             </div>
           </details>
           <details className="mt-5 border-t border-[#d6ccc0] pt-5">
@@ -153,6 +164,7 @@ export default function SpanishContactPage() {
           </details>
         </Container>
       </section>
+      <ClientReviews locale="es" />
     </main>
   );
 }

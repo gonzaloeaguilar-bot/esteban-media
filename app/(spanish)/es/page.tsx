@@ -74,15 +74,16 @@ export default function SpanishHomePage() {
           directos) como el pedido visible, con el formulario más largo
           como profundidad voluntaria dentro de un <details> nativo. */}
       <ContactCta locale="es" />
-      {/* The gear bench follows the contact block, as one compact row on
-          phones (art direction 2026-12-13). */}
-      <CameraKitMethod locale="es" />
+      {/* Art direction pass 3 (2026-12-14, defect N5): el contacto es el
+          último pedido de la página. El equipo de cámara ahora se abre desde
+          el desplegable de abajo y sigue en el HTML servido. */}
       <KeepReading
         id="mas"
         className="em-fold"
         title="Servicios a la carta, respuestas y más sobre Esteban"
-        destinations="Opciones adicionales, preguntas frecuentes y más detalles sobre Esteban."
+        destinations="El equipo de cámara, opciones adicionales, preguntas frecuentes y más detalles sobre Esteban."
       >
+      <CameraKitMethod locale="es" />
       {/* showGuide=false: los cuatro paquetes y sus precios ya están en el
           PriceSheet del selector. Esto deja los servicios a la carta, el
           proceso de cotización en 3 pasos y las preguntas frecuentes — nada
@@ -152,6 +153,7 @@ export default function SpanishHomePage() {
       </KeepReading>
 
       <ClosingCredits locale="es" linksOnly>
+        <HomeClosingLinks locale="es">
         <p>
           Comparte la meta, el condado, el{" "}
           <Link href="/es/calculadora">material disponible</Link>, el uso
@@ -162,7 +164,7 @@ export default function SpanishHomePage() {
           <Link href="/es/sobre-esteban">más sobre mí</Link> o sígueme en{" "}
           <a href={site.instagram}>Instagram</a>.
         </p>
-        <HomeClosingLinks locale="es" />
+        </HomeClosingLinks>
       </ClosingCredits>
     </main>
   );

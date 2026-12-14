@@ -39,3 +39,6 @@ jobs:
       - run: pnpm test
       - run: pnpm build
       - run: python3 scripts/verify-spanish-hub-indexability.py .next/server/app
+      # Art pass 5 (2026-12-14): home, /es, /pricing, instant and reels must stay
+      # within 11.5 phone screens at 390x844, measured on this build in Chrome.
+      - run: pnpm page-height:check

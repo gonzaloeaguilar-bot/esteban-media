@@ -1,0 +1,50 @@
+{
+  "project": "esteban-media",
+  "target_type": "pr",
+  "target_id": "PR-1028",
+  "status": "review_pending",
+  "evidence": {
+    "obsidian_context": "Daily demand wave 2026-12-14 (P1 traffic loop): deepened /contact and /es/contacto using fresh GSC evidence (review-2026-12-13.json window 2026-11-13..2026-12-10: 25 clicks, 1991 impr, pos 15.9; candidates-2026-12-13.json: /contact at 54 impr, pos 12.56, 0 clicks; /pricing/all-in listed as internal_links candidate).",
+    "project_routing": "Repo gonzaloeaguilar-bot/esteban-media, worktree .worktrees/demand-wave-20261214, branch feat/demand-wave-20261214, move class content_depth + internal_links (EN/ES parity). CTO decision record 20261214T085117Z-cto-seo-lead-esteban-media-1797238279385130000-39649-1784c4f572ae3a8d.json.",
+    "hard_stops_checked": "Checked and clear. No invented clients/prices/reviews/stats/guarantees, no street address, no drone/Part 107 claims, no aggregateRating, no % figures, no delivery-time promises. All prices derived from canonical lib/pricing.ts constants via usd(). Boundary 'material suministrado por el cliente' preserved. EN/ES parity maintained. Zero new URLs; sitemap count unchanged at 601.",
+    "verification": "pnpm lint (0 errors), pnpm typecheck (0 errors), pnpm test (280 files / 4692 tests passed, including new app/__tests__/demand-wave-contact-depth-2026-12-14.test.ts and updated app/__tests__/contact-depth.test.ts), pnpm lastmod:update (2 changed, 601 total), git diff --check clean.",
+    "reviewer_ensemble": {
+      "builder": {
+        "status": "ok",
+        "note": "Implemented in isolated worktree off fresh origin/main (27205ef4); all 4692 tests, lint, typecheck, and git diff --check passed."
+      },
+      "skeptic": {
+        "status": "ok",
+        "note": "Deterministic checks verified: canonical usd() pricing only, ES meta description 156 chars (within 120-160), zero new URLs (601 sitemap total unchanged), page-lastmod ledger updated, no banned claims."
+      },
+      "taste": {
+        "status": "ok",
+        "note": "New depth and contextual /pricing/all-in links live inside existing native <details> disclosures (zero added above-the-fold height); /es/contacto now matches /contact parity with what-to-send and verified Google reviews."
+      }
+    },
+    "reviewer_disagreement_reviewed": "No disagreement between passes. Updating /es/contacto meta description required updating the pinned literal in app/__tests__/contact-depth.test.ts, which was verified against the 120-160 char constraint (156 chars).",
+    "winner_rationale": "Chosen move: Priority 1 content depth + FAQPage JSON-LD on /contact (54 impr, pos 12.56, 0 clicks) + EN/ES parity on /es/contacto + Priority 4 contextual internal links to /pricing/all-in and /es/precios/todo-incluido. Unlike /portfolio/gains-from-geebs-shorts and /guides/fastest-way-to-send-large-video-files-to-editor (which already have dedicated depth/FAQ passes), /es/contacto lacked priced meta, what-to-send, and reviews parity, and neither contact page answered starting-price FAQs or linked to the All-In package.",
+    "tests_or_validation": "pnpm lint exit 0; pnpm typecheck exit 0; pnpm test 280 files / 4692 tests passed; git diff --check clean.",
+    "debt_delta": "Net negative debt: closes EN/ES parity gap on /es/contacto and adds regression test app/__tests__/demand-wave-contact-depth-2026-12-14.test.ts; no new dependencies or routes.",
+    "obsidian_handoff": "esteban-media-hot.md updated with PR #1028, branch feat/demand-wave-20261214, move class, GSC evidence, and 2026-12-28 follow-up check."
+  },
+  "reviewer_ensemble": {
+    "builder": {
+      "status": "ok",
+      "note": "Implemented in isolated worktree off fresh origin/main (27205ef4); all 4692 tests, lint, typecheck, and git diff --check passed."
+    },
+    "skeptic": {
+      "status": "ok",
+      "note": "Deterministic checks verified: canonical usd() pricing only, ES meta description 156 chars (within 120-160), zero new URLs (601 sitemap total unchanged), page-lastmod ledger updated, no banned claims."
+    },
+    "taste": {
+      "status": "ok",
+      "note": "New depth and contextual /pricing/all-in links live inside existing native <details> disclosures (zero added above-the-fold height); /es/contacto now matches /contact parity with what-to-send and verified Google reviews."
+    }
+  },
+  "winner_rationale": "Chosen move: Priority 1 content depth + FAQPage JSON-LD on /contact (54 impr, pos 12.56, 0 clicks) + EN/ES parity on /es/contacto + Priority 4 contextual internal links to /pricing/all-in and /es/precios/todo-incluido. Unlike /portfolio/gains-from-geebs-shorts and /guides/fastest-way-to-send-large-video-files-to-editor (which already have dedicated depth/FAQ passes), /es/contacto lacked priced meta, what-to-send, and reviews parity, and neither contact page answered starting-price FAQs or linked to the All-In package.",
+  "reviewer_disagreement_reviewed": "No disagreement between passes. Updating /es/contacto meta description required updating the pinned literal in app/__tests__/contact-depth.test.ts, which was verified against the 120-160 char constraint (156 chars).",
+  "tests_or_validation": "pnpm lint exit 0; pnpm typecheck exit 0; pnpm test 280 files / 4692 tests passed; git diff --check clean.",
+  "debt_delta": "Net negative debt: closes EN/ES parity gap on /es/contacto and adds regression test app/__tests__/demand-wave-contact-depth-2026-12-14.test.ts; no new dependencies or routes.",
+  "obsidian_handoff": "esteban-media-hot.md updated with PR #1028, branch feat/demand-wave-20261214, move class, GSC evidence, and 2026-12-28 follow-up check."
+}

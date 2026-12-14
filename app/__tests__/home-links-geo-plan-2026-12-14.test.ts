@@ -17,9 +17,9 @@ const EN = [
   ["/services/ai-commercial-video-reels-miami", "AI video ads in Miami"],
 ] as const;
 const ES = [
-  ["/es/manejo-de-redes-sociales-fort-lauderdale-miami", "manejo de redes sociales en Fort Lauderdale y Miami"],
-  ["/es/bienes-raices", "videos para agentes de bienes raíces en español"],
-  ["/es/reels-comerciales-con-ia-miami", "anuncios en video con IA en Miami"],
+  ["/es/manejo-de-redes-sociales-fort-lauderdale-miami", "Manejo de redes sociales en Fort Lauderdale y Miami"],
+  ["/es/bienes-raices", "Videos para agentes de bienes raíces en español"],
+  ["/es/reels-comerciales-con-ia-miami", "Anuncios en video con IA en Miami"],
 ] as const;
 
 describe("home closing links for the Dec 14 GEO gaps", () => {

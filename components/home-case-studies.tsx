@@ -112,7 +112,7 @@ export function HomeCaseStudies({ locale }: { locale: Locale }) {
   const c = copy[locale];
   return (
     <section
-      className="border-b border-em-line bg-em-card py-12 text-em-ink sm:py-16"
+      className="border-b border-em-line bg-em-card pb-8 pt-10 text-em-ink sm:pb-12 sm:pt-16"
       aria-labelledby={c.id}
       data-section="home_case_studies"
     >
@@ -127,15 +127,25 @@ export function HomeCaseStudies({ locale }: { locale: Locale }) {
         {/* The poster rail pads the description a second time inside the card
             body, so it sat 18px right of its own title; pulling it back to the
             title edge keeps one left edge per card. */}
-        <div className="em-home-cases mt-8">
-          <CaseStudyCardRail
-            cards={c.cards.map((card) => ({ ...card, image: { ...card.image } }))}
-            source="home_case_studies"
-            locale={locale}
-            cta={c.cta}
-            controls={false}
-          />
-        </div>
+        {/* Art pass 4 (2026-12-14): home and /es were 12.6-12.7 phone screens
+            against a 12-screen target. The chooser above already shows the
+            work, so the case-study cards open on tap. Native <details>: the
+            card titles, summaries and links stay in the served HTML. */}
+        <details className="em-home-cases-fold group mt-5">
+          <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 text-sm font-medium text-em-accent-ink underline decoration-em-accent-bright underline-offset-4 marker:hidden">
+            {locale === "es" ? `Ver los ${c.cards.length} casos` : `See the ${c.cards.length} case studies`}
+            <span aria-hidden="true" className="transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <div className="em-home-cases mt-6">
+            <CaseStudyCardRail
+              cards={c.cards.map((card) => ({ ...card, image: { ...card.image } }))}
+              source="home_case_studies"
+              locale={locale}
+              cta={c.cta}
+              controls={false}
+            />
+          </div>
+        </details>
       </div>
     </section>
   );

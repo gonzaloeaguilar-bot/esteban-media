@@ -112,10 +112,12 @@ export default function Home() {
           native <details>. ClosingCredits below stays as the quiet closing
           tap. */}
       <ContactCta locale="en" />
-      {/* The gear bench follows the contact block, as one compact row on
-          phones (art direction 2026-12-13). */}
-      <CameraKitMethod locale="en" />
-      <KeepReading id="more" className="em-fold" title="Package add-ons, answers and background" destinations="Optional services, common questions and more about Esteban.">
+      {/* Art direction pass 3 (2026-12-14, defect N5): the contact block is
+          the page's last ask. The camera bench (unboxing, gear row, working
+          method) used to run ~2 screens after it; it now opens from the fold
+          below, still in the served HTML. */}
+      <KeepReading id="more" className="em-fold" title="Package add-ons, answers and background" destinations="The camera kit, optional services, common questions and more about Esteban.">
+        <CameraKitMethod locale="en" />
         {/* showGuide=false: the four packages and their prices already sit
             at the chooser's PriceSheet. This keeps the à la carte add-ons,
             the 3-step quote process and the FAQ — none of which duplicate

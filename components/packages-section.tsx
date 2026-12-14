@@ -180,7 +180,6 @@ export function PackagesSection({
                         style={{ objectPosition: pkg.image.sceneFocal ?? pkg.image.focal }}
                       />
                       <span className="em-pk-card__credit">
-                        <span className="em-pkcard__number">{pkg.number}</span>
                         <span className="em-pkcard__word">{copy.packages.packageWord}</span>
                         <span className="em-pkcard__name" id={`${anchor}-name`}>
                           {pkg.name}
@@ -316,17 +315,22 @@ export function PackagesSection({
           </h2>
           <p className="em-pk-lead">{copy.process.lead}</p>
           <ol className="em-pk-steps__list" data-em-reveal>
-            {copy.process.steps.map((step, i) => (
+            {copy.process.steps.map((step) => (
+              // Art pass 5 (2026-12-14): no "Step 1/2/3" label. The <ol> carries
+              // the order; the title is the step.
               <li key={step.title}>
-                <span className="em-pk-steps__n" aria-hidden="true">
-                  {locale === "es" ? `Paso ${i + 1}` : `Step ${i + 1}`}
-                </span>
                 <span className="em-pk-steps__title">{step.title}</span>
                 <span className="em-pk-steps__body">{step.body}</span>
               </li>
             ))}
           </ol>
-          <p className="em-pk-steps__note">{copy.process.note}</p>
+          {/* Art pass 4 (2026-12-14): the rates paragraph is ~280 px of fine
+              print on a phone. Native <details>, so every figure stays in the
+              served HTML (collapsed, not unmounted). */}
+          <details className="em-pk-steps__more">
+            <summary>{locale === "es" ? "Tarifas, recargos y tiempos de entrega" : "Rates, rush fees and delivery times"}</summary>
+            <p className="em-pk-steps__note">{copy.process.note}</p>
+          </details>
         </Container>
       </section>
       ) : null}

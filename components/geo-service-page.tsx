@@ -81,6 +81,8 @@ export type GeoServicePageContent = {
    * states its own answer here instead.
    */
   answerFirst?: string;
+  /** Fold the answer after its first two sentences into a native "Read more" (art pass 4). */
+  answerFold?: boolean;
   /** Question-shaped H2 for the answer-first block; defaults to the generated one. */
   answerQuestion?: string;
   /**
@@ -226,7 +228,7 @@ export function GeoServicePage({
         suppressHydrationWarning
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <section className="border-b border-em-line py-8 sm:py-16 lg:py-20">
+      <section className="em-hero-short-sec border-b border-em-line py-8 sm:py-16 lg:py-20">
         <Container size="xl">
           <nav aria-label="Breadcrumbs" className="mb-5 sm:mb-8 text-sm text-em-muted">
             <ol className="flex flex-wrap items-center gap-2">
@@ -248,7 +250,7 @@ export function GeoServicePage({
             </ol>
           </nav>
           <div className="grid gap-10 lg:grid-cols-[1fr_.76fr] lg:items-center">
-            <div>
+            <div className="em-hero-short">
               <p className="text-sm font-medium text-em-accent-ink">
                 {content.eyebrow}
               </p>
@@ -258,10 +260,13 @@ export function GeoServicePage({
               <p className="mt-6 max-w-2xl text-lg leading-8 text-em-body">
                 {content.lead ?? content.description}
               </p>
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="em-hero-short__actions mt-8 flex flex-wrap gap-3">
                 <Link
                   href={content.contactSource ? `/contact?source=${encodeURIComponent(content.contactSource)}` : "/contact"}
                   data-cta={`geo_service_contact_${content.path.split("/").pop()}`}
+                  // Art pass 5 (2026-12-14): the sticky bar carries this same
+                  // label, so it stays down while this button is on screen.
+                  data-em-sticky-twin=""
                   className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-em-accent-ink px-6 text-sm font-medium text-white hover:bg-em-accent-ink-hover"
                 >
                   {content.primaryCta}
@@ -360,7 +365,7 @@ export function GeoServicePage({
         </Container>
       </section>
 
-      <ServiceAnswerFirst service={content.answerService ?? content.serviceType} answerOverride={content.answerFirst} questionOverride={content.answerQuestion} />
+      <ServiceAnswerFirst service={content.answerService ?? content.serviceType} answerOverride={content.answerFirst} questionOverride={content.answerQuestion} foldAfterLead={content.answerFold} />
       {content.nearMe ? <NearMeAnswer content={content.nearMe} /> : null}
       <ClientReviews locale="en" compact />
       {content.venueLine ? (
@@ -381,7 +386,7 @@ export function GeoServicePage({
       <ContactCta locale="en" />
       {/* The page ends on the human close: the quote rail renders last, so
           no answer block, directory or second contact pitch follows it. */}
-      <ServiceInquiryRail service={content.inquiry} narrow />
+      <ServiceInquiryRail service={content.inquiry} narrow folded />
       <GeoServiceStickyCta content={content} />
     </main>
   );
@@ -390,7 +395,12 @@ export function GeoServicePage({
 
 function GeoServiceStickyCta({ content }: { content: GeoServicePageContent }) {
   return (
-    <div data-em-sticky-cta className="fixed bottom-0 left-0 right-0 z-40 border-t border-em-line bg-em-cream/95 px-3 py-2 backdrop-blur sm:hidden">
+    // Art pass 5 (2026-12-14): one bottom bar, shown only once the hero's own
+    // button (same label, data-em-sticky-twin) has left the screen, so the
+    // first screen never shows the action twice. It starts hidden in the
+    // served HTML; components/app-nav.tsx reveals it. Bottom padding clears
+    // the home indicator and Safari's floating toolbar.
+    <div data-em-sticky-cta data-em-sticky-hidden="" className="fixed bottom-0 left-0 right-0 z-40 border-t border-em-line bg-em-cream/95 px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom,0px))] backdrop-blur sm:hidden">
       <div className="mx-auto flex max-w-lg items-center justify-between gap-2">
         <Link
           href="/contact"

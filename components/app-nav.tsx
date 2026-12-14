@@ -87,6 +87,37 @@ export function AppNav() {
     targets.forEach((t) => observer.observe(t));
     return () => observer.disconnect();
   }, [pathname]);
+  // Same rule for the page-level sticky CTA strips ([data-em-sticky-cta] on
+  // the geo service and guide pages): on reels FTL the strip sat on top of
+  // the footer links (art direction pass 2, 2026-12-13). Any pixel of a
+  // contact block or the footer in view hides it.
+  //
+  // Art pass 5 (2026-12-14): a hero button marked [data-em-sticky-twin] has
+  // the same label as the strip, so while it is on screen the strip stays
+  // down too: the first screen never shows the same action twice.
+  useEffect(() => {
+    const bars = document.querySelectorAll<HTMLElement>("[data-em-sticky-cta]");
+    const targets = Array.from(document.querySelectorAll("[data-em-hides-sticky], [data-em-sticky-twin]"));
+    if (bars.length === 0) return;
+    const show = () => bars.forEach((bar) => bar.removeAttribute("data-em-sticky-hidden"));
+    if (targets.length === 0 || typeof IntersectionObserver !== "function") {
+      show();
+      return;
+    }
+    const visible = new Set<Element>();
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) visible.add(entry.target);
+        else visible.delete(entry.target);
+      }
+      bars.forEach((bar) => {
+        if (visible.size > 0) bar.setAttribute("data-em-sticky-hidden", "");
+        else bar.removeAttribute("data-em-sticky-hidden");
+      });
+    });
+    targets.forEach((t) => observer.observe(t));
+    return () => observer.disconnect();
+  }, [pathname]);
   const es = pathname === "/es" || pathname.startsWith("/es/");
   const home = es ? "/es" : "/";
 

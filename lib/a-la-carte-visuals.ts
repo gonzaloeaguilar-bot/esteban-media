@@ -10,11 +10,33 @@ import type { Locale } from "@/lib/packages";
  * file is used twice.
  */
 const PHOTOS = {
+  // Art pass 4 (2026-12-14): "Product or real estate photography" showed an
+  // AI render. Now a staged-bedroom frame from a listing reel Esteban edited
+  // (lib/real-estate-reels.ts "Staged bedroom walkthrough"), not used by any
+  // plan card. Crop position lives in PHOTO_POSITION.
+  foto: "/real-estate-reels/reel-03.jpg",
   grabacion: "/portfolio/local-business-camera-work.jpg",
   multicam: "/portfolio/event-conference-filming.jpg",
   yate: "/private-events/yacht-party-miami-skyline-cover.jpg",
   kickstarter: "/portfolio/sony-a7iv-unboxing.png",
+  // Art pass 5 (2026-12-14): "Local SEO and AI-search visibility" showed a
+  // clay 3D render. Now a real screenshot of a live client page built for
+  // local search: Front Line Auto's "All Repair Services ... in Oakland Park"
+  // (https://frontlineautosfl.com/oakland-park-auto-repair-services/,
+  // captured 2026-12-14). The agency built that site (AGENTS/vault: agency
+  // facts); a different page from the home screenshot the "Todo incluido"
+  // package card uses.
+  seo: "/portfolio/front-line-auto-local-services-page.jpg",
 } as const;
+/**
+ * Art pass 5 (2026-12-14): services with no real asset show no image at all
+ * rather than a clay render. "AI photo enhancement" has no real before/after
+ * frame in the repo (public/email-assets/before_after.jpg is a generated
+ * mock-up of an unrelated product), so its card is text-only.
+ */
+const NO_IMAGE: ReadonlySet<string> = new Set(["mejora"]);
+/** Vertical sources need their own 3:2 crop; landscape stills keep the CSS default. */
+const PHOTO_POSITION: Partial<Record<keyof typeof PHOTOS, string>> = { foto: "50% 60%", seo: "0% 30%" };
 const scenes = {
   ia: {
     image: "ai-content", kind: "create",
@@ -73,8 +95,9 @@ export function aLaCarteVisual(id: string, locale: Locale) {
   if (!scene) throw new Error(`Missing à la carte scene: ${id}`);
   const photo = PHOTOS[id as keyof typeof PHOTOS];
   return {
-    image: photo ?? `/illustrations/carte-${scene.image}.webp`,
+    image: NO_IMAGE.has(id) ? null : (photo ?? `/illustrations/carte-${scene.image}.webp`),
     photo: Boolean(photo),
+    objectPosition: PHOTO_POSITION[id as keyof typeof PHOTOS],
     kind: scene.kind,
     preparation: scene[locale],
   };

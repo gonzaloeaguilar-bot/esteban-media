@@ -193,6 +193,14 @@ const answerFirstCopy = {
   },
 } as const;
 
+/** First two sentences stay visible; the remainder folds. */
+export function splitAnswerLead(answer: string): { lead: string; rest: string } {
+  const sentences = answer.match(/[^.!?]+[.!?]+(?:\s+|$)/g);
+  if (!sentences || sentences.length <= 2) return { lead: answer, rest: "" };
+  const lead = sentences.slice(0, 2).join("").trim();
+  return { lead, rest: answer.slice(answer.indexOf(lead) + lead.length).trim() };
+}
+
 function isPhotographyService(service: string): boolean {
   return /photograph|headshot|portrait|fotograf|fotógraf|retrato|fotos? con ia|imágenes? con ia/i.test(service);
 }
@@ -247,10 +255,18 @@ export function ServiceAnswerFirst({
   sectionId = "answer-first",
   answerOverride,
   questionOverride,
+  foldAfterLead = false,
 }: {
   service: string;
   locale?: "en" | "es";
   sectionId?: string;
+  /**
+   * Art pass 4 (2026-12-14): keep the first two sentences visible and put the
+   * rest behind a native <details> "Read more". The full answer stays in the
+   * served HTML (collapsed, not unmounted), so crawlers and GEO tests still
+   * read every word. Opt-in per page.
+   */
+  foldAfterLead?: boolean;
   /**
    * A page-specific answer in the page's own words. The generic answer is
    * the same paragraph on every service page; pages whose work differs in
@@ -271,11 +287,27 @@ export function ServiceAnswerFirst({
       data-section={sectionId}
     >
       <Container size="xl">
-        <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">{copy.eyebrow}</p>
+        <p className="text-sm font-medium text-[#9f3c27]">{copy.eyebrow}</p>
         <h2 id={`${sectionId}-heading`} className="mt-3 max-w-3xl font-serif text-3xl sm:text-4xl">
           {questionOverride ?? copy.question(locale === "es" ? esServicePhrase(inSentence(service)) : enServicePhrase(inSentence(service)))}
         </h2>
-        <p className="mt-4 max-w-3xl text-base leading-8 text-[#252a2d]">{answerOverride ?? copy.answer(service)}</p>
+        {(() => {
+          const answer = answerOverride ?? copy.answer(service);
+          const { lead, rest } = foldAfterLead ? splitAnswerLead(answer) : { lead: answer, rest: "" };
+          return (
+            <>
+              <p className="mt-4 max-w-3xl text-base leading-8 text-[#252a2d]">{lead}</p>
+              {rest ? (
+                <details className="group mt-2 max-w-3xl">
+                  <summary className="inline-flex min-h-11 cursor-pointer list-none items-center text-sm font-medium text-[#9f3c27] underline decoration-[#e8836b] underline-offset-4 marker:hidden">
+                    {locale === "es" ? "Leer más" : "Read more"}
+                  </summary>
+                  <p className="mt-2 text-base leading-8 text-[#252a2d]">{rest}</p>
+                </details>
+              ) : null}
+            </>
+          );
+        })()}
       </Container>
     </section>
   );
@@ -409,7 +441,7 @@ export function ServiceFaqs({
       data-section={sectionId}
     >
       <Container size="xl">
-        <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9f3c27]">
+        <p className="text-sm font-medium text-[#9f3c27]">
           {eyebrow}
         </p>
         <h2 id={`${sectionId}-heading`} className="mt-4 max-w-3xl font-serif text-4xl leading-tight">
@@ -454,6 +486,7 @@ export function ServiceInquiryRail({
   // Accented Spanish everywhere since loop round 3: 25 routes still printed
   // "Envia el proyecto en un mensaje util." without its accents.
   accentedSpanish = true,
+  folded = false,
 }: {
   service: ServiceInquiry;
   sectionId?: string;
@@ -465,6 +498,13 @@ export function ServiceInquiryRail({
   relationship?: "service" | "event" | "digital";
   /** Spanish copy with accents; see inquiryCopy.esAccented. */
   accentedSpanish?: boolean;
+  /**
+   * Fold the whole rail behind one native <details> row. For pages where a
+   * full contact block already sits right above it (art direction pass 2,
+   * 2026-12-13: two closing contact blocks back to back read as one page
+   * ending twice). Every link stays in the served HTML.
+   */
+  folded?: boolean;
 }) {
   const t = locale === "es" && accentedSpanish ? inquiryCopy.esAccented : inquiryCopy[locale];
   const relationshipCopy = {
@@ -483,22 +523,17 @@ export function ServiceInquiryRail({
   const mailSubject = t.mailSubject(service);
   const mailBody = `${message}\n\n${t.mailBodySuffix}`;
 
-  return (
-    <section
-      id={sectionId}
-      className="border-b border-[#ddd4c8] bg-[#101214] py-12 text-[#f6f1ea] sm:py-16"
-      aria-labelledby={`${sectionId}-heading`}
-      data-section={sectionId}
-    >
-      <Container size="xl">
+  const body = (
         <div className={`grid gap-8 lg:grid-cols-[1fr_.92fr] lg:items-center${narrow ? " mx-auto max-w-4xl" : ""}`}>
           <div>
             <p className="text-sm font-medium text-[#f0b384]">
               {t.eyebrow}
             </p>
-            <h2 id={`${sectionId}-heading`} className="mt-4 max-w-3xl font-serif text-4xl leading-tight sm:text-5xl">
-              {t.heading}
-            </h2>
+            {folded ? null : (
+              <h2 id={`${sectionId}-heading`} className="mt-4 max-w-3xl font-serif text-4xl leading-tight sm:text-5xl">
+                {t.heading}
+              </h2>
+            )}
             <p className="mt-5 max-w-2xl text-base leading-7 text-[#eadfd3]">
               {t.lead}
             </p>
@@ -508,7 +543,7 @@ export function ServiceInquiryRail({
           </div>
 
           <div className="rounded-xl border border-white/15 bg-white/10 p-5 shadow-2xl shadow-black/20 sm:p-6">
-            <p className="text-xs font-medium uppercase tracking-[0.14em] text-[#f0b384]">
+            <p className="text-sm font-medium text-em-cream/80">
               {t.copyLabel}
             </p>
             <p className="mt-4 rounded-lg border border-white/12 bg-black/20 p-4 text-sm leading-6 text-white">
@@ -558,6 +593,40 @@ export function ServiceInquiryRail({
             </Link>
           </div>
         </div>
+  );
+
+  if (folded) {
+    return (
+      <section
+        id={sectionId}
+        className="em-inquiry-fold border-b border-[#ddd4c8] bg-[#101214] text-[#f6f1ea]"
+        aria-labelledby={`${sectionId}-heading`}
+        data-section={sectionId}
+      >
+        <Container size="xl">
+          <details className={`border-t border-white/12${narrow ? " mx-auto max-w-4xl" : ""}`}>
+            <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4">
+              <h2 id={`${sectionId}-heading`} className="font-serif text-xl leading-snug sm:text-2xl">
+                {t.heading}
+              </h2>
+              <span aria-hidden="true" className="em-inquiry-fold__mark text-2xl leading-none text-[#f0b384]">+</span>
+            </summary>
+            <div className="pb-12">{body}</div>
+          </details>
+        </Container>
+      </section>
+    );
+  }
+
+  return (
+    <section
+      id={sectionId}
+      className="border-b border-[#ddd4c8] bg-[#101214] py-12 text-[#f6f1ea] sm:py-16"
+      aria-labelledby={`${sectionId}-heading`}
+      data-section={sectionId}
+    >
+      <Container size="xl">
+        {body}
       </Container>
     </section>
   );

@@ -8,7 +8,7 @@ type CameraSpec = readonly [label: string, value: string];
 
 const copy = {
   en: {
-    eyebrow: "THE CAMERA BENCH",
+    eyebrow: "The camera bench",
     heading: "See the camera before the shoot starts.",
     lead: "Watch the Sony Alpha 7 IV unboxing first, then inspect the cameras and mount Esteban brings on location.",
     kitTitle: "In the camera bag",
@@ -63,7 +63,7 @@ const copy = {
       "This Syncwire phone mount has two cold-shoe mounts, a standard tripod thread, and adjustable rotation and tilt. The exact setup still changes with the location and the shot.",
     accessoriesAlt:
       "Syncwire universal tripod phone mount with two cold-shoe mounts",
-    unboxingEyebrow: "UNBOXING · PRIMARY CAMERA",
+    unboxingEyebrow: "Unboxing the primary camera",
     unboxingTitle: "A closer look at the Sony Alpha 7 IV.",
     unboxingCopy:
       "Esteban's primary full-frame body for client shoots—compact enough for fast on-location setups, with sharp 4K 10-bit video, dependable autofocus, and built-in stabilization.",
@@ -86,7 +86,7 @@ const copy = {
     packageLink: "Choose a package",
   },
   es: {
-    eyebrow: "EL EQUIPO DE CÁMARA",
+    eyebrow: "El equipo de cámara",
     heading: "Mira la cámara antes de empezar el rodaje.",
     lead: "Mira primero el unboxing de la Sony Alpha 7 IV y luego revisa las cámaras y el soporte que Esteban lleva a locación.",
     kitTitle: "En la maleta de equipo",
@@ -141,7 +141,7 @@ const copy = {
       "Este soporte Syncwire tiene dos monturas cold shoe, una rosca estándar para trípode y rotación e inclinación ajustables. El montaje exacto sigue cambiando según la locación y la toma.",
     accessoriesAlt:
       "Soporte universal Syncwire para teléfono y trípode con dos monturas cold shoe",
-    unboxingEyebrow: "UNBOXING · CÁMARA PRINCIPAL",
+    unboxingEyebrow: "Así llega la cámara principal",
     unboxingTitle: "Un vistazo al Sony Alpha 7 IV.",
     unboxingCopy:
       "La cámara full-frame principal que Esteban usa en rodajes de clientes: compacta para moverse en locación, con video 4K en 10 bits, enfoque rápido y estabilización interna.",
@@ -318,9 +318,10 @@ export function CameraKitMethod({ locale }: { locale: Locale }) {
             <span aria-hidden="true">+</span>
           </summary>
           <ol>
+            {/* The ordered list carries the order; the big decorative 01/02/03
+                markers were removed (art direction pass 2, 2026-12-13). */}
             {c.steps.map(([number, title, detail]) => (
               <li key={number}>
-                <span>{number}</span>
                 <div>
                   <h3>{title}</h3>
                   <p>{detail}</p>

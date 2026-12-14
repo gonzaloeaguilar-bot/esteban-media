@@ -1,3 +1,4 @@
+import type React from "react";
 import Link from "next/link";
 
 import { contentDateFor, isoDay, updatedLabel } from "@/lib/content-dates";
@@ -38,24 +39,38 @@ const HUBS: Record<Locale, { href: string; label: string }[]> = {
     { href: "/services/social-media-management-fort-lauderdale-miami", label: "Social media management in Fort Lauderdale and Miami" },
     { href: "/services/ai-commercial-video-reels-miami", label: "AI video ads in Miami" },
   ],
+  // Art direction pass 3 (2026-12-14): these were raw lowercase search
+  // phrases ("editor de reels Fort Lauderdale"); now sentence-case labels.
+  // Same hrefs, so the internal-link graph is unchanged.
   es: [
     { href: "/es/guias", label: "Guías de video" },
     { href: "/es/precios", label: "Precios" },
     { href: "/es/editor-de-video-corto-para-redes-miami", label: "Editor de video corto en Miami" },
-    { href: "/es/editor-de-reels-fort-lauderdale", label: "editor de reels Fort Lauderdale" },
-    { href: "/es/produccion-de-video-fort-lauderdale", label: "editor de video Fort Lauderdale" },
-    { href: "/es/editor-de-reels-miami", label: "editor de reels Miami" },
-    { href: "/es/eventos", label: "video para eventos en Florida" },
-    { href: "/es/video-para-quinceaneras-y-negocios-hialeah", label: "video de quinceañera en Hialeah" },
+    { href: "/es/editor-de-reels-fort-lauderdale", label: "Editor de Reels en Fort Lauderdale" },
+    { href: "/es/produccion-de-video-fort-lauderdale", label: "Editor de video en Fort Lauderdale" },
+    { href: "/es/editor-de-reels-miami", label: "Editor de Reels en Miami" },
+    { href: "/es/eventos", label: "Video para eventos en Florida" },
+    { href: "/es/video-para-quinceaneras-y-negocios-hialeah", label: "Video de quinceañera en Hialeah" },
     // Plan GEO y AEO (2026-12-14): Google IA no nombró a Esteban para redes sociales en
     // español con precio ni para videos de bienes raíces en Miami en español.
-    { href: "/es/manejo-de-redes-sociales-fort-lauderdale-miami", label: "manejo de redes sociales en Fort Lauderdale y Miami" },
-    { href: "/es/bienes-raices", label: "videos para agentes de bienes raíces en español" },
-    { href: "/es/reels-comerciales-con-ia-miami", label: "anuncios en video con IA en Miami" },
+    { href: "/es/manejo-de-redes-sociales-fort-lauderdale-miami", label: "Manejo de redes sociales en Fort Lauderdale y Miami" },
+    { href: "/es/bienes-raices", label: "Videos para agentes de bienes raíces en español" },
+    { href: "/es/reels-comerciales-con-ia-miami", label: "Anuncios en video con IA en Miami" },
   ],
 };
 
-export function HomeClosingLinks({ locale }: { locale: Locale }) {
+const FOLD_LABEL: Record<Locale, string> = {
+  en: "Guides, pricing and services by city",
+  es: "Guías, precios y servicios por ciudad",
+};
+
+/**
+ * Art direction pass 3 (2026-12-14): the hub links sat open as a column of ten
+ * underlined links after the closing contact block (about 1/3 of a phone
+ * screen). They now sit under one native <details> row: still in the served
+ * HTML for crawlers and answer engines, one tap away for people.
+ */
+export function HomeClosingLinks({ locale, children }: { locale: Locale; children?: React.ReactNode }) {
   const path = locale === "es" ? "/es" : "/";
   const modified = contentDateFor(path);
   const webPage = modified
@@ -71,13 +86,20 @@ export function HomeClosingLinks({ locale }: { locale: Locale }) {
 
   return (
     <>
-      <nav className="em-close__hubs" aria-label={locale === "es" ? "Guías y precios" : "Guides and pricing"}>
-        {HUBS[locale].map((hub) => (
-          <Link key={hub.href} href={hub.href}>
-            {hub.label}
-          </Link>
-        ))}
-      </nav>
+      <details className="em-close__fold">
+        <summary>
+          <span>{FOLD_LABEL[locale]}</span>
+          <span className="em-close__fold-mark" aria-hidden="true">+</span>
+        </summary>
+        {children}
+        <nav className="em-close__hubs" aria-label={locale === "es" ? "Guías y precios" : "Guides and pricing"}>
+          {HUBS[locale].map((hub) => (
+            <Link key={hub.href} href={hub.href}>
+              {hub.label}
+            </Link>
+          ))}
+        </nav>
+      </details>
       {modified ? (
         <>
           <p className="em-close__updated">

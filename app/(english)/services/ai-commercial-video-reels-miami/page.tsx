@@ -23,11 +23,11 @@ import { CaseStudyRail } from "@/components/case-study-rail";
 import { withNicheService } from "@/lib/niche-answers";
 import { AI_COMMERCIAL, aiCommercialPriceText, usd } from "@/lib/pricing";
 
-const PAGE_DESCRIPTION = `AI-generated commercials in Miami from ${usd(AI_COMMERCIAL.from)} per ${AI_COMMERCIAL.lengthSeconds} second video, no footage needed, plus AI-assisted Reels from your own footage. Clear AI disclosure.`;
+const PAGE_DESCRIPTION = `AI video ads for Miami small businesses from ${usd(AI_COMMERCIAL.from)} per ${AI_COMMERCIAL.lengthSeconds} second video, no footage needed, plus AI-assisted Reels from your own footage. Clear AI disclosure.`;
 const AI_COMMERCIAL_ANSWER = `An AI-generated commercial is a short ad built from your brief, logo and offer: ${aiCommercialPriceText("en")}.`;
 
 export const metadata = buildPageMetadata({
-  title: "AI Commercial Video Reels Miami",
+  title: "AI Video Ads & Commercial Reels Miami",
   description: PAGE_DESCRIPTION,
   path: "/services/ai-commercial-video-reels-miami",
   locale: "en",
@@ -106,7 +106,7 @@ export default function AiCommercialVideoReelsMiamiPage() {
                 Miami / AI-Assisted Short-Form
               </p>
               <h1 className="mt-4 max-w-4xl font-serif em-display">
-                AI Commercial Video Reels in Miami.
+                AI Video Ads and Commercial Reels in Miami.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#252a2d]">
                 {AI_COMMERCIAL_ANSWER} Already have footage? An AI-assisted Reel adds voiceover, generated b-roll, motion graphics and captions to your own video, while hooks, claims and pacing stay with a human editor.

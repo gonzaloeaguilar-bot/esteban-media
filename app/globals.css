@@ -172,7 +172,7 @@
      root clip it does not break the sticky header. */
   body {
     @apply bg-background text-foreground;
-    font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+    font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
     overflow-x: hidden;
   }
 
@@ -918,7 +918,7 @@ body {
   --em-eyebrow-color-inverted: #ffb49e;
 
   /* Sized like PR #318: 64px plan figures on desktop, 48px on a phone. */
-  --em-price-font: var(--font-price), "Instrument Serif", Georgia, serif;
+  --em-price-font: var(--font-newsreader), ui-serif, Georgia, serif;
   --em-price-size: clamp(48px, 2.5rem + 1.7vw, 64px);
   /* "Custom quote" is words, not a figure: same face, one step down (#318: 48px). */
   --em-price-size-words: clamp(36px, 1.9rem + 1.2vw, 48px);
@@ -1904,15 +1904,15 @@ div.relative:has(> .em-carousel-track) {
    row out as a stacked card, and every cell names its column through the
    data-label attribute the component writes from the header text. */
 @media (max-width: 639px) {
-  .em-stack-table,
-  .em-stack-table tbody,
-  .em-stack-table tr,
-  .em-stack-table th,
-  .em-stack-table td {
+  :is(.em-stack-table, .em-row-cards),
+  :is(.em-stack-table, .em-row-cards) tbody,
+  :is(.em-stack-table, .em-row-cards) tr,
+  :is(.em-stack-table, .em-row-cards) th,
+  :is(.em-stack-table, .em-row-cards) td {
     display: block;
     width: 100%;
   }
-  .em-stack-table thead {
+  :is(.em-stack-table, .em-row-cards) thead {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -1920,20 +1920,20 @@ div.relative:has(> .em-carousel-track) {
     clip: rect(0 0 0 0);
     white-space: nowrap;
   }
-  .em-stack-table tbody tr {
+  :is(.em-stack-table, .em-row-cards) tbody tr {
     padding: 16px 0;
     border-bottom: 1px solid var(--em-line);
   }
-  .em-stack-table tbody th[scope="row"] {
+  :is(.em-stack-table, .em-row-cards) tbody th[scope="row"] {
     padding: 0 0 8px;
     font-family: var(--em-heading-font);
     font-size: 20px;
     line-height: 1.2;
   }
-  .em-stack-table td {
+  :is(.em-stack-table, .em-row-cards) td {
     padding: 8px 0 0;
   }
-  .em-stack-table td[data-label]::before {
+  :is(.em-stack-table, .em-row-cards) td[data-label]::before {
     content: attr(data-label);
     display: block;
     margin-bottom: 2px;

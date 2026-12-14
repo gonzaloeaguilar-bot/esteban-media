@@ -484,6 +484,25 @@ html.rail-anim:not([data-brand-moment]) .em-cine__eyebrow {
   padding: clamp(28px, 7vw, 56px) 0 44px;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
+/* Art pass 5 (2026-12-14), iOS: the hero stage ends 78px (+ home-indicator
+   inset) above the bottom of the phone screen, so the italic line below the
+   film started inside the bottom ~90px, where iOS 26 Safari floats its glass
+   address bar. Only the space BELOW the hero changes: the band's top padding
+   now covers that allowance, so the line starts at or below the first
+   screen's edge. svh-based like the stage itself (hero untouched). */
+@media (max-width: 1023px) and (min-height: 521px) {
+  /* iOS 26 Safari: 100svh excludes the floating toolbar but the page paints
+     under it, so the hero ends (100lvh - 100svh) short of the visible bottom.
+     Add that gap back; it is 0 in browsers where svh == lvh. */
+  .em-cine-caption { padding-top: calc(86px + (100lvh - 100svh) + env(safe-area-inset-bottom, 0px)); }
+  /* Measured in the iOS 26 simulator (art pass 5): without viewport-fit=cover
+     the glass toolbar and home-indicator band (~56px) sit below 100lvh, so the
+     lead still started under the bar. iOS Safari only. */
+  @supports (-webkit-touch-callout: none) {
+    .em-cine-caption { padding-top: calc(142px + (100lvh - 100svh) + env(safe-area-inset-bottom, 0px)); }
+  }
+}
+
 .em-cine-caption__lead {
   margin: 0;
   max-width: 38ch;
@@ -506,26 +525,11 @@ html.rail-anim:not([data-brand-moment]) .em-cine__eyebrow {
   counter-reset: steps;
 }
 .em-cine-caption__steps li {
-  display: grid;
-  grid-template-columns: 2.65rem minmax(0, 1fr);
-  gap: 12px;
-  align-items: start;
+  display: block;
   padding: 15px 0;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 .em-cine-caption__steps li:last-child { border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
-.em-cine-caption__step-number {
-  display: grid;
-  place-items: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  border: 1px solid rgba(255, 180, 158, 0.55);
-  border-radius: 50%;
-  color: var(--cine-accent-soft);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .08em;
-}
 .em-cine-caption__steps li > span:last-child { display: grid; gap: 3px; }
 .em-cine-caption__steps strong { color: #fff; font-size: 16px; line-height: 1.3; }
 .em-cine-caption__steps li > span:last-child > span,
@@ -1140,7 +1144,9 @@ a.em-pk-carte__item:focus-visible { outline: 2px solid var(--cine-accent-deep); 
 
 .em-pk-steps {
   background: var(--cine-paper);
-  padding: 20px 0 64px;
+  /* Art pass 5 (2026-12-14): 64px -> 40px bottom; the next section brings
+     its own top air (page-height gate, 11.5 phone screens). */
+  padding: 20px 0 40px;
 }
 .em-pk-steps__list {
   position: relative;
@@ -1157,24 +1163,15 @@ a.em-pk-carte__item:focus-visible { outline: 2px solid var(--cine-accent-deep); 
 .em-pk-steps__list li {
   position: relative;
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  column-gap: 16px;
-  align-items: baseline;
+  /* Art pass 5 (2026-12-14): one column; the step label is gone. */
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 4px;
   padding: 14px 0 16px;
   border-bottom: 1px solid var(--cine-line);
 }
 .em-pk-steps__list li:last-child { border-bottom: 0; }
 @media (min-width: 768px) {
   .em-pk-steps__list li { border-bottom: 0; padding: 0; }
-}
-.em-pk-steps__n {
-  grid-row: 1 / span 2;
-  font-family: var(--em-price-font);
-  font-weight: var(--em-price-weight);
-  font-size: 40px;
-  line-height: 1;
-  letter-spacing: var(--em-price-tracking);
-  color: var(--cine-accent-deep);
 }
 .em-pk-steps__title {
   margin-top: 0;
@@ -1196,15 +1193,29 @@ html.rail-anim .em-pk-steps__list.rail-reveal li {
 html.rail-anim .em-pk-steps__list.rail-reveal.is-in li { opacity: 1; transform: none; }
 html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(2) { transition-delay: 0.15s; }
 html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(3) { transition-delay: 0.3s; }
+.em-pk-steps__more { margin-top: 14px; max-width: 760px; }
+.em-pk-steps__more > summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--em-accent-ink, #9f3c27);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.em-pk-steps__more > summary::-webkit-details-marker { display: none; }
 .em-pk-steps__note {
-  margin: 18px 0 0;
+  margin: 8px 0 0;
   font-size: 13.5px;
   color: var(--cine-muted);
 }
 
 .em-pk-faq {
   background: var(--cine-paper);
-  padding: 8px 0 64px;
+  padding: 8px 0 40px;
 }
 .em-pk-faq__list { margin-top: 20px; max-width: 760px; }
 
@@ -1616,7 +1627,10 @@ html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(3) { transition
 .em-pk-card__scene {
   position: relative;
   display: block;
-  height: clamp(190px, 34svh, 300px);
+  /* Art pass 5 (2026-12-14): 34svh -> 30svh (287 -> 253px at 390x844); four
+     cards, 136px back toward the 11.5-screen budget. Still the largest image
+     on the card. */
+  height: clamp(190px, 30svh, 300px);
   overflow: hidden;
   background: var(--cine-ink-2);
   transition: height 0.45s var(--cine-ease);
@@ -1994,6 +2008,10 @@ body:has([data-em-sticky-cta]) .rail-bottomnav__spacer { display: none; }
      #f6f1ea, and a hard-coded paper tone would show as a band. */
   background: inherit;
 }
+/* Art pass 4 (2026-12-14): the kit's 28px block margin doubled the section
+   padding around a one-line row. Two classes so it wins over the kit rule
+   whatever the stylesheet order. */
+.wk-keep-reading.em-fold { margin-block: 12px; }
 .em-fold > summary {
   /* 80rem = the Container size="xl" max-width; the gutters below match its
      px-4 / sm:px-6 / lg:px-8, so the summary text lines up exactly with the
@@ -2070,6 +2088,11 @@ header .rail-finder__trigger {
      strip under the footer, with the bar floating on it. */
   body:has(.em-site-footer) { padding-bottom: 0; }
   .em-site-footer { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  /* Art pass 5 (2026-12-14): the kit's .rail-bottomnav__spacer (70px, after
+     the footer) already reserves the bar, so the footer's own 76px counted the
+     same reserve twice: ~150px of empty black under the copyright line. Keep
+     the 76px only where the spacer is hidden (pages with their own sticky). */
+  body:not(:has([data-em-sticky-cta])) .em-site-footer { padding-bottom: 24px; }
 }
 
 /* ----------------------------------------------------------------- motion --
@@ -2204,7 +2227,7 @@ a.em-pk-carte__item:active .em-pk-carte__go,
 .em-film-strip__title {
   margin: 0 0 clamp(20px, 4vw, 36px);
   padding-inline: clamp(16px, 5vw, 48px);
-  font-family: var(--font-serif, Georgia, serif);
+  font-family: var(--font-newsreader),Georgia,serif;
   font-size: clamp(28px, 6vw, 48px);
   line-height: 1.05;
 }
@@ -2641,7 +2664,11 @@ iframe.em-funnel__video { border: 0; }
 .em-revband__roll {
   position: relative;
   margin: 26px 0 0;
-  height: clamp(200px, 34vh, 280px);
+  /* Art pass 4 (2026-12-14): 34vh -> 28vh, 287 -> 236 px at 390x844, to
+     bring home, /es and pricing under 12 phone screens. */
+  /* Art pass 5 (2026-12-14): 28vh -> 24vh (236 -> 202px at 390x844) so the
+     pages hold 11.5 phone screens (scripts/page-height-gate.mjs). */
+  height: clamp(200px, 24vh, 280px);
   overflow: hidden;
   /* the roll fades gently at the edges instead of obscuring the text */
   -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
@@ -2675,6 +2702,14 @@ iframe.em-funnel__video { border: 0; }
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.85);
+}
+
+.em-revband__orig {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .em-revband__cta {
@@ -3113,7 +3148,9 @@ iframe.em-funnel__video { border: 0; }
    unreadable website capture is gone; that card keeps its dark scene. */
 .em-route-card > summary {
   min-height: 0;
-  aspect-ratio: 4 / 3;
+  /* Art pass 5 (2026-12-14): 4/3 -> 7/5 on phones (268 -> 256px at 390);
+     nine cards, ~108px toward the 11.5-screen budget. */
+  aspect-ratio: 7 / 5;
   align-items: flex-end;
 }
 @media (min-width: 640px) {
@@ -3146,11 +3183,131 @@ iframe.em-funnel__video { border: 0; }
 .em-route-card .em-route-card__site-loop-image { display: none; }
 .em-route-card .em-route-card__copy { align-self: flex-end; height: auto; min-height: 0; align-content: end; }
 .em-route-card .em-route-card__copy > * { margin: 0; }
-/* Real step labels instead of decorative 01/02/03 (slop gate, 2026-12-13). */
-.em-pk-steps__n {
-  font-family: inherit;
-  font-weight: 600;
-  font-size: 14px;
-  letter-spacing: 0.01em;
-  line-height: 1.4;
+
+/* Chooser cards with interface media (art direction pass 2, 2026-12-13,
+   defect 1). AI agents, SEO/GEO and websites showed a ~110px strip of UI over
+   a flat black copy panel: 60-70% of each card was empty. Every card now
+   carries one image edge to edge, like the photo cards: the agents
+   illustration (contained on its own black so no robot is cut), and the
+   Caro Sells Miami and DuPont Realty sites shown large. The mock-up
+   overlays (fake chat, scrolling capture, partner chips) are gone. */
+.em-route-card .em-route-card__visual:is(.em-route-card__visual--ai-agents, .em-route-card__visual--seo-landing, .em-route-card__visual--web-commerce)::before {
+  content: none !important;
 }
+.em-route-card .em-route-card__visual:is(.em-route-card__visual--ai-agents, .em-route-card__visual--seo-landing, .em-route-card__visual--web-commerce) > img {
+  display: block !important;
+  opacity: 1 !important;
+  object-fit: cover !important;
+  filter: none !important;
+}
+.em-route-card .em-route-card__visual--ai-agents { background: #000 !important; }
+.em-route-card .em-route-card__visual.em-route-card__visual--ai-agents > img {
+  object-fit: contain !important;
+  object-position: 50% 18% !important;
+  image-rendering: pixelated;
+}
+/* Pass 3 (2026-12-14): both cards are site UI now (The Great Reviewer,
+   Front Line Auto). Anchor the crop top-left so the logo, menu and headline
+   stay in frame; the copy sits on the bottom fade. */
+.em-route-card .em-route-card__visual.em-route-card__visual--seo-landing > img { object-position: 8% 0% !important; }
+.em-route-card .em-route-card__visual.em-route-card__visual--web-commerce > img { object-position: 18% 0% !important; }
+/* A deeper fade keeps the site's own text from printing through the card title. */
+.em-route-card .em-route-card__visual:is(.em-route-card__visual--seo-landing, .em-route-card__visual--web-commerce)::after {
+  background: linear-gradient(180deg, rgba(9, 11, 12, 0) 20%, rgba(9, 11, 12, 0.7) 52%, rgba(9, 11, 12, 0.92) 100%) !important;
+}
+.em-camera-kit__method li { grid-template-columns: 1fr !important; }
+
+/* Event-type chips on the same-night pages (anchor-landing gate, 2026-12-13).
+   A chip jump used to stop 134-172 px down (html scroll-padding 76 px plus
+   scroll-mt-24), so the chip row and the section above showed through the
+   glass header. The card now lands at the top of the viewport: its own photo
+   sits under the bar and its heading starts below it. */
+.em-market-card { scroll-margin-top: -76px; }
+
+/* Folded inquiry rail under a contact block: one quiet row, marker turns. */
+.em-inquiry-fold summary::-webkit-details-marker { display: none; }
+.em-inquiry-fold .em-inquiry-fold__mark { transition: transform 200ms ease; }
+.em-inquiry-fold details[open] .em-inquiry-fold__mark { transform: rotate(45deg); }
+@media (prefers-reduced-motion: reduce) { .em-inquiry-fold .em-inquiry-fold__mark { transition: none; } }
+
+/* Sticky CTA strip steps aside over the footer and contact blocks. */
+[data-em-sticky-cta] { transition: transform 220ms ease, opacity 220ms ease; }
+[data-em-sticky-cta][data-em-sticky-hidden] { transform: translateY(110%); opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { [data-em-sticky-cta] { transition: none; } }
+
+/* Footer link groups fold on phones, stay open from lg up. */
+.em-footer-group summary::-webkit-details-marker { display: none; }
+.em-footer-group[open] .em-footer-group__mark { transform: rotate(45deg); }
+@media (min-width: 1024px) {
+  .em-footer-group::details-content { content-visibility: visible; height: auto; display: block; }
+  .em-footer-group > summary { pointer-events: none; }
+}
+
+/* Gear bench on a phone (art direction pass 2, 2026-12-13, defect 6): the
+   desktop summary grid kept its 220px image row under a 96px phone image, so
+   each closed card was 60% empty cream, and two-line names made the cards
+   uneven. Rows now fit their content and the three cards share one height. */
+@media (max-width: 639px) {
+  .em-camera-kit__cards { align-items: stretch !important; }
+  .em-camera-kit__card:not([open]) { display: flex; flex-direction: column; }
+  .em-camera-kit__card:not([open]) > summary {
+    grid-template-rows: auto 1fr !important;
+    flex: 1 1 auto;
+    height: auto !important;
+  }
+  .em-camera-kit__card:not([open]) .em-camera-kit__card-body { align-content: start; }
+}
+
+/* ---- Art direction pass 3 (2026-12-14) ---------------------------------- */
+
+/* Defect B: in short landscape (a phone on its side, 844x390) the 60 px serif
+   H1 ran to three lines and pushed every action below the first screen on
+   pricing, instant and reels. Below 500 px of height the H1 is capped near
+   34 px, the hero padding tightens, and the primary actions move up to sit
+   right under the headline (visual order only: the DOM keeps headline,
+   answer, actions, so the answer-first sentence is still first in the HTML). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .em-hero-short-sec { padding-top: 14px !important; }
+  .em-hero-short-sec nav { margin-bottom: 8px !important; }
+  .em-hero-short-sec h1 {
+    font-size: clamp(28px, 4.2vw, 36px) !important;
+    line-height: 1.08 !important;
+    margin-top: 6px !important;
+  }
+  .em-hero-short-sec h1 + p { margin-top: 8px !important; }
+  .em-hero-short { display: flex; flex-direction: column; }
+  .em-hero-short > * { order: 3; }
+  .em-hero-short > :has(+ h1) { order: 0; }
+  .em-hero-short > h1 { order: 1; }
+  .em-hero-short > .em-hero-short__actions { order: 2; margin-top: 12px !important; margin-bottom: 6px; }
+  .em-hero-short-sec .em-hero-short__jump { display: inline-flex !important; margin-top: 10px; }
+}
+
+/* Defect C: tracked capitals left on the camera bench. Sentence case, like
+   every other eyebrow on the site. */
+.em-camera-kit__eyebrow { letter-spacing: 0.01em !important; font-size: 13px !important; }
+.em-camera-kit__unboxing small { text-transform: none !important; letter-spacing: 0.01em !important; font-size: 13px !important; }
+
+/* Extra accents (pass 3): the Parties card price was a gold #ffdf7d that is in
+   no brand token. Cream on the card's dark fade, like the other card copy. */
+.em-route-card__price-badge { color: var(--em-cream) !important; }
+
+/* Home closing hub links folded under one row (pass 3). */
+.em-close__fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 15px;
+  font-weight: 600;
+  border-bottom: 1px solid currentColor;
+  border-bottom-color: color-mix(in srgb, currentColor 22%, transparent);
+}
+.em-close__fold > summary::-webkit-details-marker { display: none; }
+.em-close__fold-mark { font-size: 20px; line-height: 1; transition: transform 200ms ease; }
+.em-close__fold[open] .em-close__fold-mark { transform: rotate(45deg); }
+.em-close__fold > p { margin-top: 14px; }
+@media (prefers-reduced-motion: reduce) { .em-close__fold-mark { transition: none; } }

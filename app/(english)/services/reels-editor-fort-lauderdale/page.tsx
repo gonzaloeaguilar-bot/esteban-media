@@ -23,10 +23,15 @@ const content: GeoServicePageContent = {
   lead: "Send your clips and a clear goal. Esteban turns them into a focused Reel, TikTok or Short with legible captions and one final action.",
   locationLabel: "Fort Lauderdale / South Florida / Remote",
   proofTitle: "A published example",
+  // Art direction pass 3 (2026-12-14, defect 4): the ML Colombia poster is a
+  // soft 1280x720 frame and led the page at the desktop fold. Homeowners is
+  // a sharp 1280x720 poster and is exactly this service: a social video
+  // Esteban edited from footage the agency 300 Bees supplied
+  // (lib/portfolio.ts + messages/en.json "homeowners").
   proofText:
-    "Watch the published 24-second ML Colombia video from Esteban’s own brand. Send your clips and goals so he can recommend an edit for your project.",
-  proofHref: "/portfolio/ml-colombia",
-  proofLabel: "Watch ML Colombia social video",
+    "Watch the published Homeowners social video, edited by Esteban from footage the agency 300 Bees supplied. Send your clips and goals so he can recommend an edit for your project.",
+  proofHref: "/portfolio/homeowners",
+  proofLabel: "Watch the Homeowners social video",
   primaryCta: "Ask about Reels editing",
   contactSource: "reels-editor-fort-lauderdale",
   secondaryHref: "/resources/remote-editing-handoff-checklist",
@@ -43,6 +48,13 @@ const content: GeoServicePageContent = {
   serviceType: "Short form video editing",
   areaServed: "South Florida, from Palm Beach through the Keys / Remote",
   answerService: "Reels editor in Fort Lauderdale",
+  // Art pass 5 (2026-12-14): the generated question read as a keyword
+  // string ("How does Reels editor in Fort Lauderdale with Esteban Moreno
+  // Media work?"). A sentence a person would ask; the city stays in the lede.
+  answerQuestion: "How does Reels editing with Esteban work?",
+  // Art pass 4 (2026-12-14): ~180 words read as a wall on the phone; the
+  // first two sentences stay visible, the rest folds (still in the HTML).
+  answerFold: true,
   answerFirst:
     `Esteban Moreno Media provides Instagram Reels editing for Fort Lauderdale businesses. As a reel editor and short-form video editor, Esteban works from the clips you already have. If you need a short-form video editor in Fort Lauderdale, reels editing with Esteban Moreno Media starts with the clips you already have. Send the original files, one idea per video and the platform it will run on, and Esteban cuts them into Reels, TikToks or Shorts with captions inside the safe zones and one clear action at the end. The editing is remote and the conversation runs in Spanish first, with fluent English available. Editing starts from ${usd(SHORT_FORM.perVideoFrom)} a video with the Starter package, and every project gets a written quote. When the footage cannot show the offer yet, a local shoot in South Florida is scoped separately, never assumed.`,
   craftHeading: "What Fort Lauderdale Reels need from the edit.",
@@ -221,11 +233,14 @@ const content: GeoServicePageContent = {
     heading: "Look at the edit before asking for a quote.",
     intro: "These are published projects. They show the work itself, not a promised performance result for a new project.",
     projects: [
+      // The proof card above leads with Homeowners (pass 3, 2026-12-14); the
+      // rail used to repeat the lead proof (art direction pass 2). Different real
+      // work here, described as lib/portfolio + messages/en.json describe it.
       {
-        href: "/portfolio/ml-colombia",
-        title: "ML Colombia social video",
-        description: "A published 24-second social piece from Esteban's own brand.",
-        eyebrow: "Published social work",
+        href: "/portfolio/great-reviewer-iphone-18",
+        title: "The Great Reviewer: iPhone 18 Pro Max content video",
+        description: "A published content video produced and edited for The Great Reviewer.",
+        eyebrow: "Published content video",
         linkLabel: "Watch the published video",
       },
       {

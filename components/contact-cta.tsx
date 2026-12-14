@@ -195,12 +195,12 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
   return (
     <section
       aria-labelledby={`contact-heading-${locale}`}
-      className="bg-em-ink py-16 text-em-cream sm:py-20"
+      className="bg-em-ink py-10 text-em-cream sm:py-20"
       data-em-hides-sticky
       data-section="home-contact-cta"
     >
       <Container size="xl">
-        <div className="grid gap-10 lg:grid-cols-[1.1fr_.9fr] lg:items-start lg:gap-16">
+        <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-start lg:gap-16">
           <div className="max-w-2xl">
             <p className="em-eyebrow em-eyebrow--inverted">{c.eyebrow}</p>
             <h2 id={`contact-heading-${locale}`} className="mt-3 em-h2">
@@ -227,7 +227,11 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
             >
               {c.steps.map((step, index) => (
                 <li key={step} className="flex items-center gap-3">
-                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-white/12 text-sm font-semibold text-em-peach">
+                  {/* OWNER-REQUIRED numerals (2026-10-13: "guided experience
+                      first like 3 steps"). Exempt from the decorative-numbering
+                      rule: art pass 5 removed them and the owner decision put
+                      them back (2026-12-14). Do not strip in a later pass. */}
+                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-white/12 text-sm font-semibold text-em-cream">
                     {index + 1}
                   </span>
                   <span>{step}</span>
@@ -249,7 +253,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta="home_contact_whatsapp"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-em-peach px-5 py-3 text-sm font-semibold text-em-ink transition hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-em-accent-ink px-5 py-3 text-sm font-semibold text-white transition hover:bg-em-accent-ink-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 <MessageCircle className="size-4" aria-hidden="true" />
                 {c.whatsappLabel}
@@ -257,7 +261,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
               <a
                 href={mailto}
                 data-cta="home_contact_email"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-em-peach"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-em-cream"
               >
                 <Mail className="size-4" aria-hidden="true" />
                 <span className="flex flex-col text-left">
@@ -305,7 +309,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                 first thing a visitor meets. Native <details>, so it is
                 still in the server-rendered HTML with JS off — collapsed,
                 not removed. */}
-            <details className="group mt-7 rounded-xl border border-white/15 bg-white/5 open:bg-white/[0.06]">
+            <details className="group mt-5 rounded-xl border border-white/15 bg-white/5 open:bg-white/[0.06]">
               <summary className="flex min-h-12 cursor-pointer select-none items-center justify-between gap-2 rounded-xl px-5 py-3 text-sm font-medium text-white marker:content-none">
                 {c.buildBrief}
                 <ArrowRight className="size-4 transition group-open:rotate-90" aria-hidden="true" />
@@ -315,10 +319,10 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                 {submitState === "success" ? (
                   <div
                     role="status"
-                    className="mt-2 rounded-xl border border-em-peach/40 bg-white/5 p-5"
+                    className="mt-2 rounded-xl border border-em-cream/40 bg-white/5 p-5"
                   >
                     <p className="flex items-center gap-2 font-medium text-white">
-                      <CheckCircle2 className="size-5 text-em-peach" aria-hidden="true" />
+                      <CheckCircle2 className="size-5 text-em-cream" aria-hidden="true" />
                       {c.successHeading}
                     </p>
                     <p className="mt-2 text-sm leading-6 text-em-cream/80">
@@ -327,7 +331,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                     <button
                       type="button"
                       onClick={() => setSubmitState("idle")}
-                      className="mt-4 text-sm font-medium text-em-peach underline underline-offset-4"
+                      className="mt-4 text-sm font-medium text-em-cream underline underline-offset-4"
                     >
                       {c.resetLabel}
                     </button>
@@ -347,7 +351,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                           required
                           value={name}
                           onChange={(event) => setName(event.target.value)}
-                          className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-peach focus:outline-none focus-visible:ring-2 focus-visible:ring-em-peach focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
+                          className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-em-cream focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
                           placeholder={locale === "es" ? "Tu nombre" : "Your name"}
                         />
                       </div>
@@ -362,7 +366,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                           autoComplete="tel"
                           value={phone}
                           onChange={(event) => setPhone(event.target.value)}
-                          className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-peach focus:outline-none focus-visible:ring-2 focus-visible:ring-em-peach focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
+                          className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-em-cream focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
                           placeholder={locale === "es" ? "+1 (954) 000-0000" : "+1 (954) 000-0000"}
                         />
                       </div>
@@ -379,7 +383,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                         required
                         value={email}
                         onChange={(event) => setEmail(event.target.value)}
-                        className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-peach focus:outline-none focus-visible:ring-2 focus-visible:ring-em-peach focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
+                        className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-em-cream focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
                         placeholder="you@example.com"
                       />
                     </div>
@@ -394,7 +398,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                         rows={4}
                         value={projectSummary}
                         onChange={(event) => setProjectSummary(event.target.value)}
-                        className="mt-2 w-full rounded-lg border border-white/20 bg-white/10 px-4 py-3 text-base text-white placeholder:text-em-cream/60 focus:border-em-peach focus:outline-none focus-visible:ring-2 focus-visible:ring-em-peach focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
+                        className="mt-2 w-full rounded-lg border border-white/20 bg-white/10 px-4 py-3 text-base text-white placeholder:text-em-cream/60 focus:border-em-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-em-cream focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
                         placeholder={c.summaryPlaceholder}
                       />
                     </div>
@@ -411,7 +415,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                           setFoundVia(isFoundVia(event.target.value) ? event.target.value : "");
                           setFoundQuery("");
                         }}
-                        className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-[#1b1e21] px-4 text-base text-white focus:border-em-peach focus:outline-none focus-visible:ring-2 focus-visible:ring-em-peach focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
+                        className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-[#1b1e21] px-4 text-base text-white focus:border-em-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-em-cream focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
                       >
                         <option value="">{c.chooseOne}</option>
                         {c.foundViaChoices.map((choice) => (
@@ -434,7 +438,7 @@ export function ContactCta({ locale = "en" }: { locale?: Locale }) {
                           maxLength={FOUND_QUERY_MAX}
                           value={foundQuery}
                           onChange={(event) => setFoundQuery(event.target.value)}
-                          className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-peach focus:outline-none focus-visible:ring-2 focus-visible:ring-em-peach focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
+                          className="mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-white/10 px-4 text-base text-white placeholder:text-em-cream/60 focus:border-em-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-em-cream focus-visible:ring-offset-2 focus-visible:ring-offset-em-ink"
                           placeholder={c.foundQueryPlaceholder}
                         />
                       </div>
