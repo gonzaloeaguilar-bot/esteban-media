@@ -354,7 +354,7 @@ const tiktokGuide: PlatformGuideCopy = {
     {
       heading: "¿Qué conviene cambiar en la edición para darle a un TikTok una oportunidad justa?",
       paragraphs: [
-        `Como TikTok dice que predice los videos vistos hasta el final, los saltos y el tiempo de visualización, ajusta el ritmo hasta que cada parte gane sus segundos. Como el material reutilizado sin nada nuevo no es apto, añade tu propia voz en off, estructura o contexto a cualquier clip prestado, y anota qué tomas se hicieron con IA para que la etiqueta sea exacta. Esteban Moreno Media edita TikToks, Reels y Shorts a partir de tus clips, desde ${F.from} por video; mira la [edición de TikTok y video corto en Miami](/es/editor-de-video-para-anuncios-de-tiktok-miami), la [edición para creadores de contenido](/es/edicion-de-video-para-creadores-de-contenido-miami) y la [calculadora de costo de edición de Reels](/es/calculadora-de-costo-de-edicion-de-reels).`,
+        `Como TikTok dice que predice los videos vistos hasta el final, los saltos y el tiempo de visualización, ajusta el ritmo hasta que cada parte gane sus segundos. Como el material reutilizado sin nada nuevo no es apto, añade tu propia voz en off, estructura o contexto a cualquier clip prestado, y anota qué tomas se hicieron con IA para que la etiqueta sea exacta. Esteban Moreno Media edita TikToks, Reels y Shorts a partir de tus clips, desde ${F.from} por video; mira la [edición de TikTok y video corto en Miami](/es/editor-de-video-corto-para-redes-miami), la [edición para creadores de contenido](/es/edicion-de-video-para-creadores-de-contenido-miami) y la [calculadora de costo de edición de Reels](/es/calculadora-de-costo-de-edicion-de-reels).`,
       ],
     },
   ],
