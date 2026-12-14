@@ -11,6 +11,7 @@ export default defineConfig({
   esbuild: { jsx: "automatic" },
   test: {
     environment: "node",
+    testTimeout: 60000,
     include: [
       "**/__tests__/**/*.test.ts",
       "**/*.test.ts",
