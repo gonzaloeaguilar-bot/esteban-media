@@ -1,0 +1,362 @@
+/* Hallmark · shape: Showcase-then-list (the work, what it covers, the price, questions) · genre: atmospheric, overridden by the brand · theme: custom (brand-locked to Esteban Moreno Media tokens in app/globals.css) · job: subscribe · idea: "show the AI commercial he made, then let people ask to be told when the course is out" · vibe: "warm cream, ink film band, terracotta signal"
+ * paper: #f6f1ea · accent: var(--em-accent-ink) · display: Newsreader (var --em-heading-font) · body: Geist (project body) · hero: ink band, the DuPont AI commercial looping beside the headline · nav: site header (shared) · footer: site footer (shared) · imagery: Esteban's own AI work, captioned · signature: his real AI commercial playing on the first screen
+ * axes: cream/serif/terracotta · posture: stage · contrast: pass · fold: pass · brand: Esteban Moreno Media (spec from app/globals.css 2026-12-13) · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V3 · weakest: V, the price block echoes the site's other price figures; kept on purpose so the brand reads as one site */
+
+:root {
+  --emc-paper: #f6f1ea;
+  --emc-paper-2: #fbf6ef;
+  --emc-ink: #101214;
+  --emc-body: #252a2d;
+  --emc-muted: #5a6066;
+  --emc-line: #ddd4c8;
+  --emc-cream: #f6f1ea;
+  --emc-cream-2: #e9e1d6;
+  --emc-signal: var(--em-accent-ink, #a8381d);
+  --emc-signal-hover: var(--em-accent-ink-hover, #8d2f18);
+  --emc-signal-on-ink: #ffb49e;
+  --emc-white: #fffaf4;
+  --emc-display: var(--em-heading-font, ui-serif, Georgia, serif);
+  --emc-price-face: var(--em-price-font, ui-serif, Georgia, serif);
+  --emc-body-face: var(--font-geist-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.emc {
+  background: var(--emc-paper);
+  color: var(--emc-ink);
+  font-family: var(--emc-body-face);
+}
+
+.emc-display,
+.emc-h2,
+.emc-h3 {
+  font-family: var(--emc-display);
+  font-weight: 400;
+  overflow-wrap: break-word;
+  min-width: 0;
+  margin: 0;
+  text-wrap: balance;
+}
+
+/* Hero: an ink band so the commercial reads as film, not a thumbnail. */
+.emc-hero {
+  background: var(--emc-ink);
+  color: var(--emc-cream);
+  padding: 20px 0 48px;
+}
+.emc-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--emc-cream-2);
+  margin-bottom: 20px;
+}
+.emc-crumbs a {
+  color: var(--emc-cream-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.emc-hero__grid {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+}
+.emc-hero__media {
+  margin: 0;
+}
+.emc-display {
+  font-size: clamp(40px, 1.6rem + 3.4vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  max-width: 13ch;
+  text-wrap: balance;
+}
+.emc-lead {
+  margin: 20px 0 0;
+  font-size: 19px;
+  line-height: 1.5;
+  max-width: 36ch;
+  color: var(--emc-cream);
+  font-weight: 500;
+}
+.emc-status {
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
+  max-width: 40ch;
+  color: var(--emc-cream-2);
+}
+.emc-price-line {
+  margin: 20px 0 0;
+  font-family: var(--emc-price-face);
+  font-size: 28px;
+  line-height: 1.1;
+  color: var(--emc-signal-on-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The living loop. */
+.emc-loop {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--emc-ink);
+}
+.emc-loop__video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.emc-loop__sound {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--emc-ink);
+  color: var(--emc-cream);
+  font: 500 14px/1 var(--emc-body-face);
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.emc-loop__sound:hover {
+  background: var(--emc-cream);
+  color: var(--emc-ink);
+}
+.emc-loop__sound[aria-pressed="true"] {
+  background: var(--emc-signal-on-ink);
+  color: var(--emc-ink);
+}
+.emc-caption {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--emc-muted);
+}
+.emc-hero .emc-caption {
+  color: var(--emc-cream-2);
+}
+
+/* Actions: one primary button style on the page, secondary as a quiet link. */
+.emc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin-top: 24px;
+}
+.emc-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: var(--emc-signal);
+  color: var(--emc-white);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+.emc-button:hover {
+  background: var(--emc-signal-hover);
+}
+.emc-button:active {
+  transform: translateY(1px);
+}
+.emc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--emc-signal);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 160ms ease;
+}
+.emc-link:hover {
+  color: var(--emc-signal-hover);
+}
+.emc-hero .emc-link {
+  color: var(--emc-cream);
+}
+.emc-hero .emc-link:hover {
+  color: var(--emc-signal-on-ink);
+}
+.emc-button:focus-visible,
+.emc-link:focus-visible,
+.emc-loop__sound:focus-visible,
+.emc-crumbs a:focus-visible,
+.emc-reel__video:focus-visible {
+  outline: 3px solid var(--emc-signal-on-ink);
+  outline-offset: 3px;
+  transition: none;
+}
+
+/* Sections. */
+.emc-cover,
+.emc-price,
+.emc-faq {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--emc-line);
+}
+.emc-price {
+  background: var(--emc-paper-2);
+}
+.emc-h2 {
+  font-size: clamp(32px, 1.5rem + 1.8vw, 48px);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  max-width: 20ch;
+}
+.emc-h3 {
+  font-size: clamp(26px, 1.3rem + 1vw, 34px);
+  line-height: 1.12;
+}
+.emc-answer {
+  margin: 16px 0 0;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 52ch;
+  color: var(--emc-body);
+  font-weight: 500;
+}
+.emc-body {
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 56ch;
+  color: var(--emc-body);
+}
+.emc-note,
+.emc-updated {
+  margin: 20px 0 0;
+  font-size: 14px;
+  color: var(--emc-muted);
+}
+.emc-cover__grid {
+  display: grid;
+  gap: 36px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.emc-benefits {
+  margin-top: 28px;
+  --rail-accent: var(--emc-signal);
+  /* rail-kit defaults --rail-muted to white-on-dark; on this cream it measured invisible (white 65%). */
+  --rail-muted: var(--emc-muted);
+  --rail-benefits-body-color: var(--emc-body);
+}
+.emc-reel {
+  margin: 0;
+  max-width: 340px;
+}
+.emc-reel__video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 10px;
+  background: var(--emc-ink);
+  object-fit: cover;
+}
+
+/* Price: the figure is the largest thing, the words sit under it. */
+.emc-price__grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.emc-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+.emc-figure__amount {
+  font-family: var(--emc-price-face);
+  font-size: clamp(88px, 3rem + 7vw, 168px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--emc-ink);
+  padding-top: 0.06em;
+  font-variant-numeric: tabular-nums;
+}
+.emc-figure__unit {
+  margin-top: 8px;
+  font-size: 17px;
+  color: var(--emc-muted);
+}
+.emc-faq__list {
+  margin-top: 24px;
+  --rail-muted: var(--emc-muted);
+}
+.emc-related {
+  padding: 48px 0 64px;
+}
+
+/* Teaser band on the AI commercial service pages. */
+.emc-teaser {
+  background: var(--emc-paper-2);
+  border-top: 1px solid var(--emc-line);
+  border-bottom: 1px solid var(--emc-line);
+  padding: 32px 0;
+}
+.emc-teaser__inner {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .emc-hero {
+    padding: 28px 0 72px;
+  }
+  .emc-hero__grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 48px;
+  }
+  .emc-hero__text {
+    order: -1;
+  }
+  .emc-cover,
+  .emc-price,
+  .emc-faq {
+    padding: 88px 0;
+  }
+  .emc-cover__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+    gap: 64px;
+    align-items: start;
+  }
+  .emc-price__grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .emc-teaser__inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emc-button,
+  .emc-link,
+  .emc-loop__sound {
+    transition: none;
+  }
+  .emc-button:active {
+    transform: none;
+  }
+}

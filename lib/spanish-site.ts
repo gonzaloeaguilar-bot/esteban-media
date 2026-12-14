@@ -10446,6 +10446,12 @@ const SAME_NIGHT_ES = "/es/contenido-instantaneo-para-eventos";
 languageAlternatesRaw[SAME_NIGHT_EN] = { "en-US": SAME_NIGHT_EN, "es-US": SAME_NIGHT_ES, "x-default": SAME_NIGHT_EN };
 languageAlternatesRaw[SAME_NIGHT_ES] = { "en-US": SAME_NIGHT_EN, "es-US": SAME_NIGHT_ES, "x-default": SAME_NIGHT_EN };
 
+// AI content course waitlist pair (2026-12-13, owner-requested offer).
+const COURSE_EN = "/ai-content-course";
+const COURSE_ES = "/es/curso-de-contenido-con-ia";
+languageAlternatesRaw[COURSE_EN] = { "en-US": COURSE_EN, "es-US": COURSE_ES, "x-default": COURSE_EN };
+languageAlternatesRaw[COURSE_ES] = { "en-US": COURSE_EN, "es-US": COURSE_ES, "x-default": COURSE_EN };
+
 const SOCIAL_EN = "/services/social-media-management-fort-lauderdale-miami";
 const SOCIAL_ES = "/es/manejo-de-redes-sociales-fort-lauderdale-miami";
 languageAlternatesRaw[SOCIAL_EN] = { "en-US": SOCIAL_EN, "es-US": SOCIAL_ES, "x-default": SOCIAL_EN };

@@ -186,6 +186,10 @@ export const sitemapRoutes = [
   // lib/same-night-event-content.ts and config/indexable-inventory-freeze.json.
   { path: "/services/same-night-event-content", priority: 0.85 },
   { path: "/es/contenido-instantaneo-para-eventos", priority: 0.8 },
+  // Owner-requested AI content course waitlist pair (Esteban's voice note
+  // 2026-12-13): demand note in lib/ai-content-course.ts and the freeze config.
+  { path: "/ai-content-course", priority: 0.7 },
+  { path: "/es/curso-de-contenido-con-ia", priority: 0.7 },
   { path: "/services/monthly-video-partner-south-florida", priority: 0.85 },
   { path: "/services/social-media-management-fort-lauderdale-miami", priority: 0.85 },
   // Tool-answer pages (2026-12-07): four free tools, EN + ES.

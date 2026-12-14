@@ -37,6 +37,8 @@ import {
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers, NicheCostAnswer, hasNicheCost } from "@/components/niche-answers";
+import { CourseTeaser } from "@/components/ai-content-course-page";
+import { COURSE_TEASER } from "@/lib/ai-content-course";
 import { SeasonalAnswer } from "@/components/seasonal-answer";
 import { nicheEntry, withNicheService } from "@/lib/niche-answers";
 import { DefinitionAnswer } from "@/components/definition-answer";
@@ -2026,6 +2028,8 @@ export function SpanishNichePage({
           linkLabel="Ver el servicio"
         />
       ) : null}
+      {/* Waitlist teaser for the owner-requested AI content course (2026-12-13). */}
+      {page.slug === "reels-comerciales-con-ia-miami" ? <CourseTeaser locale="es" teaser={COURSE_TEASER.es} /> : null}
       <SeasonalAnswer path={`/es/${page.slug}`} />
       <NicheAnswers path={`/es/${page.slug}`} fact={page.description} omitCost={liftNicheCost} />
       <PriorityLinks path={`/es/${page.slug}`} locale="es" />

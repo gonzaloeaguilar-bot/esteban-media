@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 599,
-  "approvedSitemapUrlSetSha256": "57161878d36e68636aaca1ec2bd33b3e74474885ddd8c231db5bc5cc213385c6",
+  "approvedSitemapUrlCount": 601,
+  "approvedSitemapUrlSetSha256": "3ab5a2103970e2027860eba6a6d5a75efee9d837d49ad539ff8fec423d2062fb",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1178,6 +1178,19 @@
       "demandEvidence": "New owner-requested offer, not a GSC query. Competitor catalog 2026-12-13 (vault esteban-50-gaps-2026-12-13): no South Florida competitor publishes a priced same-night Reel package for celebrations or local events; Candid Studios lists an unpriced same-day event hype reel (UNVERIFIED snippet, site returned 429), Beverly Boy lists same-day social clips only as a scoped trade-show add-on, Fame shares clips mid-event for trade shows. Prices unconfirmed: pages show price on request (INSTANT_EVENT_CONTENT.pricesConfirmed=false). The 7 markets are anchored sections on these two URLs, not subpages.",
       "followUpDate": "2027-01-13",
       "followUp": "GSC query+page and URL Inspection for both URLs; count WhatsApp cta_click from same_night_* data-cta. Once the owner confirms prices, flip pricesConfirmed and re-check snippets.",
+      "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-13",
+      "url": [
+        "/ai-content-course",
+        "/es/curso-de-contenido-con-ia"
+      ],
+      "orderedBy": "Operator (in-session 2026-12-13, relaying Esteban's WhatsApp voice note: a ~$10 online course on making AI content for your own brand, promoted on his social channels for ~15 days)",
+      "kind": "new waitlist pair (owner-requested AI content course; the course does not exist yet)",
+      "demandEvidence": "New owner-requested offer, not a GSC query: the 90-day GSC query+page export of 2026-12-13 has 0 rows with course/curso/prompt intent. Traffic comes from ~15 days of promotion on Esteban's own social channels; these pages receive it and collect notify-me intent (data-cta ai_course_*). No checkout, no Offer schema, price shown only as the launch price (COURSE_AI_CONTENT.status = waitlist).",
+      "followUpDate": "2027-01-13",
+      "followUp": "Count WhatsApp/email cta_click from ai_course_* data-cta and the ai_commercial_course_teaser link; GSC query+page for both URLs. When the course goes on sale, flip COURSE_AI_CONTENT.status and revisit schema (Offer) and copy; if the course is dropped, noindex/301 both URLs.",
       "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
     }
   ],
