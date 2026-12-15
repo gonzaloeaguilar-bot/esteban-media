@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 607,
-  "approvedSitemapUrlSetSha256": "0c687567ba8ae29dbcf1d1866344e5994a9e9e8e5cd3aba2edb8cfdd7972fdd3",
+  "approvedSitemapUrlCount": 609,
+  "approvedSitemapUrlSetSha256": "e0562095611afbe22b0690eb8047e184bd26c480c6f743b8df7a936aeb61446b",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1220,6 +1220,19 @@
       "followUpDate": "2027-01-15",
       "followUp": "GSC query+page and URL Inspection for all four URLs; ask 'why are my reels blurry on instagram' and 'music for business account reels' in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
       "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-15",
+      "url": [
+        "/guides/questions-to-ask-a-videographer-before-hiring",
+        "/es/guias/preguntas-para-hacerle-a-un-videografo"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-15: extensive pain-point research across production, content, influencers and businesses that hire video; coordinator relayed his standing rule to make reversible calls from the data; stacked draft PR, no merge without his yes)",
+      "kind": "new buyer guide pair (pre-hire checklist with no owner page)",
+      "demandEvidence": "Buyer-side catalog 2026-12-15 (/mnt/project-files/esteban-media/creator-pain-points/raw-compradores-2026-12-15.md): the most frequent complaints about videographers are late or missing delivery (WeddingWire, ABC15, NBC 7 San Diego), silence after payment, extra fees and raw-footage ownership. Google autocomplete 2026-12-15: 'questions to ask a videographer' is a suggestion of its own. Existing guides covered what to send for a quote and how to choose an editor, not what to ask before paying.",
+      "followUpDate": "2027-01-15",
+      "followUp": "GSC query+page and URL Inspection for both URLs; ask 'what questions should I ask a videographer before hiring' in Google AI Mode, ChatGPT and Perplexity and note whether the page is cited.",
+      "note": "Two URLs (1 bilingual pair), stacked on the 2026-12-15 pain-point pairs; within the default 4-URL allowance per change."
     }
   ],
   "pruneExecuted20261126": {

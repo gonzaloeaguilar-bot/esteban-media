@@ -35,12 +35,18 @@
 //         Shorts audio library avoids claims.
 //   - No view, reach or result is promised. Menu names change; the guides say so.
 //
+// Buyer checklist (third pair, 2026-12-15): built on the buyer-side catalog
+// (raw-compradores-2026-12-15.md: late or missing delivery, silence after
+// payment, extra fees, raw footage) and autocomplete "questions to ask a
+// videographer". Esteban's own rules appear only through priceRulesText().
+//
 // PENDING ESTEBAN: which music library he licenses for client edits. Until he
 // confirms, ESTEBAN_MUSIC_LIBRARY stays null and no page says what his edits
 // include for music.
 
 import type { GuidePair } from "@/lib/guides";
 import { F } from "@/lib/creator-lane-pages";
+import { priceRulesText } from "@/lib/pricing";
 
 /** Set to the library's name (e.g. "Epidemic Sound") once Esteban confirms it. */
 export const ESTEBAN_MUSIC_LIBRARY: string | null = null;
@@ -64,6 +70,7 @@ const YT_SHORTS_MUSIC = "https://support.google.com/youtube/answer/13486873";
 export const GUIDE_PAIN_POINT_IDS = [
   "reels-blurry-after-upload-guide",
   "business-reels-music-guide",
+  "questions-to-ask-videographer-guide",
 ] as const;
 
 const proofShorts = {
@@ -296,6 +303,103 @@ export const guidePainPointPairs: readonly GuidePair[] = [
         { question: "¿Qué música puede usar un negocio en Reels de Instagram?", answer: "Canciones de la Sound Collection de Meta, o música con una licencia escrita que cubra publicaciones en redes y, si hace falta, anuncios pagados." },
         { question: "¿Qué música puede usar un negocio en TikTok?", answer: "TikTok dice que los negocios deben usar su Commercial Music Library, una biblioteca con derechos ya resueltos, para la actividad comercial." },
         { question: "¿Dónde consigo música para Reels sin copyright?", answer: "En las bibliotecas de cada plataforma para negocios, la Sound Collection de Meta y la Commercial Music Library de TikTok, o en un servicio de música con licencia comercial escrita." },
+      ],
+    },
+  },
+
+  // ---------------------------------------------------------------- 3
+  {
+    id: "questions-to-ask-videographer-guide",
+    en: {
+      slug: "questions-to-ask-a-videographer-before-hiring",
+      metadataTitle: "Questions to Ask a Videographer",
+      title: "What questions should you ask a videographer or video editor before you pay?",
+      description:
+        "Late delivery, silence after payment, surprise fees and lost raw footage are the most common complaints about videographers. The questions that prevent each one.",
+      eyebrow: "Buyer guide / Hiring",
+      answer: `Ask five things in writing before you pay: the delivery date and what happens if it slips, how and how often you will get updates, everything the price includes and every extra fee, how many rounds of changes are included, and who keeps the raw footage and for how long. Those questions cover the complaints buyers post most often about videographers and editors.`,
+      proof: proofReel,
+      sections: [
+        {
+          heading: "What should you ask about the delivery date and updates?",
+          paragraphs: [
+            "Late or missing video is the complaint that shows up most in wedding forums, consumer news segments and review sites. Couples on WeddingWire describe waiting six or seven months for a highlight video their contract promised in one or two, and a quinceañera family told NBC 7 San Diego in February 2026 that months passed with no photos or video after they paid. In nearly every story the buyer had paid in full before seeing anything.",
+            "So ask for the delivery date in the contract, not in a message, and ask what happens if it slips: a discount, a partial refund or a firm second date. Ask how you will get updates and how fast messages are answered. For an event, ask whether a short preview comes first, so you see the footage exists within days instead of months.",
+          ],
+        },
+        {
+          heading: "Which costs should be in the price, and which extra fees come up most?",
+          paragraphs: [
+            "Buyers on review sites most often report charges for extra time on site, travel, rush delivery, a second round of changes, the project files and music. One reviewer on Trustpilot in December 2024 said the company asked for more money for the project files, which the buyer expected to be included; the company said they were outside the agreed scope. Both sides can be telling the truth when nobody wrote the scope down.",
+            "Ask for a quote that lists what is included and a price for each add-on before you book: overtime per hour, travel beyond a set distance, rush delivery, extra rounds of changes, raw files and licensed music. Ask whether the quote is a final price or a starting point, and what would make it change. A clear list protects both sides and makes two quotes easy to compare.",
+          ],
+        },
+        {
+          heading: "Who owns the raw footage and the finished video?",
+          paragraphs: [
+            "Many buyers assume that paying for a shoot means owning everything that was filmed. Often the contract says otherwise: the videographer keeps the raw footage and gives you a license to use the finished video. Wedding forums and photography news carry stories of couples who asked for raw files too late, after the folder had been deleted or the archive period had ended.",
+            "Ask three questions in writing. Will you receive the raw footage, and is it included or an add-on? How long does the videographer keep a copy after delivery? Where can you use the finished video: social media only, paid ads, your website, television? For a business, also ask that the accounts and music licenses used for your videos be in your name, so you keep them if you change providers later.",
+          ],
+        },
+        {
+          heading: "Which warning signs mean you should keep looking?",
+          paragraphs: [
+            "Be careful when a portfolio shows only highlight clips and the videographer cannot send one full recent project like yours, when there is no written contract, or when you must pay everything up front for an event months away. Slow, vague answers before you book usually get slower after you pay. So does a quote that says \"unlimited revisions\" without a delivery date.",
+            `A good provider answers these questions before you ask them. Esteban Moreno Media publishes its starting prices, delivery times and the cost of an extra round of changes, and every project gets a written quote; see the [calculator](/calculator), the [guide on what to send before asking for a quote](/guides/what-to-send-a-videographer-before-asking-for-a-quote) and [how to choose a video editor in Miami](/guides/how-to-choose-a-video-editor-in-miami), or ask through [contact](/contact).`,
+          ],
+        },
+      ],
+      faqs: [
+        { question: "What questions should I ask a videographer before hiring?", answer: "Ask for the delivery date in writing and what happens if it slips, how you will get updates, what the price includes and every extra fee, how many rounds of changes are included, and who keeps the raw footage." },
+        { question: "Do I own the raw footage from a videographer?", answer: "Only if the contract says so. Many videographers keep the raw footage and license the finished video to you, so ask in writing whether raw files are included and how long a copy is kept." },
+        { question: "How long should a videographer take to deliver?", answer: "It depends on the project, so the date belongs in the contract. Ask for it before paying, and for events ask whether a short preview comes first." },
+        { question: "What are Esteban Moreno Media's delivery and change rules?", answer: `${priceRulesText("en")}` },
+      ],
+    },
+    es: {
+      slug: "preguntas-para-hacerle-a-un-videografo",
+      metadataTitle: "Qué preguntarle a un videógrafo",
+      title: "¿Qué preguntas le haces a un videógrafo o editor antes de pagar?",
+      description:
+        "Entregas tarde, silencio después del pago, cargos sorpresa y material crudo perdido son las quejas más comunes sobre videógrafos. Las preguntas que evitan cada una.",
+      eyebrow: "Guía para contratar / Videógrafos",
+      answer: `Pregunta cinco cosas por escrito antes de pagar: la fecha de entrega y qué pasa si se atrasa, cómo y cada cuánto vas a recibir noticias, todo lo que incluye el precio y cada cargo extra, cuántas rondas de cambios incluye, y quién se queda con el material crudo y por cuánto tiempo. Esas preguntas cubren las quejas que más publican los clientes sobre videógrafos y editores.`,
+      proof: proofReelEs,
+      sections: [
+        {
+          heading: "¿Qué preguntas sobre la fecha de entrega y las noticias del avance?",
+          paragraphs: [
+            "El video que llega tarde o nunca llega es la queja que más aparece en foros de bodas, notas de noticias para consumidores y sitios de reseñas. Parejas en WeddingWire cuentan que esperaron seis o siete meses por un video que el contrato prometía en uno o dos, y una familia de quinceañera le dijo a NBC 7 San Diego en febrero de 2026 que pasaron meses sin fotos ni video después de pagar. En casi todas las historias el cliente había pagado todo antes de ver algo.",
+            "Por eso pide la fecha de entrega en el contrato, no en un mensaje, y pregunta qué pasa si se atrasa: un descuento, una devolución parcial o una segunda fecha firme. Pregunta cómo vas a recibir noticias y qué tan rápido responden. Para un evento, pregunta si primero llega un adelanto corto, para ver en días que el material existe.",
+          ],
+        },
+        {
+          heading: "¿Qué debe incluir el precio y qué cargos extra aparecen más?",
+          paragraphs: [
+            "En los sitios de reseñas, los clientes reportan sobre todo cobros por tiempo extra en el lugar, traslado, entrega urgente, una segunda ronda de cambios, los archivos del proyecto y la música. Un cliente escribió en Trustpilot en diciembre de 2024 que la empresa pidió más dinero por los archivos del proyecto, que él esperaba incluidos; la empresa respondió que estaban fuera del alcance acordado. Los dos pueden tener razón cuando nadie escribió el alcance.",
+            "Pide una cotización que diga qué incluye y el precio de cada extra antes de reservar: hora adicional, traslado más allá de cierta distancia, entrega urgente, rondas de cambios extra, material crudo y música con licencia. Pregunta si la cotización es un precio final o un punto de partida, y qué la haría cambiar. Una lista clara protege a las dos partes y hace fácil comparar dos cotizaciones.",
+          ],
+        },
+        {
+          heading: "¿Quién es dueño del material crudo y del video terminado?",
+          paragraphs: [
+            "Muchos clientes creen que pagar una grabación significa ser dueños de todo lo grabado. Muchas veces el contrato dice otra cosa: el videógrafo conserva el material crudo y te da una licencia para usar el video terminado. Los foros de bodas y las noticias de fotografía tienen historias de parejas que pidieron los archivos crudos tarde, cuando la carpeta ya se había borrado o el tiempo de archivo había terminado.",
+            "Haz tres preguntas por escrito. ¿Vas a recibir el material crudo, y viene incluido o es un extra? ¿Cuánto tiempo guarda una copia el videógrafo después de entregar? ¿Dónde puedes usar el video terminado: solo redes, anuncios pagados, tu página web, televisión? Si eres un negocio, pide también que las cuentas y las licencias de música de tus videos estén a tu nombre, para conservarlas si cambias de proveedor.",
+          ],
+        },
+        {
+          heading: "¿Qué señales de alerta indican que conviene seguir buscando?",
+          paragraphs: [
+            "Ten cuidado cuando el portafolio solo muestra clips de momentos destacados y el videógrafo no puede enviarte un proyecto completo y reciente parecido al tuyo, cuando no hay contrato escrito, o cuando debes pagar todo por adelantado para un evento que es en meses. Las respuestas lentas y vagas antes de reservar casi siempre empeoran después de pagar. Lo mismo pasa con una cotización que promete \"cambios ilimitados\" sin fecha de entrega.",
+            `Un buen proveedor responde estas preguntas antes de que las hagas. Esteban Moreno Media publica sus precios de partida, sus plazos de entrega y el costo de una ronda de cambios extra, y cada proyecto recibe una cotización escrita; mira la [calculadora](/es/calculadora), la [guía de qué enviar antes de pedir una cotización](/es/guias/que-enviar-a-un-videografo-antes-de-pedir-cotizacion) y [cómo elegir un editor de video en Miami](/es/guias/como-elegir-un-editor-de-video-en-miami), o escribe a [contacto](/es/contacto).`,
+          ],
+        },
+      ],
+      faqs: [
+        { question: "¿Qué preguntas le hago a un videógrafo antes de contratarlo?", answer: "Pide la fecha de entrega por escrito y qué pasa si se atrasa, cómo vas a recibir noticias, qué incluye el precio y cada cargo extra, cuántas rondas de cambios incluye y quién se queda con el material crudo." },
+        { question: "¿Soy dueño del material crudo que graba un videógrafo?", answer: "Solo si el contrato lo dice. Muchos videógrafos conservan el material crudo y te dan una licencia del video terminado, así que pregunta por escrito si los archivos crudos vienen incluidos y cuánto tiempo guardan una copia." },
+        { question: "¿Cuánto debe tardar un videógrafo en entregar?", answer: "Depende del proyecto, por eso la fecha va en el contrato. Pídela antes de pagar y, para eventos, pregunta si primero llega un adelanto corto." },
+        { question: "¿Cuáles son los plazos y reglas de cambios de Esteban Moreno Media?", answer: `${priceRulesText("es")}` },
       ],
     },
   },

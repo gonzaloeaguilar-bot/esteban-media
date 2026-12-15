@@ -88,6 +88,9 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/guias/por-que-mis-reels-se-ven-borrosos",
   "https://estebanmorenomedia.com/guides/music-for-instagram-reels-business-account",
   "https://estebanmorenomedia.com/es/guias/musica-para-reels-cuenta-de-empresa",
+  // 2026-12-15: buyer checklist guide pair (questions to ask a videographer). Follow-up 2027-01-15.
+  "https://estebanmorenomedia.com/guides/questions-to-ask-a-videographer-before-hiring",
+  "https://estebanmorenomedia.com/es/guias/preguntas-para-hacerle-a-un-videografo",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.
