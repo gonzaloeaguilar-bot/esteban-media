@@ -1,10 +1,14 @@
 import { isEventDeliveryPreference, isFoundVia, type LeadPayload } from "@/lib/lead-responder";
 import { formatFirstTouch, sanitizeFirstTouch } from "@/lib/first-touch";
 
-/** Slugs the production found_via CHECK constraint already allows (20261109_lead_outcomes.sql). */
+/**
+ * Slugs the found_via CHECK allows once 20261215_found_via_linkedin_directory.sql
+ * is applied. Before that, linkedin/directory hit the old CHECK and insertLead
+ * retries once with "other", so the lead is never lost.
+ */
 const DB_FOUND_VIA = new Set([
   "chatgpt", "muse", "grok", "gemini", "perplexity", "claude", "other_ai",
-  "google_search", "google_maps", "instagram", "tiktok", "referral", "other",
+  "google_search", "google_maps", "instagram", "linkedin", "tiktok", "directory", "referral", "other",
 ]);
 
 /**
@@ -60,8 +64,8 @@ export function buildLeadRow(
   // migration turn a valid public inquiry into a failed insert. Operators turn
   // this on only after migrations/20261109_lead_outcomes.sql is applied.
   if (meta.outcomeSchemaV1) {
-    // linkedin/directory are newer than the column's CHECK constraint; they are
-    // stored as "other" here and keep their exact slug in the notes tag.
+    // The exact slug also stays in the notes tag (sourceTag), so nothing is
+    // lost even when the database falls back to "other".
     row.found_via = isFoundVia(payload.foundVia)
       ? (DB_FOUND_VIA.has(payload.foundVia) ? payload.foundVia : "other")
       : null;
@@ -101,6 +105,16 @@ export async function insertLead(
       signal: AbortSignal.timeout(8000),
     });
     if (!response.ok) {
+      // A database whose found_via CHECK is older than the form's choices
+      // rejects linkedin/directory. Keep the lead: retry once as "other".
+      if (
+        response.status === 400 &&
+        typeof row.found_via === "string" &&
+        row.found_via !== "other" &&
+        /found_via_check/.test(await response.text().catch(() => ""))
+      ) {
+        return insertLead({ ...row, found_via: "other" }, opts);
+      }
       return { ok: false, reason: "http_error", status: response.status };
     }
 

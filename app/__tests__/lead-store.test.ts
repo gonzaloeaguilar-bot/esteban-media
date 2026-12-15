@@ -98,9 +98,30 @@ describe("buildLeadRow", () => {
       event_delivery_preference: "both",
     });
   });
+
+  it("keeps linkedin and directory as their own source once the flag is on", () => {
+    expect(buildLeadRow({ ...payload, foundVia: "linkedin" }, { ...meta, outcomeSchemaV1: true })).toMatchObject({ found_via: "linkedin" });
+    expect(buildLeadRow({ ...payload, foundVia: "directory" }, { ...meta, outcomeSchemaV1: true })).toMatchObject({ found_via: "directory" });
+  });
 });
 
 describe("insertLead", () => {
+  it("retries once as \"other\" when an older found_via CHECK rejects the source, so the lead is kept", async () => {
+    const fetchImpl = vi.fn<typeof fetch>()
+      .mockResolvedValueOnce(new Response('{"code":"23514","message":"violates check constraint \\"esteban_leads_found_via_check\\""}', { status: 400 }))
+      .mockResolvedValueOnce(Response.json([{ id: "row-id" }], { status: 201 }));
+    const row = { email: "client@example.com", found_via: "directory" };
+    expect(await insertLead(row, { env, fetchImpl })).toEqual({ ok: true, id: "row-id" });
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(JSON.parse(String(fetchImpl.mock.calls[1][1]?.body))).toEqual({ email: "client@example.com", found_via: "other" });
+  });
+
+  it("does not retry other 400 errors", async () => {
+    const fetchImpl = vi.fn<typeof fetch>().mockResolvedValue(new Response('{"message":"bad email"}', { status: 400 }));
+    expect(await insertLead({ found_via: "linkedin" }, { env, fetchImpl })).toEqual({ ok: false, reason: "http_error", status: 400 });
+    expect(fetchImpl).toHaveBeenCalledTimes(1);
+  });
+
   it.each([{}, { SUPABASE_URL: env.SUPABASE_URL }, { SUPABASE_SERVICE_KEY: env.SUPABASE_SERVICE_KEY },
     { ...env, SUPABASE_SERVICE_KEY: " " }])("skips the network when configuration is missing: %j", async (config) => {
     const fetchImpl = vi.fn<typeof fetch>();
