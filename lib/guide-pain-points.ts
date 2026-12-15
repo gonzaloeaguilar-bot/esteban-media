@@ -40,23 +40,25 @@
 // payment, extra fees, raw footage) and autocomplete "questions to ask a
 // videographer". Esteban's own rules appear only through priceRulesText().
 //
-// PENDING ESTEBAN: which music library he licenses for client edits. Until he
-// confirms, ESTEBAN_MUSIC_LIBRARY stays null and no page says what his edits
-// include for music.
+// Music sources (confirmed 2026-12-15): Esteban uses CapCut's music library, the
+// music Instagram and TikTok offer inside their apps, and music made with AI
+// tools. The pages say only that, plus that business accounts get tracks the
+// library marks for business or commercial use. No license is claimed beyond
+// what those libraries offer.
 
 import type { GuidePair } from "@/lib/guides";
 import { F } from "@/lib/creator-lane-pages";
 import { priceRulesText } from "@/lib/pricing";
 
-/** Set to the library's name (e.g. "Epidemic Sound") once Esteban confirms it. */
-export const ESTEBAN_MUSIC_LIBRARY: string | null = null;
+/** Where Esteban's edits take their music from, as confirmed on 2026-12-15. */
+export const ESTEBAN_MUSIC_SOURCES = {
+  en: "For music, Esteban picks from CapCut's library, the music Instagram and TikTok offer inside their apps, and music made with AI tools; for a business account he uses tracks the library marks for business or commercial use.",
+  es: "Para la música, Esteban elige de la biblioteca de CapCut, de la música que Instagram y TikTok ofrecen dentro de sus apps y de música hecha con herramientas de IA; para una cuenta de empresa usa pistas que la biblioteca marca para uso de empresa o comercial.",
+} as const;
 
-/** Empty until Esteban names his library; then one clause in each language. */
+/** One sentence in each language on where the music in Esteban's edits comes from. */
 function musicLine(locale: "en" | "es"): string {
-  if (!ESTEBAN_MUSIC_LIBRARY) return "";
-  return locale === "es"
-    ? `, con música con licencia de ${ESTEBAN_MUSIC_LIBRARY}`
-    : `, with music licensed from ${ESTEBAN_MUSIC_LIBRARY}`;
+  return ESTEBAN_MUSIC_SOURCES[locale];
 }
 
 const IG_EDITS = "https://creators.instagram.com/blog/best-camera-settings-instagram-reels";
@@ -248,7 +250,7 @@ export const guidePainPointPairs: readonly GuidePair[] = [
           heading: "What should you ask an editor about music?",
           paragraphs: [
             `Ask where the music comes from and whether its license covers your use: organic posts only, paid ads, or your website. Ask for the license or the library name in writing with the files, and ask what happens if a platform mutes or claims the video later. A good editor answers these before the edit starts, not after a post is muted.`,
-            `Tell the editor which account type you post from and whether the video will run as an ad, because that decides which library fits. Esteban Moreno Media edits short videos from ${F.from} and adds bilingual subtitles for ${F.sub} per short video${musicLine("en")}; see the [calculator](/calculator) or [contact](/contact) to ask before you book.`,
+            `Tell the editor which account type you post from and whether the video will run as an ad, because that decides which library fits. Esteban Moreno Media edits short videos from ${F.from} and adds bilingual subtitles for ${F.sub} per short video; see the [calculator](/calculator) or [contact](/contact) to ask before you book. ${musicLine("en")}`,
           ],
         },
       ],
@@ -294,7 +296,7 @@ export const guidePainPointPairs: readonly GuidePair[] = [
           heading: "¿Qué le preguntas a un editor sobre la música?",
           paragraphs: [
             `Pregunta de dónde sale la música y si su licencia cubre tu uso: solo publicaciones, anuncios pagados o tu página web. Pide por escrito la licencia o el nombre de la biblioteca junto con los archivos, y pregunta qué pasa si una plataforma silencia o reclama el video después. Un buen editor responde esto antes de empezar, no después de que silencian una publicación.`,
-            `Dile al editor desde qué tipo de cuenta publicas y si el video va a correr como anuncio, porque eso decide qué biblioteca sirve. Esteban Moreno Media edita videos cortos desde ${F.from} y los subtítulos bilingües de un video corto cuestan ${F.sub}${musicLine("es")}; mira la [calculadora](/es/calculadora) o escribe a [contacto](/es/contacto) antes de reservar.`,
+            `Dile al editor desde qué tipo de cuenta publicas y si el video va a correr como anuncio, porque eso decide qué biblioteca sirve. Esteban Moreno Media edita videos cortos desde ${F.from} y los subtítulos bilingües de un video corto cuestan ${F.sub}; mira la [calculadora](/es/calculadora) o escribe a [contacto](/es/contacto) antes de reservar. ${musicLine("es")}`,
           ],
         },
       ],
