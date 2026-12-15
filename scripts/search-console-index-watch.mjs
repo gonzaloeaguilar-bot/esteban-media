@@ -91,6 +91,11 @@ export const WATCH_URLS = [
   // 2026-12-15: buyer checklist guide pair (questions to ask a videographer). Follow-up 2027-01-15.
   "https://estebanmorenomedia.com/guides/questions-to-ask-a-videographer-before-hiring",
   "https://estebanmorenomedia.com/es/guias/preguntas-para-hacerle-a-un-videografo",
+  // 2026-12-15: niche creator guide pairs (stream clips Twitch/Kick, recruiting highlight video). Follow-up 2027-01-15.
+  "https://estebanmorenomedia.com/guides/how-to-make-clips-from-twitch-and-kick-streams",
+  "https://estebanmorenomedia.com/es/guias/como-sacar-clips-de-streams-de-twitch-y-kick",
+  "https://estebanmorenomedia.com/guides/how-to-make-a-recruiting-highlight-video",
+  "https://estebanmorenomedia.com/es/guias/como-hacer-un-video-de-highlights-para-becas-deportivas",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.

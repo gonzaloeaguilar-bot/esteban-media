@@ -531,6 +531,10 @@
   "date": "2026-12-07",
   "hash": "c25191593d42d5a5"
  },
+ "/es/guias/como-hacer-un-video-de-highlights-para-becas-deportivas": {
+  "date": "2026-12-15",
+  "hash": "2fde76cc2872ff17"
+ },
  "/es/guias/como-hacer-un-video-para-una-beca": {
   "date": "2026-12-07",
   "hash": "f2d9a0dc046351c7"
@@ -554,6 +558,10 @@
  "/es/guias/como-reutilizar-video-largo-en-reels": {
   "date": "2026-10-07",
   "hash": "8e3af5c622c01021"
+ },
+ "/es/guias/como-sacar-clips-de-streams-de-twitch-y-kick": {
+  "date": "2026-12-15",
+  "hash": "e0cf85b328bff451"
  },
  "/es/guias/como-sacar-clips-de-un-video-largo": {
   "date": "2026-12-07",
@@ -889,7 +897,7 @@
  },
  "/es/portafolio/gains-from-geebs-shorts": {
   "date": "2026-12-15",
-  "hash": "2d89f5d3873470a8"
+  "hash": "94254c3ef5a7f291"
  },
  "/es/portafolio/great-reviewer-iphone-18": {
   "date": "2026-12-14",
@@ -1439,9 +1447,17 @@
   "date": "2026-10-07",
   "hash": "3357d44053700f67"
  },
+ "/guides/how-to-make-a-recruiting-highlight-video": {
+  "date": "2026-12-15",
+  "hash": "225df127b3827a27"
+ },
  "/guides/how-to-make-a-video-for-a-scholarship-application": {
   "date": "2026-12-07",
   "hash": "fb154f30ad785b40"
+ },
+ "/guides/how-to-make-clips-from-twitch-and-kick-streams": {
+  "date": "2026-12-15",
+  "hash": "9f54f73e64465789"
  },
  "/guides/how-to-mix-audio-for-social-video": {
   "date": "2026-10-07",
@@ -1677,7 +1693,7 @@
  },
  "/portfolio/gains-from-geebs-shorts": {
   "date": "2026-12-15",
-  "hash": "2c8aeb1a8cdf081b"
+  "hash": "8fc446b23098f5b4"
  },
  "/portfolio/great-reviewer-iphone-18": {
   "date": "2026-12-14",
