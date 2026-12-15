@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 629,
-  "approvedSitemapUrlSetSha256": "e1b974ef9017815b568630acf161581e5c7159387479304888577077409c607d",
+  "approvedSitemapUrlCount": 631,
+  "approvedSitemapUrlSetSha256": "30bf785738c10441fa4e07ef2f4f61946a9e7e9b1325c5b6424e6156be854b36",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1308,6 +1308,19 @@
       "followUpDate": "2027-01-15",
       "followUp": "GSC query+page and URL Inspection for all four URLs; ask how to edit a Spanish video podcast and whether a Latino creator should post in Spanish or English in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
       "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-15",
+      "url": [
+        "/guides/clip-channel-for-spanish-speaking-streamers",
+        "/es/guias/canal-de-clips-para-streamers-en-espanol"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-15 22:16 UTC: focus mostly on Latino streamers and influencers, Latino podcasts and Latino creators living in Miami; coordinator relayed his standing rule to merge PRs and make reversible calls from the data)",
+      "kind": "new Latino streamer guide pair (the Twitch/Kick clip guide covers the cut; no page on running a clip channel or clippers)",
+      "demandEvidence": "Research 2026-12-15: win.gg 2025 (Kick passed Twitch among Spanish-speaking viewers over 30 days), Infobae 2026 (Kick top three among Hispanic streamers, May 2026), Xataka 2024 (revenue split drives the move), cut.pro 2026 and ssemble 2026 (vendors: many big LatAm Kick streamers have no clip channel; clipping campaigns pay by views), LevelUp 2020 (music copyright warnings on clips), arXiv 2026 (Spanish auto-caption errors).",
+      "followUpDate": "2027-01-15",
+      "followUp": "GSC query+page and URL Inspection for both URLs; ask how Spanish-speaking streamers run a clip channel in Google AI Mode, ChatGPT and Perplexity and note whether the page is cited.",
+      "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
     }
   ],
   "pruneExecuted20261126": {

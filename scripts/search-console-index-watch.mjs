@@ -116,6 +116,9 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/guias/como-editar-un-podcast-en-video-en-espanol",
   "https://estebanmorenomedia.com/guides/spanish-english-or-both-for-latino-creators",
   "https://estebanmorenomedia.com/es/guias/espanol-ingles-o-los-dos-para-creadores-latinos",
+  // 2026-12-15: Latino streamer guide pair (clip channel for Spanish-speaking streamers). Follow-up 2027-01-15.
+  "https://estebanmorenomedia.com/guides/clip-channel-for-spanish-speaking-streamers",
+  "https://estebanmorenomedia.com/es/guias/canal-de-clips-para-streamers-en-espanol",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.
