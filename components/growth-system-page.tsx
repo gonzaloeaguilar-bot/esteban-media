@@ -1,3 +1,4 @@
+import { ClientReviews } from "@/components/client-reviews";
 import { PageQuestions } from "@/components/page-questions";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
@@ -110,6 +111,7 @@ export function GrowthSystemPage({
           </div>
         </Container>
       </section>
+      <ClientReviews locale={locale} />
     </main>
   );
 }
