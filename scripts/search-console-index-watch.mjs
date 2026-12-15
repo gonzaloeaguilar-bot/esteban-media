@@ -106,6 +106,11 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/guias/como-editar-videos-de-comedia-y-sketches",
   "https://estebanmorenomedia.com/guides/how-to-edit-mom-and-family-creator-videos",
   "https://estebanmorenomedia.com/es/guias/como-editar-videos-de-mamas-y-familias-creadoras",
+  // 2026-12-15: niche creator guide pairs (filming tattoos without glare, editing travel footage). Follow-up 2027-01-15.
+  "https://estebanmorenomedia.com/guides/how-to-film-tattoos-without-glare",
+  "https://estebanmorenomedia.com/es/guias/como-grabar-tatuajes-sin-brillo",
+  "https://estebanmorenomedia.com/guides/how-to-edit-travel-footage-into-videos",
+  "https://estebanmorenomedia.com/es/guias/como-editar-el-material-de-un-viaje",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.

@@ -503,6 +503,10 @@
   "date": "2026-10-07",
   "hash": "706b03332f5ab28f"
  },
+ "/es/guias/como-editar-el-material-de-un-viaje": {
+  "date": "2026-12-15",
+  "hash": "7b1a22820141fa12"
+ },
  "/es/guias/como-editar-videos-de-comedia-y-sketches": {
   "date": "2026-12-15",
   "hash": "ebd0ced06ae5527b"
@@ -534,6 +538,10 @@
  "/es/guias/como-escribir-un-brief-util-de-video": {
   "date": "2026-10-07",
   "hash": "47b044190bb14b16"
+ },
+ "/es/guias/como-grabar-tatuajes-sin-brillo": {
+  "date": "2026-12-15",
+  "hash": "f28c888f811478ad"
  },
  "/es/guias/como-grabar-una-presentacion-en-una-conferencia": {
   "date": "2026-12-07",
@@ -881,7 +889,7 @@
  },
  "/es/portafolio/bar-door-monkey": {
   "date": "2026-12-15",
-  "hash": "7ddf12b0c15f0fa9"
+  "hash": "075dd11d5ec964d9"
  },
  "/es/portafolio/caro-sells-miami": {
   "date": "2026-10-24",
@@ -913,7 +921,7 @@
  },
  "/es/portafolio/gains-from-geebs-shorts": {
   "date": "2026-12-15",
-  "hash": "abebccce2ddbd74c"
+  "hash": "838a6cac9cd02012"
  },
  "/es/portafolio/great-reviewer-iphone-18": {
   "date": "2026-12-14",
@@ -1471,6 +1479,14 @@
   "date": "2026-12-15",
   "hash": "76e3506e2689fc91"
  },
+ "/guides/how-to-edit-travel-footage-into-videos": {
+  "date": "2026-12-15",
+  "hash": "65fb614db7a1fec3"
+ },
+ "/guides/how-to-film-tattoos-without-glare": {
+  "date": "2026-12-15",
+  "hash": "bc78606825e32a6b"
+ },
  "/guides/how-to-improve-video-retention-rate": {
   "date": "2026-10-07",
   "hash": "3357d44053700f67"
@@ -1693,7 +1709,7 @@
  },
  "/portfolio/bar-door-monkey": {
   "date": "2026-12-15",
-  "hash": "28994aa63346f5e3"
+  "hash": "c05772b021525c2b"
  },
  "/portfolio/caro-sells-miami": {
   "date": "2026-11-11",
@@ -1725,7 +1741,7 @@
  },
  "/portfolio/gains-from-geebs-shorts": {
   "date": "2026-12-15",
-  "hash": "a8789e7acb15c863"
+  "hash": "c52fd564e287b774"
  },
  "/portfolio/great-reviewer-iphone-18": {
   "date": "2026-12-14",

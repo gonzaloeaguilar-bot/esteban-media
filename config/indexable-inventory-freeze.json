@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 621,
-  "approvedSitemapUrlSetSha256": "e1233f0afba0630291bddff7e82f04e17845102720fa5b1a88b634149dc595b4",
+  "approvedSitemapUrlCount": 625,
+  "approvedSitemapUrlSetSha256": "857d7f180e561f1d3656dabad494cbfb64f549d570b87e934ba8d0822828de64",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1278,6 +1278,21 @@
       "followUpDate": "2027-01-15",
       "followUp": "GSC query+page and URL Inspection for all four URLs; ask how to edit comedy sketch videos and how mom creators protect kids on camera in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
       "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance, a separate change from the beauty and barber pairs."
+    },
+    {
+      "on": "2026-12-15",
+      "url": [
+        "/guides/how-to-film-tattoos-without-glare",
+        "/es/guias/como-grabar-tatuajes-sin-brillo",
+        "/guides/how-to-edit-travel-footage-into-videos",
+        "/es/guias/como-editar-el-material-de-un-viaje"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-15: classify every type of influencer in Florida and South Florida and build pages for the gaps; coordinator relayed his standing rule to merge PRs and make reversible calls from the data, gap ranking: comedy/sketch, moms, tattoo, travel)",
+      "kind": "new niche creator guide pairs (no tattoo artist or travel creator guide)",
+      "demandEvidence": "Florida taxonomy 2026-12-15 (/mnt/project-files/esteban-media/creator-pain-points/taxonomia-influencers-florida-2026-12-15.md): tattoo artists (Favikon Fort Lauderdale #1, Modash TikTok FLL) and travel creators (Paola Ortiz in the Miami Instagram top 20) had no page. Pains: glare and redness on fresh tattoos (Lume Cube, OSAC/NIST, Kingpin), long sessions to time-lapse (Inked), consent (Fla. Stat. 540.08), Meta nudity rules; travel: hours of footage (David's Been Here 2026, Verizon 2026), editing hours (Tubefilter), filming in public (BuzzFeed).",
+      "followUpDate": "2027-01-15",
+      "followUp": "GSC query+page and URL Inspection for all four URLs; ask how to film tattoos without glare and how to edit travel footage in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
+      "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance, a separate change from the comedy and family pairs."
     }
   ],
   "pruneExecuted20261126": {
