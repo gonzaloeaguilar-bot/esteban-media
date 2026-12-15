@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 625,
-  "approvedSitemapUrlSetSha256": "857d7f180e561f1d3656dabad494cbfb64f549d570b87e934ba8d0822828de64",
+  "approvedSitemapUrlCount": 629,
+  "approvedSitemapUrlSetSha256": "e1b974ef9017815b568630acf161581e5c7159387479304888577077409c607d",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1293,6 +1293,21 @@
       "followUpDate": "2027-01-15",
       "followUp": "GSC query+page and URL Inspection for all four URLs; ask how to film tattoos without glare and how to edit travel footage in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
       "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance, a separate change from the comedy and family pairs."
+    },
+    {
+      "on": "2026-12-15",
+      "url": [
+        "/guides/how-to-edit-a-spanish-language-video-podcast",
+        "/es/guias/como-editar-un-podcast-en-video-en-espanol",
+        "/guides/spanish-english-or-both-for-latino-creators",
+        "/es/guias/espanol-ingles-o-los-dos-para-creadores-latinos"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-15 22:16 UTC: focus mostly on Latino streamers and influencers, Latino podcasts and Latino content creators living in Miami; coordinator relayed his standing rule to merge PRs and make reversible calls from the data)",
+      "kind": "new Latino creator guide pairs (podcast service pages existed, no guide for editing a Spanish video podcast; no guide for choosing Spanish, English or both)",
+      "demandEvidence": "Research 2026-12-15: SSRS 2024 (most US Latino monthly podcast listeners watch video), Radio Ink 2025 (Spanish listeners want more Spanish shows), PRODU 2026 (Pitaya on clips), YouTube 2025 (one billion monthly podcast users), Hugging Face 2026 and arXiv 2026 (caption errors on code-switching and Argentine Spanish); Glossy 2020 (Spanish-language channel left out of US data), MediaPost (Latina Influence 2022 survey), IJNet 2018 (Hispanicize Miami, 50/50 audience), Miami New Times, Tubefilter 2019.",
+      "followUpDate": "2027-01-15",
+      "followUp": "GSC query+page and URL Inspection for all four URLs; ask how to edit a Spanish video podcast and whether a Latino creator should post in Spanish or English in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
+      "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance."
     }
   ],
   "pruneExecuted20261126": {

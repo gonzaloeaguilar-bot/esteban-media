@@ -507,6 +507,10 @@
   "date": "2026-12-15",
   "hash": "7b1a22820141fa12"
  },
+ "/es/guias/como-editar-un-podcast-en-video-en-espanol": {
+  "date": "2026-12-15",
+  "hash": "d4e0d231e7e70acf"
+ },
  "/es/guias/como-editar-videos-de-comedia-y-sketches": {
   "date": "2026-12-15",
   "hash": "ebd0ced06ae5527b"
@@ -670,6 +674,10 @@
  "/es/guias/entrega-para-edicion-remota-de-video": {
   "date": "2026-10-07",
   "hash": "0bb274f16f1198aa"
+ },
+ "/es/guias/espanol-ingles-o-los-dos-para-creadores-latinos": {
+  "date": "2026-12-15",
+  "hash": "89d87c5f24376c56"
  },
  "/es/guias/estrategia-de-embudo-de-video-marketing-b2b": {
   "date": "2026-12-07",
@@ -921,7 +929,7 @@
  },
  "/es/portafolio/gains-from-geebs-shorts": {
   "date": "2026-12-15",
-  "hash": "838a6cac9cd02012"
+  "hash": "e22e35b523aad04a"
  },
  "/es/portafolio/great-reviewer-iphone-18": {
   "date": "2026-12-14",
@@ -1471,6 +1479,10 @@
   "date": "2026-10-07",
   "hash": "84e0376a18dd8ed4"
  },
+ "/guides/how-to-edit-a-spanish-language-video-podcast": {
+  "date": "2026-12-15",
+  "hash": "8cc9346ae311346b"
+ },
  "/guides/how-to-edit-comedy-sketch-videos": {
   "date": "2026-12-15",
   "hash": "f9f69ab7f07a3b03"
@@ -1615,6 +1627,10 @@
   "date": "2026-10-07",
   "hash": "8c02108b2b39ba6b"
  },
+ "/guides/spanish-english-or-both-for-latino-creators": {
+  "date": "2026-12-15",
+  "hash": "bdf4ad59bb70a85f"
+ },
  "/guides/tiktok-reach-what-tiktok-says": {
   "date": "2026-12-07",
   "hash": "65194c84a94edf45"
@@ -1741,7 +1757,7 @@
  },
  "/portfolio/gains-from-geebs-shorts": {
   "date": "2026-12-15",
-  "hash": "c52fd564e287b774"
+  "hash": "fcd092ea787719b7"
  },
  "/portfolio/great-reviewer-iphone-18": {
   "date": "2026-12-14",

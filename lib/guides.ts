@@ -56,6 +56,7 @@ import { GUIDE_PAIN_POINT_IDS, guidePainPointPairs } from "@/lib/guide-pain-poin
 import { GUIDE_NICHE_CREATOR_IDS, guideNicheCreatorPairs } from "@/lib/guide-niche-creators";
 import { GUIDE_NICHE_CREATOR_2_IDS, guideNicheCreator2Pairs } from "@/lib/guide-niche-creators-2";
 import { GUIDE_NICHE_CREATOR_3_IDS, guideNicheCreator3Pairs } from "@/lib/guide-niche-creators-3";
+import { GUIDE_LATINO_CREATOR_IDS, guideLatinoCreatorPairs } from "@/lib/guide-latino-creators";
 
 export const GUIDE_IDS = [
   "fort-lauderdale-video-editors-compared-guide",
@@ -111,6 +112,7 @@ export const GUIDE_IDS = [
   ...GUIDE_NICHE_CREATOR_IDS,
   ...GUIDE_NICHE_CREATOR_2_IDS,
   ...GUIDE_NICHE_CREATOR_3_IDS,
+  ...GUIDE_LATINO_CREATOR_IDS,
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -5546,6 +5548,7 @@ const guidePairs: readonly GuidePair[] = [
   ...guideNicheCreatorPairs,
   ...guideNicheCreator2Pairs,
   ...guideNicheCreator3Pairs,
+  ...guideLatinoCreatorPairs,
 ];
 
 export const guidesIndexCopy = {
