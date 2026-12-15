@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 603,
-  "approvedSitemapUrlSetSha256": "5e179bc3199674de3fb62324384973cbffd52e6e34e951b2f376218ce4a49973",
+  "approvedSitemapUrlCount": 607,
+  "approvedSitemapUrlSetSha256": "0c687567ba8ae29dbcf1d1866344e5994a9e9e8e5cd3aba2edb8cfdd7972fdd3",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1205,6 +1205,21 @@
       "followUpDate": "2027-01-14",
       "followUp": "GSC query+page and URL Inspection for both URLs; rerun the L3 prompt in Google AI Mode and Perplexity.",
       "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-15",
+      "url": [
+        "/guides/why-are-my-reels-blurry-on-instagram",
+        "/es/guias/por-que-mis-reels-se-ven-borrosos",
+        "/guides/music-for-instagram-reels-business-account",
+        "/es/guias/musica-para-reels-cuenta-de-empresa"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-15: catalog creators' pain points and apply them so Esteban shows up more; coordinator relayed his standing rule to make reversible calls from the data; draft PR, no merge without his yes)",
+      "kind": "two new guide pairs (pain-point questions with no owner page)",
+      "demandEvidence": "Google autocomplete read 2026-12-15 (cloud browser, no sign-in; /mnt/project-files/esteban-media/creator-pain-points/autocompletar-google-2026-12-15.tsv): 'why are my reels' -> first suggestion 'blurry on instagram', also 'so low quality'; 'por que mis reels se ven' -> 'borrosos', 'pixelados'; 'music for instagram reels business' -> all 10 suggestions about business accounts ('instagram reels music not available for business account'). Forum complaints with quotes in fuentes-citas-2026-12-15.csv. Before this PR the site had 0 mentions of HDR, 'Upload HD' or Meta Sound Collection.",
+      "followUpDate": "2027-01-15",
+      "followUp": "GSC query+page and URL Inspection for all four URLs; ask 'why are my reels blurry on instagram' and 'music for business account reels' in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
+      "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance."
     }
   ],
   "pruneExecuted20261126": {

@@ -1,3 +1,11 @@
+## 2026-12-15 — Pain-point guides: blurry Reels + business-account music (branch feat/pain-point-guides-blurry-music, draft PR, not merged)
+
+- Gonzalo's ask (Dec 15): catalog creators' editing and production pain points and use them so Esteban shows up more. Research in the project folder `esteban-media/creator-pain-points/` (70 pain points with quotes, Google autocomplete 2026-12-15) and the Claude Doc "Dolores de edición de creadores y cómo hacer que Esteban aparezca más".
+- New `lib/guide-pain-points.ts` (registered in `lib/guides.ts`): `/guides/why-are-my-reels-blurry-on-instagram` + `/es/guias/por-que-mis-reels-se-ven-borrosos` (upload-quality switches, 1080x1920 export, iPhone HDR) and `/guides/music-for-instagram-reels-business-account` + `/es/guias/musica-para-reels-cuenta-de-empresa` (Meta Sound Collection, TikTok Commercial Music Library, YouTube Shorts claimed music). Prices only through `F` (lib/pricing.ts).
+- PENDING ESTEBAN: `ESTEBAN_MUSIC_LIBRARY` is null, so no page says which music library his edits use. Set it once he names it; `musicLine()` then adds one clause EN/ES.
+- Sitemap 603 -> 607: freeze count/sha + approvedAdditions (follow-up 2027-01-15), GSC watch set, count pins, guide counts 60 -> 62, lastmod. No frozen page (config/page-freeze.json) touched.
+- Sister drafts from the same research: buyer checklist guide (stacked on this branch), "where AI editing still gets it wrong" section, speed + 3:4 grid additions.
+
 ## 2026-12-15 — Page freeze until 2027-01-11 (branch seo/freeze-titles-until-jan-11, draft PR)
 
 - Gonzalo's ask ("tu haz los 4", Dec 15): leave the pages changed Dec 12-14 (PRs 1013-1046) alone until Jan 11, so the Dec 28 and Jan 11 checks measure those changes cleanly. The reels editor Fort Lauderdale page had been retitled 5 times since Oct 28.

@@ -52,6 +52,7 @@ const PRESENCIA_LOCAL_FROM = fromAmount(PACKAGE_PRICES["presencia-local"]);
 import { GUIDE_HUB_IDS, PHONE_FILMING_SECTIONS, guideHubPairs } from "@/lib/guide-hubs";
 import { GUIDE_COMPARISON_IDS, guideComparisonPairs } from "@/lib/guide-comparisons";
 import { GUIDE_CREATOR_IDS, guideCreatorPairs } from "@/lib/guide-creator";
+import { GUIDE_PAIN_POINT_IDS, guidePainPointPairs } from "@/lib/guide-pain-points";
 
 export const GUIDE_IDS = [
   "fort-lauderdale-video-editors-compared-guide",
@@ -103,6 +104,7 @@ export const GUIDE_IDS = [
   ...GUIDE_HUB_IDS,
   ...GUIDE_COMPARISON_IDS,
   ...GUIDE_CREATOR_IDS,
+  ...GUIDE_PAIN_POINT_IDS,
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -5492,6 +5494,7 @@ const guidePairs: readonly GuidePair[] = [
   ...guideHubPairs,
   ...guideComparisonPairs,
   ...guideCreatorPairs,
+  ...guidePainPointPairs,
 ];
 
 export const guidesIndexCopy = {
