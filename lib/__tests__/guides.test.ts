@@ -87,15 +87,15 @@ describe("bilingual practical guides", () => {
     }
   });
 
-  it("returns exactly 63 guides for English", () => {
+  it("returns exactly 65 guides for English", () => {
     const guides = getGuides("en");
-    expect(guides).toHaveLength(63);
+    expect(guides).toHaveLength(65);
     expect(guides.every((guide) => guide.locale === "en")).toBe(true);
   });
 
-  it("returns exactly 63 guides for Spanish", () => {
+  it("returns exactly 65 guides for Spanish", () => {
     const guides = getGuides("es");
-    expect(guides).toHaveLength(63);
+    expect(guides).toHaveLength(65);
     expect(guides.every((guide) => guide.locale === "es")).toBe(true);
   });
 
@@ -103,13 +103,13 @@ describe("bilingual practical guides", () => {
     const englishGuides = getGuides("en");
     const spanishGuides = getGuides("es");
 
-    expect(englishGuides).toHaveLength(63);
-    expect(spanishGuides).toHaveLength(63);
+    expect(englishGuides).toHaveLength(65);
+    expect(spanishGuides).toHaveLength(65);
     expect(englishGuides.map(({ id }) => id)).toEqual(
       spanishGuides.map(({ id }) => id),
     );
-    expect(new Set(englishGuides.map(({ slug }) => slug))).toHaveLength(63);
-    expect(new Set(spanishGuides.map(({ slug }) => slug))).toHaveLength(63);
+    expect(new Set(englishGuides.map(({ slug }) => slug))).toHaveLength(65);
+    expect(new Set(spanishGuides.map(({ slug }) => slug))).toHaveLength(65);
 
     for (const guide of [...englishGuides, ...spanishGuides]) {
       expect(guide.answer.length).toBeGreaterThan(60);
@@ -129,9 +129,9 @@ describe("bilingual practical guides", () => {
     const metadataTitles = allGuides.map(({ metadataTitle }) => metadataTitle);
     const descriptions = allGuides.map(({ description }) => description);
 
-    expect(new Set(canonicalPaths).size).toBe(126);
-    expect(new Set(metadataTitles).size).toBe(126);
-    expect(new Set(descriptions).size).toBe(126);
+    expect(new Set(canonicalPaths).size).toBe(130);
+    expect(new Set(metadataTitles).size).toBe(130);
+    expect(new Set(descriptions).size).toBe(130);
 
     for (const guide of allGuides) {
       const metadata = buildGuideMetadata(guide);

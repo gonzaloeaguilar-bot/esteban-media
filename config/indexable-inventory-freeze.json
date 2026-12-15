@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 609,
-  "approvedSitemapUrlSetSha256": "e0562095611afbe22b0690eb8047e184bd26c480c6f743b8df7a936aeb61446b",
+  "approvedSitemapUrlCount": 613,
+  "approvedSitemapUrlSetSha256": "49d74451b383f8b67b55c7cbbb336760a61946ac674e2cd800665eeca5b5dd35",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1233,6 +1233,21 @@
       "followUpDate": "2027-01-15",
       "followUp": "GSC query+page and URL Inspection for both URLs; ask 'what questions should I ask a videographer before hiring' in Google AI Mode, ChatGPT and Perplexity and note whether the page is cited.",
       "note": "Two URLs (1 bilingual pair), stacked on the 2026-12-15 pain-point pairs; within the default 4-URL allowance per change."
+    },
+    {
+      "on": "2026-12-15",
+      "url": [
+        "/guides/how-to-make-clips-from-twitch-and-kick-streams",
+        "/es/guias/como-sacar-clips-de-streams-de-twitch-y-kick",
+        "/guides/how-to-make-a-recruiting-highlight-video",
+        "/es/guias/como-hacer-un-video-de-highlights-para-becas-deportivas"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-15: classify pain points by creator type in Florida and South Florida, Hispanic first, including streamers and athletes; coordinator relayed his standing rule to make reversible calls from the data)",
+      "kind": "new niche creator guide pairs (no existing page for streamers or recruiting video)",
+      "demandEvidence": "Niche research 2026-12-15 (/mnt/project-files/esteban-media/creator-pain-points/raw-streamers-2026-12-15.md, raw-deportistas-2026-12-15.md, taxonomia-influencers-florida-2026-12-15.md): streamers' top pains are finding highlights in hours of VOD, auto-clippers missing moments (Trustpilot, Mar 2026), vertical facecam layout, VOD retention and DMCA; win.gg reports half of Kick's top 15 streamers mainly speak Spanish. Recruiting sources (NCSA, FieldLevel, IMG Academy, NFHCA; El Diario NY and Primicias in Spanish) repeat length, first seconds, spot shadow, no slow motion. Site had no streamer or recruiting page.",
+      "followUpDate": "2027-01-15",
+      "followUp": "GSC query+page and URL Inspection for all four URLs; ask 'how to make clips from Kick streams' and 'how to make a recruiting highlight video' in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
+      "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance."
     }
   ],
   "pruneExecuted20261126": {
