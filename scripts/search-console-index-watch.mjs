@@ -111,6 +111,11 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/guias/como-grabar-tatuajes-sin-brillo",
   "https://estebanmorenomedia.com/guides/how-to-edit-travel-footage-into-videos",
   "https://estebanmorenomedia.com/es/guias/como-editar-el-material-de-un-viaje",
+  // 2026-12-15: Latino creator guide pairs (Spanish-language video podcast editing, Spanish or English for Latino creators). Follow-up 2027-01-15.
+  "https://estebanmorenomedia.com/guides/how-to-edit-a-spanish-language-video-podcast",
+  "https://estebanmorenomedia.com/es/guias/como-editar-un-podcast-en-video-en-espanol",
+  "https://estebanmorenomedia.com/guides/spanish-english-or-both-for-latino-creators",
+  "https://estebanmorenomedia.com/es/guias/espanol-ingles-o-los-dos-para-creadores-latinos",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.
