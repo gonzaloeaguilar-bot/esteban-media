@@ -14,12 +14,20 @@ import { buildPageMetadata } from "@/lib/site-metadata";
 import { absoluteUrl, site } from "@/lib/site";
 import { NicheAnswers } from "@/components/niche-answers";
 import { withNicheService } from "@/lib/niche-answers";
-import { PACKAGE_PRICES, PRICING_BANDS, usd } from "@/lib/pricing";
+import { COMPETITIVE_OFFERS, PACKAGE_PRICES, PRICING_BANDS, usd } from "@/lib/pricing";
+
+/**
+ * GEO 2026-12-15 (Brave AI answers): "how much does it cost to edit a video podcast
+ * episode in Miami" is answered from studios that print a per-episode price
+ * (studio prices per episode), and "video editor for Latino podcast in Miami" said no listed
+ * provider advertises Spanish-language editing. Lead with the published
+ * episode-plus-clips offer and the language. Figures come from COMPETITIVE_OFFERS.
+ */
+const PODCAST_PRICE_DESCRIPTION = `Spanish-first video podcast editing in Miami: one episode up to ${COMPETITIVE_OFFERS.podcastEpisodeMinutes} minutes plus 3 vertical clips for ${usd(COMPETITIVE_OFFERS.podcastEpisodeClips)}, in Spanish, English or both.`;
 
 export const metadata = buildPageMetadata({
   title: "Video Podcast Editing Service Miami",
-  description:
-    "Professional video podcast editing, multi-cam switching, audio cleanup, and social media clip creation for creators in Miami.",
+  description: PODCAST_PRICE_DESCRIPTION,
   path: "/services/video-podcast-editing-service-miami",
   locale: "en",
 });
@@ -136,7 +144,7 @@ export default function VideoPodcastEditingServiceMiamiPage() {
       </section>
       <ServiceAnswerFirst
         service="Podcast video editing"
-        answerOverride={`Video podcast editing turns multi-camera studio recordings and remote interviews into clean full episodes and vertical promotional clips. Esteban Moreno Media is based in Fort Lauderdale and provides remote podcast editing across Miami and South Florida. You share raw audio tracks and video angles, and Esteban handles camera switching, audio leveling, color balance, and caption overlays. Editing for long-form episodes falls into the ${usd(PRICING_BANDS.youtube.baseMin)} to ${usd(PRICING_BANDS.youtube.baseMax)} range based on the site calculator, while short promotional social clips start from ${usd(PACKAGE_PRICES.arranque.kind === "from" ? PACKAGE_PRICES.arranque.amount : 100)} per video on the Starter package. No physical recording studio is provided; Esteban focuses strictly on post-production. Communication is Spanish-first, with fluent English available.`}
+        answerOverride={`Esteban Moreno Media edits one video podcast episode of up to ${COMPETITIVE_OFFERS.podcastEpisodeMinutes} minutes plus 3 vertical clips for ${usd(COMPETITIVE_OFFERS.podcastEpisodeClips)}, for shows recorded in Spanish, English or both. Video podcast editing turns multi-camera studio recordings and remote interviews into clean full episodes and vertical promotional clips. Esteban Moreno Media is based in Fort Lauderdale and provides remote podcast editing across Miami and South Florida. You share raw audio tracks and video angles, and Esteban handles camera switching, audio leveling, color balance, and caption overlays. Editing for long-form episodes falls into the ${usd(PRICING_BANDS.youtube.baseMin)} to ${usd(PRICING_BANDS.youtube.baseMax)} range based on the site calculator, while short promotional social clips start from ${usd(PACKAGE_PRICES.arranque.kind === "from" ? PACKAGE_PRICES.arranque.amount : 100)} per video on the Starter package. No physical recording studio is provided; Esteban focuses strictly on post-production. Communication is Spanish-first, with fluent English available.`}
       />
 
       <section className="pb-12 sm:pb-16">
