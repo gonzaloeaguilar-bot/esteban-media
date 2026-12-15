@@ -15,6 +15,7 @@ const copy = {
     slide: (index: number, total: number) => `Review ${index} of ${total}`,
     dot: (index: number) => `Go to review ${index}`,
     hint: "Swipe, or use the arrows to read the rest.",
+    rating: (rating: number, published: string) => `${rating} out of 5, ${published}`,
   },
   es: {
     region: "Reseñas de clientes",
@@ -23,6 +24,7 @@ const copy = {
     slide: (index: number, total: number) => `Reseña ${index} de ${total}`,
     dot: (index: number) => `Ir a la reseña ${index}`,
     hint: "Desliza o usa las flechas para leer el resto.",
+    rating: (rating: number, published: string) => `${rating} de 5, ${published}`,
   },
 } as const;
 
@@ -205,7 +207,7 @@ export function ReviewCarousel({
                   <span className="mt-0.5 flex items-center gap-2 text-xs text-[#5a6066]">
                     <StarRow />
                     <span className="sr-only">
-                      {`${review.rating} out of 5, ${formatPublished(review.publishedAt, locale)}`}
+                      {t.rating(review.rating, formatPublished(review.publishedAt, locale))}
                     </span>
                     <time dateTime={review.publishedAt} className="sr-only">
                       {formatPublished(review.publishedAt, locale)}

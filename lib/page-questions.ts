@@ -130,7 +130,7 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
     heading: "What is a conversion website?",
     paragraphs: [
       "A conversion website is built around one action the visitor should take, such as calling, booking or sending a form, instead of around a company history. Every page names the offer, shows proof the visitor can check, and puts the next step where a phone user can reach it with a thumb. The site is then measured: Google Analytics 4 events record each call tap, form start and form submission, so changes are judged by what people did rather than by how the page looks.",
-      `The work here covers custom desktop and mobile pages, the offer, call-to-action and form design (including address autocomplete), analytics and conversion-event setup, and photo or video direction when it supports the visitor's path. It is priced inside the All-In package, ${allInEn}. Launch timing depends on the confirmed scope, assets, access and review rounds, and conversion is measured and improved, not guaranteed.`,
+      `The work here covers custom desktop and mobile pages, the offer, call-to-action and form design (including address autocomplete), analytics and conversion-event setup, and photo or video direction when it supports the visitor's path. It can be hired on its own from the published starting prices in the next answer, or as part of the All-In package, which is ${allInEn}. Launch timing depends on the confirmed scope, assets, access and review rounds, and conversion is measured and improved, not guaranteed.`,
     ],
     details: {
       summary: "How a conversion site differs from a brochure site",
@@ -147,7 +147,7 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
     heading: "¿Qué es un sitio web de conversión?",
     paragraphs: [
       "Un sitio web de conversión se construye alrededor de una acción que el visitante debe tomar, como llamar, agendar o enviar un formulario, y no alrededor de la historia de la empresa. Cada página nombra la oferta, muestra una prueba que el visitante puede verificar y pone el siguiente paso donde se alcanza con el pulgar en el teléfono. Después el sitio se mide: los eventos de Google Analytics 4 registran cada toque en llamar, cada formulario empezado y cada formulario enviado, así que los cambios se juzgan por lo que hizo la gente.",
-      `El trabajo incluye páginas personalizadas para escritorio y móvil, el diseño de la oferta, el botón de acción y el formulario (con autocompletado de dirección), la configuración de analítica y eventos de conversión, y dirección de foto o video. Se cotiza dentro del paquete Todo Incluido, ${allInEs}. El tiempo de lanzamiento depende del alcance, los materiales, los accesos y las rondas de revisión, y la conversión se mide y se mejora; no se garantiza.`,
+      `El trabajo incluye páginas personalizadas para escritorio y móvil, el diseño de la oferta, el botón de acción y el formulario (con autocompletado de dirección), la configuración de analítica y eventos de conversión, y dirección de foto o video. Se puede contratar solo, con los precios de partida publicados en la siguiente respuesta, o dentro del paquete Todo Incluido, que se cotiza a medida. El tiempo de lanzamiento depende del alcance, los materiales, los accesos y las rondas de revisión, y la conversión se mide y se mejora; no se garantiza.`,
     ],
     details: {
       summary: "En qué se diferencia de un sitio web tipo folleto",
