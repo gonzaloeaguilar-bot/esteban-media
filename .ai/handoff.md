@@ -1,3 +1,10 @@
+## 2026-12-14 — Price history for Esteban (branch docs/historial-de-precios, draft PR)
+
+- Gonzalo's ask: every price or product change marked in the files, so Esteban always sees what a price was, what it is, when and why.
+- `docs/historial-de-precios.md` (Spanish, newest first, one entry per PR with "Por qué") + `docs/historial-de-precios.csv` (one row per field: fecha, pr, commit, producto, campo, tipo, unidad, anterior, nuevo, motivo). Built from all 38 commits that touched `lib/pricing.ts` since #187 (2026-09-16); reasons from each PR description, "motivo no registrado" where the PR gives none.
+- `lib/price-history.ts`: flattens every exported figure of pricing.ts (numbers, unit/status/billing words, booleans), diff, replay, CSV.
+- Guard `app/__tests__/price-history.test.ts`: replaying the CSV must equal pricing.ts today. Update with `PRECIO_MOTIVO="..." PRECIO_PR=<n> pnpm precios:registrar` (same pattern as lastmod:update).
+
 ## 2026-12-14 — "Video editor for food influencers Miami" (branch feat/food-influencer-editor-geo, draft PR, not merged)
 
 - Trigger: Gonzalo's screenshot, logged-out ChatGPT for "video editor for food influencers miami" listed Mad Freddy (food content agency, Doral) and Lorenzo Franco (@lollofranco, Instagram). Our page had zero hits for "food influencer", "Reels", "TikTok" or "video editor" in title/H1/copy (repo grep), and no GSC impressions in 90d.

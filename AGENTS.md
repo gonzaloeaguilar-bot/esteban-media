@@ -58,6 +58,8 @@ All five validation gates must pass before merge or production deployment.
 
 **Page dates:** after changing any page's copy (its route folder or its entry in `lib/*.ts`), run `pnpm lastmod:update` and commit `config/page-lastmod.json`. It sets that page's sitemap `<lastmod>`, JSON-LD `dateModified` and visible "Updated" line to today; `app/__tests__/page-lastmod.test.ts` fails until you do. Never hand-edit the dates. After deployment, smoke-test changed routes and the canonical contact links.
 
+**Price history:** after changing any price, or adding or removing a product, in `lib/pricing.ts`, run `PRECIO_MOTIVO="why, one sentence" PRECIO_PR=<n> pnpm precios:registrar` and commit `docs/historial-de-precios.csv` + `docs/historial-de-precios.md`. Esteban reads that file to see what each price was, what it is, when and why it changed. `app/__tests__/price-history.test.ts` fails until you do. Write the reason from the owner's decision or the PR; never invent one, and never edit old rows.
+
 ## Shared components for public pages
 
 Every public page contribution must use the shared Rail/common component system
