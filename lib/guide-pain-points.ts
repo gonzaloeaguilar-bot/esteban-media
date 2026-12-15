@@ -287,7 +287,7 @@ export const guidePainPointPairs: readonly GuidePair[] = [
           heading: "¿Qué le preguntas a un editor sobre la música?",
           paragraphs: [
             `Pregunta de dónde sale la música y si su licencia cubre tu uso: solo publicaciones, anuncios pagados o tu página web. Pide por escrito la licencia o el nombre de la biblioteca junto con los archivos, y pregunta qué pasa si una plataforma silencia o reclama el video después. Un buen editor responde esto antes de empezar, no después de que silencian una publicación.`,
-            `Dile al editor desde qué tipo de cuenta publicas y si el video va a correr como anuncio, porque eso decide qué biblioteca sirve. Esteban Moreno Media edita videos cortos desde ${F.from} y agrega subtítulos bilingües por ${F.sub} por video corto${musicLine("es")}; mira la [calculadora](/es/calculadora) o escribe a [contacto](/es/contacto) antes de reservar.`,
+            `Dile al editor desde qué tipo de cuenta publicas y si el video va a correr como anuncio, porque eso decide qué biblioteca sirve. Esteban Moreno Media edita videos cortos desde ${F.from} y los subtítulos bilingües de un video corto cuestan ${F.sub}${musicLine("es")}; mira la [calculadora](/es/calculadora) o escribe a [contacto](/es/contacto) antes de reservar.`,
           ],
         },
       ],
