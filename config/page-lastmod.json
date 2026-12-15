@@ -731,6 +731,10 @@
   "date": "2026-12-06",
   "hash": "0e0b629ae0084de0"
  },
+ "/es/guias/por-que-la-piel-se-ve-de-otro-tono-en-video": {
+  "date": "2026-12-15",
+  "hash": "0af5d257bab7aa0a"
+ },
  "/es/guias/por-que-mi-video-se-ve-mal-en-youtube": {
   "date": "2026-12-07",
   "hash": "52fd03a4cc9dcb48"
@@ -758,6 +762,10 @@
  "/es/guias/que-enviar-a-un-videografo-antes-de-pedir-cotizacion": {
   "date": "2026-12-13",
   "hash": "714146a493a6b4ad"
+ },
+ "/es/guias/reels-de-barberia-que-traen-citas": {
+  "date": "2026-12-15",
+  "hash": "51f12bbbc62b4263"
  },
  "/es/guias/reels-vs-tiktok-vs-shorts-para-negocios-locales": {
   "date": "2026-10-07",
@@ -865,7 +873,7 @@
  },
  "/es/portafolio/bar-door-monkey": {
   "date": "2026-12-15",
-  "hash": "d2a011f7c6ce9ec8"
+  "hash": "7ddf12b0c15f0fa9"
  },
  "/es/portafolio/caro-sells-miami": {
   "date": "2026-10-24",
@@ -1359,6 +1367,10 @@
   "date": "2026-12-07",
   "hash": "f2a688b2b911d98f"
  },
+ "/guides/barber-reels-that-get-bookings": {
+  "date": "2026-12-15",
+  "hash": "16170a4182e7e234"
+ },
  "/guides/best-caption-styles-for-instagram-reels": {
   "date": "2026-12-07",
   "hash": "dfb3c4ff76e33715"
@@ -1627,6 +1639,10 @@
   "date": "2026-12-07",
   "hash": "8843abd1b51cdc88"
  },
+ "/guides/why-does-skin-look-different-on-camera": {
+  "date": "2026-12-15",
+  "hash": "577da275d3f9cac8"
+ },
  "/guides/write-a-useful-video-brief": {
   "date": "2026-10-07",
   "hash": "66752ea49e8b4959"
@@ -1661,7 +1677,7 @@
  },
  "/portfolio/bar-door-monkey": {
   "date": "2026-12-15",
-  "hash": "2ed7f6bf155f3ab1"
+  "hash": "28994aa63346f5e3"
  },
  "/portfolio/caro-sells-miami": {
   "date": "2026-11-11",

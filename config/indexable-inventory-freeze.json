@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 613,
-  "approvedSitemapUrlSetSha256": "49d74451b383f8b67b55c7cbbb336760a61946ac674e2cd800665eeca5b5dd35",
+  "approvedSitemapUrlCount": 617,
+  "approvedSitemapUrlSetSha256": "a5d0ac1f874c228bdc3f7ee2073ef5b87fb757686077c7149508538294ec76fa",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1248,6 +1248,21 @@
       "followUpDate": "2027-01-15",
       "followUp": "GSC query+page and URL Inspection for all four URLs; ask 'how to make clips from Kick streams' and 'how to make a recruiting highlight video' in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
       "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-15",
+      "url": [
+        "/guides/why-does-skin-look-different-on-camera",
+        "/es/guias/por-que-la-piel-se-ve-de-otro-tono-en-video",
+        "/guides/barber-reels-that-get-bookings",
+        "/es/guias/reels-de-barberia-que-traen-citas"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-15: classify pain points by creator type in Florida and South Florida, Hispanic first, including beauty creators and barbers; coordinator relayed his standing rule to make reversible calls from the data)",
+      "kind": "new niche creator guide pairs (no beauty-creator guide; barbers had only a service page)",
+      "demandEvidence": "Niche research 2026-12-15 (/mnt/project-files/esteban-media/creator-pain-points/raw-influencers-nicho-2026-12-15.md, raw-barberos-2026-12-15.md, taxonomia-influencers-florida-2026-12-15.md): beauty, nails, hair and UGC rank second for a Spanish-first editor in Miami (Doral top 20 mostly beauty/UGC); skin tone shifting between cameras (Adobe Community, MacRumors, Imagen) and the 2021 ASA filter guidance. Barbers: likes without bookings (Vagaro, Whito), overhead light hiding fades (theCut), filming while cutting and client consent (CosmoGlo, Salon Today, AgendaPro).",
+      "followUpDate": "2027-01-15",
+      "followUp": "GSC query+page and URL Inspection for all four URLs; ask 'why does my foundation look different on camera' and 'how do barbers get bookings from Instagram' in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
+      "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance, a separate change from the stream clips and recruiting pairs."
     }
   ],
   "pruneExecuted20261126": {

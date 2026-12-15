@@ -96,6 +96,11 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/guias/como-sacar-clips-de-streams-de-twitch-y-kick",
   "https://estebanmorenomedia.com/guides/how-to-make-a-recruiting-highlight-video",
   "https://estebanmorenomedia.com/es/guias/como-hacer-un-video-de-highlights-para-becas-deportivas",
+  // 2026-12-15: niche creator guide pairs (beauty skin tone on camera, barber Reels that get bookings). Follow-up 2027-01-15.
+  "https://estebanmorenomedia.com/guides/why-does-skin-look-different-on-camera",
+  "https://estebanmorenomedia.com/es/guias/por-que-la-piel-se-ve-de-otro-tono-en-video",
+  "https://estebanmorenomedia.com/guides/barber-reels-that-get-bookings",
+  "https://estebanmorenomedia.com/es/guias/reels-de-barberia-que-traen-citas",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.
