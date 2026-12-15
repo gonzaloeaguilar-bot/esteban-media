@@ -52,7 +52,8 @@
     "lead:disposition": "node --experimental-strip-types --no-warnings scripts/record-lead-disposition.ts",
     "events:check": "node --experimental-strip-types --no-warnings scripts/events-check.mjs",
     "text-parity": "node scripts/text-parity.mjs check .next/server/app app/__tests__/fixtures/spanish-niche-text-baseline.json",
-    "lastmod:update": "PAGE_LASTMOD_UPDATE=1 vitest run app/__tests__/page-lastmod.test.ts"
+    "lastmod:update": "PAGE_LASTMOD_UPDATE=1 vitest run app/__tests__/page-lastmod.test.ts",
+    "precios:registrar": "PRICE_HISTORY_UPDATE=1 vitest run app/__tests__/price-history.test.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.4.1",
