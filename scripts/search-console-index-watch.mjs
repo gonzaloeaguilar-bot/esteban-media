@@ -83,6 +83,11 @@ export const WATCH_URLS = [
   // 2026-12-14: AI product video cost guide pair (buyer replay row L3). Follow-up 2027-01-14.
   "https://estebanmorenomedia.com/guides/how-much-does-an-ai-product-video-cost",
   "https://estebanmorenomedia.com/es/guias/cuanto-cuesta-un-video-de-producto-con-ia",
+  // 2026-12-15: pain-point guide pairs (blurry Reels, business-account music). Follow-up 2027-01-15.
+  "https://estebanmorenomedia.com/guides/why-are-my-reels-blurry-on-instagram",
+  "https://estebanmorenomedia.com/es/guias/por-que-mis-reels-se-ven-borrosos",
+  "https://estebanmorenomedia.com/guides/music-for-instagram-reels-business-account",
+  "https://estebanmorenomedia.com/es/guias/musica-para-reels-cuenta-de-empresa",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.
