@@ -4167,6 +4167,13 @@ const guidePairs: readonly GuidePair[] = [
             "The workable approach is to keep anything that must be read or seen — faces, product, prices, captions, a phone number — in the central part of the frame, with generous margins at the bottom and on the right. Check the final export in each app's own preview or a draft post before publishing; that is the only reliable test of what a viewer will actually see. On horizontal video, keep titles away from the very edges, where some players place controls.",
           ],
         },
+        {
+          heading: "How does Instagram's taller profile grid crop your posts and Reel covers?",
+          paragraphs: [
+            "Instagram's profile grid stopped showing square thumbnails in January 2025 and now shows taller rectangles. PetaPixel reported the change rolled out to all users, and quoted Instagram's head, Adam Mosseri, saying most uploads are vertical and that cropping them down to square is \"pretty brutal\" ([PetaPixel](https://petapixel.com/2025/01/23/instagram-swaps-square-profile-grids-for-rectangles/)). The result is that a post or Reel cover designed for the old square grid can lose its edges, or show a face or headline cut off, on your profile page.",
+            "Plan the profile thumbnail when you plan the video. Put the subject and any cover text in the middle of the frame, away from the top and bottom edges, and check the preview on your profile after posting. If a thumbnail crops badly, change the preview in the post's settings instead of re-uploading the video.",
+          ],
+        },
       ],
     },
     es: {
@@ -4197,6 +4204,13 @@ const guidePairs: readonly GuidePair[] = [
           paragraphs: [
             "La zona segura es la parte del cuadro que ninguna interfaz va a tapar. En las plataformas verticales, el nombre de la cuenta, el texto, la línea de música y los botones van encima de la parte de abajo del video y a lo largo del borde derecho, así que un texto puesto ahí queda oculto. Esas capas cambian entre aplicaciones y con cada actualización, por eso no existe una medida exacta que sirva en todos lados.",
             "Lo práctico es mantener todo lo que se debe leer o ver — caras, producto, precios, subtítulos, un teléfono — en la parte central del cuadro, con márgenes amplios abajo y a la derecha. Revisa la exportación final en la vista previa de cada aplicación o en un borrador antes de publicar; es la única prueba confiable de lo que verá la gente. En video horizontal, aleja los títulos de los bordes, donde algunos reproductores ponen controles.",
+          ],
+        },
+        {
+          heading: "¿Cómo recorta la cuadrícula más alta de Instagram tus publicaciones y portadas de Reels?",
+          paragraphs: [
+            "La cuadrícula del perfil de Instagram dejó de mostrar miniaturas cuadradas en enero de 2025 y ahora muestra rectángulos más altos. PetaPixel informó que el cambio llegó a todos los usuarios y citó al jefe de Instagram, Adam Mosseri, diciendo que la mayoría de lo que se sube es vertical y que recortarlo a cuadrado es \"pretty brutal\" (bastante brutal) ([PetaPixel](https://petapixel.com/2025/01/23/instagram-swaps-square-profile-grids-for-rectangles/)). El resultado es que una publicación o portada de Reel pensada para la cuadrícula cuadrada puede perder sus bordes, o mostrar una cara o un titular cortado, en tu perfil.",
+            "Planea la miniatura del perfil cuando planeas el video. Pon al protagonista y cualquier texto de portada en el centro del cuadro, lejos de los bordes de arriba y abajo, y revisa la vista previa en tu perfil después de publicar. Si una miniatura se recorta mal, cambia la vista previa en la configuración de la publicación en lugar de volver a subir el video.",
           ],
         },
       ],
@@ -5179,6 +5193,13 @@ const guidePairs: readonly GuidePair[] = [
             "On-screen text and captions should be designed for the vertical frame: large enough to read on a phone, placed in the central safe area above the strip where the app shows its own caption and buttons, and short enough to read before the cut. Keep the important information in the upper two-thirds of the frame. Export at 1080x1920 from the original files rather than from a compressed horizontal export, and watch the finished video on a phone before publishing, since a desktop preview hides most vertical problems.",
           ],
         },
+        {
+          heading: "How do you speed up a talking video without making the voice sound like a chipmunk?",
+          paragraphs: [
+            "Speeding up a clip in most editors also raises the pitch of the voice, which is why a talk sped up a little starts to sound thin and cartoonish. Editors ask for a fix in Adobe's own forums: one request asks to increase playback \"without the voice chipmunking so bad\" ([Adobe Community](https://community.adobe.com/feature-requests-545/no-chipmunk-on-playback-with-increased-speed-1435983)). The fix is an option that keeps the pitch while the speed changes; Adobe announced in August 2026 that Premiere's new audio stretching modes \"hold pitch through speed and duration changes\" ([Adobe Community](https://community.adobe.com/announcements-732/available-now-in-27-0-new-audio-stretching-modes-in-premiere-1638934)).",
+            "Speed is rarely the best tool for pace, though. Cutting pauses, repeated starts and filler words keeps the speaker's natural voice and usually shortens a talking video more than a speed change does. When you do speed up, change it a little, keep the pitch option on, and listen on a phone speaker before posting, because that is where a thin voice is most obvious.",
+          ],
+        },
       ],
     },
     es: {
@@ -5209,6 +5230,13 @@ const guidePairs: readonly GuidePair[] = [
           paragraphs: [
             "La cercanía, el ritmo y un texto pensado para el cuadro. El video vertical se mira a la distancia del brazo en una pantalla pequeña, así que los planos cercanos se leen mejor que los generales, y las caras deben ocupar más cuadro que en un televisor. Los cortes suelen llegar más seguido, porque cada toma contiene menos información.",
             "Los textos y subtítulos deben diseñarse para el formato vertical: lo bastante grandes para leerse en el teléfono, ubicados en la zona segura central por encima de la franja donde la aplicación muestra su propio texto y sus botones, y lo bastante cortos para leerse antes del corte. Mantén la información importante en los dos tercios superiores del cuadro. Exporta en 1080x1920 desde los archivos originales y mira el video terminado en un teléfono antes de publicar.",
+          ],
+        },
+        {
+          heading: "¿Cómo aceleras un video hablado sin que la voz suene a ardilla?",
+          paragraphs: [
+            "En la mayoría de los editores, acelerar un clip también sube el tono de la voz, y por eso una charla un poco acelerada empieza a sonar delgada y caricaturesca. Los editores lo piden en los foros de Adobe: una solicitud pide acelerar la reproducción sin que la voz suene a ardilla ([Adobe Community](https://community.adobe.com/feature-requests-545/no-chipmunk-on-playback-with-increased-speed-1435983)). La solución es una opción que mantiene el tono mientras cambia la velocidad; Adobe anunció en agosto de 2026 que los nuevos modos de estiramiento de audio de Premiere mantienen el tono al cambiar la velocidad y la duración ([Adobe Community](https://community.adobe.com/announcements-732/available-now-in-27-0-new-audio-stretching-modes-in-premiere-1638934)).",
+            "Aun así, la velocidad casi nunca es la mejor herramienta para el ritmo. Cortar pausas, arranques repetidos y muletillas conserva la voz natural de quien habla y suele acortar un video hablado más que un cambio de velocidad. Si aceleras, hazlo poco, deja activada la opción de mantener el tono y escucha en el altavoz de un teléfono antes de publicar, porque ahí se nota más una voz delgada.",
           ],
         },
       ],
