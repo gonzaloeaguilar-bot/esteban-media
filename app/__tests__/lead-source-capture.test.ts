@@ -120,8 +120,9 @@ describe("self-reported source: how did you find us", () => {
     const row = buildLeadRow(payload, meta);
     expect(String(row.notes).startsWith("[said: linkedin | first touch: linkedin from linkedin.com")).toBe(true);
     expect(row.notes).toContain("Need reels");
-    // The production CHECK constraint predates linkedin/directory.
-    expect(row.found_via).toBe("other");
+    // 20261215_found_via_linkedin_directory.sql lets the column keep the exact
+    // source; insertLead falls back to "other" if that CHECK is not applied yet.
+    expect(row.found_via).toBe("linkedin");
     expect(buildLeadRow({ ...base, foundVia: "chatgpt" }, meta).found_via).toBe("chatgpt");
   });
 
