@@ -1,3 +1,9 @@
+## 2026-12-15 — Page freeze until 2027-01-11 (branch seo/freeze-titles-until-jan-11, draft PR)
+
+- Gonzalo's ask ("tu haz los 4", Dec 15): leave the pages changed Dec 12-14 (PRs 1013-1046) alone until Jan 11, so the Dec 28 and Jan 11 checks measure those changes cleanly. The reels editor Fort Lauderdale page had been retitled 5 times since Oct 28.
+- `config/page-freeze.json`: sha256 of 41 page files (every `app/**/page.tsx` changed since Dec 12, minus the event pages and the hidden case pages, which wait on Esteban). Guard: `app/__tests__/page-freeze.test.ts` fails while the freeze is on if one changes; it passes by itself from Jan 11 (Miami date).
+- Before proposing or making a change to a frozen page: don't, unless it is a real fix (broken link, wrong price, content Esteban sent). Then `node scripts/page-freeze.mjs release "<file>" "<reason>"`; the reason stays in `releases` so the Jan 11 read knows what moved. Titles that live in lib files (city pages, lib/spanish-site.ts) are not hashed; the same rule applies to them by hand.
+
 ## 2026-12-14 — Price history for Esteban (branch docs/historial-de-precios, draft PR)
 
 - Gonzalo's ask: every price or product change marked in the files, so Esteban always sees what a price was, what it is, when and why.
