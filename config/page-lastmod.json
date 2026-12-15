@@ -735,6 +735,10 @@
   "date": "2026-12-07",
   "hash": "d6115df1637fa526"
  },
+ "/es/guias/preguntas-para-hacerle-a-un-videografo": {
+  "date": "2026-12-15",
+  "hash": "44e1c21f1fe3ecde"
+ },
  "/es/guias/preparar-material-para-edicion-de-video": {
   "date": "2026-10-07",
   "hash": "b97a0891e3c3d5ea"
@@ -1522,6 +1526,10 @@
  "/guides/prepare-footage-for-video-editing": {
   "date": "2026-10-07",
   "hash": "636c53f30cd62b5d"
+ },
+ "/guides/questions-to-ask-a-videographer-before-hiring": {
+  "date": "2026-12-15",
+  "hash": "a6f76de8448916b2"
  },
  "/guides/raw-video-file-formats-explained": {
   "date": "2026-10-07",
