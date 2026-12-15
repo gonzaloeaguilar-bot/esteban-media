@@ -132,6 +132,13 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
       "A conversion website is built around one action the visitor should take, such as calling, booking or sending a form, instead of around a company history. Every page names the offer, shows proof the visitor can check, and puts the next step where a phone user can reach it with a thumb. The site is then measured: Google Analytics 4 events record each call tap, form start and form submission, so changes are judged by what people did rather than by how the page looks.",
       `The work here covers custom desktop and mobile pages, the offer, call-to-action and form design (including address autocomplete), analytics and conversion-event setup, and photo or video direction when it supports the visitor's path. It is priced inside the All-In package, ${allInEn}. Launch timing depends on the confirmed scope, assets, access and review rounds, and conversion is measured and improved, not guaranteed.`,
     ],
+    details: {
+      summary: "How a conversion site differs from a brochure site",
+      paragraphs: [
+        "A brochure site lists services and leaves the visitor to figure out what to do next. A conversion site removes that friction: the headline names the service and market, the published starting price or quote rule sits in view, and the primary button opens a short, measurable contact path on a phone screen.",
+        "Esteban Moreno Media is based in Fort Lauderdale and works remotely across South Florida and beyond, in Spanish first with fluent English. Published web and AI system work includes the Fort Lauderdale Auto Sales website and AI concierge, where visitors can inspect inventory questions and reach the sales team without hitting a dead end.",
+      ],
+    },
   },
   {
     path: "/es/sitios-web-de-conversion",
@@ -142,6 +149,13 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
       "Un sitio web de conversión se construye alrededor de una acción que el visitante debe tomar, como llamar, agendar o enviar un formulario, y no alrededor de la historia de la empresa. Cada página nombra la oferta, muestra una prueba que el visitante puede verificar y pone el siguiente paso donde se alcanza con el pulgar en el teléfono. Después el sitio se mide: los eventos de Google Analytics 4 registran cada toque en llamar, cada formulario empezado y cada formulario enviado, así que los cambios se juzgan por lo que hizo la gente.",
       `El trabajo incluye páginas personalizadas para escritorio y móvil, el diseño de la oferta, el botón de acción y el formulario (con autocompletado de dirección), la configuración de analítica y eventos de conversión, y dirección de foto o video. Se cotiza dentro del paquete Todo Incluido, ${allInEs}. El tiempo de lanzamiento depende del alcance, los materiales, los accesos y las rondas de revisión, y la conversión se mide y se mejora; no se garantiza.`,
     ],
+    details: {
+      summary: "En qué se diferencia de un sitio web tipo folleto",
+      paragraphs: [
+        "Un sitio tipo folleto enumera servicios y deja que el visitante adivine qué hacer después. Un sitio web de conversión elimina esa fricción: el encabezado nombra el servicio y el mercado, el precio de partida publicado o la regla de cotización queda a la vista y el botón principal abre una ruta de contacto corta y medible desde el teléfono.",
+        "Esteban Moreno Media opera desde Fort Lauderdale y trabaja en remoto para el sur de Florida y otros mercados, en español primero y con inglés fluido. El trabajo publicado de web y sistemas con IA incluye el sitio y el concierge de Fort Lauderdale Auto Sales, donde los visitantes resuelven dudas y pasan al equipo de ventas sin callejones sin salida.",
+      ],
+    },
   },
   {
     path: "/services/ai-lead-capture-automation",
@@ -189,6 +203,13 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
     id: "how-much-does-a-conversion-website-cost",
     heading: "How much does a conversion website cost?",
     paragraphs: [conversionWebsitePriceText("en"), "What moves the price: the number of pages, whether the copy and photos already exist or have to be written and produced, forms and integrations such as a calendar, a CRM or a chatbot, and whether the site runs in English and Spanish. You get one written quote before work starts, so the number you approve is the number you pay. Every figure here is a starting point from the published list; compare the other options on the [pricing page](/pricing)."],
+    details: {
+      summary: "When to choose a single landing page vs. a multi-page site",
+      paragraphs: [
+        "Choose a single landing page when you are promoting one offer, running paid ads to one destination, or testing a new service before rebuilding the whole domain. Choose a multi-page conversion website when you need separate service pages, local search coverage, bilingual navigation, and integrated lead routing.",
+        "Every build is scoped in writing before any design or code starts, and you keep ownership of your domain, hosting, and analytics accounts.",
+      ],
+    },
   },
   {
     path: "/es/sitios-web-de-conversion",
@@ -196,6 +217,13 @@ export const PAGE_QUESTIONS: readonly PageQuestion[] = [
     id: "cuanto-cuesta-un-sitio-web-de-conversion",
     heading: "¿Cuánto cuesta un sitio web de conversión?",
     paragraphs: [conversionWebsitePriceText("es"), "Lo que mueve el precio: el número de páginas, si los textos y las fotos ya existen o hay que escribirlos y producirlos, los formularios e integraciones como un calendario, un CRM o un chatbot, y si el sitio funciona en español e inglés. Recibes una cotización por escrito antes de empezar, así que el número que apruebas es el que pagas. Todas las cifras son precios de partida de la lista publicada; compara las demás opciones en la [página de precios](/es/precios)."],
+    details: {
+      summary: "Cuándo elegir una sola landing page o un sitio de varias páginas",
+      paragraphs: [
+        "Elige una sola landing page cuando promocionas una oferta específica, envías anuncios pagados a un único destino o pruebas un servicio nuevo antes de reconstruir todo el dominio. Elige un sitio web de conversión de varias páginas cuando necesitas páginas separadas por servicio, cobertura de búsqueda local, navegación bilingüe y enrutamiento de consultas.",
+        "Cada proyecto se define por escrito antes de empezar el diseño o el código, y mantienes la propiedad de tu dominio, tu hosting y tus cuentas de analítica.",
+      ],
+    },
   },
   {
     path: "/services/ai-lead-capture-automation",

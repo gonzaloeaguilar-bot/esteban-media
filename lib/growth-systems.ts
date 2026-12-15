@@ -8,6 +8,8 @@ import {
   Workflow,
 } from "lucide-react";
 
+import { DICTATED_PRICES_2026_12_03, LANDING_PAGE_PRICE, usd } from "@/lib/pricing";
+
 export type GrowthSystem = {
   slug: string;
   spanishSlug: string;
@@ -36,10 +38,10 @@ export const growthSystems: readonly GrowthSystem[] = [
     icon: Laptop,
     title: "Conversion websites",
     spanishTitle: "Sitios web de conversión",
-    metadataTitle: "Conversion Website Design in South Florida",
-    spanishMetadataTitle: "Sitios Web de Conversión en South Florida",
-    description: "Custom mobile-first websites and focused landing pages built around a clear offer, a measurable inquiry path, and useful creative content.",
-    spanishDescription: "Sitios web personalizados mobile-first y landing pages enfocadas en una oferta clara, una ruta de consulta medible y contenido creativo útil.",
+    metadataTitle: "Conversion Websites in South Florida",
+    spanishMetadataTitle: "Sitios Web de Conversión en Florida",
+    description: `Multi-page conversion websites from ${usd(DICTATED_PRICES_2026_12_03.conversionWebsiteFrom)} and landing pages from ${usd(LANDING_PAGE_PRICE.from)}. Mobile-first, measured in GA4, written quote first.`,
+    spanishDescription: `Sitios web de conversión desde ${usd(DICTATED_PRICES_2026_12_03.conversionWebsiteFrom)} y landing pages desde ${usd(LANDING_PAGE_PRICE.from)}. Mobile-first, medidos en GA4, cotización por escrito.`,
     eyebrow: "Growth system 01 / Website foundation",
     spanishEyebrow: "Sistema de crecimiento 01 / Base web",
     lead: "A website is the place where a local offer, proof, forms, analytics, and follow-up rules can work together instead of living in separate tools.",
