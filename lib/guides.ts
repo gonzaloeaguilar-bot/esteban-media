@@ -2909,6 +2909,13 @@ const guidePairs: readonly GuidePair[] = [
           ],
         },
         {
+          heading: "Where do AI editing tools still get it wrong?",
+          paragraphs: [
+            "Users of the tools describe the same few failures. Reviewers of OpusClip on G2 in 2026 wrote that clips sometimes \"start in the middle of a thought\" and that the tool \"chops the clip up a little too much\" ([G2](https://www.g2.com/products/opusclip)). In Adobe's community, a user said automatic captions came out in an unrelated language on a clip recorded in English or Spanish ([Adobe Community](https://community.adobe.com/questions-729/work-with-captions-in-premiere-pro-is-a-nightmare-1419074)), and another reported a speech enhancer that changed words ([Adobe Community](https://community.adobe.com/questions-729/enhance-speech-is-way-off-completely-changing-words-via-the-faulty-ai-library-1408577)).",
+            "Videos generated scene by scene can also drift in style; one creator on Indie Hackers in July 2026 wrote that nothing was broken, but the result \"did not feel like one coherent Short\" ([Indie Hackers](https://www.indiehackers.com/post/i-finished-a-faceless-youtube-short-and-still-wouldnt-publish-it-7055779016)). And no tool can undo the compression an app applies after upload, or create a moment that was never filmed. Use AI for the first draft, then have a person check the cut, every caption word and the sound before posting.",
+          ],
+        },
+        {
           heading: "Time, cost, quality and consistency: how do the options compare?",
           paragraphs: [
             "Doing it yourself with AI tools costs little money and a lot of your own time, every week. Hiring only the edit keeps your filming time but hands off the part that takes the most judgment. Hiring full management hands off almost everything, including writing and posting.",
@@ -3012,6 +3019,13 @@ const guidePairs: readonly GuidePair[] = [
           paragraphs: [
             "Sobre todo en tiempo y criterio, no en las herramientas. Cada video necesita que alguien elija la mejor toma, decida qué muestran los dos primeros segundos, corte lo que no ayuda y revise que los subtítulos no tapen la cara, el plato, la propiedad o el producto. Las herramientas automáticas siguen reglas; no saben qué parte de tu clip hace que alguien deje de deslizar.",
             "La segunda falla es la constancia. El primer mes publicando es fácil; publicar cada semana durante meses mientras manejas el negocio es lo difícil. La tercera es la imagen y la confianza: las plantillas genéricas y las escenas hechas con IA pueden hacer que tu negocio se vea como todos, y plataformas como TikTok y Meta tienen reglas para etiquetar contenido realista generado con IA, así que revisa sus reglas actuales antes de publicarlo.",
+          ],
+        },
+        {
+          heading: "¿En qué se siguen equivocando las herramientas de edición con IA?",
+          paragraphs: [
+            "Quienes usan estas herramientas describen las mismas fallas. Reseñas de OpusClip en G2 de 2026 dicen que a veces los clips \"start in the middle of a thought\" (empiezan en medio de una idea) y que la herramienta corta de más ([G2](https://www.g2.com/products/opusclip)). En la comunidad de Adobe, un usuario contó que los subtítulos automáticos salieron en un idioma que no correspondía, en un clip grabado en inglés o en español ([Adobe Community](https://community.adobe.com/questions-729/work-with-captions-in-premiere-pro-is-a-nightmare-1419074)), y otro reportó un mejorador de voz que cambiaba palabras ([Adobe Community](https://community.adobe.com/questions-729/enhance-speech-is-way-off-completely-changing-words-via-the-faulty-ai-library-1408577)).",
+            "Los videos generados escena por escena también pueden cambiar de estilo; un creador en Indie Hackers escribió en julio de 2026 que nada estaba roto, pero que el resultado no se sentía como un solo Short coherente ([Indie Hackers](https://www.indiehackers.com/post/i-finished-a-faceless-youtube-short-and-still-wouldnt-publish-it-7055779016)). Y ninguna herramienta deshace la compresión que aplica la app al subir, ni crea un momento que nunca se grabó. Usa la IA para el primer borrador y que una persona revise el corte, cada palabra de los subtítulos y el sonido antes de publicar.",
           ],
         },
         {

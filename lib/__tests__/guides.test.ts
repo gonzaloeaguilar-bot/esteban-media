@@ -522,8 +522,9 @@ describe("bilingual practical guides", () => {
 
     // 2026-12-06 (owner order): rewritten to answer "Should I use AI to make my
     // own videos or hire someone?" answer-first, with published prices only.
-    expect(enGuide.sections).toHaveLength(6);
-    expect(esGuide.sections).toHaveLength(6);
+    // 2026-12-15: + "Where do AI editing tools still get it wrong?" (sourced failure modes).
+    expect(enGuide.sections).toHaveLength(7);
+    expect(esGuide.sections).toHaveLength(7);
     expect(enGuide.faqs).toHaveLength(5);
     expect(esGuide.faqs).toHaveLength(5);
 
