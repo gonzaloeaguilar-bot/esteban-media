@@ -101,6 +101,11 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/guias/por-que-la-piel-se-ve-de-otro-tono-en-video",
   "https://estebanmorenomedia.com/guides/barber-reels-that-get-bookings",
   "https://estebanmorenomedia.com/es/guias/reels-de-barberia-que-traen-citas",
+  // 2026-12-15: niche creator guide pairs (comedy sketch editing, mom and family creators). Follow-up 2027-01-15.
+  "https://estebanmorenomedia.com/guides/how-to-edit-comedy-sketch-videos",
+  "https://estebanmorenomedia.com/es/guias/como-editar-videos-de-comedia-y-sketches",
+  "https://estebanmorenomedia.com/guides/how-to-edit-mom-and-family-creator-videos",
+  "https://estebanmorenomedia.com/es/guias/como-editar-videos-de-mamas-y-familias-creadoras",
   // Spanish Doral videographer page (2026-12-07); recheck 2027-01-06.
   "https://estebanmorenomedia.com/es/videografo-en-doral",
   // Creator-lane pages (2026-12-07); recheck 2027-01-06.

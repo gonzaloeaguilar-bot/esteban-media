@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 617,
-  "approvedSitemapUrlSetSha256": "a5d0ac1f874c228bdc3f7ee2073ef5b87fb757686077c7149508538294ec76fa",
+  "approvedSitemapUrlCount": 621,
+  "approvedSitemapUrlSetSha256": "e1233f0afba0630291bddff7e82f04e17845102720fa5b1a88b634149dc595b4",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1263,6 +1263,21 @@
       "followUpDate": "2027-01-15",
       "followUp": "GSC query+page and URL Inspection for all four URLs; ask 'why does my foundation look different on camera' and 'how do barbers get bookings from Instagram' in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
       "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance, a separate change from the stream clips and recruiting pairs."
+    },
+    {
+      "on": "2026-12-15",
+      "url": [
+        "/guides/how-to-edit-comedy-sketch-videos",
+        "/es/guias/como-editar-videos-de-comedia-y-sketches",
+        "/guides/how-to-edit-mom-and-family-creator-videos",
+        "/es/guias/como-editar-videos-de-mamas-y-familias-creadoras"
+      ],
+      "orderedBy": "Gonzalo (in-session 2026-12-15: classify every type of influencer in Florida and South Florida and build pages for the gaps; coordinator relayed his standing rule to merge PRs and make reversible calls from the data, gap ranking: comedy/sketch, moms, tattoo, travel)",
+      "kind": "new niche creator guide pairs (no comedy or family creator guide)",
+      "demandEvidence": "Florida taxonomy 2026-12-15 (/mnt/project-files/esteban-media/creator-pain-points/taxonomia-influencers-florida-2026-12-15.md): comedy/sketch is the most Spanish-language creator type in Modash top-20 Miami lists and ranks first for a Spanish-first editor; mom and family creators rank 11th with a Spanish minority. Pains: punch-line timing (CineMontage, PremiumBeat), one-person casts and plateau (FIU Caplin News on Kristine Garcia), auto captions failing on accents (YouTube Help); family editing hours (Tubefilter), child influencer laws (Illinois, Minnesota, Utah), YouTube child safety and made-for-kids rules.",
+      "followUpDate": "2027-01-15",
+      "followUp": "GSC query+page and URL Inspection for all four URLs; ask how to edit comedy sketch videos and how mom creators protect kids on camera in Google AI Mode, ChatGPT and Perplexity and note whether either page is cited.",
+      "note": "Four URLs (2 bilingual pairs) within the default 4-URL demand gate allowance, a separate change from the beauty and barber pairs."
     }
   ],
   "pruneExecuted20261126": {
