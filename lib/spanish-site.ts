@@ -5132,12 +5132,13 @@ export const spanishNichePages: SpanishNichePage[] = [
     slug: "edicion-de-video-podcast-miami",
     title: "Edición de video podcast en Miami",
     metadataTitle: "Edición Video Podcast Miami",
-    description: `Edición de video podcast en español en Miami: un episodio de hasta ${COMPETITIVE_OFFERS.podcastEpisodeMinutes} minutos más 3 clips verticales por ${usd(COMPETITIVE_OFFERS.podcastEpisodeClips)}, en español, inglés o ambos.`,
+    description:
+      "Servicio de edición de videopodcast, multicámara, clips para redes sociales y eliminación de silencios en Miami.",
     eyebrow: "Video Podcast / Creadores",
     h1: "Edición profesional de video podcasts en Miami.",
     lead:
       "Transformamos grabaciones multicámara de podcast en episodios pulidos y clips cortos verticales optimizados para YouTube, Spotify e Instagram.",
-    answerFirst: `Esteban Moreno Media edita un episodio de video podcast de hasta ${COMPETITIVE_OFFERS.podcastEpisodeMinutes} minutos más 3 clips verticales por ${usd(COMPETITIVE_OFFERS.podcastEpisodeClips)}, para programas grabados en español, inglés o ambos. La edición de video podcast en Miami convierte grabaciones multicámara y entrevistas remotas en episodios completos y clips verticales para promoción. Esteban Moreno Media tiene base en Fort Lauderdale y trabaja a distancia con podcasts de Miami y South Florida: compartes las pistas de audio y los ángulos de cámara, y Esteban organiza cambios de cámara, nivelación de audio, color y subtítulos. La edición de episodios largos se cotiza en el rango publicado de ${usd(PRICING_BANDS.youtube.baseMin)} a ${usd(PRICING_BANDS.youtube.baseMax)}, según el alcance del calculador del sitio. Los clips cortos para redes parten desde ${esStarterFrom} por video con el paquete Arranque. No se ofrece un estudio físico de grabación; el servicio se concentra en la postproducción y en una cotización escrita antes de empezar.`,
+    answerFirst: `La edición de video podcast en Miami convierte grabaciones multicámara y entrevistas remotas en episodios completos y clips verticales para promoción. Esteban Moreno Media tiene base en Fort Lauderdale y trabaja a distancia con podcasts de Miami y South Florida: compartes las pistas de audio y los ángulos de cámara, y Esteban organiza cambios de cámara, nivelación de audio, color y subtítulos. La edición de episodios largos se cotiza en el rango publicado de ${usd(PRICING_BANDS.youtube.baseMin)} a ${usd(PRICING_BANDS.youtube.baseMax)}, según el alcance del calculador del sitio. Los clips cortos para redes parten desde ${esStarterFrom} por video con el paquete Arranque. No se ofrece un estudio físico de grabación; el servicio se concentra en la postproducción y en una cotización escrita antes de empezar.`,
     keyword: "edición de video podcast en Miami",
     location: "Miami-Dade / Remote",
     availability: "confirmed",

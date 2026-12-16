@@ -2,7 +2,6 @@ import {
   ARRANQUE_WEEKLY_OPTIONS,
   ARRANQUE_WEEKLY_TERMS,
   CARE_AND_PRODUCTION_PLANS,
-  COMPETITIVE_OFFERS,
   DERIVED_PRICES,
   EXPRESS_RULES,
   FILMING_RATES,
@@ -69,8 +68,6 @@ export const F = {
   extraRoundProject: usd(REVISION_ROUNDS.filmOrProject),
   rushPercent: Math.round((EXPRESS_RULES.rush24to48hMultiplier - 1) * 100),
   podcastMonthly: usd(CARE_AND_PRODUCTION_PLANS.podcastMulticam.amount),
-  podEpisode: usd(COMPETITIVE_OFFERS.podcastEpisodeClips),
-  podEpisodeMinutes: COMPETITIVE_OFFERS.podcastEpisodeMinutes,
   minDays: turnaroundFor("arranque").minimumDays,
   fitceHours: FITCE_BOOKING.hoursOnLocation,
 };
@@ -327,12 +324,12 @@ export const creatorEnPages: CreatorEnPage[] = [
   {
     path: EN_PATH.podcast,
     metaTitle: "Podcast Video Editing: Episodes and Clips",
-    metaDescription: `Podcast video editing in Spanish or English: one episode up to ${F.podEpisodeMinutes} minutes plus 3 clips for ${F.podEpisode}, clips from ${F.from} each. Filming from ${F.half}.`,
+    metaDescription: `Podcast video editing: clips from ${F.from} each, episodes by length from ${F.yt1} for 2 to 5 minutes, subtitles ${F.sub}. Filming from ${F.half}. Remote editing.`,
     eyebrow: "Podcast video editing · Episodes and clips",
     h1: "Podcast video editing: episodes and clips, with prices.",
     description: `Esteban Moreno Media edits podcast episodes for YouTube and cuts clips for Reels, TikTok and Shorts. Clips from ${F.from} each; episodes priced by length.`,
     answerQuestion: "How much does it cost to edit a podcast episode?",
-    answerFirst: `Esteban Moreno Media edits one podcast episode of up to ${F.podEpisodeMinutes} minutes plus 3 vertical clips for ${F.podEpisode}, in Spanish, English or both. He also cuts podcast clips for Reels, TikTok and Shorts from ${F.from} each, and edits a YouTube episode by finished length: ${F.yt1} for ${F.yt1Min} minutes, ${F.yt2} for ${F.yt2Min} and ${F.yt3} for ${F.yt3Min}. A full episode longer than ${F.ytMaxMinutes} minutes is quoted. Subtitles are ${F.sub} per short clip, or ${F.subPerMin} per minute for a full episode with a ${F.subMin} minimum. If you want the show filmed, Podcast Multicam Production is ${F.podcastMonthly} a month for 4 episodes and 2 on-location multicam sessions. Editing is remote, in English, Spanish or both.`,
+    answerFirst: `Esteban Moreno Media cuts podcast clips for Reels, TikTok and Shorts from ${F.from} each, and edits a YouTube episode by finished length: ${F.yt1} for ${F.yt1Min} minutes, ${F.yt2} for ${F.yt2Min} and ${F.yt3} for ${F.yt3Min}. A full episode longer than ${F.ytMaxMinutes} minutes is quoted. Subtitles are ${F.sub} per short clip, or ${F.subPerMin} per minute for a full episode with a ${F.subMin} minimum. If you want the show filmed, Podcast Multicam Production is ${F.podcastMonthly} a month for 4 episodes and 2 on-location multicam sessions. Editing is remote, in English, Spanish or both.`,
     pricingQuestion: "What are all the starting prices?",
     craftHeading: "What podcast editing includes.",
     craft: [
@@ -348,7 +345,7 @@ export const creatorEnPages: CreatorEnPage[] = [
       },
       {
         question: "What does a full episode cost, and what if it is long?",
-        body: `A full video episode is priced by finished length: ${F.yt1} for ${F.yt1Min} minutes, ${F.yt2} for ${F.yt2Min} and ${F.yt3} for ${F.yt3Min}. A 45-minute episode fits the fixed podcast pack: ${F.podEpisode} for one episode up to ${F.podEpisodeMinutes} minutes plus 3 vertical clips. A longer episode, or one that needs more than that pack, is quoted in writing before work starts, based on how many cameras you used and how much cleaning the audio needs. Plan on at least ${F.minDays} days for a standard edit, and a rush in 24 to 48 hours adds ${F.rushPercent}%. An extra round of changes is ${F.extraRoundProject} on a longer project. Send one finished episode or a link to your show, and the quote names the rung or the written price for your length, so you can budget a month of episodes before you commit.`,
+        body: `A full video episode is priced by finished length: ${F.yt1} for ${F.yt1Min} minutes, ${F.yt2} for ${F.yt2Min} and ${F.yt3} for ${F.yt3Min}. A 45-minute episode is longer than ${F.ytMaxMinutes} minutes, so it is quoted in writing before work starts, based on how many cameras you used and how much cleaning the audio needs. Plan on at least ${F.minDays} days for a standard edit, and a rush in 24 to 48 hours adds ${F.rushPercent}%. An extra round of changes is ${F.extraRoundProject} on a longer project. Send one finished episode or a link to your show, and the quote names the rung or the written price for your length, so you can budget a month of episodes before you commit.`,
       },
       {
         question: "What if I need the podcast filmed too?",
@@ -750,13 +747,13 @@ export const creatorEsPages: CreatorEsPage[] = [
     title: "Edición de podcast con video: episodios y clips",
     metadataTitle: "Edición de Podcast con Video",
     description: `Esteban Moreno Media edita episodios de podcast para YouTube y corta clips para Reels, TikTok y Shorts. Clips desde ${F.from} cada uno; episodios por duración.`,
-    metaDescription: `Edición de podcast con video en español o inglés: un episodio de hasta ${F.podEpisodeMinutes} minutos más 3 clips por ${F.podEpisode}, clips desde ${F.from} cada uno. Grabación desde ${F.half}.`,
+    metaDescription: `Edición de podcast con video: clips desde ${F.from} cada uno, episodios por duración desde ${F.yt1} por 2 a 5 minutos, subtítulos ${F.sub}. Grabación desde ${F.half}.`,
     eyebrow: "Podcast / Episodios y clips",
     h1: "Edición de podcast con video: episodios y clips, con precios.",
     lead: `Esteban Moreno Media edita tu podcast para YouTube y corta clips para redes. Clips desde ${F.from} cada uno; episodios por duración final.`,
     keyword: "edición de podcast con video",
     answerQuestion: "¿Cuánto cuesta editar un episodio de podcast?",
-    answerFirst: `Esteban Moreno Media edita un episodio de podcast de hasta ${F.podEpisodeMinutes} minutos más 3 clips verticales por ${F.podEpisode}, en español, inglés o ambos. También corta clips de podcast para Reels, TikTok y Shorts desde ${F.from} cada uno, y edita un episodio de YouTube por duración final: ${F.yt1} por ${F.yt1MinEs} minutos, ${F.yt2} por ${F.yt2MinEs} y ${F.yt3} por ${F.yt3MinEs}. Un episodio completo de más de ${F.ytMaxMinutes} minutos se cotiza. Los subtítulos cuestan ${F.sub} por clip corto, o ${F.subPerMin} por minuto en un episodio completo con un mínimo de ${F.subMin}. Si quieres que graben el programa, Producción de Podcast Multicámara cuesta ${F.podcastMonthly} al mes por 4 episodios y 2 sesiones multicámara en locación. La edición es remota, en español, inglés o ambos.`,
+    answerFirst: `Esteban Moreno Media corta clips de podcast para Reels, TikTok y Shorts desde ${F.from} cada uno, y edita un episodio de YouTube por duración final: ${F.yt1} por ${F.yt1MinEs} minutos, ${F.yt2} por ${F.yt2MinEs} y ${F.yt3} por ${F.yt3MinEs}. Un episodio completo de más de ${F.ytMaxMinutes} minutos se cotiza. Los subtítulos cuestan ${F.sub} por clip corto, o ${F.subPerMin} por minuto en un episodio completo con un mínimo de ${F.subMin}. Si quieres que graben el programa, Producción de Podcast Multicámara cuesta ${F.podcastMonthly} al mes por 4 episodios y 2 sesiones multicámara en locación. La edición es remota, en español, inglés o ambos.`,
     bestFor: [
       "Podcasts que quieren su episodio en YouTube y clips para redes.",
       "Programas en español o bilingües.",
@@ -779,7 +776,7 @@ export const creatorEsPages: CreatorEsPage[] = [
       {
         heading: "¿Cuánto cuesta un episodio completo, y si es largo?",
         paragraphs: [
-          `Un episodio completo en video se cobra por duración final: ${F.yt1} por ${F.yt1MinEs} minutos, ${F.yt2} por ${F.yt2MinEs} y ${F.yt3} por ${F.yt3MinEs}. Un episodio de 45 minutos entra en el paquete fijo de podcast: ${F.podEpisode} por un episodio de hasta ${F.podEpisodeMinutes} minutos más 3 clips verticales. Un episodio más largo, o que necesite más que ese paquete, se cotiza por escrito antes de empezar, según cuántas cámaras usaste y cuánta limpieza de audio necesita. Cuenta con al menos ${F.minDays} días para una edición estándar; una entrega urgente en 24 a 48 horas suma ${F.rushPercent}%. Una ronda extra de cambios cuesta ${F.extraRoundProject} en un proyecto largo. Envía un episodio terminado o el enlace de tu programa, y la cotización indica el escalón o el precio escrito para tu duración, para que presupuestes un mes de episodios antes de comprometerte.`,
+          `Un episodio completo en video se cobra por duración final: ${F.yt1} por ${F.yt1MinEs} minutos, ${F.yt2} por ${F.yt2MinEs} y ${F.yt3} por ${F.yt3MinEs}. Un episodio de 45 minutos pasa de ${F.ytMaxMinutes} minutos, así que se cotiza por escrito antes de empezar, según cuántas cámaras usaste y cuánta limpieza de audio necesita. Cuenta con al menos ${F.minDays} días para una edición estándar; una entrega urgente en 24 a 48 horas suma ${F.rushPercent}%. Una ronda extra de cambios cuesta ${F.extraRoundProject} en un proyecto largo. Envía un episodio terminado o el enlace de tu programa, y la cotización indica el escalón o el precio escrito para tu duración, para que presupuestes un mes de episodios antes de comprometerte.`,
         ],
       },
       {

@@ -12,7 +12,6 @@ function rows(es: boolean) {
   return es
     ? [
         { name: "Paquete de 10 Reels", price: usd(O.reelPackTen), what: `10 videos cortos editados con tus clips, con subtítulos en español o inglés (${usd(Math.round(O.reelPackTen / 10))} por Reel).` },
-        { name: "Episodio de podcast + 3 clips", price: usd(O.podcastEpisodeClips), what: `Un episodio de hasta ${O.podcastEpisodeMinutes} minutos editado y 3 clips verticales para redes.` },
         { name: "Fotos de producto", price: `${usd(O.productPhotoEach)} por foto`, what: `Mínimo ${O.productPhotoMinimum} fotos editadas (${usd(O.productPhotoEach * O.productPhotoMinimum)}).` },
         { name: "Clip de video de producto", price: `${usd(O.productVideoClip)} por clip`, what: "Un clip corto de producto listo para tienda en línea o anuncio." },
         { name: "Grabación con dron", price: `desde ${usd(D.starter.price)}`, what: `Volada por un piloto aliado con licencia FAA Part 107: ${D.starter.photos} fotos editadas y un clip corto desde ${usd(D.starter.price)}, hasta ${usd(D.cinematic.price)} con edición 4K.` },
@@ -20,7 +19,6 @@ function rows(es: boolean) {
       ]
     : [
         { name: "10-Reel pack", price: usd(O.reelPackTen), what: `10 short videos edited from your clips, with Spanish or English captions (${usd(Math.round(O.reelPackTen / 10))} per Reel).` },
-        { name: "Podcast episode + 3 clips", price: usd(O.podcastEpisodeClips), what: `One episode up to ${O.podcastEpisodeMinutes} minutes, edited, plus 3 vertical clips for social.` },
         { name: "Product photos", price: `${usd(O.productPhotoEach)} per photo`, what: `${O.productPhotoMinimum}-photo minimum, edited (${usd(O.productPhotoEach * O.productPhotoMinimum)}).` },
         { name: "Product video clip", price: `${usd(O.productVideoClip)} per clip`, what: "One short product clip ready for an online store or ad." },
         { name: "Drone shoot", price: `from ${usd(D.starter.price)}`, what: `Flown by an FAA Part 107 licensed pilot partner: ${D.starter.photos} edited photos and a short clip from ${usd(D.starter.price)}, up to ${usd(D.cinematic.price)} with a 4K edit.` },

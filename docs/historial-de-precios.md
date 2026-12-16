@@ -35,6 +35,15 @@ Estos PRs del 2026-12-14 pusieron precios en páginas nuevas, pero no cambiaron 
 
 <!-- nuevas-entradas: pnpm precios:registrar las agrega aquí, la más nueva arriba -->
 
+### 2026-12-15 · [#1066](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1066)
+
+**Por qué:** Gonzalo rechazó el paquete de podcast de $299 (16 dic 2026: 'Como va a valer un paquete de podcast 299'); queda oculto, se cotiza a medida hasta que el dueño fije un precio.
+
+- Quitado: Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · podcastEpisodeClips (era US$299)
+
+Condiciones y estado (horas, cantidades, unidades, si está confirmado):
+- Quitado: Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · podcastEpisodeMinutes (era 60)
+
 ### 2026-12-13 · [#1016](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1016)
 
 **Por qué:** Curso de contenido con IA, todavía en lista de espera. Precio al lanzamiento.
