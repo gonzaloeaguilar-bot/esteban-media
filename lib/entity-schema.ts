@@ -32,7 +32,10 @@ export const personEntityJsonLd = {
   // editing; the studio name dates from 2025 (see foundingDate on #business).
   // Never "10 years". The visible /about copy says the same.
   description:
-    "Spanish-first video editor and content creator based in Fort Lauderdale, with fluent English communication available. He has filmed and edited video for 8+ years and has worked under the Esteban Moreno Media studio name since 2025.",
+    "Spanish-first video editor and content creator based in Fort Lauderdale, with fluent English communication available. He is Colombian. He has filmed and edited video for 8+ years and has worked under the Esteban Moreno Media studio name since 2025.",
+  // Origin (owner, 2026-12-07 and 2026-12-16): plain "Colombian" only, per
+  // AGENTS.md; no birthplace, city, schooling or family details.
+  nationality: { "@type": "Country", name: "Colombia" },
   // Round 2 (2026-10-14): autocomplete for "esteban moreno" lists other people
   // with the name; this line and the visible "Who is Esteban Moreno?" section on
   // /about say which one this is.

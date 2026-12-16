@@ -174,6 +174,14 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // 2026-12-16: the catalog PDF (Dec 3) still had old prices and AI answers
+      // quoted it. The PDF address sends visitors to the live Spanish pricing
+      // page until the PDF is regenerated on the Mac.
+      {
+        source: "/deliverables/esteban-moreno-media-catalogo-servicios-tarifas-2026.pdf",
+        destination: "/es/precios",
+        permanent: false,
+      },
       {
         source: "/portfolio/gonzalo-tech-chatbots",
         destination: "/portfolio/ai-lead-automation",
