@@ -36,7 +36,7 @@ for (const locale of ["en", "es"] as const) {
   describe(`home ${locale}: packaging after the chooser`, () => {
     it("1. each buying route keeps its canonical prices in its server-rendered route", () => {
       const prices = laneOffers(locale, "local-business").map((o) => o.price).join(" ");
-      expect(prices).toContain("$1,500"); // 2026-12-16: Arranque back to $100 at the owner's request
+      expect(prices).toContain("$1,500"); // 2026-12-16 price audit
       expect(prices).toContain("$2,200");
       expect(path).toMatch(/em-path-offer-price[^>]*>(From|Desde) \$1,500\/(mo|month|mes)</);
       expect(path).toMatch(/em-path-offer-price[^>]*>(From|Desde) \$2,200\/[^<]+</);

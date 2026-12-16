@@ -26,7 +26,7 @@ describe("pricing module bands", () => {
   const pricingSource = source("lib/pricing.ts");
 
   const BANDS: Array<[keyof typeof PRICING_BANDS, number, number]> = [
-    ["youtube", 300, 850], // 2026-12-16: Arranque back to $100 at the owner's request
+    ["youtube", 300, 850], // 2026-12-16 price audit
     ["corporate", 900, 1800],
     ["realestate", 350, 750],
     ["ecommerce", 250, 500],
