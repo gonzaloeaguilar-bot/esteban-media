@@ -35,6 +35,196 @@ Estos PRs del 2026-12-14 pusieron precios en páginas nuevas, pero no cambiaron 
 
 <!-- nuevas-entradas: pnpm precios:registrar las agrega aquí, la más nueva arriba -->
 
+### 2026-12-16 · [#1067](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1067)
+
+**Por qué:** Corrección única del 16 dic 2026: Gonzalo aprobó subir todos los paquetes que la auditoría de precios encontró por debajo del pago por hora mínimo ('Todos'). El dron por separado queda en $800 medio día y el dron en planes inmobiliarios en $250, cifras que puso Gonzalo. Detalle por paquete abajo.
+
+**Resumen:** es una corrección única. Casi todos los paquetes del 13 de diciembre (PRs #1001-#1006) los calculó Claude para cobrar menos que la competencia; no los decidieron Gonzalo ni Esteban. La auditoría del 16 de diciembre comparó cada precio con lo que publican editores, videógrafos y agencias de Miami y Fort Lauderdale, y con las horas que le toma a Esteban. Gonzalo aprobó subir todos los que quedaban por debajo de unos $75 por hora ("Todos") y puso él mismo los dos precios de dron. Todo va en un solo PR y un solo despliegue. Esa misma noche, en el PR #1066, el paquete de podcast de $299 pasó a cotización a medida.
+
+Las horas son estimados de la auditoría: grabación, traslado ida y vuelta, edición, una ronda de cambios y comunicación. El pago por hora descuenta ~3% de tarjeta y lo que se le paga a un segundo camarógrafo. No incluye equipo, software ni impuestos. La auditoría completa está en esteban-media/precios-auditoria-2026-12-16 (carpeta del proyecto) y en el documento "Auditoría de precios".
+
+| Paquete | Antes | Ahora | Horas est. | Pago por hora antes → ahora | Mercado Miami/FTL | Quién decidió |
+|---|---|---|---|---|---|---|
+| Edición suelta (Arranque), por video | $100 | $175 | 2.25 | ~$43 → ~$75 | $100-300 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Arranque semanal, 1 video por semana | $85 | $115 | 1.5 | ~$55 → ~$74 | $400-800 al mes | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Arranque semanal, 2 videos por semana | $160 | $220 | 3 | ~$52 → ~$71 | $800-1,500 al mes | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Arranque semanal, 3 videos por semana | $240 | $330 | 4.5 | ~$52 → ~$71 | $1,200-2,000 al mes | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Paquete de 10 Reels | $849 | $1,100 | 15 | ~$55 → ~$71 | $1,000-2,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| YouTube, 2 a 5 minutos | $250 | $300 | 4 | ~$61 → ~$73 | $150-400 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| YouTube, 5 a 10 minutos | $450 | $500 | 7 | ~$62 → ~$69 | $250-600 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| YouTube, 10 a 15 minutos | $650 | $700 | 10 | ~$63 → ~$68 | $350-800 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Ronda extra de cambios, video corto | $50 | $75 | 1 | ~$48 → ~$73 | $50-100 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Promo de restaurante (edición) | $240 | $375 | 5 | ~$47 → ~$73 | $395-710 con grabación | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Grabación sola, medio día (4 h) | $500 | $650 | 6.5 | ~$75 → ~$97 | $600-1,600; típico $900 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Grabación sola, día completo (8 h) | $1,000 | $1,100 | 10.5 | ~$92 → ~$102 | $1,100-2,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Grabación sola, hora extra | $120 | $150 | 1 | ~$116 → ~$146 | $150-350 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Equipo de 2 personas, medio día | $800 | $1,100 | 6.5 | ~$81 → ~$126 | $1,710 (Fame) | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Equipo de 2 personas, día completo | $1,600 | $2,000 | 10.5 | ~$105 → ~$142 | $2,000 (Fame) | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Equipo de 2 personas, por hora | $200 | $275 | n/a | n/a | n/a | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Multicámara, por hora | $225 | $250 | n/a | n/a | $200-245 por hora | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Multicámara, medio día | $900 | $1,000 | n/a | n/a | $200-245 por hora | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Multicámara, día completo | $1,800 | $2,000 | n/a | n/a | $200-245 por hora | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Producción completa solo, medio día | $1,250 | $1,600 | 14.5 | ~$84 → ~$107 | $1,500-3,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Producción completa solo, día completo | $2,000 | $2,400 | 22 | ~$88 → ~$106 | $1,500-3,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Comercial básico (demo de fundador) | $1,500 | $2,500 | 19 | ~$77 → ~$128 | $2,000-7,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Comercial de marca (hasta 2 min) | $3,500 | $5,000 | 45 | ~$67 → ~$99 | $5,000-15,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Comercial con actores y estudio | $8,500-12,000 | $12,000-15,000 | n/a | n/a | $15,000-85,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Video de lanzamiento (Kickstarter) | $1,500 | $2,500 | 19 | ~$77 → ~$128 | $2,000-12,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Fiesta ligera, 4 h con 2 Reels | $699 | $850 | 9.5 | ~$71 → ~$87 | $450-1,125 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Fiesta, 6 h | $899 | $1,250 | 13 | ~$67 → ~$93 | $650-1,650 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Fiesta, 8 h | $1,099 | $1,500 | 16.5 | ~$65 → ~$88 | $850-1,980 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Boda pequeña, 2 h | $599 | $950 | 12.5 | ~$46 → ~$74 | $650-2,200; típico $920-1,200 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Fiesta en yate ligera, 2 h | $549 | $650 | 8.5 | ~$63 → ~$74 | $500-600 con dron | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Reel el mismo día (extra) | $349 | $400 | 3.5 | ~$97 → ~$111 | $500-750 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Segunda cámara (extra) | $200 | $350 | 4 | ~$-2 → ~$35 | $250 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| 3 Reels extra | $250 | $325 | 4.5 | ~$54 → ~$70 | $165-400 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Dron como extra de una grabación | $300 | $400 | n/a | n/a | $400-500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Dron por separado | $229 / $429 / $699 (3 niveles) | $800 medio día | n/a | n/a | $150-900; típico $500-900 | Gonzalo: "Dron tiene que ser $800 medio dia" |
+| Dron en planes inmobiliarios (extra) | $75 | $250 | n/a | n/a | $79-100 como extra; $149-249 suelto | Gonzalo: "$250" |
+| Reel de propiedad | $199 | $275 | 4 | ~$48 → ~$67 | $75-150 extra; $500 suelto | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Recorrido de propiedad | $349 | $425 | 5.5 | ~$62 → ~$75 | $199-889 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Corte vertical (extra inmobiliario) | $79 | $110 | 1.5 | ~$51 → ~$71 | $75-150 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Presentación del agente (extra) | $49 | $150 | 2 | ~$24 → ~$73 | $60-159 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Plan inmobiliario Essential (ahora 1 día de producción, antes 2) | $750 | $1,100 | 24 → 19.5 | ~$30 → ~$55 | $549-1,099 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Plan inmobiliario Plus | $1,250 | $1,800 | 36 | ~$34 → ~$48 | $549-2,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Plan inmobiliario Premium | $1,950 | $2,600 | 48 | ~$39 → ~$53 | $2,000-6,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Fotos de producto, por foto (mínimo 10) | $35 | $45 | 0.6 | ~$57 → ~$73 | $25-90 por foto | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Clip de producto | $85 | $110 | 1.5 | ~$55 → ~$71 | $93+ | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Barco en venta, por pie (mínimo) | $15 (mín. $400) | $20 (mín. $600) | n/a | n/a | $21-31 por pie | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Mejora de fotos con IA, por foto | $15 | $25 | n/a | n/a | $15-50; típico $30-35 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Redes, tú grabas (al mes) | $1,000 | $1,500 | 26 | ~$37 → ~$56 | $1,300-2,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Redes, nosotros grabamos / Presencia Local (al mes) | $1,600 | $2,200 | 31.5 | ~$49 → ~$68 | $1,800-3,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Crecimiento (al mes) | $950 | $1,500 | 21 | ~$44 → ~$69 | ~$2,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Manejo de anuncios (al mes) | $150 | $350 | 3 | ~$48 → ~$113 | $500-1,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Bandeja de mensajes (al mes) | $400 | $600 | 8 | ~$48 → ~$73 | casi nadie lo vende solo | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Follow Up Boss, básica | $400 | $600 | 5 | ~$78 → ~$116 | $497-900 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Follow Up Boss, completa | $750 | $950 | 11 | ~$66 → ~$84 | $997-1,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Correo semanal para vendedores (al mes) | $200 | $500 | 6 | ~$32 → ~$81 | $800 por 4 correos | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Actualización del mercado, dos al mes | $200 | $300 | 4 | ~$48 → ~$73 | n/a | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Sitio web de conversión | $3,500 | $4,500 | 45 | ~$75 → ~$97 | $3,000-7,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| SEO local (al mes) | $600 | $750 | 8 | ~$73 → ~$91 | $500-1,300 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Chatbot, instalación | $2,000 | $2,500 | 25 | ~$78 → ~$97 | $2,500-4,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Comercial hecho con IA (era la cotización de Esteban) | $350 | $750 | 8 | ~$36 → ~$85 | $1,500-2,500 estudios; $349+ offshore | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Corto con IA | $600 | $900 | n/a | n/a | $300-1,200 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Feria comercial | $900 | $1,400 | 12 | ~$73 → ~$113 | $1,500-3,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Podcast multicámara mensual | $2,000 | $2,800 | 35 | ~$55 → ~$78 | $2,000-10,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Día de contenido (10 videos) | $1,500 | $1,800 | 22.5 | ~$65 → ~$78 | ~$2,000 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+| Rango de la calculadora, corporativo | $725-1,450 | $900-1,800 | n/a | n/a | $800-2,500 | Auditoría del 16 dic, aprobada por Gonzalo ("Todos") |
+
+Lo que no cambió: subtítulos, entrega urgente, fotos inmobiliarias por tamaño, tour 3D, bodas, películas de fiesta, producción en yate, traslado por millas, asistentes de IA, coaching de IA, curso de IA ($10, número de Esteban), landing page, cuidado del chatbot, retratos, sesión de fotos de producto, video de producto, paquete UGC, VSL y reciclar video largo. La auditoría los encontró en precio de mercado.
+
+Aun con el precio nuevo, estos siguen claramente por debajo de $75 por hora según las horas estimadas: los tres planes inmobiliarios (~$48-55) y las redes "tú grabas" (~$56). Les dan mucho trabajo a Esteban para su precio. Recortar lo que incluyen o subirlos más es decisión de Gonzalo y Esteban.
+
+- Comercial hecho con IA · desde: US$350 → US$750
+- Servicios de IA (voz, b-roll, animación) · microShortFilmFrom: US$600 → US$900
+- Arranque semanal (desde) · perVideo: US$80 → US$110
+- Arranque semanal (desde) · perWeek: US$85 → US$115
+- Arranque semanal (opciones) · [one-per-week] · precio por semana: US$85 → US$115
+- Arranque semanal (opciones) · [three-per-week] · precio por semana: US$240 → US$330
+- Arranque semanal (opciones) · [two-per-week] · precio por semana: US$160 → US$220
+- Planes de mantenimiento (chatbot, podcast) · aiChatbotCare · setupFrom: US$2,000 → US$2,500
+- Planes de mantenimiento (chatbot, podcast) · podcastMulticam · precio: US$2,000 → US$2,800
+- Celebraciones y fiestas · light: US$699 → US$850
+- Chatbot · desde: US$2,000 → US$2,500
+- Video comercial (3 niveles) · actorsAndStudio · fromMax: US$12,000 → US$15,000
+- Video comercial (3 niveles) · actorsAndStudio · fromMin: US$8,500 → US$12,000
+- Video comercial (3 niveles) · basic · desde: US$1,500 → US$2,500
+- Video comercial (3 niveles) · brandNarrative · desde: US$3,500 → US$5,000
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · boatListingMinimum: US$400 → US$600
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · boatListingPerFoot: US$15 → US$20
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · celebrationEightHour: US$1,099 → US$1,500
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · celebrationSixHour: US$899 → US$1,250
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · productPhotoEach: US$35 → US$45
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · productVideoClip: US$85 → US$110
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · realEstateAgentIntro: US$49 → US$150
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · realEstateVerticalCut: US$79 → US$110
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · reelPackTen: US$849 → US$1,100
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · sameDayHighlightReel: US$349 → US$400
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · smallWedding: US$599 → US$950
+- Ofertas frente a la competencia (fiestas, bodas pequeñas, yate, extras) · yachtPartyLight: US$549 → US$650
+- Grabación con equipo (solo, 2 personas, multicámara) · multiCamera · día completo: US$1,800 → US$2,000
+- Grabación con equipo (solo, 2 personas, multicámara) · multiCamera · medio día: US$900 → US$1,000
+- Grabación con equipo (solo, 2 personas, multicámara) · multiCamera · por hora: US$225 → US$250
+- Grabación con equipo (solo, 2 personas, multicámara) · multiCamera · monto mínimo: US$900 → US$1,000
+- Grabación con equipo (solo, 2 personas, multicámara) · solo · hora extra: US$120 → US$150
+- Grabación con equipo (solo, 2 personas, multicámara) · solo · día completo: US$1,000 → US$1,100
+- Grabación con equipo (solo, 2 personas, multicámara) · solo · medio día: US$500 → US$650
+- Grabación con equipo (solo, 2 personas, multicámara) · solo · monto mínimo: US$500 → US$650
+- Grabación con equipo (solo, 2 personas, multicámara) · twoPerson · día completo: US$1,600 → US$2,000
+- Grabación con equipo (solo, 2 personas, multicámara) · twoPerson · medio día: US$800 → US$1,100
+- Grabación con equipo (solo, 2 personas, multicámara) · twoPerson · por hora: US$200 → US$275
+- Grabación con equipo (solo, 2 personas, multicámara) · twoPerson · monto mínimo: US$800 → US$1,100
+- Precios derivados (listing, evento, producto, Content Day) · contentDay: US$1,500 → US$1,800
+- Precios derivados (listing, evento, producto, Content Day) · listingReel: US$199 → US$275
+- Precios derivados (listing, evento, producto, Content Day) · listingWalkthrough: US$349 → US$425
+- Precios dictados el 2026-12-03 (retratos, sitio web, SEO local) · aiPhotoEnhancement · perPhotoFrom: US$15 → US$25
+- Precios dictados el 2026-12-03 (retratos, sitio web, SEO local) · conversionWebsiteFrom: US$3,500 → US$4,500
+- Precios dictados el 2026-12-03 (retratos, sitio web, SEO local) · localSeoFromPerMonth: US$600 → US$750
+- Quitado: Sesiones de dron · cinematic · precio (era US$699)
+- Nuevo: Sesiones de dron · medio día · precio: US$800
+- Quitado: Sesiones de dron · standard · precio (era US$429)
+- Quitado: Sesiones de dron · starter · precio (era US$229)
+- Servicios de expansión (UGC, dron, VSL, ferias) · droneSessionFrom: US$300 → US$400
+- Servicios de expansión (UGC, dron, VSL, ferias) · tradeShowCoverageFrom: US$900 → US$1,400
+- Filmación sola (medio día, día completo, hora extra) · hora extra: US$120 → US$150
+- Filmación sola (medio día, día completo, hora extra) · día completo: US$1,000 → US$1,100
+- Filmación sola (medio día, día completo, hora extra) · medio día: US$500 → US$650
+- Video de lanzamiento (Kickstarter / producto) · desde: US$1,500 → US$2,500
+- Grabación en sitio · desde: US$500 → US$650
+- Extras en sitio · extraReelsThree: US$250 → US$325
+- Extras en sitio · secondCamera: US$200 → US$350
+- Paquetes (Arranque, Crecimiento, Presencia Local, Todo Incluido) · arranque · precio: US$100 → US$175
+- Paquetes (Arranque, Crecimiento, Presencia Local, Todo Incluido) · crecimiento · precio: US$950 → US$1,500
+- Paquetes (Arranque, Crecimiento, Presencia Local, Todo Incluido) · presencia-local · precio: US$1,600 → US$2,200
+- Rangos de la calculadora de presupuesto · corporate · máximo: US$1,450 → US$1,800
+- Rangos de la calculadora de presupuesto · corporate · mínimo: US$725 → US$900
+- Rangos de la calculadora de presupuesto · on-location · máximo: US$1,000 → US$1,100
+- Rangos de la calculadora de presupuesto · on-location · mínimo: US$500 → US$650
+- Rangos de la calculadora de presupuesto · youtube · mínimo: US$250 → US$300
+- Filmación sin editar · hora extra: US$120 → US$150
+- Filmación sin editar · día completo: US$1,000 → US$1,100
+- Filmación sin editar · medio día: US$500 → US$650
+- Bienes raíces: extra de fotos con dron · precio: US$75 → US$250
+- Planes mensuales de bienes raíces · [essential] · precio: US$750 → US$1,100
+- Planes mensuales de bienes raíces · [plus] · precio: US$1,250 → US$1,800
+- Planes mensuales de bienes raíces · [premium] · precio: US$1,950 → US$2,600
+- Promo para restaurantes · desde: US$240 → US$375
+- Extras de los planes mensuales · ad-management · precio: US$150 → US$350
+- Extras de los planes mensuales · extra-revision-round · precio: US$50 → US$75
+- Extras de los planes mensuales · follow-up-boss-basic · precio: US$400 → US$600
+- Extras de los planes mensuales · follow-up-boss-full · precio: US$750 → US$950
+- Extras de los planes mensuales · inbox-management · precio: US$400 → US$600
+- Extras de los planes mensuales · long-youtube-video · precio: US$250 → US$300
+- Extras de los planes mensuales · market-update-twice-monthly · precio: US$200 → US$300
+- Extras de los planes mensuales · seller-email-weekly · precio: US$200 → US$500
+- Piso por hora de los planes mensuales · precio: US$40 → US$65
+- Rondas de cambios extra · shortVideo: US$50 → US$75
+- Videos cortos (Reels, TikTok, Shorts) · perVideoFrom: US$100 → US$175
+- Videos cortos (Reels, TikTok, Shorts) · weekly[one-per-week] · precio por semana: US$85 → US$115
+- Videos cortos (Reels, TikTok, Shorts) · weekly[three-per-week] · precio por semana: US$240 → US$330
+- Videos cortos (Reels, TikTok, Shorts) · weekly[two-per-week] · precio por semana: US$160 → US$220
+- Planes mensuales de redes sociales · weFilm · overlapsFloor: US$1,600 → US$2,200
+- Planes mensuales de redes sociales · weFilm · precio: US$1,600 → US$2,200
+- Planes mensuales de redes sociales · youFilm · overlapsFloor: US$950 → US$1,500
+- Planes mensuales de redes sociales · youFilm · precio: US$1,000 → US$1,500
+- Producción llave en mano (filmar + editar) · kickstarterLaunch: US$1,500 → US$2,500
+- Producción llave en mano (filmar + editar) · soloFullDay: US$2,000 → US$2,400
+- Producción llave en mano (filmar + editar) · soloHalfDay: US$1,250 → US$1,600
+- YouTube por duración · [0] · precio: US$250 → US$300
+- YouTube por duración · [1] · precio: US$450 → US$500
+- YouTube por duración · [2] · precio: US$650 → US$700
+
+Condiciones y estado (horas, cantidades, unidades, si está confirmado):
+- Quitado: Sesiones de dron · cinematic · flightMinutes (era 120)
+- Quitado: Sesiones de dron · cinematic · photos (era 25)
+- Nuevo: Sesiones de dron · medio día · horas: 4
+- Nuevo: Sesiones de dron · medio día · photos: 25
+- Quitado: Sesiones de dron · standard · flightMinutes (era 60)
+- Quitado: Sesiones de dron · standard · photos (era 20)
+- Quitado: Sesiones de dron · starter · flightMinutes (era 30)
+- Quitado: Sesiones de dron · starter · photos (era 10)
+- Planes mensuales de bienes raíces · [essential] · productionDays: 2 → 1
+
 ### 2026-12-15 · [#1066](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1066)
 
 **Por qué:** Gonzalo rechazó el paquete de podcast de $299 (16 dic 2026: 'Como va a valer un paquete de podcast 299'); queda oculto, se cotiza a medida hasta que el dueño fije un precio.
