@@ -18,7 +18,7 @@ describe("packages", () => {
   });
 
   it("keeps Esteban's own starting prices, and only in lib/pricing.ts", () => {
-    expect(PACKAGE_PRICES.arranque).toEqual({ kind: "from", amount: 175, unit: "video" }); // 2026-12-16 price audit
+    expect(PACKAGE_PRICES.arranque).toEqual({ kind: "from", amount: 100, unit: "video" }); // 2026-12-16: Arranque back to $100 at the owner's request
     expect(PACKAGE_PRICES.crecimiento).toEqual({ kind: "from", amount: 1500, unit: "month" });
     expect(PACKAGE_PRICES["presencia-local"]).toEqual({ kind: "from", amount: 2200, unit: "month" });
     expect(PACKAGE_PRICES["todo-incluido"]).toEqual({ kind: "custom" });

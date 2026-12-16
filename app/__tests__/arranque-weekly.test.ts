@@ -36,9 +36,9 @@ function allCopy(locale: Locale): string[] {
 
 describe("Arranque weekly plan", () => {
   it("publishes the owner-approved weekly prices from lib/pricing.ts", () => {
-    expect(ARRANQUE_WEEKLY_OPTIONS.map((o) => [o.videosPerWeek, o.pricePerWeek, o.changesPerVideo])).toEqual([[1, 115, 1], [2, 220, 2], [3, 330, 2]]); // 2026-12-16 price audit
-    expect(ARRANQUE_WEEKLY_OPTIONS.map(arranqueWeeklyPerVideo)).toEqual([115, 110, 110]);
-    expect(ARRANQUE_WEEKLY_FROM).toEqual({ perWeek: 115, perVideo: 110 });
+    expect(ARRANQUE_WEEKLY_OPTIONS.map((o) => [o.videosPerWeek, o.pricePerWeek, o.changesPerVideo])).toEqual([[1, 85, 1], [2, 160, 2], [3, 240, 2]]); // 2026-12-16: Arranque back to $100 at the owner's request
+    expect(ARRANQUE_WEEKLY_OPTIONS.map(arranqueWeeklyPerVideo)).toEqual([85, 80, 80]);
+    expect(ARRANQUE_WEEKLY_FROM).toEqual({ perWeek: 85, perVideo: 80 });
     expect(ARRANQUE_WEEKLY_TERMS).toEqual({ maxVideoSeconds: 90, maxFootageMinutes: 10, deliveryHoursMin: 48, deliveryHoursMax: 72, minimumWeeks: 4 });
   });
 
@@ -68,8 +68,8 @@ describe("Arranque weekly plan", () => {
   it.each(locales)("%s: the creator section answers how Starter is paid, framed by how often", (locale) => {
     const c = arranqueWeeklyCopy(locale);
     expect(c.heading).toBe(locale === "es" ? "¿Cómo se paga el Arranque?" : "How do you pay for Starter?");
-    expect(c.answer).toContain(locale === "es" ? "Una sola vez: $175 por video" : "Just once: $175 per video");
-    expect(c.answer).toContain(locale === "es" ? "Cada semana: $115 por 1 video, $220 por 2 videos o $330 por 3 videos" : "Every week: $115 for 1 video, $220 for 2 videos or $330 for 3 videos");
+    expect(c.answer).toContain(locale === "es" ? "Una sola vez: $100 por video" : "Just once: $100 per video");
+    expect(c.answer).toContain(locale === "es" ? "Cada semana: $85 por 1 video, $160 por 2 videos o $240 por 3 videos" : "Every week: $85 for 1 video, $160 for 2 videos or $240 for 3 videos");
   });
 
   it("pricing card and creator pages render the SAME Starter options with clear weekly totals and no badge", () => {
@@ -103,8 +103,8 @@ describe("Arranque weekly plan", () => {
 
   it.each(locales)("%s: WhatsApp message names the option and its weekly price", (locale) => {
     const [one, two] = ARRANQUE_WEEKLY_OPTIONS;
-    expect(decodeURIComponent(arranqueWeeklyWhatsapp("+13054974478", one, locale))).toContain(locale === "es" ? "1 video por semana ($115 por semana)" : "1 video a week ($115 per week)");
-    expect(decodeURIComponent(arranqueWeeklyWhatsapp("+13054974478", two, locale))).toContain(locale === "es" ? "2 videos por semana ($220 por semana)" : "2 videos a week ($220 per week)");
+    expect(decodeURIComponent(arranqueWeeklyWhatsapp("+13054974478", one, locale))).toContain(locale === "es" ? "1 video por semana ($85 por semana)" : "1 video a week ($85 per week)");
+    expect(decodeURIComponent(arranqueWeeklyWhatsapp("+13054974478", two, locale))).toContain(locale === "es" ? "2 videos por semana ($160 por semana)" : "2 videos a week ($160 per week)");
     expect(arranqueWeeklyWhatsapp("+13054974478", one, locale)).toMatch(/^https:\/\/wa\.me\/13054974478\?text=/);
   });
 
@@ -114,7 +114,7 @@ describe("Arranque weekly plan", () => {
 
   it.each(locales)("%s: OfferCatalog prices equal the pricing constants", (locale) => {
     const node = arranqueWeeklyOfferJsonLd(locale, "https://x.test/p", "https://x.test/#business");
-    expect(node.itemListElement.map((o) => o.priceSpecification.price)).toEqual([115, 220, 330]);
+    expect(node.itemListElement.map((o) => o.priceSpecification.price)).toEqual([85, 160, 240]);
     expect(node.itemListElement.every((o) => o.priceSpecification.priceCurrency === "USD")).toBe(true);
   });
 

@@ -59,7 +59,7 @@ describe("AI-generated commercial: from $350 per video, one source", () => {
     expect(AI_COMMERCIAL.source).toMatch(/owner quote by email/);
     // Add-ons on top of the edit stay unchanged, and so does the edit itself.
     expect(AI_SERVICES).toEqual({ voiceoverPerVideo: 75, bRollPerVideo: 150, animationFrom: 500, microShortFilmFrom: 900 }); // 2026-12-16 price audit: AI short film $600 -> $900
-    expect(SHORT_FORM.perVideoFrom).toBe(175); // 2026-12-16 price audit
+    expect(SHORT_FORM.perVideoFrom).toBe(100); // 2026-12-16: Arranque back to $100 at the owner's request
   });
 
   it("the price phrase reads the constant in both languages", () => {

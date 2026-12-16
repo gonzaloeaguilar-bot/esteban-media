@@ -35,11 +35,26 @@ Estos PRs del 2026-12-14 pusieron precios en páginas nuevas, pero no cambiaron 
 
 <!-- nuevas-entradas: pnpm precios:registrar las agrega aquí, la más nueva arriba -->
 
+### 2026-12-16 · [#1068](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1068)
+
+**Por qué:** Gonzalo pidió volver a tener edición desde $100 (16 dic): 'Regrésalos como estaban'. Arranque vuelve a $100 por video y el semanal a $85 / $160 / $240, como antes del PR 1067. Ningún otro precio cambia.
+
+- Arranque semanal (desde) · perVideo: US$110 → US$80
+- Arranque semanal (desde) · perWeek: US$115 → US$85
+- Arranque semanal (opciones) · [one-per-week] · precio por semana: US$115 → US$85
+- Arranque semanal (opciones) · [three-per-week] · precio por semana: US$330 → US$240
+- Arranque semanal (opciones) · [two-per-week] · precio por semana: US$220 → US$160
+- Paquetes (Arranque, Crecimiento, Presencia Local, Todo Incluido) · arranque · precio: US$175 → US$100
+- Videos cortos (Reels, TikTok, Shorts) · perVideoFrom: US$175 → US$100
+- Videos cortos (Reels, TikTok, Shorts) · weekly[one-per-week] · precio por semana: US$115 → US$85
+- Videos cortos (Reels, TikTok, Shorts) · weekly[three-per-week] · precio por semana: US$330 → US$240
+- Videos cortos (Reels, TikTok, Shorts) · weekly[two-per-week] · precio por semana: US$220 → US$160
+
 ### 2026-12-16 · [#1067](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1067)
 
 **Por qué:** Corrección única del 16 dic 2026: Gonzalo aprobó subir todos los paquetes que la auditoría de precios encontró por debajo del pago por hora mínimo ('Todos'). El dron por separado queda en $800 medio día y el dron en planes inmobiliarios en $250, cifras que puso Gonzalo. Detalle por paquete abajo.
 
-**Resumen:** es una corrección única. Casi todos los paquetes del 13 de diciembre (PRs #1001-#1006) los calculó Claude para cobrar menos que la competencia; no los decidieron Gonzalo ni Esteban. La auditoría del 16 de diciembre comparó cada precio con lo que publican editores, videógrafos y agencias de Miami y Fort Lauderdale, y con las horas que le toma a Esteban. Gonzalo aprobó subir todos los que quedaban por debajo de unos $75 por hora ("Todos") y puso él mismo los dos precios de dron. Todo va en un solo PR y un solo despliegue. Esa misma noche, en el PR #1066, el paquete de podcast de $299 pasó a cotización a medida.
+**Resumen:** es una corrección única. Casi todos los paquetes del 13 de diciembre (PRs #1001-#1006) los calculó Claude para cobrar menos que la competencia; no los decidieron Gonzalo ni Esteban. La auditoría del 16 de diciembre comparó cada precio con lo que publican editores, videógrafos y agencias de Miami y Fort Lauderdale, y con las horas que le toma a Esteban. Gonzalo aprobó subir todos los que quedaban por debajo de unos $75 por hora ("Todos") y puso él mismo los dos precios de dron. Todo va en un solo PR y un solo despliegue. Esa misma noche, en el PR #1066, el paquete de podcast de $299 pasó a cotización a medida. **Nota:** esa misma mañana, en el PR #1068, Gonzalo pidió volver a tener edición desde $100, así que Arranque volvió a $100 por video y el semanal a $85 / $160 / $240. Las filas de Arranque de la tabla de abajo ya no están vigentes.
 
 Las horas son estimados de la auditoría: grabación, traslado ida y vuelta, edición, una ronda de cambios y comunicación. El pago por hora descuenta ~3% de tarjeta y lo que se le paga a un segundo camarógrafo. No incluye equipo, software ni impuestos. La auditoría completa está en esteban-media/precios-auditoria-2026-12-16 (carpeta del proyecto) y en el documento "Auditoría de precios".
 

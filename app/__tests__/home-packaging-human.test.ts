@@ -254,7 +254,7 @@ for (const locale of ["en", "es"] as const) {
     });
 
     it("1d. the content creator route shows editing, a filming day, and scoped-project choices together", () => {
-      expect(path).toMatch(/data-route="editing"[\s\S]*\$175[\s\S]*\$115[\s\S]*\$220/);
+      expect(path).toMatch(/data-route="editing"[\s\S]*\$100[\s\S]*\$85[\s\S]*\$160/);
       expect(path).toMatch(/data-route="editing"[\s\S]*(Content creator|Creador de contenido)/);
       expect(path).toMatch(/data-route="editing"[\s\S]*(Film content with me|Grabemos tu contenido)[\s\S]*\$650/);
       expect(path).toContain(locale === "es" ? "Video largo o proyecto a medida" : "Long video or custom project");
