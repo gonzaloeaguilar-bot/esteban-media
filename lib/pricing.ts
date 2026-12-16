@@ -3,8 +3,9 @@
 // Base bands are South Florida market rates for an editing-led freelancer
 // (Esteban's actual model), less a standing 10% introductory discount.
 // Each band was checked against published 2026 rate guides before the
-// discount was applied; see docs/pricing-basis.md. The `source` field carries
-// that market provenance.
+// discount was applied; see docs/pricing-basis.md. Where each price came from
+// (market provenance, owner decisions) and our internal effort hours live in
+// lib/pricing-internal.ts, which never ships to the browser.
 //
 // These are deliberately NOT Miami full-production-company rates
 // ($4,500-20,000), because that comparable assumes a full crew and is the
@@ -40,8 +41,6 @@ export type PricingBand = {
   /** Published market comparable the band was checked against (USD). */
   marketMin: number;
   marketMax: number;
-  /** Market provenance, per docs/pricing-basis.md. */
-  source: string;
 };
 
 // Filming only (on-location recording, no editing). Owner decision 2026-11-26:
@@ -62,7 +61,6 @@ export const FILMING_RATES = {
   fullDayHours: 8,
   extraHour: 150,
   currency: "USD",
-  source: "price audit 2026-12-16, approved by the account manager (\"Todos\"): filming only, half day up to 4 hours $650, full day up to 8 hours $1,100, extra hour $150; editing priced separately",
 } as const;
 
 export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
@@ -72,7 +70,6 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
     baseMax: 850,
     marketMin: 300,
     marketMax: 1500,
-    source: "market $300-1,500 per YouTube edit",
   },
   corporate: {
     id: "corporate",
@@ -80,7 +77,6 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
     baseMax: 1800,
     marketMin: 500,
     marketMax: 2500,
-    source: "market $500-2,500 per medium/explainer project",
   },
   realestate: {
     id: "realestate",
@@ -88,7 +84,6 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
     baseMax: 750,
     marketMin: 250,
     marketMax: 1200,
-    source: "market $250-1,200 short ad creative",
   },
   ecommerce: {
     id: "ecommerce",
@@ -96,7 +91,6 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
     baseMax: 500,
     marketMin: 250,
     marketMax: 1200,
-    source: "market $250-1,200 short ad creative",
   },
   // On-location filming add-on: the owner's filming rates (FILMING_RATES),
   // half day (up to 4 hours) to full day (up to 8 hours); figures in FILMING_RATES.
@@ -106,7 +100,6 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
     baseMax: FILMING_RATES.fullDay,
     marketMin: 300,
     marketMax: 1000,
-    source: "owner filming rates 2026-12-13: $650 half day to $1,100 full day (market $300-1,000 half-day)",
   },
 };
 
@@ -146,8 +139,6 @@ export const PRODUCT_PHOTO_MARKET = {
   /** Half-day sessions in Miami, plus production expenses (USD). */
   halfDayMin: 300,
   halfDayMax: 1000,
-  source:
-    "published 2026 South Florida / Miami product-photography market rates; see docs/pricing-basis.md",
 } as const;
 
 /** "1,000" style formatting for prose in guides. */
@@ -328,7 +319,6 @@ export const SHORT_FORM = {
   weekly: ARRANQUE_WEEKLY_OPTIONS,
   marketMin: 100,
   marketMax: 500,
-  source: "market $100-500 per short-form video",
 } as const;
 
 /** "$85 a week for 1 video, $160 a week for 2 videos or $240 a week for 3 videos". */
@@ -355,7 +345,6 @@ export function shortFormPriceText(locale: "en" | "es"): string {
 export const RESTAURANT_PROMO = {
   from: 375,
   unit: "project",
-  source: "owner decision 2026-10-13: restaurant promo video $240 and up",
 } as const;
 
 // Product photography SESSION floor (owner-authorized 2026-08-28, docs/pricing-basis.md:
@@ -365,7 +354,6 @@ export const RESTAURANT_PROMO = {
 export const PRODUCT_PHOTO_SESSION = {
   from: 500,
   unit: "session",
-  source: "owner-authorized $280 2026-08-28 (docs/pricing-basis.md); raised to $350 in the 2026-10-28 market review; raised to $500 in the 2026-10-29 price inventory that Stripe charges",
 } as const;
 
 // On-location raw video capture (no editing). Same figures as FILMING_RATES;
@@ -375,13 +363,11 @@ export const RAW_FILMING_RATES = {
   fullDay: FILMING_RATES.fullDay,
   extraHour: FILMING_RATES.extraHour,
   currency: "USD",
-  source: FILMING_RATES.source,
 } as const;
 
 export const ON_LOCATION_CAPTURE = {
   from: FILMING_RATES.halfDay,
   unit: "half-day",
-  source: "FILMING_RATES half day ($650, up to 4 hours of filming)",
 } as const;
 
 /**
@@ -582,7 +568,6 @@ export const YACHT_PRODUCTION = {
   fullDayTwoPerson: 2200,
   marineDroneAddOn: 250,
   unit: "session",
-  source: "South Florida marine videography rate card (Biscayne Bay / Fort Lauderdale charter shoots)",
 } as const;
 
 export const COMMERCIAL_VIDEO_TIERS = {
@@ -615,7 +600,6 @@ export const KICKSTARTER_LAUNCH = {
   unit: "project",
   shootHours: 3.5,
   videoLength: "60–90 seconds",
-  source: "3-tier commercial production, 2026-10-28 market review: basic demo, brand narrative, actors and studio (see COMMERCIAL_VIDEO_TIERS)",
 } as const;
 
 /** The one answer-first price line for commercial videos, EN or ES. */
@@ -691,7 +675,6 @@ export const LANDING_PAGE_PRICE = {
   from: 1500,
   typicalUpper: 7000,
   currency: "USD",
-  source: "owner fact 2026-10-14 (relayed by the project operator): basic landing page from $1,500; larger custom builds $7,000+",
 } as const;
 
 /** The one answer-first price line for landing pages, EN or ES. */
@@ -714,7 +697,6 @@ export const CHATBOT_PRICE = {
   from: 2500,
   currency: "USD",
   monthlyFee: true,
-  source: "owner fact 2026-10-14 (relayed by the project operator): AI chatbots from $2,000 setup; the monthly amount is the $750 AI Chatbot Care Plan the owner approved 2026-10-29 (CARE_AND_PRODUCTION_PLANS.aiChatbotCare)",
 } as const;
 
 /** The one answer-first price line for chatbots, EN or ES. */
@@ -739,12 +721,10 @@ export const CARE_AND_PRODUCTION_PLANS = {
     amount: 750,
     unit: "month",
     setupFrom: 2500,
-    source: "owner approval 2026-10-29: AI Chatbot Care Plan $750/mo, setup separate from $2,000",
   },
   podcastMulticam: {
     amount: 2800,
     unit: "month",
-    source: "owner approval 2026-10-29: Podcast Multicam Production $2,000/mo, 4 episodes, 2 on-location multicam sessions",
   },
 } as const;
 
@@ -825,7 +805,6 @@ export const AI_COMMERCIAL = {
   unit: "video",
   lengthSeconds: "15–30",
   currency: "USD",
-  source: "owner quote by email, reported by the account manager 2026-11-26: AI-generated commercial videos starting at $350 per video",
 } as const;
 
 /** The one answer-first price phrase for the AI-generated commercial, EN or ES. */
@@ -871,10 +850,9 @@ export const WEDDING_PACKAGES = {
  * the pages, the test and the quotes all read this table. "extra-platform" has
  * no price and is never shown.
  *
- * `hours` is OUR internal effort estimate. It is the costing basis, never a
- * published number (the 12-01 brief: "do not put hours in the email").
- * `impliedRate` = usd / hours; the test floors it so a proposal can never be
- * priced under what the work costs us.
+ * Our internal effort hours for each line, and the hourly floor the test
+ * holds them to, live in lib/pricing-internal.ts (never shipped to the
+ * browser; the 12-01 brief: "do not put hours in the email").
  *
  * Overlap rule: a retainer may never quote under the published package it
  * overlaps. The "we film" retainer starts exactly where Local Presence starts
@@ -882,10 +860,6 @@ export const WEDDING_PACKAGES = {
  * or above Growth.
  */
 export type RetainerStatus = "proposed" | "confirmed";
-
-// 2026-12-16: raised from $40 with the price audit; the "you film" plan sits at
-// about $68/h on our 22-hour estimate, so the guard floor is $65, not the $75 target.
-export const RETAINER_RATE_FLOOR_PER_HOUR = 65;
 
 const LOCAL_PRESENCE = PACKAGE_PRICES["presencia-local"];
 const GROWTH = PACKAGE_PRICES.crecimiento;
@@ -895,7 +869,6 @@ export const SOCIAL_RETAINERS = {
   youFilm: {
     usd: 1500,
     unit: "month",
-    hours: 22,
     postsPerMonth: "12-13",
     platforms: 7,
     overlapsFloor: GROWTH.kind === "from" ? GROWTH.amount : 0,
@@ -906,7 +879,6 @@ export const SOCIAL_RETAINERS = {
     usd: LOCAL_PRESENCE.kind === "from" ? LOCAL_PRESENCE.amount : 0,
     unit: "month",
     from: true,
-    hours: 29,
     postsPerMonth: "12-13",
     platforms: 7,
     filmingSessionHours: 4,
@@ -931,7 +903,6 @@ export type RetainerAddOn = {
   usd: number;
   /** "once" is billed one time at setup; the rest bill every month. */
   billing: "once" | "month" | "each";
-  hours: number;
   status: RetainerStatus;
   /** What it adds beyond the retainer, or what it replaces. */
   note: string;
@@ -939,18 +910,18 @@ export type RetainerAddOn = {
 
 export const RETAINER_ADD_ONS: Record<RetainerAddOnId, RetainerAddOn> = {
   // The ad budget itself is paid by the client straight to Meta.
-  "ad-management": { id: "ad-management", usd: 350, billing: "month", hours: 3, status: "confirmed", note: "Facebook and Instagram ads; ad budget paid to Meta, not us" },
-  "follow-up-boss-basic": { id: "follow-up-boss-basic", usd: 600, billing: "once", hours: 5, status: "confirmed", note: "Leads from forms and ads into Follow Up Boss, tagged by platform, tracking links, one follow-up plan; client pays the Follow Up Boss subscription" },
-  "follow-up-boss-full": { id: "follow-up-boss-full", usd: 950, billing: "once", hours: 11, status: "confirmed", note: "Basic plus up to 4 follow-up plans, leads by topic and county, phone alerts, 12 ready emails and texts" },
-  "seller-email-weekly": { id: "seller-email-weekly", usd: 500, billing: "month", hours: 3, status: "confirmed", note: "One weekly email to the seller list" },
-  "market-update-twice-monthly": { id: "market-update-twice-monthly", usd: 300, billing: "month", hours: 3, status: "confirmed", note: "Two market updates a month; client sends or approves the numbers" },
-  "long-youtube-video": { id: "long-youtube-video", usd: 300, billing: "each", hours: 4, status: "confirmed", note: "From; priced by finished length on YOUTUBE_LENGTH_LADDER ($300 for 2-5 min, $500 for 5-10, $700 for 10-15). Longer is quoted. Same ladder as the YouTube band, so the two never disagree" },
+  "ad-management": { id: "ad-management", usd: 350, billing: "month", status: "confirmed", note: "Facebook and Instagram ads; ad budget paid to Meta, not us" },
+  "follow-up-boss-basic": { id: "follow-up-boss-basic", usd: 600, billing: "once", status: "confirmed", note: "Leads from forms and ads into Follow Up Boss, tagged by platform, tracking links, one follow-up plan; client pays the Follow Up Boss subscription" },
+  "follow-up-boss-full": { id: "follow-up-boss-full", usd: 950, billing: "once", status: "confirmed", note: "Basic plus up to 4 follow-up plans, leads by topic and county, phone alerts, 12 ready emails and texts" },
+  "seller-email-weekly": { id: "seller-email-weekly", usd: 500, billing: "month", status: "confirmed", note: "One weekly email to the seller list" },
+  "market-update-twice-monthly": { id: "market-update-twice-monthly", usd: 300, billing: "month", status: "confirmed", note: "Two market updates a month; client sends or approves the numbers" },
+  "long-youtube-video": { id: "long-youtube-video", usd: 300, billing: "each", status: "confirmed", note: "From; priced by finished length on YOUTUBE_LENGTH_LADDER ($300 for 2-5 min, $500 for 5-10, $700 for 10-15). Longer is quoted. Same ladder as the YouTube band, so the two never disagree" },
   // Replaces "comments and messages not included" on the real estate plans.
-  "inbox-management": { id: "inbox-management", usd: 600, billing: "month", hours: 8, status: "confirmed", note: "Comments and messages on every platform, Monday to Friday, answered within 1 business day; leads sent to the client" },
-  "extra-revision-round": { id: "extra-revision-round", usd: 75, billing: "each", hours: 1, status: "confirmed", note: "One round of changes per video and post is included; client sends all changes in one list" },
+  "inbox-management": { id: "inbox-management", usd: 600, billing: "month", status: "confirmed", note: "Comments and messages on every platform, Monday to Friday, answered within 1 business day; leads sent to the client" },
+  "extra-revision-round": { id: "extra-revision-round", usd: 75, billing: "each", status: "confirmed", note: "One round of changes per video and post is included; client sends all changes in one list" },
   // Competitor reference: LYFE charges $150 per extra platform. Not set by us
   // until a client needs more than the 7 included, so it stays unpriced.
-  "extra-platform": { id: "extra-platform", usd: 0, billing: "month", hours: 0, status: "confirmed", note: "Not priced: the retainers include 7 platforms. Quote per request" },
+  "extra-platform": { id: "extra-platform", usd: 0, billing: "month", status: "confirmed", note: "Not priced: the retainers include 7 platforms. Quote per request" },
 };
 
 /** Terms for retainers, aligned with REAL_ESTATE_PLAN_TERMS (3-month start, 30 days' notice). */
@@ -982,9 +953,6 @@ export type RetainerQuote = {
   months: number;
   /** monthly x months + oneTime. */
   total: number;
-  /** Internal only: our estimated hours per month and one-time hours. */
-  hoursPerMonth: number;
-  hoursOnce: number;
 };
 
 /** Price a retainer plus add-ons. `qty` for an "each" add-on is units per month. */
@@ -993,20 +961,16 @@ export function retainerQuote(input: RetainerQuoteInput): RetainerQuote {
   const months = input.months ?? RETAINER_TERMS.startMonths;
   let monthly: number = plan.usd;
   let oneTime = 0;
-  let hoursPerMonth: number = plan.hours;
-  let hoursOnce = 0;
   for (const line of input.addOns ?? []) {
     const a = RETAINER_ADD_ONS[line.id];
     const qty = line.qty ?? 1;
     if (a.billing === "once") {
       oneTime += a.usd;
-      hoursOnce += a.hours;
     } else {
       monthly += a.usd * qty;
-      hoursPerMonth += a.hours * qty;
     }
   }
-  return { monthly, oneTime, months, total: monthly * months + oneTime, hoursPerMonth, hoursOnce };
+  return { monthly, oneTime, months, total: monthly * months + oneTime };
 }
 
 /**

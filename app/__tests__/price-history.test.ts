@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import * as pricing from "@/lib/pricing";
+import { pricingForHistory } from "@/lib/pricing-internal";
 import {
   HISTORY_MD_MARKER,
   diffSnapshots,
@@ -35,7 +35,7 @@ function todayNewYork(): string {
   return new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 }
 
-const current = flattenPrices(pricing as unknown as Record<string, unknown>);
+const current = flattenPrices(pricingForHistory());
 
 describe("price history (docs/historial-de-precios)", () => {
   if (UPDATE) {

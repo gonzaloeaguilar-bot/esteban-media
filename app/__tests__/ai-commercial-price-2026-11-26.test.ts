@@ -19,6 +19,7 @@ import {
   aiCommercialPriceText,
   usd,
 } from "@/lib/pricing";
+import { PRICE_SOURCES } from "@/lib/pricing-internal";
 import { services } from "@/lib/site";
 import { getSpanishNichePage, spanishServices } from "@/lib/spanish-site";
 
@@ -48,7 +49,7 @@ function walk(dir: string, out: string[] = []): string[] {
 /** A hand-typed AI commercial price: "$350" or usd(350) anywhere outside lib/pricing.ts. */
 const HARDCODED = [/\$350\b/, /usd\(\s*350\s*\)/, /\b350\s*(per|por)\s*video/i];
 function hardcodedAiCommercialPrice(path: string, text: string): boolean {
-  if (path.endsWith("lib/pricing.ts")) return false;
+  if (path.endsWith("lib/pricing.ts") || path.endsWith("lib/pricing-internal.ts")) return false;
   return HARDCODED.some((re) => re.test(text));
 }
 
@@ -56,7 +57,7 @@ describe("AI-generated commercial: from $350 per video, one source", () => {
   it("holds the owner figure and leaves the other prices alone", () => {
     // 2026-12-16 price audit: $350 -> $750 (approved by the account manager, "Todos").
     expect(AI_COMMERCIAL).toMatchObject({ from: 750, unit: "video", lengthSeconds: "15–30", currency: "USD" });
-    expect(AI_COMMERCIAL.source).toMatch(/owner quote by email/);
+    expect(PRICE_SOURCES.AI_COMMERCIAL).toMatch(/owner quote by email/);
     // Add-ons on top of the edit stay unchanged, and so does the edit itself.
     expect(AI_SERVICES).toEqual({ voiceoverPerVideo: 75, bRollPerVideo: 150, animationFrom: 500, microShortFilmFrom: 900 }); // 2026-12-16 price audit: AI short film $600 -> $900
     expect(SHORT_FORM.perVideoFrom).toBe(100); // 2026-12-16: Arranque back to $100 at the owner's request
