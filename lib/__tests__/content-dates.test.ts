@@ -38,3 +38,11 @@ describe("route dates are honest", () => {
     expect(contentDateFor("/")).toBe(pageLastModified("/"));
   });
 });
+
+describe("pricesUpdatedLabel", () => {
+  it("dates the prices on the pricing pages in both languages", async () => {
+    const { pricesUpdatedLabel } = await import("@/lib/content-dates");
+    expect(pricesUpdatedLabel("2026-12-16", "en")).toBe("Prices updated December 16, 2026");
+    expect(pricesUpdatedLabel("2026-12-16", "es")).toBe("Precios actualizados el 16 de diciembre de 2026");
+  });
+});

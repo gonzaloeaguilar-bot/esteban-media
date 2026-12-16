@@ -98,7 +98,7 @@ export function RealEstatePricing({ locale }: { locale: Locale }) {
         {/* The citable sentence, straight from the rate card. */}
         <p className="mt-6 max-w-3xl text-lg leading-8">{realEstateDirectAnswer(locale)}</p>
         <p className="mt-4 max-w-2xl text-sm leading-6 text-[#5a6066]">{t.sizeHelp}</p>
-        <PageUpdated path={es ? "/es/precios/inmobiliaria" : "/pricing/real-estate"} locale={locale} className="mt-3 text-xs text-[#5a6066]" />
+        <PageUpdated kind="prices" path={es ? "/es/precios/inmobiliaria" : "/pricing/real-estate"} locale={locale} className="mt-3 text-xs text-[#5a6066]" />
 
         <section className="mt-12 max-w-3xl" data-section="re_photography">
           <h2 className="font-serif text-3xl">{t.photography}</h2>
