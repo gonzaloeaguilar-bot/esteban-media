@@ -1114,8 +1114,6 @@ export const COMPETITIVE_OFFERS = {
   dateHoldBelow: 1000,
   sameDayHighlightReel: 349,
   reelPackTen: 849,
-  podcastEpisodeClips: 299,
-  podcastEpisodeMinutes: 60,
   productPhotoEach: 35,
   productPhotoMinimum: 10,
   productVideoClip: 85,
