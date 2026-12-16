@@ -1257,6 +1257,7 @@ Configuration-gated conversion-observability implementation is present locally, 
 - `lib/services-config.ts` no longer holds its own copies of rates; it reads pricing.ts. New constants: `REAL_ESTATE_DRONE_PHOTO_ADD_ON`, `REAL_ESTATE_MEDIA_PRICES`, `CELEBRATION_FILM_BUNDLES.yacht*`.
 - 2026-10-28 ladder (market review PDF sent to Esteban): filming $125/h ($500/$1,000), two-person $200/h ($800/$1,600), turnkey $950/$2,000 · $1,600/$3,000, yacht turnkey $1,800/$3,200, celebrations $1,200/$2,800/$4,000, Crecimiento $800/mo, Presencia Local $1,600/mo, RE plans $600/$950/$1,500, product photo $350, commercial $1,500/$3,500/$8,500–12,000.
 - Regenerate the catalog PDF after any price change: edit `public/deliverables/esteban-moreno-media-catalogo-2026.html`, render with Playwright to `esteban-moreno-media-catalogo-servicios-tarifas-2026.pdf`, copy both to the vault `deliverables/`.
+- 2026-12-16: the PDF was stale (Dec 3 prices, quoted by AI answers) and was removed; its address redirects (302) to /es/precios. When the PDF is regenerated on the Mac, add it back and delete that redirect in next.config.
 
 # 2026-10-30 — /pay payment redirect (Spark direct build, PR pending)
 - Built by Spark directly from its own VM (Track A), not through the CTO bridge: `app/pay/route.ts` answers GET /pay with a 307 redirect to the live Stripe Payment Link, now single-sourced as `site.pay` in `lib/site.ts` (customer-set amount, $25 minimum, live 2026-10-29). 307 on purpose: the printed QR points at /pay forever and the Stripe destination must never be cached as permanent.

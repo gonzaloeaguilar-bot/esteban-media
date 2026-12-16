@@ -795,8 +795,10 @@ export const AI_SERVICES = {
  * AI-generated commercial (owner quote by email, reported by the account
  * manager 2026-11-26; vault client-esteban-media/wiki/
  * esteban-pricing-change-2026-11-26). A fully AI-generated commercial video,
- * 15–30 seconds, made from the client's brief with no footage needed: from
- * $350 per video. This is a separate product from the AI add-ons above, which
+ * 15–30 seconds, made from the client's brief with no footage needed. It
+ * launched at $350 per video (2026-11-26) and is $750 per video since the
+ * 2026-12-16 price audit (PR 1067, see docs/historial-de-precios.md). This is
+ * a separate product from the AI add-ons above, which
  * stay priced on top of an edit of the client's own footage. Every page, card,
  * JSON-LD Offer and llms line that shows this price reads it from here.
  */
