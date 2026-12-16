@@ -27,7 +27,7 @@ describe("Contact page depth, guides integration, and FAQPage schema", () => {
     expect(enTitleText.length).toBeGreaterThanOrEqual(50);
     expect(enTitleText.length).toBeLessThanOrEqual(60);
     expect(enMetadata.description).toBe(
-      "Contact Esteban Moreno Media in Fort Lauderdale: Reels editing from $100 a video, filming from $500 a half day. Bilingual EN/ES. Send footage, goal, deadline.",
+      "Contact Esteban Moreno Media in Fort Lauderdale: Reels editing from $175 a video, filming from $650 a half day. Bilingual EN/ES. Send footage, goal, deadline.",
     );
     expect(enMetadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(enMetadata.description?.length).toBeLessThanOrEqual(160);
@@ -69,7 +69,7 @@ describe("Contact page depth, guides integration, and FAQPage schema", () => {
     expect(esTitleText.length).toBeGreaterThanOrEqual(50);
     expect(esTitleText.length).toBeLessThanOrEqual(60);
     expect(esMetadata.description).toBe(
-      "Contacta a Esteban Moreno Media en Fort Lauderdale: edición de Reels desde $100 por video, grabación desde $500 media jornada. Envía material, meta y fecha.",
+      "Contacta a Esteban Moreno Media en Fort Lauderdale: edición de Reels desde $175 por video, grabación desde $650 media jornada. Envía material, meta y fecha.",
     );
     expect(esMetadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(esMetadata.description?.length).toBeLessThanOrEqual(160);

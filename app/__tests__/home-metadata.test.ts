@@ -49,7 +49,7 @@ describe("localized home metadata", () => {
     // brand a second time.
     // The Spanish home anchors its snippet on the published starting price
     // (2026-09-27); every other Spanish page keeps spanishSite.description.
-    expect(spanishSite.homeDescription).toContain("desde $100 por video");
+    expect(spanishSite.homeDescription).toContain("desde $175 por video");
     expect(spanishSite.homeDescription.length).toBeLessThanOrEqual(160);
     expect(spanishHomeMetadata).toMatchObject({
       title: { absolute: spanishSite.title },
@@ -93,7 +93,7 @@ describe("localized home metadata", () => {
     expect(og.locale).toBe("en_US");
     expect(og.title).toBe("Fort Lauderdale Video Production & Editing | Esteban Moreno Media");
     // 2026-12-13 (gap #1): price first, then raw footage and bilingual.
-    expect(og.description).toContain("editing from $100 a video, filming from $500 with raw footage included");
+    expect(og.description).toContain("editing from $175 a video, filming from $650 with raw footage included");
     expect(og.description).toContain("Bilingual");
     expect(og.description).toContain("Edición de video en español.");
     expect((og.description as string).length).toBeLessThanOrEqual(170);

@@ -71,6 +71,10 @@ const PUBLISHED_RUNGS = new Set<number>([
   // 2026-12-13: extra hour moved to $120; $150 stays public as the soundboard audio add-on.
   __OSA.soundboardAudio,
   CREW_RECORDING_RATES.multiCamera.hourly,
+  // 2026-12-16: multi-camera moved from $225 to $250 an hour. $225 was a public
+  // price until then and the Spanish text baseline (a snapshot of built pages)
+  // still shows it on es/precios, so it stays an explained rung.
+  225,
   PRODUCT_PHOTO_MARKET.halfDayMin,
 ]);
 
@@ -128,7 +132,7 @@ describe("services config", () => {
     expect(REAL_ESTATE_MEDIA.photography.map((t) => t.amount)).toEqual([
       199, 249, 299, 399, 499, null,
     ]);
-    expect(REAL_ESTATE_MEDIA.addOns.map((a) => a.amount)).toEqual([79, 49, 75, 149, 200, 199, 349]); // +vertical cut $79 and agent intro $49 (COMPETITIVE_OFFERS 2026-12-13); +listing reel and walkthrough, derived 2026-11-29 (lib/pricing.ts DERIVED_PRICES)
+    expect(REAL_ESTATE_MEDIA.addOns.map((a) => a.amount)).toEqual([110, 150, 250, 149, 200, 275, 425]); // 2026-12-16 price audit: vertical cut $79 -> $110, agent intro $49 -> $150, drone $75 -> $250, listing reel $199 -> $275, walkthrough $349 -> $425
     expect(REAL_ESTATE_MEDIA.fees.map((f) => f.amount)).toEqual([75, 100]);
   });
 

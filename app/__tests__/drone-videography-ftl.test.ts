@@ -87,8 +87,8 @@ describe("drone videography Fort Lauderdale pair", () => {
 
     it(`${locale}: prices come only from lib/pricing.ts`, () => {
       for (const m of text.match(/\$\d[\d,]*/g) ?? []) {
-        // 2026-12-13: standalone drone tiers (DRONE_SHOOT_TIERS) are published too.
-        expect([usd(REAL_ESTATE_DRONE_PHOTO_ADD_ON), usd(ON_SITE_ADD_ONS.marineDrone), usd(SHORT_FORM.perVideoFrom), usd(DRONE_SHOOT_TIERS.starter.price), usd(DRONE_SHOOT_TIERS.standard.price), usd(DRONE_SHOOT_TIERS.cinematic.price)]).toContain(m);
+        // 2026-12-13: standalone drone tiers are published too; 2026-12-16: one $800 half day.
+        expect([usd(REAL_ESTATE_DRONE_PHOTO_ADD_ON), usd(ON_SITE_ADD_ONS.marineDrone), usd(SHORT_FORM.perVideoFrom), usd(DRONE_SHOOT_TIERS.halfDay.price)]).toContain(m);
       }
     });
 

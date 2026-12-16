@@ -50,7 +50,9 @@ const OLD_FILMING = [
   /usd\(125\)/,
   /\b125\s*(\/\s*h|per hour|an hour|por hora|la hora)/i,
   /\$400[^\n]{0,40}(half|medi[oa])/i,
-  /\$700[^\n]{0,40}(full|complet)/i,
+  // 2026-12-16: "$700" is now the 10-15 minute YouTube edit, so only the old
+  // "$700 full day" filming phrase is banned, not any "$700 ... completo".
+  /\$700[^\n]{0,20}(full day|d[ií]a completo)/i,
   /(4|four)-hour minimum/i,
   /m[ií]nimo de (4|cuatro) horas/i,
   /per hour of filming|por hora de grabaci[oó]n/i,
@@ -60,7 +62,8 @@ describe("filming price 2026-11-26: one structure, $500 / $900 / $150", () => {
   it("lib/pricing.ts holds the owner figures and every alias reads from them", () => {
     // 2026-12-13 owner decision: $650 / $1,100 (was $500 / $900); extra hour stays $150.
     // 2026-12-13 owner voice note: back to $500 / $1,000, extra hour $120.
-    expect(FILMING_RATES).toMatchObject({ halfDay: 500, halfDayHours: 4, fullDay: 1000, fullDayHours: 8, extraHour: 120 });
+    // 2026-12-16 price audit (account manager: "Todos"): $650 / $1,100, extra hour $150.
+    expect(FILMING_RATES).toMatchObject({ halfDay: 650, halfDayHours: 4, fullDay: 1100, fullDayHours: 8, extraHour: 150 });
     expect(RAW_FILMING_RATES.halfDay).toBe(FILMING_RATES.halfDay);
     expect(RAW_FILMING_RATES.fullDay).toBe(FILMING_RATES.fullDay);
     expect(RAW_FILMING_RATES.extraHour).toBe(FILMING_RATES.extraHour);
@@ -74,16 +77,16 @@ describe("filming price 2026-11-26: one structure, $500 / $900 / $150", () => {
   });
 
   it("prices hours on the half day, extra hours and the full-day cap", () => {
-    expect(filmingQuote(2)).toBe(500);
-    expect(filmingQuote(4)).toBe(500);
-    expect(filmingQuote(5)).toBe(620);
-    expect(filmingQuote(6)).toBe(740);
-    expect(filmingQuote(7)).toBe(860);
-    expect(filmingQuote(8)).toBe(1000);
-    expect(filmingQuote(9)).toBe(1120);
+    expect(filmingQuote(2)).toBe(650);
+    expect(filmingQuote(4)).toBe(650);
+    expect(filmingQuote(5)).toBe(800);
+    expect(filmingQuote(6)).toBe(950);
+    expect(filmingQuote(7)).toBe(1100);
+    expect(filmingQuote(8)).toBe(1100);
+    expect(filmingQuote(9)).toBe(1250);
     // Fractional hours round up to the started hour, so a quote is always whole dollars.
-    expect(filmingQuote(4.5)).toBe(620);
-    expect(filmingQuote(0)).toBe(500);
+    expect(filmingQuote(4.5)).toBe(800);
+    expect(filmingQuote(0)).toBe(650);
   });
 
   it("the phrases name all three figures (full) or both day rates (short)", () => {
@@ -135,7 +138,7 @@ describe("filming price 2026-11-26: one structure, $500 / $900 / $150", () => {
   it("the client catalog shows the new solo filming figures, not $125 / $1,000", () => {
     const html = readFileSync(join(ROOT, "public/deliverables/esteban-moreno-media-catalogo-2026.html"), "utf8");
     expect(html).not.toContain(">$125<");
-    expect(html).toContain(">$120</span><span class=\"price-sub\">/ hora adicional");
-    expect(html).toContain(">$1,000</span><span class=\"price-sub\">día completo (8h)");
+    expect(html).toContain(">$150</span><span class=\"price-sub\">/ hora adicional");
+    expect(html).toContain(">$1,100</span><span class=\"price-sub\">día completo (8h)");
   });
 });

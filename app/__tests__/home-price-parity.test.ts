@@ -63,20 +63,20 @@ for (const locale of ["en", "es"] as const) {
       for (const price of offers) expect(visible, `Offer $${price} is not visible`).toContain(price);
     });
 
-    it("the headline prices ($750/mo, $500/session, $100, $950, $1,600) are all in an Offer", () => {
-      for (const price of [750, 500, 100, 950, 1600]) expect(offers, `$${price} has no Offer`).toContain(price);
+    it("the headline prices ($1,100/mo, $500/session, $175, $1,500, $2,200) are all in an Offer", () => {
+      for (const price of [1100, 500, 175, 1500, 2200]) expect(offers, `$${price} has no Offer`).toContain(price);
       for (const price of owned) expect(offers).toContain(price);
     });
 
     it("the two monthly prices are named as two products in the FAQ", () => {
       const answer = packageFaq(locale).find((q) => q.id === "plan-mensual")!.answer;
-      expect(answer).toContain("$950");
-      expect(answer).toContain("$750");
+      expect(answer).toContain("$1,500");
+      expect(answer).toContain("$1,100");
     });
 
     it("the answer line under the h1 carries the same Starter price", () => {
       const hero = visibleText(renderToStaticMarkup(React.createElement(HeroVideo, { locale })));
-      expect(hero).toContain("$100");
+      expect(hero).toContain("$175");
       expect(hero).toContain("WhatsApp");
       expect(hero).toMatch(/Fort Lauderdale/);
     });
