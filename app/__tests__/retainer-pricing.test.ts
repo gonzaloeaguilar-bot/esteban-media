@@ -3,12 +3,12 @@ import { describe, expect, it } from "vitest";
 import {
   PACKAGE_PRICES,
   RETAINER_ADD_ONS,
-  RETAINER_RATE_FLOOR_PER_HOUR,
   RETAINER_TERMS,
   REAL_ESTATE_PLAN_TERMS,
   SOCIAL_RETAINERS,
   retainerQuote,
 } from "@/lib/pricing";
+import { RETAINER_ADD_ON_HOURS, RETAINER_PLAN_HOURS, RETAINER_RATE_FLOOR_PER_HOUR, retainerEffort } from "@/lib/pricing-internal";
 import { retainerAddOnRows, retainerAnswer, retainerPlanRows, retainerTermsLines } from "@/lib/retainer-copy";
 
 /**
@@ -33,10 +33,10 @@ describe("social retainers and add-ons", () => {
 
   it("every priced line clears the internal hourly floor", () => {
     const lines = [
-      ...Object.entries(SOCIAL_RETAINERS).map(([k, v]) => [k, v.usd, v.hours] as const),
+      ...Object.entries(SOCIAL_RETAINERS).map(([k, v]) => [k, v.usd, RETAINER_PLAN_HOURS[k as keyof typeof SOCIAL_RETAINERS]] as const),
       ...Object.values(RETAINER_ADD_ONS)
         .filter((a) => a.usd > 0)
-        .map((a) => [a.id, a.usd, a.hours] as const),
+        .map((a) => [a.id, a.usd, RETAINER_ADD_ON_HOURS[a.id]] as const),
     ];
     for (const [id, usd, hours] of lines) {
       expect(hours, `${id} needs an hours basis`).toBeGreaterThan(0);
@@ -95,6 +95,8 @@ describe("social retainers and add-ons", () => {
     expect(full.monthly).toBe(4550);
     expect(full.oneTime).toBe(950);
     expect(full.total).toBe(14600);
+    // Internal effort for the same quote (lib/pricing-internal.ts, never shipped).
+    expect(retainerEffort({ plan: "youFilm", addOns: [{ id: "ad-management" }, { id: "follow-up-boss-basic" }] })).toEqual({ hoursPerMonth: 25, hoursOnce: 5 });
   });
 
   it("flags the unpriced extra-platform line instead of inventing a number", () => {

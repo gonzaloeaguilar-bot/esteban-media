@@ -21,6 +21,7 @@ import {
   SOCIAL_RETAINERS,
   usd,
 } from "@/lib/pricing";
+import { PRICE_SOURCES } from "@/lib/pricing-internal";
 import { languageAlternates } from "@/lib/spanish-site";
 
 /**
@@ -133,7 +134,7 @@ describe("monthly video partner pair", () => {
   });
 
   it("the podcast plan source still says 4 episodes and 2 on-location sessions", () => {
-    expect(CARE_AND_PRODUCTION_PLANS.podcastMulticam.source).toContain("4 episodes, 2 on-location multicam sessions");
+    expect(PRICE_SOURCES.CARE_AND_PRODUCTION_PLANS.podcastMulticam).toContain("4 episodes, 2 on-location multicam sessions");
   });
 
   it("never hand-types a price in the content source", () => {

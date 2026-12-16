@@ -90,7 +90,8 @@ describe("prices have one source of truth: lib/pricing.ts", () => {
     for (const dir of SOURCE_DIRS) {
       for (const file of walk(join(ROOT, dir))) {
         const rel = relative(ROOT, file);
-        if (rel === "lib/pricing.ts") continue;
+        // lib/pricing-internal.ts holds the provenance notes for those prices (never shipped).
+        if (rel === "lib/pricing.ts" || rel === "lib/pricing-internal.ts") continue;
         const allowed = new Set(MARKET_FIGURES[rel] ?? []);
         for (const { value, line } of priceLiterals(readFileSync(file, "utf8"))) {
           if (allowed.has(value)) continue;

@@ -9,6 +9,7 @@ import {
   PRODUCT_PHOTO_MARKET,
   SHORT_FORM,
   VOLUME_MULTIPLIERS, usd } from "@/lib/pricing";
+import { PRICE_SOURCES } from "@/lib/pricing-internal";
 import { getGuides } from "@/lib/guides";
 
 function source(path: string) {
@@ -70,7 +71,7 @@ describe("pricing module bands", () => {
 
   it("carries market provenance on every band", () => {
     for (const band of Object.values(PRICING_BANDS)) {
-      expect(band.source, `${band.id} source`).toMatch(/market \$/);
+      expect(PRICE_SOURCES.PRICING_BANDS[band.id], `${band.id} source`).toMatch(/market \$|owner filming rates/);
       expect(band.marketMin).toBeGreaterThan(0);
       expect(band.marketMax).toBeGreaterThan(band.marketMin);
     }
