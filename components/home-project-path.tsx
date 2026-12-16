@@ -256,7 +256,7 @@ function offerDeliverables(name: string, laneId: ChooserLaneId, locale: Audience
       return isEs
         ? [
             "1 propiedad al mes (hasta 3,000 SF)",
-            "2 días de producción en locación al mes",
+            "1 día de producción en locación al mes",
             "20 a 30 fotos profesionales editadas",
             "2 posts o reels por semana (Instagram y TikTok)",
             "Gestión de redes y reporte Metricool cada 2 semanas",
@@ -265,7 +265,7 @@ function offerDeliverables(name: string, laneId: ChooserLaneId, locale: Audience
           ]
         : [
             "1 property per month (up to 3,000 SF)",
-            "2 on-location production shoot days / month",
+            "1 on-location production shoot day / month",
             "20–30 professionally edited photos",
             "2 posts or reels per week (Instagram & TikTok)",
             "Social management & Metricool report every 2 weeks",

@@ -15,9 +15,9 @@ describe("real estate hub v2", () => {
     expect(html).toContain("application/ld+json");
     expect(html).toContain('"@type":"FAQPage"');
     expect(html).toContain("<details");
-    expect(html).toContain("$750");
-    expect(html).toContain("$1,250");
-    expect(html).toContain("$1,950");
+    expect(html).toContain("$1,100");
+    expect(html).toContain("$1,800");
+    expect(html).toContain("$2,600");
     if (locale === "en") {
       expect(html).toContain('href="/pricing/real-estate"');
       expect(html).toContain('href="/services/real-estate-reels-video-editor-south-florida"');

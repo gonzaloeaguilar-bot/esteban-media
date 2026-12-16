@@ -18,7 +18,7 @@ describe("business assistants price table", () => {
     // The website and the reply bot are sold through LANDING_PAGE_PRICE and CHATBOT_PRICE only.
     expect(ids).not.toContain("website");
     expect(ids).not.toContain("social-inbox");
-    expect(CHATBOT_PRICE.from).toBe(2000);
+    expect(CHATBOT_PRICE.from).toBe(2500); // 2026-12-16 price audit: $2,000 -> $2,500
   });
 
   it("applies the 3-or-more discount to one-time prices only", () => {

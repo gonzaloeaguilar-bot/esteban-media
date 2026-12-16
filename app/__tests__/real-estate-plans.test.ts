@@ -23,9 +23,9 @@ describe("real estate monthly plans", () => {
     expect(
       REAL_ESTATE_PLANS.map((p) => [p.id, p.price, p.properties, p.productionDays, p.drone, p.postsPerWeek]),
     ).toEqual([
-      ["essential", 750, 1, 2, "add-on", "2"],
-      ["plus", 1250, 2, 3, "add-on", "3–4"],
-      ["premium", 1950, 3, 3, "included", "5"],
+      ["essential", 1100, 1, 1, "add-on", "2"], // 2026-12-16 price audit: $750 with 2 days -> $1,100 with 1 day
+      ["plus", 1800, 2, 3, "add-on", "3–4"],
+      ["premium", 2600, 3, 3, "included", "5"],
     ]);
     expect(REAL_ESTATE_PLAN_TERMS.minimumMonths).toBe(3);
     expect(REAL_ESTATE_PLAN_TERMS.cancelNoticeDays).toBe(30);

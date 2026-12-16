@@ -36,10 +36,10 @@ for (const locale of ["en", "es"] as const) {
   describe(`home ${locale}: packaging after the chooser`, () => {
     it("1. each buying route keeps its canonical prices in its server-rendered route", () => {
       const prices = laneOffers(locale, "local-business").map((o) => o.price).join(" ");
-      expect(prices).toContain("$950");
-      expect(prices).toContain("$1,600");
-      expect(path).toMatch(/em-path-offer-price[^>]*>(From|Desde) \$950\/(mo|month|mes)</);
-      expect(path).toMatch(/em-path-offer-price[^>]*>(From|Desde) \$1,600\/[^<]+</);
+      expect(prices).toContain("$1,500"); // 2026-12-16 price audit
+      expect(prices).toContain("$2,200");
+      expect(path).toMatch(/em-path-offer-price[^>]*>(From|Desde) \$1,500\/(mo|month|mes)</);
+      expect(path).toMatch(/em-path-offer-price[^>]*>(From|Desde) \$2,200\/[^<]+</);
     });
 
     it("1b. the top-level buyer routes keep private celebrations inside the project-card system", () => {
@@ -58,7 +58,7 @@ for (const locale of ["en", "es"] as const) {
       const celebrationStart = path.indexOf('data-route="private-celebrations"');
       const celebrations = path.slice(celebrationStart);
       expect(celebrationStart).toBeGreaterThan(-1);
-      expect(celebrations).toContain(locale === "es" ? "Desde $699 · hasta 4 horas" : "From $699 · up to 4 hours");
+      expect(celebrations).toContain(locale === "es" ? "Desde $850 · hasta 4 horas" : "From $850 · up to 4 hours");
       expect(celebrations).toContain(locale === "es" ? "desde $1,200 · hasta 4 horas" : "from $1,200 · up to 4 hours");
       expect(celebrations).toContain(locale === "es" ? "desde $2,800 · hasta 8 horas" : "from $2,800 · up to 8 hours");
       expect(celebrations).toContain(locale === "es" ? "desde $4,000 · hasta 8 horas" : "from $4,000 · up to 8 hours");
@@ -243,7 +243,7 @@ for (const locale of ["en", "es"] as const) {
       const celebrations = path.slice(celebrationsStart);
       expect(celebrationsStart).toBeGreaterThan(-1);
       expect(celebrations).toContain(locale === "es" ? "Fiestas y celebraciones" : "Parties and celebrations");
-      expect(celebrations).toContain(locale === "es" ? "Desde $699 · hasta 4 horas" : "From $699 · up to 4 hours");
+      expect(celebrations).toContain(locale === "es" ? "Desde $850 · hasta 4 horas" : "From $850 · up to 4 hours");
       expect(celebrations).toContain(locale === "es" ? "/es/videografo-para-fiestas-privadas-sur-de-florida" : "/services/private-party-videographer-south-florida");
       expect(celebrations).toContain("https://wa.me/");
       expect(celebrations).toContain("home_private_celebrations_whatsapp");
@@ -254,9 +254,9 @@ for (const locale of ["en", "es"] as const) {
     });
 
     it("1d. the content creator route shows editing, a filming day, and scoped-project choices together", () => {
-      expect(path).toMatch(/data-route="editing"[\s\S]*\$100[\s\S]*\$85[\s\S]*\$160/);
+      expect(path).toMatch(/data-route="editing"[\s\S]*\$175[\s\S]*\$115[\s\S]*\$220/);
       expect(path).toMatch(/data-route="editing"[\s\S]*(Content creator|Creador de contenido)/);
-      expect(path).toMatch(/data-route="editing"[\s\S]*(Film content with me|Grabemos tu contenido)[\s\S]*\$500/);
+      expect(path).toMatch(/data-route="editing"[\s\S]*(Film content with me|Grabemos tu contenido)[\s\S]*\$650/);
       expect(path).toContain(locale === "es" ? "Video largo o proyecto a medida" : "Long video or custom project");
       expect(path).toContain(locale === "es" ? "Pedir cotización por proyecto" : "Request a project quote");
       expect(path).not.toContain(locale === "es" ? "Ver el proceso de edición" : "See the editing process");
@@ -279,8 +279,8 @@ for (const locale of ["en", "es"] as const) {
       expect(funnel.indexOf("em-funnel-summary")).toBeGreaterThan(-1);
       expect(funnel.indexOf("em-funnel-summary")).toBeLessThan(funnel.indexOf("<input"));
       expect(funnel).toContain(growth);
-      expect(funnel).toContain("$950");
-      expect(funnel).toContain("$1,600");
+      expect(funnel).toContain("$1,500");
+      expect(funnel).toContain("$2,200");
       expect(funnel).toContain('data-cta="home_path_funnel_direct_whatsapp"');
       expect(funnel).toContain(locale === "es" ? "Escribirle a Esteban por WhatsApp" : "Message Esteban on WhatsApp instead");
     });

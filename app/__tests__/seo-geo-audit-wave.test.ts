@@ -231,8 +231,8 @@ describe("answer-first block (fix 9)", () => {
     const words = answer.split(/\s+/).filter(Boolean).length;
     expect(words).toBeGreaterThanOrEqual(60);
     expect(words).toBeLessThanOrEqual(120);
-    expect(answer).toContain("$100");
-    expect(answer).toContain("$1,600");
+    expect(answer).toContain("$175"); // 2026-12-16 price audit
+    expect(answer).toContain("$2,200");
     expect(headings(markup, 2)[0]).toMatch(locale === "es" ? /^¿.*\?$/ : /\?$/);
   });
 
@@ -245,8 +245,8 @@ describe("answer-first block (fix 9)", () => {
     ["fotos con IA", "es"],
   ] as const)("%s in %s describes photography without quoting video rates", (service, locale) => {
     const markup = renderToStaticMarkup(ServiceAnswerFirst({ service, locale }));
-    expect(markup).not.toContain("$100");
-    expect(markup).not.toContain("$1,600");
+    expect(markup).not.toContain("$175");
+    expect(markup).not.toContain("$2,200");
     expect(markup).toMatch(locale === "es" ? /cotizaci[oó]n por escrito/ : /written quote/);
   });
 });
@@ -258,7 +258,7 @@ describe("photography offer proof", () => {
     expect(markup).toContain("For a real shoot");
     expect(markup).toContain("For AI-assisted backgrounds");
     expect(markup).toContain("not presented as a jewelry photo shoot");
-    expect(markup).not.toContain("$100");
+    expect(markup).not.toContain("$175");
   });
 
   it("describes Bar Door Monkey as restaurant video work, not food photography proof", () => {

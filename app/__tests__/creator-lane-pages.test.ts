@@ -69,10 +69,10 @@ describe("creator lane pages", () => {
   it("never hard-codes a price: every dollar figure comes from lib/pricing.ts", () => {
     const src = readFileSync("lib/creator-lane-pages.ts", "utf8");
     expect(src.match(/\$\d/g) ?? [], "literal $<digit> in source").toEqual([]);
-    expect(F.from).toBe("$100");
+    expect(F.from).toBe("$175"); // 2026-12-16 price audit
     expect(F.sub).toBe("$50");
-    expect(F.half).toBe("$500");
-    expect(F.full).toBe("$1,000");
+    expect(F.half).toBe("$650");
+    expect(F.full).toBe("$1,100");
   });
 
   it("avoids wording the owner forbade and claims nobody can back", () => {

@@ -56,10 +56,11 @@ describe("social retainers and add-ons", () => {
   it("the shown price text matches pricing.ts in EN and ES, with no hours", () => {
     for (const locale of ["en", "es"] as const) {
       const text = [retainerAnswer(locale), ...retainerPlanRows(locale).map((r) => r.price + r.what), ...retainerAddOnRows("all", locale).map((r) => r.price + r.what), ...retainerTermsLines(locale)].join(" ");
-      expect(text).toContain("$1,000");
-      expect(text).toContain("$1,600");
-      expect(text).toContain("$750");
-      expect(text).toContain("$400");
+      // 2026-12-16 price audit: $1,000 -> $1,500, $1,600 -> $2,200, add-ons raised.
+      expect(text).toContain("$1,500");
+      expect(text).toContain("$2,200");
+      expect(text).toContain("$950");
+      expect(text).toContain("$600");
       expect(text).not.toMatch(/\d+ (hours|horas) of (our )?work/i);
     }
   });
@@ -76,8 +77,9 @@ describe("social retainers and add-ons", () => {
       plan: "youFilm",
       addOns: [{ id: "ad-management" }, { id: "follow-up-boss-basic" }],
     });
-    expect(small.monthly).toBe(1150);
-    expect(small.total).toBe(3850);
+    // 2026-12-16 price audit: the same examples at the raised prices.
+    expect(small.monthly).toBe(1850);
+    expect(small.total).toBe(6150);
 
     const full = retainerQuote({
       plan: "weFilm",
@@ -90,9 +92,9 @@ describe("social retainers and add-ons", () => {
         { id: "inbox-management" },
       ],
     });
-    expect(full.monthly).toBe(3050);
-    expect(full.oneTime).toBe(750);
-    expect(full.total).toBe(9900);
+    expect(full.monthly).toBe(4550);
+    expect(full.oneTime).toBe(950);
+    expect(full.total).toBe(14600);
   });
 
   it("flags the unpriced extra-platform line instead of inventing a number", () => {

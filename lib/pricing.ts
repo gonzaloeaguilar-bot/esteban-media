@@ -56,19 +56,19 @@ export const FILMING_RATES = {
   // package for the same hours, so: half day $500, full day $1,000, extra hour $120.
   // Still the lowest published South Florida rate found (Beverly Boy half day
   // $1,500-$2,200, Fame $900).
-  halfDay: 500,
+  halfDay: 650,
   halfDayHours: 4,
-  fullDay: 1000,
+  fullDay: 1100,
   fullDayHours: 8,
-  extraHour: 120,
+  extraHour: 150,
   currency: "USD",
-  source: "owner decision 2026-12-13 voice note: filming only, half day up to 4 hours $500, full day up to 8 hours $1,000, extra hour $120; editing priced separately",
+  source: "price audit 2026-12-16, approved by the account manager (\"Todos\"): filming only, half day up to 4 hours $650, full day up to 8 hours $1,100, extra hour $150; editing priced separately",
 } as const;
 
 export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
   youtube: {
     id: "youtube",
-    baseMin: 250,
+    baseMin: 300,
     baseMax: 850,
     marketMin: 300,
     marketMax: 1500,
@@ -76,8 +76,8 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
   },
   corporate: {
     id: "corporate",
-    baseMin: 725,
-    baseMax: 1450,
+    baseMin: 900,
+    baseMax: 1800,
     marketMin: 500,
     marketMax: 2500,
     source: "market $500-2,500 per medium/explainer project",
@@ -116,9 +116,9 @@ export const PRICING_BANDS: Record<PricingBandId, PricingBand> = {
  * band describe the same price list. Longer than 15 minutes is quoted.
  */
 export const YOUTUBE_LENGTH_LADDER = [
-  { minMinutes: 2, maxMinutes: 5, usd: 250 },
-  { minMinutes: 5, maxMinutes: 10, usd: 450 },
-  { minMinutes: 10, maxMinutes: 15, usd: 650 },
+  { minMinutes: 2, maxMinutes: 5, usd: 300 },
+  { minMinutes: 5, maxMinutes: 10, usd: 500 },
+  { minMinutes: 10, maxMinutes: 15, usd: 700 },
 ] as const;
 
 export type VolumeMultiplier = { multMin: number; multMax: number };
@@ -167,9 +167,9 @@ export type PackagePrice =
   | { kind: "custom" };
 
 export const PACKAGE_PRICES: Record<PackageId, PackagePrice> = {
-  arranque: { kind: "from", amount: 100, unit: "video" },
-  crecimiento: { kind: "from", amount: 950, unit: "month" },
-  "presencia-local": { kind: "from", amount: 1600, unit: "month" },
+  arranque: { kind: "from", amount: 175, unit: "video" },
+  crecimiento: { kind: "from", amount: 1500, unit: "month" },
+  "presencia-local": { kind: "from", amount: 2200, unit: "month" },
   "todo-incluido": { kind: "custom" },
 };
 
@@ -195,14 +195,14 @@ export type RealEstatePlan = {
 };
 
 export const REAL_ESTATE_PLANS: RealEstatePlan[] = [
-  { id: "essential", price: 750, properties: 1, productionDays: 2, drone: "add-on", postsPerWeek: "2" },
-  { id: "plus", price: 1250, properties: 2, productionDays: 3, drone: "add-on", postsPerWeek: "3–4" },
-  { id: "premium", price: 1950, properties: 3, productionDays: 3, drone: "included", postsPerWeek: "5" },
+  { id: "essential", price: 1100, properties: 1, productionDays: 1, drone: "add-on", postsPerWeek: "2" },
+  { id: "plus", price: 1800, properties: 2, productionDays: 3, drone: "add-on", postsPerWeek: "3–4" },
+  { id: "premium", price: 2600, properties: 3, productionDays: 3, drone: "included", postsPerWeek: "5" },
 ];
 
-/** Drone photography add-on on the smaller real estate plans. 2026-12-13: $99 -> $75,
+/** Drone photography add-on on the smaller real estate plans. 2026-12-13: $99 -> $75; 2026-12-16: $250, set by the account manager ("$250"),
  * under SnapSpace's $79 and Estate Shutter's $199 South Florida drone add-ons. */
-export const REAL_ESTATE_DRONE_PHOTO_ADD_ON = 75;
+export const REAL_ESTATE_DRONE_PHOTO_ADD_ON = 250;
 
 /** Real estate listing media (catalog 2026): photo tiers by home size, add-ons and fees. */
 export const REAL_ESTATE_MEDIA_PRICES = {
@@ -285,9 +285,9 @@ export type ArranqueWeeklyOption = {
 };
 
 export const ARRANQUE_WEEKLY_OPTIONS: ArranqueWeeklyOption[] = [
-  { id: "one-per-week", videosPerWeek: 1, pricePerWeek: 85, changesPerVideo: 1 },
-  { id: "two-per-week", videosPerWeek: 2, pricePerWeek: 160, changesPerVideo: 2 },
-  { id: "three-per-week", videosPerWeek: 3, pricePerWeek: 240, changesPerVideo: 2 },
+  { id: "one-per-week", videosPerWeek: 1, pricePerWeek: 115, changesPerVideo: 1 },
+  { id: "two-per-week", videosPerWeek: 2, pricePerWeek: 220, changesPerVideo: 2 },
+  { id: "three-per-week", videosPerWeek: 3, pricePerWeek: 330, changesPerVideo: 2 },
 ];
 
 export const ARRANQUE_WEEKLY_TERMS = {
@@ -353,7 +353,7 @@ export function shortFormPriceText(locale: "en" | "es"): string {
 // venue's footage; every project still gets a written quote. This is the one
 // place the figure lives: the restaurant pages and their cost answers read it.
 export const RESTAURANT_PROMO = {
-  from: 240,
+  from: 375,
   unit: "project",
   source: "owner decision 2026-10-13: restaurant promo video $240 and up",
 } as const;
@@ -501,9 +501,9 @@ export function turnkeyAndExtrasText(locale: "en" | "es"): string {
  */
 export const DICTATED_PRICES_2026_12_03 = {
   portraitFrom: 250,
-  aiPhotoEnhancement: { perPhotoFrom: 15, minimumPhotos: 10 },
-  conversionWebsiteFrom: 3500,
-  localSeoFromPerMonth: 600,
+  aiPhotoEnhancement: { perPhotoFrom: 25, minimumPhotos: 10 },
+  conversionWebsiteFrom: 4500,
+  localSeoFromPerMonth: 750,
 } as const;
 
 /** Private celebration price answer (private-party pages, EN and ES). */
@@ -558,19 +558,19 @@ export const CREW_RECORDING_RATES = {
     description: "1 solo videographer + Sony Alpha 7 IV 4K kit + audio",
   },
   twoPerson: {
-    hourly: 200,
+    hourly: 275,
     minimumHours: 4,
-    minimumAmount: 800,
-    halfDay: 800,
-    fullDay: 1600,
+    minimumAmount: 1100,
+    halfDay: 1100,
+    fullDay: 2000,
     description: "2-person event crew: Lead 4K DP + dedicated mobile content creator with dual iPhones for vertical Reels, BTS & attendee soundbites",
   },
   multiCamera: {
-    hourly: 225,
+    hourly: 250,
     minimumHours: 4,
-    minimumAmount: 900,
-    halfDay: 900,
-    fullDay: 1800,
+    minimumAmount: 1000,
+    halfDay: 1000,
+    fullDay: 2000,
     description: "2–3 cameras (Sony + secondary angles) + soundboard XLR feed & multi-track lavalier audio",
   },
 } as const;
@@ -587,22 +587,22 @@ export const YACHT_PRODUCTION = {
 
 export const COMMERCIAL_VIDEO_TIERS = {
   basic: {
-    from: 1500,
+    from: 2500,
     duration: "60–90 seconds",
     crew: "Solo videographer",
     scope: "Founder-led product demo on client location",
     revisions: 1,
   },
   brandNarrative: {
-    from: 3500,
+    from: 5000,
     duration: "60–120 seconds",
     crew: "2-person production crew",
     scope: "Cinematic brand film with 3 social ad hook variations",
     revisions: 2,
   },
   actorsAndStudio: {
-    fromMin: 8500,
-    fromMax: 12000,
+    fromMin: 12000,
+    fromMax: 15000,
     duration: "30–60s hero commercial + multi-format cutdowns",
     crew: "3 to 4 person commercial crew",
     scope: "Studio soundstage rental, actor casting (1-2 actors + commercial buyout), HMUA stylist, custom sound mix",
@@ -636,20 +636,20 @@ export const ON_SITE_ADD_ONS = {
   rapidSsdDelivery: 120,
   // 2026-12-13 owner decision: a published add-on menu priced under Fame's
   // Miami menu (second camera +$250, 3 social clips +$300, drone +$400).
-  secondCamera: 200,
-  extraReelsThree: 250,
+  secondCamera: 350,
+  extraReelsThree: 325,
 } as const;
 
 export const TURNKEY_PRODUCTION_BUNDLES = {
-  soloHalfDay: 1250,
-  soloFullDay: 2000,
+  soloHalfDay: 1600,
+  soloFullDay: 2400,
   twoPersonHalfDay: 1900,
   twoPersonFullDay: 3000,
   multiCamHalfDay: 1750,
   multiCamFullDay: 3600,
   yachtHalfDay: 1800,
   yachtFullDay: 3200,
-  kickstarterLaunch: 1500,
+  kickstarterLaunch: 2500,
 } as const;
 
 /**
@@ -666,7 +666,7 @@ export const CELEBRATION_FILM_BUNDLES = {
   // with music and captions, and all raw footage delivered within 48 hours.
   // Set against Breto Socials (4 hours, 2 edited videos, $450) in the competitor
   // catalog: same two Reels plus the raw footage.
-  light: 699,
+  light: 850,
   lightReels: 2,
   lightRawFilesHours: 48,
   lightHours: 4,
@@ -711,7 +711,7 @@ export function landingPagePriceText(locale: "en" | "es"): string {
  * every chatbot price line names it instead of an unexplained "monthly fee".
  */
 export const CHATBOT_PRICE = {
-  from: 2000,
+  from: 2500,
   currency: "USD",
   monthlyFee: true,
   source: "owner fact 2026-10-14 (relayed by the project operator): AI chatbots from $2,000 setup; the monthly amount is the $750 AI Chatbot Care Plan the owner approved 2026-10-29 (CARE_AND_PRODUCTION_PLANS.aiChatbotCare)",
@@ -738,11 +738,11 @@ export const CARE_AND_PRODUCTION_PLANS = {
   aiChatbotCare: {
     amount: 750,
     unit: "month",
-    setupFrom: 2000,
+    setupFrom: 2500,
     source: "owner approval 2026-10-29: AI Chatbot Care Plan $750/mo, setup separate from $2,000",
   },
   podcastMulticam: {
-    amount: 2000,
+    amount: 2800,
     unit: "month",
     source: "owner approval 2026-10-29: Podcast Multicam Production $2,000/mo, 4 episodes, 2 on-location multicam sessions",
   },
@@ -750,7 +750,7 @@ export const CARE_AND_PRODUCTION_PLANS = {
 
 /** Extra revision rounds beyond the round included in an edit. */
 export const REVISION_ROUNDS = {
-  shortVideo: 50,
+  shortVideo: 75,
   filmOrProject: 150,
 } as const;
 
@@ -775,14 +775,14 @@ export const REVISION_ROUNDS = {
  * Vault: client-esteban-media/wiki/esteban-win-all-50-plan-2026-11-29.
  */
 export const DERIVED_PRICES = {
-  listingReel: 199,
+  listingReel: 275,
   listingReelMaxSeconds: 60,
-  listingWalkthrough: 349,
+  listingWalkthrough: 425,
   eventDay: 1800,
   eventDayClips: 5,
   productVideoPerProduct: 300,
   productVideoMinimum: 3,
-  contentDay: 1500,
+  contentDay: 1800,
   contentDayVideos: 10,
 } as const;
 
@@ -808,7 +808,7 @@ export const AI_SERVICES = {
   voiceoverPerVideo: 75,
   bRollPerVideo: 150,
   animationFrom: 500,
-  microShortFilmFrom: 600,
+  microShortFilmFrom: 900,
 } as const;
 
 /**
@@ -821,7 +821,7 @@ export const AI_SERVICES = {
  * JSON-LD Offer and llms line that shows this price reads it from here.
  */
 export const AI_COMMERCIAL = {
-  from: 350,
+  from: 750,
   unit: "video",
   lengthSeconds: "15–30",
   currency: "USD",
@@ -841,9 +841,9 @@ export const EXPANSION_SERVICES = {
   ugcAdPack5: 1250,
   longFormRepurposing: 600,
   corporateLocalizationFrom: 300,
-  droneSessionFrom: 300,
+  droneSessionFrom: 400,
   vslEditingFrom: 725,
-  tradeShowCoverageFrom: 900,
+  tradeShowCoverageFrom: 1400,
 } as const;
 
 /**
@@ -883,7 +883,9 @@ export const WEDDING_PACKAGES = {
  */
 export type RetainerStatus = "proposed" | "confirmed";
 
-export const RETAINER_RATE_FLOOR_PER_HOUR = 40;
+// 2026-12-16: raised from $40 with the price audit; the "you film" plan sits at
+// about $68/h on our 22-hour estimate, so the guard floor is $65, not the $75 target.
+export const RETAINER_RATE_FLOOR_PER_HOUR = 65;
 
 const LOCAL_PRESENCE = PACKAGE_PRICES["presencia-local"];
 const GROWTH = PACKAGE_PRICES.crecimiento;
@@ -891,7 +893,7 @@ const GROWTH = PACKAGE_PRICES.crecimiento;
 export const SOCIAL_RETAINERS = {
   /** Client records on a phone (1-2 h a month); we write, edit, publish. */
   youFilm: {
-    usd: 1000,
+    usd: 1500,
     unit: "month",
     hours: 22,
     postsPerMonth: "12-13",
@@ -937,15 +939,15 @@ export type RetainerAddOn = {
 
 export const RETAINER_ADD_ONS: Record<RetainerAddOnId, RetainerAddOn> = {
   // The ad budget itself is paid by the client straight to Meta.
-  "ad-management": { id: "ad-management", usd: 150, billing: "month", hours: 3, status: "confirmed", note: "Facebook and Instagram ads; ad budget paid to Meta, not us" },
-  "follow-up-boss-basic": { id: "follow-up-boss-basic", usd: 400, billing: "once", hours: 5, status: "confirmed", note: "Leads from forms and ads into Follow Up Boss, tagged by platform, tracking links, one follow-up plan; client pays the Follow Up Boss subscription" },
-  "follow-up-boss-full": { id: "follow-up-boss-full", usd: 750, billing: "once", hours: 11, status: "confirmed", note: "Basic plus up to 4 follow-up plans, leads by topic and county, phone alerts, 12 ready emails and texts" },
-  "seller-email-weekly": { id: "seller-email-weekly", usd: 200, billing: "month", hours: 3, status: "confirmed", note: "One weekly email to the seller list" },
-  "market-update-twice-monthly": { id: "market-update-twice-monthly", usd: 200, billing: "month", hours: 3, status: "confirmed", note: "Two market updates a month; client sends or approves the numbers" },
-  "long-youtube-video": { id: "long-youtube-video", usd: 250, billing: "each", hours: 4, status: "confirmed", note: "From; priced by finished length on YOUTUBE_LENGTH_LADDER ($250 for 2-5 min, $450 for 5-10, $650 for 10-15). Longer is quoted. Same ladder as the YouTube band, so the two never disagree" },
+  "ad-management": { id: "ad-management", usd: 350, billing: "month", hours: 3, status: "confirmed", note: "Facebook and Instagram ads; ad budget paid to Meta, not us" },
+  "follow-up-boss-basic": { id: "follow-up-boss-basic", usd: 600, billing: "once", hours: 5, status: "confirmed", note: "Leads from forms and ads into Follow Up Boss, tagged by platform, tracking links, one follow-up plan; client pays the Follow Up Boss subscription" },
+  "follow-up-boss-full": { id: "follow-up-boss-full", usd: 950, billing: "once", hours: 11, status: "confirmed", note: "Basic plus up to 4 follow-up plans, leads by topic and county, phone alerts, 12 ready emails and texts" },
+  "seller-email-weekly": { id: "seller-email-weekly", usd: 500, billing: "month", hours: 3, status: "confirmed", note: "One weekly email to the seller list" },
+  "market-update-twice-monthly": { id: "market-update-twice-monthly", usd: 300, billing: "month", hours: 3, status: "confirmed", note: "Two market updates a month; client sends or approves the numbers" },
+  "long-youtube-video": { id: "long-youtube-video", usd: 300, billing: "each", hours: 4, status: "confirmed", note: "From; priced by finished length on YOUTUBE_LENGTH_LADDER ($300 for 2-5 min, $500 for 5-10, $700 for 10-15). Longer is quoted. Same ladder as the YouTube band, so the two never disagree" },
   // Replaces "comments and messages not included" on the real estate plans.
-  "inbox-management": { id: "inbox-management", usd: 400, billing: "month", hours: 8, status: "confirmed", note: "Comments and messages on every platform, Monday to Friday, answered within 1 business day; leads sent to the client" },
-  "extra-revision-round": { id: "extra-revision-round", usd: 50, billing: "each", hours: 1, status: "confirmed", note: "One round of changes per video and post is included; client sends all changes in one list" },
+  "inbox-management": { id: "inbox-management", usd: 600, billing: "month", hours: 8, status: "confirmed", note: "Comments and messages on every platform, Monday to Friday, answered within 1 business day; leads sent to the client" },
+  "extra-revision-round": { id: "extra-revision-round", usd: 75, billing: "each", hours: 1, status: "confirmed", note: "One round of changes per video and post is included; client sends all changes in one list" },
   // Competitor reference: LYFE charges $150 per extra platform. Not set by us
   // until a client needs more than the 7 included, so it stays unpriced.
   "extra-platform": { id: "extra-platform", usd: 0, billing: "month", hours: 0, status: "confirmed", note: "Not priced: the retainers include 7 platforms. Quote per request" },
@@ -1101,26 +1103,26 @@ export const AI_COACHING = {
  * priced here until partner costs are known.
  */
 export const COMPETITIVE_OFFERS = {
-  celebrationSixHour: 899,
+  celebrationSixHour: 1250,
   celebrationSixHourReels: 3,
-  celebrationEightHour: 1099,
+  celebrationEightHour: 1500,
   celebrationEightHourReels: 4,
-  smallWedding: 599,
+  smallWedding: 950,
   smallWeddingHours: 2,
-  yachtPartyLight: 549,
+  yachtPartyLight: 650,
   yachtPartyLightHours: 2,
   yachtPartyLightReels: 2,
   dateHoldDeposit: 100,
   dateHoldBelow: 1000,
-  sameDayHighlightReel: 349,
-  reelPackTen: 849,
-  productPhotoEach: 35,
+  sameDayHighlightReel: 400,
+  reelPackTen: 1100,
+  productPhotoEach: 45,
   productPhotoMinimum: 10,
-  productVideoClip: 85,
-  realEstateVerticalCut: 79,
-  realEstateAgentIntro: 49,
-  boatListingPerFoot: 15,
-  boatListingMinimum: 400,
+  productVideoClip: 110,
+  realEstateVerticalCut: 110,
+  realEstateAgentIntro: 150,
+  boatListingPerFoot: 20,
+  boatListingMinimum: 600,
 } as const;
 
 /**
@@ -1134,17 +1136,18 @@ export const COMPETITIVE_OFFERS = {
  * ProShoot Florida $250-$800 per session. Partner-cost proxy: contract Part 107 pilots
  * earn $48-$73/h (Indeed), so a short shoot costs the partner roughly $100. Restricted airspace near FLL/MIA can add authorization time.
  */
+// 2026-12-16: the three tiers ($229 / $429 / $699) are replaced by one half-day
+// price set by the account manager ("Dron tiene que ser $800 medio dia"). The deliverables
+// are the former top tier's (25 edited photos, a 90-second 4K edit).
 export const DRONE_SHOOT_TIERS = {
-  starter: { price: 229, flightMinutes: 30, photos: 10, clipSeconds: "30 to 45" },
-  standard: { price: 429, flightMinutes: 60, photos: 20, clipSeconds: "60" },
-  cinematic: { price: 699, flightMinutes: 120, photos: 25, clipSeconds: "90" },
+  halfDay: { price: 800, hours: 4, photos: 25, clipSeconds: "90" },
 } as const;
 
 export function droneTiersText(locale: "en" | "es"): string {
-  const t = DRONE_SHOOT_TIERS;
+  const h = DRONE_SHOOT_TIERS.halfDay;
   return locale === "es"
-    ? `Las grabaciones con dron por separado tienen tres niveles: Inicial ${usd(t.starter.price)} (hasta ${t.starter.flightMinutes} minutos de vuelo, ${t.starter.photos} fotos editadas y un clip de ${t.starter.clipSeconds} segundos), Estándar ${usd(t.standard.price)} (hasta 1 hora, ${t.standard.photos} fotos y un clip editado de ${t.standard.clipSeconds} segundos) y Cinemático ${usd(t.cinematic.price)} (hasta 2 horas, ${t.cinematic.photos} fotos y una edición 4K de ${t.cinematic.clipSeconds} segundos).`
-    : `Standalone drone shoots come in three tiers: Starter ${usd(t.starter.price)} (up to ${t.starter.flightMinutes} minutes of flight, ${t.starter.photos} edited photos and one ${t.starter.clipSeconds} second clip), Standard ${usd(t.standard.price)} (up to 1 hour, ${t.standard.photos} photos and one edited ${t.standard.clipSeconds} second clip) and Cinematic ${usd(t.cinematic.price)} (up to 2 hours, ${t.cinematic.photos} photos and a ${t.cinematic.clipSeconds} second 4K edit).`;
+    ? `Una grabación con dron por separado cuesta ${usd(h.price)} por medio día (hasta ${h.hours} horas en el lugar), con ${h.photos} fotos editadas y una edición 4K de ${h.clipSeconds} segundos.`
+    : `A standalone drone shoot is ${usd(h.price)} for a half day (up to ${h.hours} hours on site), with ${h.photos} edited photos and a ${h.clipSeconds} second 4K edit.`;
 }
 
 /**

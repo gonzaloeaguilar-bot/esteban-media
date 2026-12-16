@@ -77,12 +77,12 @@ describe("complete page metadata", () => {
 
     // Over 60 characters with the brand suffix, so it renders unbranded (fix 12).
     expect(metadata.title).toEqual({
-      absolute: "Restaurant Videographer & Promo Video Editing Miami | From $240",
+      absolute: "Restaurant Videographer & Promo Video Editing Miami | From $375",
     });
     expect(metadata.description).toBe(
-      "Miami restaurant videographer and promo edits from $240. Send food or dining-room footage for scoped reels, captions, and social cuts. See published work.",
+      "Miami restaurant videographer and promo edits from $375. Send food or dining-room footage for scoped reels, captions, and social cuts. See published work.",
     );
-    expect(metadata.description).toContain("from $240");
+    expect(metadata.description).toContain("from $375");
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);
     expect(metadata.description?.toLowerCase()).toContain(
@@ -143,10 +143,10 @@ describe("complete page metadata", () => {
       "editor-de-video-corto-para-redes-miami",
     );
 
-    expect(metadata.title).toBe("Editor de Videos Cortos Miami | $100");
+    expect(metadata.title).toBe("Editor de Videos Cortos Miami | $175"); // 2026-12-16 price audit
     // 2026-12-13 (gap #8): the snippet adds "en español" and "con precio publicado".
     expect(metadata.description).toBe(
-      "Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts subtitulados. En español, desde $100 por video, con precio publicado.",
+      "Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts subtitulados. En español, desde $175 por video, con precio publicado.",
     );
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);
@@ -176,10 +176,10 @@ describe("complete page metadata", () => {
     );
 
     expect(metadata.title).toEqual({
-      absolute: "Brand Video Production Miami | From $500",
+      absolute: "Brand Video Production Miami | From $650",
     });
     expect(metadata.description).toBe(
-      "Brand story videos, founder interviews, and company films in Miami. Filming on location from $500 half day, editing from $100. Bilingual EN/ES.",
+      "Brand story videos, founder interviews, and company films in Miami. Filming on location from $650 half day, editing from $175. Bilingual EN/ES.",
     );
     expect(metadata.description?.toLowerCase()).not.toContain("studio");
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
@@ -195,10 +195,10 @@ describe("complete page metadata", () => {
     // 2026-12-13 (gap #9): brand searches land here at pos 24, so the title names
     // the brand, the city and the price; the snippet adds raw footage and published prices.
     expect(metadata.title).toEqual({
-      absolute: "Esteban Moreno Media Services: Fort Lauderdale, from $100",
+      absolute: "Esteban Moreno Media Services: Fort Lauderdale, from $175",
     });
     expect(metadata.description).toBe(
-      "Short-form video editing from $100, filming from $500 with raw footage included, and websites in Fort Lauderdale & Miami. Bilingual EN/ES, published prices.",
+      "Short-form video editing from $175, filming from $650 with raw footage included, and websites in Fort Lauderdale & Miami. Bilingual EN/ES, published prices.",
     );
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);

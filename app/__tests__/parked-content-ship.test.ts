@@ -17,7 +17,7 @@ const words = (t: string) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/
 
 describe("parked content ship", () => {
   it("row 33: filming rates live once in lib/pricing.ts (owner decision 2026-11-26)", () => {
-    expect(FILMING_RATES).toMatchObject({ halfDay: 500, halfDayHours: 4, fullDay: 1000, fullDayHours: 8, extraHour: 120 });
+    expect(FILMING_RATES).toMatchObject({ halfDay: 650, halfDayHours: 4, fullDay: 1100, fullDayHours: 8, extraHour: 150 }); // 2026-12-16 price audit
     expect(filmingPriceText("en")).toBe(`from ${usd(FILMING_RATES.halfDay)} for a half day (up to 4 hours of filming), ${usd(FILMING_RATES.fullDay)} for a full day (up to 8 hours) and ${usd(FILMING_RATES.extraHour)} for each extra hour`);
     expect(filmingPriceText("es")).toBe(`desde ${usd(FILMING_RATES.halfDay)} por medio día (hasta 4 horas de grabación), ${usd(FILMING_RATES.fullDay)} por día completo (hasta 8 horas) y ${usd(FILMING_RATES.extraHour)} por cada hora adicional`);
     for (const f of ["lib/guides.ts", "lib/page-questions.ts", "lib/spanish-site.ts", "app/(english)/pricing/page.tsx", "app/(spanish)/es/precios/page.tsx"]) {

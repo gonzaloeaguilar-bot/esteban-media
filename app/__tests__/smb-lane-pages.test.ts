@@ -72,11 +72,11 @@ describe("small-business lane pages", () => {
   it("never hard-codes a price: every dollar figure comes from lib/pricing.ts", () => {
     const src = readFileSync("lib/smb-lane-pages.ts", "utf8");
     expect(src.match(/\$\d/g) ?? [], "literal $<digit> in source").toEqual([]);
-    expect(S.from).toBe("$100");
-    expect(S.growth).toBe("$950");
-    expect(S.youFilm).toBe("$1,000");
-    expect(S.weFilm).toBe("$1,600");
-    expect(S.aiFrom).toBe("$350");
+    expect(S.from).toBe("$175"); // 2026-12-16 price audit
+    expect(S.growth).toBe("$1,500");
+    expect(S.youFilm).toBe("$1,500");
+    expect(S.weFilm).toBe("$2,200");
+    expect(S.aiFrom).toBe("$750");
   });
 
   it("avoids forbidden wording and unbackable claims", () => {

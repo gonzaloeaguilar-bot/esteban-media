@@ -21,18 +21,18 @@ const read = (rel: string) => readFileSync(join(process.cwd(), rel), "utf8");
 
 describe("real estate monthly plan answer (PR #808)", () => {
   it("states the three plan prices from lib/pricing.ts and the minimum term, in English", () => {
-    expect(REAL_ESTATE_PLANS.map((p) => p.price)).toEqual([750, 1250, 1950]);
+    expect(REAL_ESTATE_PLANS.map((p) => p.price)).toEqual([1100, 1800, 2600]); // 2026-12-16 price audit
     expect(REAL_ESTATE_PLAN_TERMS.minimumMonths).toBe(3);
     const html = render("real-estate-monthly-plan", "en");
     expect(html).toContain("How much does a monthly Reels plan cost");
-    expect(html).toContain("Monthly plans are $750, $1,250 and $1,950 a month.");
+    expect(html).toContain("Monthly plans are $1,100, $1,800 and $2,600 a month.");
     expect(html).toContain("minimum of 3 months");
     expect(html).toContain('href="/contact?source=real-estate-monthly-plan"');
   });
 
   it("states the same prices and minimum in Spanish", () => {
     const html = render("real-estate-monthly-plan", "es");
-    expect(html).toContain("Los planes mensuales cuestan $750, $1,250 y $1,950 al mes.");
+    expect(html).toContain("Los planes mensuales cuestan $1,100, $1,800 y $2,600 al mes.");
     expect(html).toContain("mínimo de 3 meses");
     expect(html).toContain('href="/es/contacto?source=real-estate-monthly-plan"');
   });
