@@ -151,7 +151,7 @@ describe("Google Business Profile entity link", () => {
     // Starter from $100 per video; the highest fixed starting price is
     // Presencia Local / Local Presence from $1,600 per month, with
     // Todo Incluido / All-In quoted per project. "+" marks the custom ceiling.
-    expect(localBusinessEntityJsonLd.priceRange).toBe("$175-$2200+"); // 2026-12-16 price audit
+    expect(localBusinessEntityJsonLd.priceRange).toBe("$100-$1600+"); // 2026-12-16: Arranque back to $100 at the owner's request
     expect(localBusinessEntityJsonLd.priceRange).not.toContain(",");
   });
 

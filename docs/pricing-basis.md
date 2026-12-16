@@ -32,7 +32,7 @@ band is that range narrowed to Esteban's typical scope, less 10%, rounded to $25
 
 | Service | Market band (2026) | Applied band | In market range? |
 |---|---|---|---|
-| Short-form social | $100–500 per video | **from $175 per video; $115/week (1 video) or $220/week (2 videos)** | 2026-12-16 price audit: raised from $100 / $85 / $160, which paid about $43-55 an hour. 2026-10-08: priced like Starter (owner: "Starter is really just 1 video edit"); the old $350–675 band contradicted it. 5-pack = 5 × $100; no 15/30-a-month short-form price is published. See `SHORT_FORM` in lib/pricing.ts |
+| Short-form social | $100–500 per video | **from $100 per video; $85/week (1 video) or $160/week (2 videos)** | 2026-12-16: back to $100 / $85 / $160 the same day at the owner's request ("Regrésalos como estaban"); the audit had raised them to $175 / $115 / $220. 2026-10-08: priced like Starter (owner: "Starter is really just 1 video edit"); the old $350–675 band contradicted it. 5-pack = 5 × $100; no 15/30-a-month short-form price is published. See `SHORT_FORM` in lib/pricing.ts |
 | YouTube edit | $300–1,500 | **$300–850** (ladder: $300 for 2-5 min, $500 for 5-10, $700 for 10-15, longer quoted; raised 2026-12-16) | yes |
 | Corporate / explainer | $500–2,500 | **$900–1,800** (raised 2026-12-16 from $725–1,450) | yes |
 | Real-estate video | $250–1,200 | **$350–750** (multi-cut paid-ad package; the listing reel $199 and walkthrough $349 are filmed and edited listing media) | yes |

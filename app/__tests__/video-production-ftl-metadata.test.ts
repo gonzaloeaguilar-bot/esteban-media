@@ -17,11 +17,11 @@ describe("Video production Fort Lauderdale bilingual metadata demand wave", () =
     expect(title.length).toBeGreaterThanOrEqual(35);
 
     expect(enMetadata.description).toBe(
-      "Fort Lauderdale video production company for business videos, website clips, and remote post-production from $175. Scoped filming and editing in Broward.",
+      "Fort Lauderdale video production company for business videos, website clips, and remote post-production from $100. Scoped filming and editing in Broward.",
     );
     expect(enMetadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(enMetadata.description?.length).toBeLessThanOrEqual(160);
-    expect(enMetadata.description).toContain("from $175");
+    expect(enMetadata.description).toContain("from $100");
   });
 
   it("enforces intent-led answer-first Spanish metadata with character budgets", () => {
@@ -36,10 +36,10 @@ describe("Video production Fort Lauderdale bilingual metadata demand wave", () =
     expect(title.length).toBeLessThanOrEqual(60);
 
     expect(esMetadata.description).toBe(
-      "Producción y edición de video en Fort Lauderdale para negocios de Broward. Edición remota desde $175 y grabación local cotizada por proyecto en español.",
+      "Producción y edición de video en Fort Lauderdale para negocios de Broward. Edición remota desde $100 y grabación local cotizada por proyecto en español.",
     );
     expect(esMetadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(esMetadata.description?.length).toBeLessThanOrEqual(165);
-    expect(esMetadata.description).toContain("desde $175");
+    expect(esMetadata.description).toContain("desde $100");
   });
 });

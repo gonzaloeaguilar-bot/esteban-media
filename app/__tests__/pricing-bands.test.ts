@@ -26,7 +26,7 @@ describe("pricing module bands", () => {
   const pricingSource = source("lib/pricing.ts");
 
   const BANDS: Array<[keyof typeof PRICING_BANDS, number, number]> = [
-    ["youtube", 300, 850], // 2026-12-16 price audit
+    ["youtube", 300, 850], // 2026-12-16: Arranque back to $100 at the owner's request
     ["corporate", 900, 1800],
     ["realestate", 350, 750],
     ["ecommerce", 250, 500],
@@ -43,10 +43,10 @@ describe("pricing module bands", () => {
   // "single video" band contradicted Starter's $100 per video on the same site.
   it("prices short-form like Starter: $100 per video, $85 / $160 a week", () => {
     expect("social" in PRICING_BANDS).toBe(false);
-    expect(SHORT_FORM.perVideoFrom).toBe(175); // 2026-12-16 price audit
+    expect(SHORT_FORM.perVideoFrom).toBe(100); // 2026-12-16: Arranque back to $100 at the owner's request
     expect(SHORT_FORM.packOf).toBe(5);
-    expect(SHORT_FORM.weekly.map((o) => [o.videosPerWeek, o.pricePerWeek])).toEqual([[1, 115], [2, 220], [3, 330]]);
-    expect(basis).toMatch(/Short-form social \| \$100–500 per video \| \*\*from \$175 per video; \$115\/week \(1 video\) or \$220\/week \(2 videos\)\*\*/);
+    expect(SHORT_FORM.weekly.map((o) => [o.videosPerWeek, o.pricePerWeek])).toEqual([[1, 85], [2, 160], [3, 240]]);
+    expect(basis).toMatch(/Short-form social \| \$100–500 per video \| \*\*from \$100 per video; \$85\/week \(1 video\) or \$160\/week \(2 videos\)\*\*/);
   });
 
   it("keeps the calculator's short-form path on the Starter numbers", () => {

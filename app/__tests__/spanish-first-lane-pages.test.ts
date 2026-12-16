@@ -72,7 +72,7 @@ describe("Spanish-first lane pages", () => {
   it("never hard-codes a price: every dollar figure comes from lib/pricing.ts", () => {
     const src = readFileSync("lib/spanish-first-lane-pages.ts", "utf8");
     expect(src.match(/\$\d/g) ?? [], "literal $<digit> in source").toEqual([]);
-    expect(S.from).toBe("$175"); // 2026-12-16 price audit
+    expect(S.from).toBe("$100"); // 2026-12-16: Arranque back to $100 at the owner's request
     expect(S.growth).toBe("$1,500");
   });
 

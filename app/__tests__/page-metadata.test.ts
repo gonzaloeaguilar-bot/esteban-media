@@ -143,10 +143,10 @@ describe("complete page metadata", () => {
       "editor-de-video-corto-para-redes-miami",
     );
 
-    expect(metadata.title).toBe("Editor de Videos Cortos Miami | $175"); // 2026-12-16 price audit
+    expect(metadata.title).toBe("Editor de Videos Cortos Miami | $100"); // 2026-12-16: Arranque back to $100 at the owner's request
     // 2026-12-13 (gap #8): the snippet adds "en español" and "con precio publicado".
     expect(metadata.description).toBe(
-      "Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts subtitulados. En español, desde $175 por video, con precio publicado.",
+      "Envía tus clips a un editor de videos cortos en Miami y recibe Reels, TikToks y Shorts subtitulados. En español, desde $100 por video, con precio publicado.",
     );
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);
@@ -179,7 +179,7 @@ describe("complete page metadata", () => {
       absolute: "Brand Video Production Miami | From $650",
     });
     expect(metadata.description).toBe(
-      "Brand story videos, founder interviews, and company films in Miami. Filming on location from $650 half day, editing from $175. Bilingual EN/ES.",
+      "Brand story videos, founder interviews, and company films in Miami. Filming on location from $650 half day, editing from $100. Bilingual EN/ES.",
     );
     expect(metadata.description?.toLowerCase()).not.toContain("studio");
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
@@ -195,10 +195,10 @@ describe("complete page metadata", () => {
     // 2026-12-13 (gap #9): brand searches land here at pos 24, so the title names
     // the brand, the city and the price; the snippet adds raw footage and published prices.
     expect(metadata.title).toEqual({
-      absolute: "Esteban Moreno Media Services: Fort Lauderdale, from $175",
+      absolute: "Esteban Moreno Media Services: Fort Lauderdale, from $100",
     });
     expect(metadata.description).toBe(
-      "Short-form video editing from $175, filming from $650 with raw footage included, and websites in Fort Lauderdale & Miami. Bilingual EN/ES, published prices.",
+      "Short-form video editing from $100, filming from $650 with raw footage included, and websites in Fort Lauderdale & Miami. Bilingual EN/ES, published prices.",
     );
     expect(metadata.description?.length).toBeGreaterThanOrEqual(120);
     expect(metadata.description?.length).toBeLessThanOrEqual(160);

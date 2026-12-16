@@ -167,7 +167,7 @@ export type PackagePrice =
   | { kind: "custom" };
 
 export const PACKAGE_PRICES: Record<PackageId, PackagePrice> = {
-  arranque: { kind: "from", amount: 175, unit: "video" },
+  arranque: { kind: "from", amount: 100, unit: "video" },
   crecimiento: { kind: "from", amount: 1500, unit: "month" },
   "presencia-local": { kind: "from", amount: 2200, unit: "month" },
   "todo-incluido": { kind: "custom" },
@@ -285,9 +285,9 @@ export type ArranqueWeeklyOption = {
 };
 
 export const ARRANQUE_WEEKLY_OPTIONS: ArranqueWeeklyOption[] = [
-  { id: "one-per-week", videosPerWeek: 1, pricePerWeek: 115, changesPerVideo: 1 },
-  { id: "two-per-week", videosPerWeek: 2, pricePerWeek: 220, changesPerVideo: 2 },
-  { id: "three-per-week", videosPerWeek: 3, pricePerWeek: 330, changesPerVideo: 2 },
+  { id: "one-per-week", videosPerWeek: 1, pricePerWeek: 85, changesPerVideo: 1 },
+  { id: "two-per-week", videosPerWeek: 2, pricePerWeek: 160, changesPerVideo: 2 },
+  { id: "three-per-week", videosPerWeek: 3, pricePerWeek: 240, changesPerVideo: 2 },
 ];
 
 export const ARRANQUE_WEEKLY_TERMS = {
