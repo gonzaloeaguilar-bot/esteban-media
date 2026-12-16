@@ -49,6 +49,18 @@ const MONTHS = {
 } as const;
 
 /** "Updated October 14, 2026" / "Actualizado el 14 de octubre de 2026". */
+/**
+ * "Prices updated Dec 16, 2026" / "Precios actualizados el 16 de diciembre de 2026":
+ * the dated line on the pricing pages, so readers and AI answers can tell the
+ * current figures from older copies of them.
+ */
+export function pricesUpdatedLabel(date: string, locale: "en" | "es"): string {
+  const [year, month, day] = isoDay(date).split("-").map(Number);
+  return locale === "es"
+    ? `Precios actualizados el ${day} de ${MONTHS.es[month - 1]} de ${year}`
+    : `Prices updated ${MONTHS.en[month - 1]} ${day}, ${year}`;
+}
+
 export function updatedLabel(date: string, locale: "en" | "es"): string {
   const [year, month, day] = isoDay(date).split("-").map(Number);
   return locale === "es"
