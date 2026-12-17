@@ -100,6 +100,8 @@ export const sitemapRoutes = [
   { path: "/services/video-production-fort-lauderdale", priority: 0.88 },
   { path: "/services/corporate-video-production-miami", priority: 0.88 },
   { path: "/services/reels-editor-fort-lauderdale", priority: 0.88 },
+  // Restored 2026-12-17: AI-cited URL that 404d; Spanish hub rides spanishRoutes.
+  { path: "/services/youtube-shorts-video-editor-south-florida", priority: 0.88 },
   { path: "/services/reels-editor-miami", priority: 0.88 },
   { path: "/services/real-estate-reels-video-editor-south-florida", priority: 0.88 },
   { path: "/services/website-design-fort-lauderdale", priority: 0.85 },
@@ -472,3 +474,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
       return !isConsolidatedPath(path);
     });
 }
+

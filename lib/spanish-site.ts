@@ -9399,6 +9399,72 @@ export const spanishNichePages: SpanishNichePage[] = [
       },
     ],
   },
+  {
+    // Restored 2026-12-17: AI assistants cited /es/servicios-de-video-en-espanol
+    // while it returned 404, and no Spanish hub owned the generic query.
+    // Prices read from lib/pricing.ts only.
+    slug: "servicios-de-video-en-espanol",
+    title: "Servicios de video en español en Fort Lauderdale y Miami",
+    metadataTitle: "Servicios de Video en Español",
+    description:
+      `Edición de reels, video para bienes raíces y video de bodas en español en Fort Lauderdale y Miami, desde ${usd(SHORT_FORM.perVideoFrom)} por video, con cotización escrita.`,
+    eyebrow: "Reels / Bienes raíces / Bodas, en español",
+    h1: "Servicios de video en español en Fort Lauderdale y Miami, con atención en tu idioma.",
+    lead:
+      `Esteban Moreno Media ofrece servicios de video en español en Fort Lauderdale y Miami: edición de reels, video para bienes raíces y video de bodas, desde ${usd(SHORT_FORM.perVideoFrom)} por video, con cotización escrita antes de empezar. La edición es remota con los clips que ya tienes; la grabación local se cotiza por proyecto cuando hace falta material nuevo.`,
+    answerFirst: `Esteban Moreno Media ofrece servicios de video en español en el sur de la Florida, con base en Fort Lauderdale y atención en español primero. El trabajo principal es edición: reels, TikToks y Shorts con subtítulos legibles, una idea por video y una acción clara al final, a partir de los clips que ya grabaste. También edita video para agentes de bienes raíces y video de bodas, y graba en locación en Miami y Fort Lauderdale cuando el material todavía no existe. La edición parte desde ${usd(SHORT_FORM.perVideoFrom)} por video con el paquete Arranque y cada proyecto recibe una cotización escrita. Si ya tienes clips, empieza por el editor de reels en Fort Lauderdale; si vendes propiedades, por la página de bienes raíces; si es una boda, por el videógrafo de bodas en Miami.`,
+    answerQuestion: "¿Quién ofrece servicios de video en español en el sur de la Florida?",
+    keyword: "servicios de video en español",
+    location: "Fort Lauderdale / Miami / Remoto",
+    availability: "confirmed",
+    icon: Video,
+    bestFor: [
+      "Negocios de Fort Lauderdale y Miami que venden a público hispano.",
+      "Agentes de bienes raíces que necesitan reels de propiedades en español.",
+      "Parejas que quieren su video de bodas atendido en español.",
+      "Creadores que graban con teléfono y necesitan edición remota.",
+    ],
+    scopingQuestions: [
+      "¿Ya tienes clips o necesitas grabación en locación?",
+      "¿El video es para reels, una propiedad, una boda u otro uso?",
+      "¿Necesitas subtítulos en español, en inglés o en ambos?",
+      "¿En qué red o canal se va a publicar primero?",
+    ],
+    projectFit:
+      "Empieza por la página de tu caso: el [editor de reels en Fort Lauderdale](/es/editor-de-reels-fort-lauderdale) para clips que ya tienes, [video para bienes raíces](/es/bienes-raices) si eres agente, y el [videógrafo de bodas en Miami](/es/videografo-de-bodas-miami) para bodas. Los precios publicados están en [precios](/es/precios) y el trabajo real en el [portafolio](/es/portafolio). La versión en inglés de la edición de Shorts está en [YouTube Shorts Editor South Florida](/services/youtube-shorts-video-editor-south-florida).",
+    sections: [
+      {
+        heading: "¿Qué servicios de video en español ofrece Esteban Moreno Media?",
+        paragraphs: [
+          `Edición de reels, TikToks y Shorts con subtítulos en español, video para bienes raíces, video de bodas y grabación en locación en Fort Lauderdale y Miami. La edición es remota y parte desde ${usd(SHORT_FORM.perVideoFrom)} por video; la grabación de medio día en el sur de la Florida parte desde ${usd(FILMING_RATES.halfDay)} y se cotiza por proyecto.`,
+          "La conversación completa puede ser en español: la cotización, las revisiones y la entrega. El inglés fluido está disponible cuando el mismo video necesita versión para público angloparlante.",
+        ],
+      },
+      {
+        heading: "¿Cuánto cuesta un editor de reels en Fort Lauderdale?",
+        paragraphs: [
+          `La edición cuesta desde ${usd(SHORT_FORM.perVideoFrom)} por video con el paquete Arranque, con cotización escrita antes de empezar. Los planes semanales bajan el precio por video para negocios que publican con frecuencia. La grabación se cotiza aparte, solo cuando el material todavía no existe.`,
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Cuánto cuesta un editor de reels en Fort Lauderdale?",
+        answer:
+          `La edición cuesta desde ${usd(SHORT_FORM.perVideoFrom)} por video. La grabación de medio día en el sur de la Florida parte desde ${usd(FILMING_RATES.halfDay)}, cotizada por proyecto.`,
+      },
+      {
+        question: "¿Trabajan con agentes de bienes raíces?",
+        answer:
+          "Sí, reels de propiedades y planes mensuales para agentes en Miami y Fort Lauderdale, en español e inglés.",
+      },
+      {
+        question: "¿Puedo enviar mi video desde otro país?",
+        answer:
+          "Sí, la edición remota acepta material grabado con teléfono desde cualquier lugar. Envías los archivos originales y recibes el video listo para publicar.",
+      },
+    ],
+  },
 ];
 
 
@@ -10672,3 +10738,4 @@ export function buildSpanishNicheStructuredData(page: SpanishNichePage) {
     ],
   };
 }
+
