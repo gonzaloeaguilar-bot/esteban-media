@@ -64,8 +64,8 @@ describe("pricing module bands", () => {
 
   it("keeps the documented volume and express multipliers", () => {
     expect(VOLUME_MULTIPLIERS["pack-5"]).toEqual({ multMin: 3.8, multMax: 3.9 });
-    expect(VOLUME_MULTIPLIERS["monthly-15"]).toEqual({ multMin: 4.5, multMax: 5.5 });
-    expect(VOLUME_MULTIPLIERS["monthly-30"]).toEqual({ multMin: 8, multMax: 9.5 });
+    expect(VOLUME_MULTIPLIERS["monthly-15"]).toEqual({ multMin: 12, multMax: 12.75 });
+    expect(VOLUME_MULTIPLIERS["monthly-30"]).toEqual({ multMin: 24, multMax: 25.5 });
     expect(EXPRESS_MULTIPLIER).toBe(1.25);
   });
 

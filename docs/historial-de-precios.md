@@ -35,6 +35,17 @@ Estos PRs del 2026-12-14 pusieron precios en páginas nuevas, pero no cambiaron 
 
 <!-- nuevas-entradas: pnpm precios:registrar las agrega aquí, la más nueva arriba -->
 
+### 2026-12-16 · [#1072](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1072)
+
+**Por qué:** Escalera de precios en 3 puertas (orden de Gonzalo, 16 dic 2026): entrada $100 visible, pack de contenido con IA $350, podcast viable, paquete de 10 Reels sin anti-descuento.
+
+- Pack de contenido con IA: nuevo, US$350 por 4 videos
+- Episodio de podcast grabado y editado con 3 clips: nuevo, desde US$950
+- Podcast multicámara mensual: US$2,800 → US$3,200
+- Paquete de 10 Reels: US$1,100 → US$800
+- Multiplicadores de volumen mensual: descuento máximo 20%
+
+
 ### 2026-12-16 · [#1068](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1068)
 
 **Por qué:** Gonzalo pidió volver a tener edición desde $100 (16 dic): 'Regrésalos como estaban'. Arranque vuelve a $100 por video y el semanal a $85 / $160 / $240, como antes del PR 1067. Ningún otro precio cambia.

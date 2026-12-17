@@ -11,6 +11,7 @@ import { Container } from "@/components/ui/container";
 import { RealEstatePlansSection } from "@/components/real-estate-plans-section";
 import { REELS_IN_DISPLAY_ORDER } from "@/lib/real-estate-reels";
 import { StarterOptions } from "@/components/starter-options";
+import { PricingDoors } from "@/components/pricing-doors";
 import {
   packageAnchor,
   packageFaq,
@@ -108,6 +109,7 @@ export function PackagesSection({
 
   return (
     <div className="em-pk">
+      {showGuide && <PricingDoors locale={locale} />}
       {/* 1 + 2. ONE guided section: you pick what you need, and the card you
           picked BECOMES the package. It used to be two sections — a chooser,
           then a track of package cards — which showed the same four photos

@@ -3,6 +3,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
 import { HeroVideo } from "@/components/hero-video";
+import { HomeMonthlyPlan } from "@/components/home-monthly-plan";
 import { HomeProjectPath } from "@/components/home-project-path";
 import { PackagesSection } from "@/components/packages-section";
 import { packageFaq, packagesJsonLd } from "@/lib/packages";
@@ -38,6 +39,7 @@ for (const locale of ["en", "es"] as const) {
   describe(`home ${locale}: visible prices and JSON-LD Offer prices are one set`, () => {
     const home = [
       renderToStaticMarkup(React.createElement(HeroVideo, { locale })),
+      renderToStaticMarkup(React.createElement(HomeMonthlyPlan, { locale })),
       renderToStaticMarkup(React.createElement(HomeProjectPath, { locale })),
       renderToStaticMarkup(
         React.createElement(PackagesSection, {

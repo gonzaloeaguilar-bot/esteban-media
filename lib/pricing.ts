@@ -121,8 +121,8 @@ export const VOLUME_MULTIPLIERS: Record<
   VolumeMultiplier
 > = {
   "pack-5": { multMin: 3.8, multMax: 3.9 },
-  "monthly-15": { multMin: 4.5, multMax: 5.5 },
-  "monthly-30": { multMin: 8, multMax: 9.5 },
+  "monthly-15": { multMin: 12, multMax: 12.75 },
+  "monthly-30": { multMin: 24, multMax: 25.5 },
 };
 
 export const EXPRESS_MULTIPLIER = 1.25;
@@ -723,7 +723,7 @@ export const CARE_AND_PRODUCTION_PLANS = {
     setupFrom: 2500,
   },
   podcastMulticam: {
-    amount: 2800,
+    amount: 3200,
     unit: "month",
   },
 } as const;
@@ -810,6 +810,15 @@ export const AI_COMMERCIAL = {
 } as const;
 
 /** The one answer-first price phrase for the AI-generated commercial, EN or ES. */
+/** AI content pack (2026-12-16): entry AI product, no footage needed. Four
+ * vertical videos from client photos/logo/offer, one language, one voice,
+ * one text/voice revision round. Scoped to clear the business floor. */
+export const AI_CONTENT_PACK = { price: 350, videos: 4, seconds: "15-30", extraVideo: 90, secondLanguage: 150, currency: "USD" } as const;
+
+/** One podcast episode recorded multicam + edited + 3 clips (2026-12-16).
+ * Replaces any $299 episode pack: that price paid about $34/h all-in. */
+export const PODCAST_EPISODE = { from: 950, clips: 3, currency: "USD" } as const;
+
 export function aiCommercialPriceText(locale: "en" | "es"): string {
   const from = usd(AI_COMMERCIAL.from);
   return locale === "es"
@@ -1081,7 +1090,7 @@ export const COMPETITIVE_OFFERS = {
   dateHoldDeposit: 100,
   dateHoldBelow: 1000,
   sameDayHighlightReel: 400,
-  reelPackTen: 1100,
+  reelPackTen: 800,
   productPhotoEach: 45,
   productPhotoMinimum: 10,
   productVideoClip: 110,

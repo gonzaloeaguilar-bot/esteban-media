@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 import { Cartel } from "@/components/em-surface";
 import { RETAINER_TERMS, SOCIAL_RETAINERS, usd } from "@/lib/pricing";
+import { PricingDoors } from "@/components/pricing-doors";
 
 /**
  * The monthly content plan as the home page's one flagship offer.
@@ -155,6 +156,8 @@ const copy = {
 export function HomeMonthlyPlan({ locale }: { locale: Locale }) {
   const c = copy[locale];
   return (
+    <>
+    <PricingDoors locale={locale} />
     <section
       className="border-b border-em-line bg-em-paper py-10 text-em-ink sm:py-16"
       aria-labelledby={c.id}
@@ -223,5 +226,6 @@ export function HomeMonthlyPlan({ locale }: { locale: Locale }) {
         </Link>
       </div>
     </section>
+    </>
   );
 }
