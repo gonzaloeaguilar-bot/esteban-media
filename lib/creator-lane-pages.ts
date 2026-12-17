@@ -685,7 +685,11 @@ export const creatorEsPages: CreatorEsPage[] = [
     title: "Cómo empezar un canal de YouTube desde cero",
     metadataTitle: "Cómo Empezar un Canal de YouTube",
     description: `Esteban Moreno Media ayuda a creadores nuevos a publicar un primer video y después un ritmo constante: edición desde ${F.from} por video, plan mensual desde ${F.growth}, grabación desde ${F.half}.`,
-    metaDescription: `Empezar un canal de YouTube en el sur de Florida: edición desde ${F.from} por video, plan mensual de contenido desde ${F.growth} o grabación desde ${F.half}. Remoto o en persona.`,
+    metaDescription: `Empezar un canal de YouTube en el sur de Florida: edición desde ${usd(
+      SHORT_FORM.perVideoFrom,
+    )} por video, plan mensual de contenido desde ${usd(F.growth)} o grabación desde ${usd(
+      F.half,
+    )}. Remoto o en persona.`,
     eyebrow: "Empezar un canal de YouTube / Remoto o en persona",
     h1: "¿Quién puede ayudarme a empezar un canal de YouTube desde cero?",
     lead: `Esteban Moreno Media te ayuda en tres tamaños: edición desde ${F.from} por video, plan mensual desde ${F.growth} y grabación desde ${F.half}.`,
