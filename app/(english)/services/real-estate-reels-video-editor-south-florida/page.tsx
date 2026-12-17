@@ -4,6 +4,7 @@ import { RealEstateReels } from "@/components/real-estate-reels";
 import { CaseStudyRail } from "@/components/case-study-rail";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { answerFirstLead } from "@/lib/answer-first-leads";
+import { SHORT_FORM, usd } from "@/lib/pricing";
 
 const content: GeoServicePageContent = {
   path: "/services/real-estate-reels-video-editor-south-florida",
@@ -69,6 +70,16 @@ const content: GeoServicePageContent = {
       question: "Can property footage be edited remotely?",
       answer:
         "Yes. Real estate editing is a strong remote fit when the agent sends original files, listing notes, preferred order, brand assets, and any restrictions from the brokerage or seller. A remote editor can create vertical Reels, website clips, drone trims, and social cutdowns without needing to be at the property.",
+    },
+    {
+      question: "How much does a real estate listing video cost in South Florida?",
+      answer:
+        `Listing Reels start from the ${usd(SHORT_FORM.perVideoFrom)} per video editing rate when the agent provides the footage. Filmed packages are quoted by property size and travel, in writing, before any date is set. The published real estate rates page carries the per-shoot figures for photos, video, and drone work.`,
+    },
+    {
+      question: "Can you film and edit in Spanish for Latin buyers?",
+      answer:
+        "Yes. Spanish voiceover, captions, and bilingual versions are produced from the same footage, so a listing can run in English for the MLS audience and in Spanish for Latin buyers without a second shoot. Esteban Moreno Media works in Spanish first, with fluent English available.",
     },
   ],
   relatedHeading: "Related real estate and property services.",

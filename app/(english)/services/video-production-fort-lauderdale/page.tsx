@@ -99,6 +99,11 @@ const content: GeoServicePageContent = {
   relatedHeading: "Related Fort Lauderdale and video services.",
   related: [
     {
+      title: "Video Production Company in Fort Lauderdale",
+      detail: "The company hub: weekly brand production, filming and editing rates, bilingual versions.",
+      href: "/services/video-production-company-fort-lauderdale",
+    },
+    {
       title: "Reels Editor Fort Lauderdale",
       detail: "Turn local business footage into vertical clips for Instagram, TikTok, and Shorts.",
       href: "/services/reels-editor-fort-lauderdale",
