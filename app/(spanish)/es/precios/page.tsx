@@ -7,6 +7,7 @@ import { filmingPriceText } from "@/lib/pricing";
 import Link from "next/link";
 
 import { ClosingCredits, PackagesSection } from "@/components/packages-section";
+import { PricingDoors } from "@/components/pricing-doors";
 import { PageUpdated } from "@/components/page-updated";
 import { PricingAnswer, pricingHubExtraFaq } from "@/components/pricing-answer";
 import { Container } from "@/components/ui/container";
@@ -113,6 +114,7 @@ export default function SpanishPricingPage() {
         </Container>
       </section>
 
+      <PricingDoors locale="es" />
       <PackagesSection locale="es" />
       {/* Todo lo que sigue a los paquetes se pliega en un <details> nativo
           (dirección de arte 2026-12-13). El texto sigue en el HTML servido. */}

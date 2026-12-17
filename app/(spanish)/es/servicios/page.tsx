@@ -7,6 +7,7 @@ import { KeepReading } from "@/components/keep-reading";
 import { isConsolidatedPath } from "@/lib/consolidation";
 import { spanishServiceImages } from "@/lib/service-images";
 import { ServicesScene } from "@/components/services-scene";
+import { PricingDoors } from "@/components/pricing-doors";
 import { Container } from "@/components/ui/container";
 import { VideoBriefBuilder } from "@/components/video-brief-builder";
 import { entityIds } from "@/lib/entity-schema";
@@ -112,6 +113,7 @@ export default function SpanishServicesPage() {
 
   return (
     <main className="bg-[#f6f1ea] text-[#101214]">
+      <PricingDoors locale="es" />
       <script
         type="application/ld+json"
         suppressHydrationWarning

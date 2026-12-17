@@ -17,6 +17,7 @@ import { ContactCta } from "@/components/contact-cta";
 import { KeepReading } from "@/components/keep-reading";
 import { serviceImages } from "@/lib/service-images";
 import { ServicesScene } from "@/components/services-scene";
+import { PricingDoors } from "@/components/pricing-doors";
 import { Container } from "@/components/ui/container";
 import { ServiceLandingDirectory } from "@/components/service-landing-directory";
 import { VideoBriefBuilder } from "@/components/video-brief-builder";
@@ -126,6 +127,7 @@ export default function ServicesPage() {
 
   return (
     <main className="bg-[#f6f1ea] text-[#101214]">
+      <PricingDoors locale="en" />
       <script
         type="application/ld+json"
         suppressHydrationWarning

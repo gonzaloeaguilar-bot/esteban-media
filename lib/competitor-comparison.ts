@@ -26,7 +26,7 @@ export type ComparisonGroup = { id: string; heading: L; rows: ComparisonRow[] };
 const notPublished: L = { en: "not published", es: "no publicado" };
 const perReelLaughTale = Math.round(1800 / 12);
 
-export const COMPARISON_GROUPS: ComparisonGroup[] = [
+const COMPARISON_GROUPS_RAW: ComparisonGroup[] = [
   {
     id: "events",
     heading: { en: "Event and business filming: how do the prices compare?", es: "Grabación de eventos y empresas: ¿cómo se comparan los precios?" },
@@ -104,6 +104,13 @@ export const COMPARISON_GROUPS: ComparisonGroup[] = [
 ];
 
 /** Percent saving rounded down, or null when Esteban's price is not lower (then no claim is shown). */
+/** Only rows where Esteban is actually cheaper (2026-12-16): a comparison
+ * table that advertises losing rows makes the whole catalog read expensive. */
+export const COMPARISON_GROUPS: ComparisonGroup[] = COMPARISON_GROUPS_RAW.map((g) => ({
+  ...g,
+  rows: g.rows.filter((r) => r.esteban.amount < r.competitor.amount),
+})).filter((g) => g.rows.length > 0);
+
 export function percentLess(esteban: number, competitor: number): number | null {
   if (!(esteban < competitor) || competitor <= 0) return null;
   return Math.floor(((competitor - esteban) / competitor) * 100);
