@@ -13,7 +13,6 @@ import { PackagesSection, ClosingCredits } from "@/components/packages-section";
 import { KeepReading } from "@/components/keep-reading";
 import { HomeAiWork } from "@/components/home-ai-work";
 import { HomeMonthlyPlan } from "@/components/home-monthly-plan";
-import { PricingDoors } from "@/components/pricing-doors";
 import { HomeCaseStudies } from "@/components/home-case-studies";
 import { PortfolioTeaser } from "@/components/portfolio-teaser";
 import { Container } from "@/components/ui/container";
@@ -59,7 +58,6 @@ export default function SpanishHomePage() {
       <PortfolioTeaser locale="es" />
       {/* The monthly content plan as the one flagship offer, right after the
           finished work and before the chooser (owner ask 2026-12-14). */}
-      <PricingDoors locale="es" />
       <HomeMonthlyPlan locale="es" />
       {/* Chooser right after the finished work (art direction 2026-12-13):
           "Choose a package" in the hero used to land seven screens down. */}

@@ -9,7 +9,6 @@ import Link from "next/link";
 import { ClientReviews } from "@/components/client-reviews";
 import { ContactCta } from "@/components/contact-cta";
 import { PackagesSection } from "@/components/packages-section";
-import { PricingDoors } from "@/components/pricing-doors";
 import { PageUpdated } from "@/components/page-updated";
 import { PricingAnswer, pricingHubExtraFaq } from "@/components/pricing-answer";
 import { Container } from "@/components/ui/container";
@@ -118,7 +117,6 @@ export default function PricingPage() {
         </Container>
       </section>
 
-      <PricingDoors locale="en" />
       <PackagesSection locale="en" />
       {/* Everything below the packages folds behind one native <details>
           (art direction 2026-12-13: the page was 31.5 phone screens). The

@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import RailScene from "@/vendor/rail-kit/RailScene";
+import { PricingDoors } from "@/components/pricing-doors";
 
 /**
  * The breath between two long stretches of text on the services pages.
@@ -33,6 +34,8 @@ export function ServicesScene({ locale }: { locale: "en" | "es" }) {
     ? "Esteban grabando desde el suelo con dos paraguas de luz montados y una mesa de producto preparada"
     : "Esteban shooting from the floor with two umbrella lights set up and a product table dressed";
   return (
+    <>
+    <PricingDoors locale={locale} />
     <div className="em-scene" data-section="services_scene">
       <RailScene
         source="services_scene"
@@ -58,5 +61,6 @@ export function ServicesScene({ locale }: { locale: "en" | "es" }) {
         caption={es ? "Fort Lauderdale" : "Fort Lauderdale"}
       />
     </div>
+    </>
   );
 }
