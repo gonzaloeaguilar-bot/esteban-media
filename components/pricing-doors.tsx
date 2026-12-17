@@ -21,7 +21,7 @@ export function PricingDoors({ locale }: { locale: "en" | "es" }) {
   return (
     <section className="bg-em-paper py-10 text-em-ink sm:py-14" data-section="pricing_doors">
       <Container size="xl">
-        <h2 className="font-serif text-3xl sm:text-4xl">{es ? "Tres formas de empezar. La primera cuesta $100." : "Three ways to start. The first one is $100."}</h2>
+        <h2 className="font-serif text-3xl sm:text-4xl">{es ? `Tres formas de empezar. La primera cuesta ${usd(SHORT_FORM.perVideoFrom)}.` : `Three ways to start. The first one is ${usd(SHORT_FORM.perVideoFrom)}.`}</h2>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-em-body">{es ? "Sin contrato mensual para empezar. Eliges una puerta; todo lo demás (bienes raíces, celebraciones, yates, comerciales, podcast) está abajo, con su precio." : "No monthly contract to start. Pick one door; everything else (real estate, celebrations, yachts, commercials, podcast) sits below, with its price."}</p>
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {doors.map((d) => (
