@@ -19,18 +19,18 @@ export function PricingDoors({ locale }: { locale: "en" | "es" }) {
     { n: "3", title: "Monthly, handled", price: usd(you), unit: "a month", lines: [`You film on your phone: ${usd(you)}/month. We film: ${usd(we)}/month.`, `12-13 posts, 7 platforms: ${perPost(you)} per post you filming, ${perPost(we)} we filming.`, `3-month start: ${usd(you * 3)} total, or ${usd(we * 3)} we filming.`], cta: "Start monthly", href: "/contact" },
   ];
   return (
-    <section className="bg-em-paper py-10 text-em-ink sm:py-14" data-section="pricing_doors">
+    <section className="bg-em-paper py-6 text-em-ink sm:py-10" data-section="pricing_doors">
       <Container size="xl">
-        <h2 className="font-serif text-3xl sm:text-4xl">{es ? `Tres formas de empezar. La primera cuesta ${usd(SHORT_FORM.perVideoFrom)}.` : `Three ways to start. The first one is ${usd(SHORT_FORM.perVideoFrom)}.`}</h2>
+        <h2 className="font-serif text-2xl sm:text-4xl">{es ? `Tres formas de empezar. La primera cuesta ${usd(SHORT_FORM.perVideoFrom)}.` : `Three ways to start. The first one is ${usd(SHORT_FORM.perVideoFrom)}.`}</h2>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-em-body">{es ? "Sin contrato mensual para empezar. Eliges una puerta; todo lo demás (bienes raíces, celebraciones, yates, comerciales, podcast) está abajo, con su precio." : "No monthly contract to start. Pick one door; everything else (real estate, celebrations, yachts, commercials, podcast) sits below, with its price."}</p>
-        <div className="mt-8 grid gap-4 md:grid-cols-3">
+        <div className="mt-5 flex snap-x gap-3 overflow-x-auto pb-2 md:grid md:grid-cols-3 md:overflow-visible">
           {doors.map((d) => (
-            <article key={d.n} className="rounded-2xl border border-em-line bg-white p-6">
+            <article key={d.n} className="w-[82%] shrink-0 snap-start rounded-2xl border border-em-line bg-white p-4 sm:p-6 md:w-auto">
               <p className="text-xs font-semibold uppercase tracking-wide text-em-muted">{es ? "Puerta" : "Door"} {d.n}</p>
               <h3 className="mt-2 font-serif text-2xl">{d.title}</h3>
-              <p className="mt-4"><span className="text-5xl font-bold">{d.price}</span> <span className="text-em-muted">{d.unit}</span></p>
-              <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-em-body">{d.lines.map((l) => <li key={l}>{l}</li>)}</ul>
-              <Link href={d.href} className="mt-6 inline-flex min-h-12 items-center rounded-full bg-em-accent-ink px-6 text-sm font-medium text-white" data-cta={`pricing_door_${d.n}`}>{d.cta}</Link>
+              <p className="mt-4"><span className="text-4xl font-bold">{d.price}</span> <span className="text-em-muted">{d.unit}</span></p>
+              <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-em-body">{d.lines.map((l) => <li key={l}>{l}</li>)}</ul>
+              <Link href={d.href} className="mt-4 inline-flex min-h-11 items-center rounded-full bg-em-accent-ink px-6 text-sm font-medium text-white" data-cta={`pricing_door_${d.n}`}>{d.cta}</Link>
             </article>
           ))}
         </div>
