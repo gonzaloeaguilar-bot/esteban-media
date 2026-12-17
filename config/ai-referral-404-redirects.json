@@ -1,10 +1,25 @@
 {
-  "source": "Dead internal link recorded in the vault (esteban-media-hot.md, 2026-11) and re-probed live 2026-12-07: /restaurant-video-production returned HTTP 404. AI assistants and Bing re-use addresses like this, so it lands visitors on the not-found page.",
+  "source": "Dead internal link recorded in the vault (esteban-media-hot.md, 2026-11) and re-probed live 2026-12-07: /restaurant-video-production returned HTTP 404. AI assistants and Bing re-use addresses like this, so it lands visitors on the not-found page. 2026-12-17: three more AI-cited 404s verified live (packet apply-packet-esteban-frontline-2026-12-17); each 301s to its live exact-match page. The other two cited slugs are restored as real pages in the same PR.",
   "redirects": [
     {
       "from": "/restaurant-video-production",
       "to": "/services/restaurant-promo-video-editing-miami",
       "cause": "bad-internal-link"
+    },
+    {
+      "from": "/services/instagram-reels-video-editor-south-florida",
+      "to": "/services/reels-editor-fort-lauderdale",
+      "cause": "ai-cited-404"
+    },
+    {
+      "from": "/remote-short-form-video-editor",
+      "to": "/services/hire-remote-video-editor",
+      "cause": "ai-cited-404"
+    },
+    {
+      "from": "/es/editor-de-video-fort-lauderdale",
+      "to": "/es/editor-de-reels-fort-lauderdale",
+      "cause": "ai-cited-404"
     }
   ]
 }
