@@ -1,16 +1,16 @@
 import { GeoServicePage, type GeoServicePageContent } from "@/components/geo-service-page";
 import { buildPageMetadata } from "@/lib/site-metadata";
-import { ARRANQUE_WEEKLY_TERMS, SHORT_FORM, shortFormPriceText, turnaroundFor, usd } from "@/lib/pricing";
+import { ARRANQUE_WEEKLY_TERMS, FILMING_RATES, SHORT_FORM, filmingPriceText, shortFormPriceText, turnaroundFor, usd } from "@/lib/pricing";
 
 // Wave 3 GEO (2026-12-18): the exact query "social media video miami"
 // had no page at all (both /social-media-video-miami and
 // /services/social-media-video-miami 404d); the closest pages were the
 // Reels editor Miami service page and the Wave 3 editor root page. This
 // root page owns the social media video query. Every price reads from
-// lib/pricing.ts (SHORT_FORM is the canonical editing source). No filming
-// price is published here: the filming figure is unresolved between the
-// caption bank and live code, so filming is described as quoted in
-// writing only. No phone number is published either: the number in the
+// lib/pricing.ts (SHORT_FORM is the canonical editing source, and
+// filming reads from FILMING_RATES; owner decision 2026-12-18 settled
+// filming at the code values, $650 half day / $1,100 full day / $150
+// extra hour). No phone number is published either: the number in the
 // brief is not published anywhere else in this repo and still needs
 // Esteban's confirmation, so the CTA is the contact form, matching the
 // other Wave 3 root pages.
@@ -19,7 +19,7 @@ const content: GeoServicePageContent = {
   eyebrow: "Social media video, Miami",
   title: "Social Media Video in Miami",
   description:
-    `Social media video in Miami for businesses, realtors, and creators: editing from ${usd(SHORT_FORM.perVideoFrom)} per video, weekly plans delivered in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours, monthly content rhythm, in English and Spanish.`,
+    `Social media video in Miami for businesses, realtors, and creators: editing from ${usd(SHORT_FORM.perVideoFrom)} per video, filming from ${usd(FILMING_RATES.halfDay)} per half day, weekly plans delivered in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours, monthly content rhythm, in English and Spanish.`,
   lead: `If you are looking for social media video Miami businesses can publish every week, Esteban Moreno Media turns the footage you already have into finished Reels, TikTok videos, and YouTube Shorts, with editing from ${usd(SHORT_FORM.perVideoFrom)} per video and a written quote before work begins. Based in Fort Lauderdale, producing social media video for Miami, Brickell, Doral, and all of South Florida, in English and Spanish.`,
   locationLabel: "Miami / Brickell / Doral / Fort Lauderdale / Broward County",
   proofTitle: "See a finished social media video",
@@ -45,7 +45,7 @@ const content: GeoServicePageContent = {
   answerQuestion: "What does social media video in Miami include for a business?",
   answerFold: true,
   answerFirst:
-    `Social media video in Miami at Esteban Moreno Media means a steady flow of finished short videos a business can publish every week: Reels, TikTok videos, and YouTube Shorts cut hook-first from footage the business already recorded, with captions burned in, dead takes removed, and the offer readable without sound. Editing starts from ${usd(SHORT_FORM.perVideoFrom)} per video for a single edit, or on a weekly plan, ${shortFormPriceText("en")}. Weekly-plan videos are delivered in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours once the complete footage arrives, and the same weekly rhythm rolls up into a monthly content plan, so a Miami business is never scrambling for something to post. Spanish, English, or bilingual versions come from the same footage. When new footage has to be filmed in Miami or Fort Lauderdale, filming is quoted separately in writing; editing never has to wait for a shoot when clips already exist.`,
+    `Social media video in Miami at Esteban Moreno Media means a steady flow of finished short videos a business can publish every week: Reels, TikTok videos, and YouTube Shorts cut hook-first from footage the business already recorded, with captions burned in, dead takes removed, and the offer readable without sound. Editing starts from ${usd(SHORT_FORM.perVideoFrom)} per video for a single edit, or on a weekly plan, ${shortFormPriceText("en")}. Weekly-plan videos are delivered in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours once the complete footage arrives, and the same weekly rhythm rolls up into a monthly content plan, so a Miami business is never scrambling for something to post. Spanish, English, or bilingual versions come from the same footage. When new footage has to be filmed in Miami or Fort Lauderdale, filming runs ${filmingPriceText("en")}; editing never has to wait for a shoot when clips already exist.`,
   craftHeading: "Social media video services in Miami.",
   craft: [
     {
@@ -69,7 +69,7 @@ const content: GeoServicePageContent = {
     {
       question: "Social media video services: what can be made from footage you already have?",
       body:
-        "Almost everything a business publishes weekly. The service covers short-form social video (Reels, TikTok, YouTube Shorts), real estate listing Reels and walkthrough cuts, UGC-style ads and product video, event highlight edits, and subtitling in English and Spanish. Each edit includes selection of the best takes, structure and pacing, captions, music, color correction, and sound cleanup, delivered in the sizes each platform needs. If the footage does not exist yet, filming in Miami and Fort Lauderdale is quoted separately in writing; editing never has to wait for a shoot when clips already exist.",
+        "Almost everything a business publishes weekly. The service covers short-form social video (Reels, TikTok, YouTube Shorts), real estate listing Reels and walkthrough cuts, UGC-style ads and product video, event highlight edits, and subtitling in English and Spanish. Each edit includes selection of the best takes, structure and pacing, captions, music, color correction, and sound cleanup, delivered in the sizes each platform needs. If the footage does not exist yet, filming in Miami and Fort Lauderdale runs ${filmingPriceText("en")}; editing never has to wait for a shoot when clips already exist.",
     },
     {
       question: "Social media video near Miami: do you have to visit an office?",
@@ -87,7 +87,12 @@ const content: GeoServicePageContent = {
     {
       question: "How much does social media video in Miami cost?",
       answer:
-        `Editing is ${shortFormPriceText("en")}. Every project gets a written quote before work begins, and filming, when new footage is needed, is quoted separately from editing.`,
+        `Editing is ${shortFormPriceText("en")}. Every project gets a written quote before work begins. Filming, when new footage is needed, is priced separately from editing: ${filmingPriceText("en")}.`,
+    },
+    {
+      question: "How much does filming in Miami cost?",
+      answer:
+        `Filming only (on-location recording, no editing) runs ${filmingPriceText("en")}. Editing is priced separately, from ${usd(SHORT_FORM.perVideoFrom)} per video.`,
     },
     {
       question: "How fast is turnaround?",
