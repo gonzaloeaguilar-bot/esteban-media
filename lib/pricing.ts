@@ -50,11 +50,7 @@ export type PricingBand = {
 // hour, 4-hour-minimum copy. Editing is separate (from $100 per video, see
 // SHORT_FORM). Every filming figure reads from here; never hard-code it.
 export const FILMING_RATES = {
-  // 2026-12-13 owner feedback (voice note, same day): the $650/$1,100 raise is
-  // reverted. Filming only (no editing) must cost less than an edited party
-  // package for the same hours, so: half day $500, full day $1,000, extra hour $120.
-  // Still the lowest published South Florida rate found (Beverly Boy half day
-  // $1,500-$2,200, Fame $900).
+  // Owner decision 2026-12-18: the $650 / $1,100 / $150 rates stand.
   halfDay: 650,
   halfDayHours: 4,
   fullDay: 1100,
