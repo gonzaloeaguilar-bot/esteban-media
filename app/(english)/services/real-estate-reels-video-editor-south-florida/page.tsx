@@ -52,6 +52,11 @@ const content: GeoServicePageContent = {
   faqHeading: "Questions before sending property footage.",
   faqs: [
     {
+      question: "How much does real estate video editing cost?",
+      answer:
+        `Real estate video editing starts from the ${usd(SHORT_FORM.perVideoFrom)} per video editing rate when the agent provides the footage, for a listing Reel cut from walkthrough, drone, and exterior clips with captions and a clear room order. Monthly plans and filmed packages are quoted in writing from the published real estate rates before work begins.`,
+    },
+    {
       question: "What footage should an agent send for listing Reels?",
       answer:
         "Send original walkthrough footage, drone clips if available, exterior shots, the rooms or features that must be shown, listing-safe facts, agent branding, and the call to action. If the home has a standout feature such as water, a view, renovation, outdoor space, or location, name it in the brief so the edit does not treat every room equally.",

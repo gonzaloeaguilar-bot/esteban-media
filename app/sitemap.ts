@@ -101,6 +101,11 @@ export const sitemapRoutes = [
   // Wave 2 GEO hub (2026-12-17): generic "video production company" query
   // had no exact-match page; llms.txt index generates from this sitemap.
   { path: "/services/video-production-company-fort-lauderdale", priority: 0.88 },
+  // Wave 3 GEO (2026-12-18): root page owning the exact "video editor
+  // fort lauderdale" query, which 404d before; llms.txt index generates
+  // from this sitemap.
+  { path: "/video-editor-fort-lauderdale", priority: 0.88 },
+  { path: "/ai-video-services", priority: 0.85 },
   { path: "/services/corporate-video-production-miami", priority: 0.88 },
   { path: "/services/reels-editor-fort-lauderdale", priority: 0.88 },
   // Restored 2026-12-17: AI-cited URL that 404d; Spanish hub rides spanishRoutes.

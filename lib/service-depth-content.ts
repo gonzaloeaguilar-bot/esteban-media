@@ -1691,6 +1691,11 @@ export const PORTED_SERVICE_FAQS: Readonly<Record<string, readonly ServiceFaq[]>
   ],
   "/services/wedding-videographer-miami": [
     {
+      question: "What does a wedding videographer in Miami include?",
+      answer:
+        "A wedding videographer in Miami at Esteban Moreno Media covers the ceremony and reception and delivers a cinematic highlight trailer, a full wedding film, and vertical social clips, with professional audio of the vows and speeches. Couples who already have footage can hire editing only: send the raw files and receive the highlight film and clips edited from them. Every wedding is quoted individually in writing based on coverage hours and deliverables.",
+    },
+    {
       question: "How is pricing determined for a Miami wedding video?",
       answer:
         "Each wedding is quoted individually based on coverage hours, single or multi-venue logistics, and requested deliverables such as a cinematic highlight trailer, full ceremony edit, or social clips.",
