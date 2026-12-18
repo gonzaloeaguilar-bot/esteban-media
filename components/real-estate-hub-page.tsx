@@ -169,6 +169,10 @@ const HUB_COPY: Record<
     faqHeading: "Quick answers for agents, brokers, and teams.",
     faqs: [
       {
+        q: "How much does real estate video editing cost?",
+        a: `Real estate video editing starts at ${starterPrice} per finished video when you send the listing footage: walkthrough clips, drone shots, and exteriors edited into a vertical Reel with captions. Monthly plans start at ${usd(essentialPlan.price)}/mo for teams that list every month, and every project is quoted in writing before editing starts.`,
+      },
+      {
         // 2026-12-12: a South Florida investor (off-market, wholesale, fix-and-flip) asked info@ for this.
         q: "Do you make content for real estate investors, wholesalers and flippers?",
         a: `Yes. Investors use the same short vertical formats as agents, aimed at sellers and partners: property walkthroughs before and after a rehab, deal breakdowns explained on camera, and personal-brand clips. Filming is ${usd(FILMING_RATES.halfDay)} for a half day of up to ${FILMING_RATES.halfDayHours} hours or ${usd(FILMING_RATES.fullDay)} for a full day, and editing is from ${starterPrice} per finished video. Numbers shown in a deal breakdown come from you and stay as you approve them.`,

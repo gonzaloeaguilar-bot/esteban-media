@@ -2576,7 +2576,7 @@ export const spanishNichePages: SpanishNichePage[] = [
     description:
       "Edición de video remota y profesional en español para negocios, agencias y creadores de Miami. Reels, YouTube, comerciales y contenido con material existente.",
     eyebrow: "Miami / Edición en español",
-    h1: "Editor de video en Miami en español para negocios, marcas y creadores.",
+    h1: "Editor de Video en Miami en español para negocios, marcas y creadores.",
     lead: answerFirstLead("/es/editor-de-video-miami"),
     keyword: "editor de video Miami",
     answerQuestion: miamiEditorAnswer("editor-de-video-miami").question,
@@ -2643,6 +2643,11 @@ export const spanishNichePages: SpanishNichePage[] = [
       },
     ],
     faqs: [
+      {
+        question: "¿Cuánto cuesta un editor de video en Miami?",
+        answer:
+          `Contratar a un editor de video en Miami con Esteban Moreno Media parte ${esShortForm}. El trabajo es remoto: envías el material que ya grabaste por un enlace de Drive o Dropbox y recibes el video listo para publicar, con subtítulos en español, en inglés o en los dos. Cada proyecto recibe una cotización por escrito antes de empezar; la grabación en locación en Miami-Dade se cotiza aparte, solo si el proyecto la necesita.`,
+      },
       {
         question: "¿Esteban trabaja proyectos de edición completamente en español?",
         answer:
@@ -3374,9 +3379,9 @@ export const spanishNichePages: SpanishNichePage[] = [
     description:
       "Video de bodas y trailers destacados filmados y editados por Esteban Moreno en Miami. Cada boda se cotiza individualmente según las horas de rodaje.",
     eyebrow: "Bodas y Celebraciones Miami",
-    h1: "Video de bodas y películas cinematográficas en Miami.",
+    h1: "Videógrafo de Bodas en Miami: películas cinematográficas y trailers destacados.",
     lead:
-      "Películas de boda, trailers destacados y cobertura de ceremonia filmados en Miami y Coral Gables con narrativa cinematográfica.",
+      "Videógrafo de bodas en Miami y Coral Gables: película completa, trailer destacado y clips verticales para redes, con audio profesional de los votos y los discursos. Si ya tienes el material grabado, también puedes contratar solo la edición. Cada boda se cotiza por escrito según las horas de cobertura y los formatos de entrega.",
     keyword: "videógrafo de bodas en Miami",
     location: "Miami-Dade / Remoto",
     availability: "confirmed",
@@ -3396,6 +3401,11 @@ export const spanishNichePages: SpanishNichePage[] = [
     sectionsDisclosure: WEDDING_MIAMI_ES_DISCLOSURE,
     sectionsDestinations: WEDDING_MIAMI_ES_DESTINATIONS,
     faqs: [
+      {
+        question: "¿Qué incluye un videógrafo de bodas en Miami?",
+        answer:
+          "Incluye la cobertura de la ceremonia y la recepción, una película completa de la boda, un trailer destacado cinematográfico y clips verticales para redes, con audio profesional de los votos y los discursos. Si ya tienes material grabado por familiares u otro profesional, puedes contratar solo la edición y recibir la película y los clips editados desde esos archivos.",
+      },
       {
         question: "¿Cómo se define el precio de un video de bodas en Miami?",
         answer:
