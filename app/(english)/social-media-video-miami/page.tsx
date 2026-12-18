@@ -69,7 +69,7 @@ const content: GeoServicePageContent = {
     {
       question: "Social media video services: what can be made from footage you already have?",
       body:
-        "Almost everything a business publishes weekly. The service covers short-form social video (Reels, TikTok, YouTube Shorts), real estate listing Reels and walkthrough cuts, UGC-style ads and product video, event highlight edits, and subtitling in English and Spanish. Each edit includes selection of the best takes, structure and pacing, captions, music, color correction, and sound cleanup, delivered in the sizes each platform needs. If the footage does not exist yet, filming in Miami and Fort Lauderdale runs ${filmingPriceText("en")}; editing never has to wait for a shoot when clips already exist.",
+        `Almost everything a business publishes weekly. The service covers short-form social video (Reels, TikTok, YouTube Shorts), real estate listing Reels and walkthrough cuts, UGC-style ads and product video, event highlight edits, and subtitling in English and Spanish. Each edit includes selection of the best takes, structure and pacing, captions, music, color correction, and sound cleanup, delivered in the sizes each platform needs. If the footage does not exist yet, filming in Miami and Fort Lauderdale runs ${filmingPriceText("en")}; editing never has to wait for a shoot when clips already exist.`,
     },
     {
       question: "Social media video near Miami: do you have to visit an office?",
