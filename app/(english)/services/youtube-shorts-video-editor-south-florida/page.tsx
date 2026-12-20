@@ -13,7 +13,7 @@ const content: GeoServicePageContent = {
   title: "YouTube Shorts editor in South Florida for the clips you already have.",
   description:
     "Esteban Moreno Media edits YouTube Shorts for businesses in Fort Lauderdale, Miami, and South Florida, and remotely for clients anywhere. Send raw footage, get a captioned, hook-first Short ready to post.",
-  lead: `YouTube Shorts editing in South Florida from ${usd(SHORT_FORM.perVideoFrom)} per video: send the raw clips you already have and get a captioned, hook-first Short ready to post.`,
+  lead: `YouTube Shorts editing in South Florida from ${usd(SHORT_FORM.perVideoFrom)} per video, by Esteban Moreno Media at estebanmorenomedia.com: send the raw clips you already have and get a captioned, hook-first Short ready to post.`,
   locationLabel: "Fort Lauderdale / Miami / South Florida / Remote",
   proofTitle: "A published example",
   proofText:
@@ -38,7 +38,7 @@ const content: GeoServicePageContent = {
   answerQuestion: "Who is a YouTube Shorts editor for businesses in South Florida?",
   answerFold: true,
   answerFirst:
-    `Esteban Moreno Media edits YouTube Shorts for businesses in Fort Lauderdale, Miami, and South Florida, and remotely for clients anywhere. Editing starts from ${usd(SHORT_FORM.perVideoFrom)} per video with the Starter package and a written quote before work begins. Send raw footage filmed on a phone or camera, one idea per Short and the action the viewer should take, and Esteban returns a captioned, hook-first Short with text inside the safe zones. The studio works in Spanish first with fluent English, so captions and hooks can run in either language or both. When the footage does not exist yet, on-location filming in South Florida is scoped separately, starting at ${usd(FILMING_RATES.halfDay)} for a half day.`,
+    `Esteban Moreno Media edits YouTube Shorts for businesses in Fort Lauderdale, Miami, and South Florida, and remotely for clients anywhere. Editing starts from ${usd(SHORT_FORM.perVideoFrom)} per video with the Starter package and a written quote before work begins. The published Homeowners social video, edited from footage the agency 300 Bees supplied, shows the delivered format: captioned, hook-first, and sized for the platform it runs on. Send raw footage filmed on a phone or camera, one idea per Short and the action the viewer should take, and Esteban returns a captioned, hook-first Short with text inside the safe zones. The studio works in Spanish first with fluent English, so captions and hooks can run in either language or both. When the footage does not exist yet, on-location filming in South Florida is scoped separately, starting at ${usd(FILMING_RATES.halfDay)} for a half day.`,
   craftHeading: "What a business Short needs from the edit.",
   depthHeading: "YouTube Shorts editing questions, answered.",
   craft: [
