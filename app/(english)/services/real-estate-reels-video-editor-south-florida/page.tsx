@@ -90,6 +90,11 @@ const content: GeoServicePageContent = {
   relatedHeading: "Related real estate and property services.",
   related: [
     {
+      title: "Video production company in Fort Lauderdale",
+      detail: "The company hub for agents and brands who need filming and editing planned together.",
+      href: "/services/video-production-company-fort-lauderdale",
+    },
+    {
       title: "Real Estate Photo Pricing",
       detail: "Published rates for listing photos, video, drone, and package work.",
       href: "/pricing/real-estate",

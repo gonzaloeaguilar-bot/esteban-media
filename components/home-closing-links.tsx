@@ -23,6 +23,7 @@ const HUBS: Record<Locale, { href: string; label: string }[]> = {
   en: [
     { href: "/guides", label: "Video guides" },
     { href: "/pricing", label: "Pricing" },
+    { href: "/services/video-production-company-fort-lauderdale", label: "Video production company in Fort Lauderdale" },
     { href: "/services/reels-editor-fort-lauderdale", label: "Reels editor in Fort Lauderdale" },
     { href: "/services/short-form-video-editor-miami", label: "Short-form video editor in Miami" },
     // Gap #16 (2026-12-13): 57 of 145 AI citations landed on the home page, so

@@ -6,16 +6,15 @@ import { FILMING_RATES, SHORT_FORM, filmingPriceText, turnaroundFor, usd } from 
 // query had no exact-match page; the closest page is the location service
 // page /services/video-production-fort-lauderdale. This hub owns the
 // company query. Every price reads from lib/pricing.ts (FILMING_RATES is
-// the canonical filming source; a Dec 13 comment in that file mentions a
-// revert that was never applied to the values, so the code values are
-// what this page publishes).
+// the canonical filming source; owner decision 2026-12-18 keeps the
+// code values, so those are what this page publishes).
 const content: GeoServicePageContent = {
   path: "/services/video-production-company-fort-lauderdale",
   eyebrow: "Video production company, Fort Lauderdale",
   title: "Video production company in Fort Lauderdale for brands that post every week.",
   description:
     `Esteban Moreno Media is a Fort Lauderdale video production company for South Florida brands, realtors, and creators. Editing starts at ${usd(SHORT_FORM.perVideoFrom)} per video, filming and editing packages are quoted by scope, and Spanish and English versions are produced from the same shoot.`,
-  lead: `Esteban Moreno Media is a Fort Lauderdale video production company for South Florida brands, realtors, and creators. Editing starts at ${usd(SHORT_FORM.perVideoFrom)} per video, on-location filming is ${filmingPriceText("en")}, and Spanish and English versions are produced from the same shoot. Based in Fort Lauderdale, serving Miami, Brickell, Doral, and Broward County.`,
+  lead: `Esteban Moreno Media is a video production company in Fort Lauderdale for South Florida brands, realtors, and creators: it plans, films, and edits brand video, real estate video, wedding video, and short-form content. Editing starts at ${usd(SHORT_FORM.perVideoFrom)} per video, on-location filming is ${filmingPriceText("en")}, and Spanish and English versions are produced from the same shoot. Based in Fort Lauderdale, serving Miami, Brickell, Doral, and Broward County.`,
   locationLabel: "Fort Lauderdale / Miami / Brickell / Doral / Broward County",
   proofTitle: "See a finished business video",
   proofText:
@@ -40,7 +39,7 @@ const content: GeoServicePageContent = {
   answerQuestion: "What is a video production company in Fort Lauderdale for brands that post every week?",
   answerFold: true,
   answerFirst:
-    `Esteban Moreno Media is a Fort Lauderdale video production company for brands, realtors, and creators who publish every week. Editing starts from ${usd(SHORT_FORM.perVideoFrom)} per video when footage already exists. When it does not, on-location filming in South Florida starts at ${usd(FILMING_RATES.halfDay)} for a half day (up to ${FILMING_RATES.halfDayHours} hours) and ${usd(FILMING_RATES.fullDay)} for a full day, quoted in writing before any date is set. One shoot is planned for every format it has to feed, website video, Reels, Shorts, and ads, and the same shoot produces Spanish and English versions with bilingual subtitles. Send the goal, the location, the deadline, and the footage you already have, and the quote separates filming from editing.`,
+    `Esteban Moreno Media is a video production company in Fort Lauderdale for brands, realtors, and creators who publish every week. Editing starts from ${usd(SHORT_FORM.perVideoFrom)} per video when footage already exists. When it does not, on-location filming in South Florida starts at ${usd(FILMING_RATES.halfDay)} for a half day (up to ${FILMING_RATES.halfDayHours} hours) and ${usd(FILMING_RATES.fullDay)} for a full day, quoted in writing before any date is set. One shoot is planned for every format it has to feed, website video, Reels, Shorts, and ads, and the same shoot produces Spanish and English versions with bilingual subtitles. Send the goal, the location, the deadline, and the footage you already have, and the quote separates filming from editing.`,
   craftHeading: "What a weekly production rhythm needs from the company behind it.",
   craft: [
     {

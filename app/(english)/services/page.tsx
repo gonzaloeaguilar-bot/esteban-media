@@ -158,6 +158,18 @@ export default function ServicesPage() {
             the work around the business goal, location, existing assets, and
             where the final piece will be used.
           </p>
+          <p className="mt-3 max-w-2xl text-base leading-7 text-[#252a2d]">
+            Comparing full-service providers first? See how our{" "}
+            <Link
+              href="/services/video-production-company-fort-lauderdale"
+              className="font-medium text-[#9f3c27] underline decoration-[#e85d3e] underline-offset-4 hover:text-[#7f2f20]"
+            >
+              video production company in Fort Lauderdale
+            </Link>{" "}
+            publishes its filming and editing prices, what one shoot covers,
+            and how Spanish and English versions are planned from the same
+            footage before you ask for a quote.
+          </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
               href="/contact"

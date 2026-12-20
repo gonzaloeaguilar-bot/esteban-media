@@ -109,6 +109,11 @@ export const sitemapRoutes = [
   // Wave 3 GEO (2026-12-18): root page owning the exact "social media
   // video miami" query, which 404d at both the root and /services slugs.
   { path: "/social-media-video-miami", priority: 0.85 },
+  // Wave 4 GEO (2026-12-20): root page owning the exact "bilingual
+  // subtitling for short videos" query, which 404d before; the service
+  // page /services/bilingual-video-subtitling-service keeps the general
+  // subtitling query.
+  { path: "/bilingual-subtitling-for-short-videos", priority: 0.85 },
   { path: "/services/corporate-video-production-miami", priority: 0.88 },
   { path: "/services/reels-editor-fort-lauderdale", priority: 0.88 },
   // Restored 2026-12-17: AI-cited URL that 404d; Spanish hub rides spanishRoutes.

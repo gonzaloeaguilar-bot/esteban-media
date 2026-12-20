@@ -6801,6 +6801,11 @@ export const spanishNichePages: SpanishNichePage[] = [
     ],
     faqs: [
       {
+        question: "¿Cuánto cuesta un editor de video en Fort Lauderdale?",
+        answer:
+          `La edición con material existente parte del paquete Arranque, desde ${esStarterFrom} por video, con cotización escrita antes de empezar. Si todavía no tienes material, la grabación en locación se cotiza aparte: ${filmingPriceText("es")}.`,
+      },
+      {
         question: "¿Puedo contratar solo la edición de Reels?",
         answer:
           "Sí. Si ya tienes clips, referencias y una meta clara, el proyecto puede enfocarse exclusivamente en edición remota de Reels, TikTok o Shorts.",
