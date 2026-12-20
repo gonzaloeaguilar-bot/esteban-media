@@ -36,6 +36,7 @@ const EN: Record<string, PriorityLink> = {
   westPalm: { href: "/services/video-editing-west-palm-beach", label: "Reels and video editing in West Palm Beach", description: "Remote editing for Palm Beach County businesses, project by project." },
   reelsFtl: { href: "/services/reels-editor-fort-lauderdale", label: "Reels editor in Fort Lauderdale", description: "Remote Reels, TikTok and Shorts editing for Broward businesses from your own clips." },
   youtubeLong: { href: "/services/youtube-long-form-video-editing", label: "YouTube long-form video editing", description: "Full YouTube episodes edited from your recordings, separate from vertical social clips." },
+  allIn: { href: "/pricing/all-in", label: "All-In digital ecosystem package", description: "Conversion website, AI lead capture, local presence and content scoped together." },
 };
 
 const ES: Record<string, PriorityLink> = {
@@ -49,6 +50,7 @@ const ES: Record<string, PriorityLink> = {
   estudio: { href: restaurantIgStudyPaths.es, label: "Estudio: qué publican los restaurantes de Miami en Instagram", description: `Datos propios de ${STUDY.accounts} cuentas de restaurantes y ${STUDY.posts} publicaciones: formatos, duración de los Reels y frecuencia.` },
   miamiBeach: { href: "/es/edicion-de-video-miami-beach", label: "Edición de video en Miami Beach", description: "Proyectos de Miami Beach editados en remoto." },
   reelsFtl: { href: "/es/editor-de-reels-fort-lauderdale", label: "Editor de Reels en Fort Lauderdale", description: "Edición remota de Reels para negocios de Broward a partir de clips propios." },
+  todoIncluido: { href: "/es/precios/todo-incluido", label: "Paquete Todo Incluido", description: "Sitio web de conversión, captura de clientes con IA, presencia local y contenido en un solo alcance." },
 };
 
 export const PRIORITY_LINKS: Record<string, readonly PriorityLink[]> = {
@@ -58,15 +60,15 @@ export const PRIORITY_LINKS: Record<string, readonly PriorityLink[]> = {
   // not a second near-duplicate location page.
   "/services/reels-editor-miami": [EN.reelsCost, EN.pricing, EN.repurposing, EN.ugc, EN.founders],
   "/services/short-form-video-editor-miami": [EN.reelsMiami, EN.reelsFtl, EN.youtubeLong, EN.reelsCost, EN.pricing, EN.repurposing, EN.podcast, EN.founders],
-  "/guides/best-caption-styles-for-instagram-reels": [EN.reelsMiami, EN.reelsCost, EN.pricing, EN.repurposing],
-  "/guides/fastest-way-to-send-large-video-files-to-editor": [EN.pricing, EN.reelsCost, EN.podcast, EN.ugc],
-  "/guides/video-editor-vs-videographer": [EN.pricing, EN.reelsMiami, EN.founders],
+  "/guides/best-caption-styles-for-instagram-reels": [EN.reelsMiami, EN.reelsCost, EN.pricing, EN.repurposing, EN.allIn],
+  "/guides/fastest-way-to-send-large-video-files-to-editor": [EN.pricing, EN.reelsCost, EN.podcast, EN.ugc, EN.allIn],
+  "/guides/video-editor-vs-videographer": [EN.pricing, EN.reelsMiami, EN.founders, EN.allIn],
   "/es/editor-de-reels-fort-lauderdale": [ES.reelsMiami, ES.videoMiami, ES.reelsCosto, ES.precios],
   "/es/editor-de-reels-miami": [ES.reelsCosto, ES.precios, ES.videoMiami, ES.reelsFtl],
   "/es/edicion-de-variaciones-de-anuncios-ugc": [ES.reelsMiami, ES.reelsCosto, ES.precios, ES.videoMiami],
-  "/es/guias/mejores-estilos-de-subtitulos-para-reels": [ES.reelsFtl, ES.reelsMiami, ES.reelsCosto, ES.precios, ES.comida],
-  "/es/guias/editor-de-video-vs-videografo": [ES.videoMiami, ES.reelsFtl, ES.precios, ES.reelsMiami, ES.restaurantes],
-  "/es/calculadora-de-ritmo-de-video": [ES.reelsCosto, ES.precios, ES.reelsFtl, ES.reelsMiami, ES.podcast],
+  "/es/guias/mejores-estilos-de-subtitulos-para-reels": [ES.reelsFtl, ES.reelsMiami, ES.reelsCosto, ES.precios, ES.comida, ES.todoIncluido],
+  "/es/guias/editor-de-video-vs-videografo": [ES.videoMiami, ES.reelsFtl, ES.precios, ES.reelsMiami, ES.restaurantes, ES.todoIncluido],
+  "/es/calculadora-de-ritmo-de-video": [ES.reelsCosto, ES.precios, ES.reelsFtl, ES.reelsMiami, ES.podcast, ES.todoIncluido],
   "/es/video-para-restaurantes-miami": [ES.estudio, ES.restaurantes, ES.comida, ES.reelsMiami, ES.precios],
   "/services/restaurant-promo-video-editing-miami": [EN.study, EN.reelsMiami, EN.reelsCost, EN.pricing],
   "/es/edicion-de-video-promocional-para-restaurantes-miami": [ES.estudio, ES.reelsMiami, ES.comida, ES.precios],
