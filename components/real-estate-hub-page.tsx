@@ -98,11 +98,11 @@ const HUB_COPY: Record<
   }
 > = {
   en: {
-    metaTitle: "Real Estate Video in Miami & Fort Lauderdale",
+    metaTitle: "Real Estate Video Production & Photography in Miami",
     metaDescription: `Real estate video editing, listing Reels, drone post-production, AI photo enhancement, and monthly content plans in Fort Lauderdale, Miami, and Broward. Editing from ${starterPrice}; monthly plans from ${usd(essentialPlan.price)}/mo.`,
     canonicalPath: "/real-estate",
     eyebrow: "Real Estate Media Hub · South Florida",
-    h1: "Real estate video in Miami and Fort Lauderdale: Reels, listing media and monthly plans for agents.",
+    h1: "Real estate video production and photography in Miami and Fort Lauderdale: listing Reels, photos and monthly plans for agents.",
     lead: "Send raw listing walkthroughs for remote Reels editing or schedule scoped on-location shoots across Fort Lauderdale, Coral Gables, Aventura, Sunny Isles, and Miami.",
     priceStrip: `Remote Reels editing from ${starterPrice}/video · Listing photos from ${usd(REAL_ESTATE_MEDIA_PRICES.photoTiers[0])} · Monthly plans from ${usd(essentialPlan.price)}/mo`,
     primaryCta: "Ask about a listing or monthly plan",
@@ -205,11 +205,11 @@ const HUB_COPY: Record<
     updatedLabel: "Updated December 2026 · Spanish-first & English available",
   },
   es: {
-    metaTitle: "Video Inmobiliario en Miami y Fort Lauderdale",
+    metaTitle: "Producción de Video y Fotografía Inmobiliaria en Miami",
     metaDescription: `Edición de Reels inmobiliarios, edición de video con dron, mejora de fotos con IA y planes mensuales para agentes en Fort Lauderdale y Miami. Edición desde ${starterPrice}; planes desde ${usd(essentialPlan.price)}/mes.`,
     canonicalPath: "/es/bienes-raices",
     eyebrow: "Centro de Media Inmobiliaria · South Florida",
-    h1: "Video inmobiliario en Miami y Fort Lauderdale: Reels, contenido de propiedades y planes mensuales para agentes.",
+    h1: "Producción de video y fotografía inmobiliaria en Miami y Fort Lauderdale: Reels de propiedades, fotos y planes mensuales para agentes.",
     lead: "Envía tus clips de recorridos para edición remota de Reels o agenda grabaciones en locación en Fort Lauderdale, Coral Gables, Aventura, Sunny Isles y Miami.",
     priceStrip: `Edición remota desde ${starterPrice}/video · Fotos desde ${usd(REAL_ESTATE_MEDIA_PRICES.photoTiers[0])} · Planes mensuales desde ${usd(essentialPlan.price)}/mes`,
     primaryCta: "Cotizar una propiedad o plan mensual",

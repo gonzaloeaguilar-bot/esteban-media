@@ -11,6 +11,10 @@
   "date": "2026-12-14",
   "hash": "3e226d1343c2826b"
  },
+ "/ai-video-services": {
+  "date": "2026-12-18",
+  "hash": "186df4cda9967ade"
+ },
  "/areas": {
   "date": "2026-11-26",
   "hash": "376b12d70fce73d6"
@@ -22,6 +26,10 @@
  "/assessment": {
   "date": "2026-10-11",
   "hash": "9654083a28a6cc98"
+ },
+ "/bilingual-subtitling-for-short-videos": {
+  "date": "2026-12-20",
+  "hash": "bfde200e8e9fbf6b"
  },
  "/calculator": {
   "date": "2026-11-29",
@@ -360,8 +368,8 @@
   "hash": "7d15817425f80c13"
  },
  "/es/editor-de-reels-fort-lauderdale": {
-  "date": "2026-12-14",
-  "hash": "9f89ef711b1ff57c"
+  "date": "2026-12-20",
+  "hash": "7a7203b62447412f"
  },
  "/es/editor-de-reels-miami": {
   "date": "2026-12-07",
@@ -372,8 +380,8 @@
   "hash": "4ac59a117600f35a"
  },
  "/es/editor-de-video-miami": {
-  "date": "2026-12-13",
-  "hash": "dd4ef99295fff45d"
+  "date": "2026-12-20",
+  "hash": "8c2cc68884a163a8"
  },
  "/es/editor-de-video-para-campanas-de-crowdfunding": {
   "date": "2026-11-04",
@@ -984,28 +992,28 @@
   "hash": "2f0c94ff1fd3c57b"
  },
  "/es/precios": {
-  "date": "2026-12-16",
-  "hash": "c940f3088b29e024"
+  "date": "2026-12-20",
+  "hash": "20d111412fc259c9"
  },
  "/es/precios/arranque": {
-  "date": "2026-12-16",
-  "hash": "9524cb3f97907425"
+  "date": "2026-12-20",
+  "hash": "ac490360047bef3b"
  },
  "/es/precios/crecimiento": {
-  "date": "2026-12-16",
-  "hash": "469de7f5e569365c"
+  "date": "2026-12-20",
+  "hash": "de8134e5989cfe6a"
  },
  "/es/precios/inmobiliaria": {
-  "date": "2026-12-16",
-  "hash": "712f2f8d28304be6"
+  "date": "2026-12-20",
+  "hash": "e1737698a2bab012"
  },
  "/es/precios/presencia-local": {
-  "date": "2026-12-16",
-  "hash": "c764eba24b556a72"
+  "date": "2026-12-20",
+  "hash": "906edc3c708c0d8d"
  },
  "/es/precios/todo-incluido": {
-  "date": "2026-12-16",
-  "hash": "ccf30e8b8fb0e271"
+  "date": "2026-12-20",
+  "hash": "352d4a78e1cf5d21"
  },
  "/es/presencia-local-seo": {
   "date": "2026-12-03",
@@ -1082,6 +1090,10 @@
  "/es/servicios": {
   "date": "2026-12-13",
   "hash": "447a4283f7b65423"
+ },
+ "/es/servicios-de-video-en-espanol": {
+  "date": "2026-12-17",
+  "hash": "46053317e47c301a"
  },
  "/es/sitios-web-de-conversion": {
   "date": "2026-12-15",
@@ -1252,8 +1264,8 @@
   "hash": "5dc89efb45effe50"
  },
  "/es/videografo-de-bodas-miami": {
-  "date": "2026-10-18",
-  "hash": "8b447427980e8e5d"
+  "date": "2026-12-20",
+  "hash": "df8e01fcb3748491"
  },
  "/es/videografo-de-pesca-deportiva-miami": {
   "date": "2026-10-19",
@@ -1812,28 +1824,28 @@
   "hash": "6846745c85c7096e"
  },
  "/pricing": {
-  "date": "2026-12-16",
-  "hash": "00c59178afa86c51"
+  "date": "2026-12-20",
+  "hash": "06068871a34c8e16"
  },
  "/pricing/all-in": {
-  "date": "2026-12-16",
-  "hash": "ef6789d2c790cc75"
+  "date": "2026-12-20",
+  "hash": "7239a3ced2a2519f"
  },
  "/pricing/growth": {
-  "date": "2026-12-16",
-  "hash": "1420137589d9e724"
+  "date": "2026-12-20",
+  "hash": "710591ed095edb8b"
  },
  "/pricing/local-presence": {
-  "date": "2026-12-16",
-  "hash": "3d6735f5c82e4c54"
+  "date": "2026-12-20",
+  "hash": "f06352716a752b8c"
  },
  "/pricing/real-estate": {
-  "date": "2026-12-16",
-  "hash": "0b5de201d357b3f9"
+  "date": "2026-12-20",
+  "hash": "33466a0590d76265"
  },
  "/pricing/starter": {
-  "date": "2026-12-16",
-  "hash": "adc7dcd5aae4fac1"
+  "date": "2026-12-20",
+  "hash": "543e1d1999efd3b7"
  },
  "/real-estate": {
   "date": "2026-12-04",
@@ -1860,8 +1872,8 @@
   "hash": "a8daf2310f7bf7ae"
  },
  "/services": {
-  "date": "2026-12-13",
-  "hash": "78778dc6a98e98e6"
+  "date": "2026-12-20",
+  "hash": "576476df43baf99f"
  },
  "/services/ai-chatbot-for-small-business": {
   "date": "2026-11-11",
@@ -2300,8 +2312,8 @@
   "hash": "5a5f091c15b16e45"
  },
  "/services/real-estate-reels-video-editor-south-florida": {
-  "date": "2026-12-13",
-  "hash": "771d240cf062c4f1"
+  "date": "2026-12-20",
+  "hash": "c3251d41db514379"
  },
  "/services/real-footage-and-ai-video-prices": {
   "date": "2026-12-07",
@@ -2419,13 +2431,17 @@
   "date": "2026-11-29",
   "hash": "9607efbffb7a853f"
  },
+ "/services/video-production-company-fort-lauderdale": {
+  "date": "2026-12-20",
+  "hash": "606abd074eb68c67"
+ },
  "/services/video-production-coral-springs": {
   "date": "2026-12-13",
   "hash": "41cf13c9bc9df045"
  },
  "/services/video-production-fort-lauderdale": {
-  "date": "2026-12-09",
-  "hash": "bc97db4852f3e534"
+  "date": "2026-12-20",
+  "hash": "5f665299d62dee2b"
  },
  "/services/video-production-kendall": {
   "date": "2026-12-13",
@@ -2468,8 +2484,8 @@
   "hash": "0856c69be9b40567"
  },
  "/services/wedding-videographer-miami": {
-  "date": "2026-11-26",
-  "hash": "51519be389296e1d"
+  "date": "2026-12-20",
+  "hash": "e34e4b0095fcfbd4"
  },
  "/services/wellness-spa-video-marketing-miami": {
   "date": "2026-10-13",
@@ -2511,9 +2527,21 @@
   "date": "2026-12-02",
   "hash": "d81dc6887c3571e3"
  },
+ "/services/youtube-shorts-video-editor-south-florida": {
+  "date": "2026-12-20",
+  "hash": "2d71c2098ab1f2ee"
+ },
  "/services/youtube-video-editing-service-miami": {
   "date": "2026-12-04",
   "hash": "42e204d38a5b31a9"
+ },
+ "/social-media-video-miami": {
+  "date": "2026-12-18",
+  "hash": "b7a7bfa6ab90c4c1"
+ },
+ "/video-editor-fort-lauderdale": {
+  "date": "2026-12-18",
+  "hash": "7b3b92955068b0bc"
  },
  "/video-file-size-and-upload-time-calculator": {
   "date": "2026-12-07",
