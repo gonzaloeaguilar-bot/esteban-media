@@ -1,3 +1,11 @@
+## 2026-12-21 — AI course page brought current with Esteban's Dec 20 Modelo IA email
+
+- Source: Esteban's email of 2026-12-20 ("Proyecto modelo IA, avance del 20 de diciembre"): strategy named "Operación 5 Marcas" (15 days, same AI model, 5 brands, Esteban teaching on camera), comment MODELO waitlist CTA, $10 course target opening Jan 3, 2027 only if payment and delivery are proven first. His page note was "Sin cambios pedidos hoy", so no design or new copy beyond those facts.
+- `/ai-content-course` + `/es/curso-de-contenido-con-ia`: new Operación 5 Marcas section (EN + ES parity) with the Day 1 published links (Instagram reel, TikTok, YouTube Short) and the MODELO comment CTA beside the existing WhatsApp waitlist; price section and FAQ now carry the Jan 3, 2027 target as conditional, never guaranteed. Still waitlist only: no checkout, no payment link, no Offer in schema.
+- Drive folder "Modelo IA - Esteban Moreno Media" videos are shared only with Esteban and Gonzalo (checked 2026-12-21), so they are not publicly embeddable and are not embedded; the published Day 1 posts are linked instead.
+- Payment and delivery proof still open: the only live Stripe Payment Link in the repo (`site.pay`, /pay) is customer-set amount with a $25 minimum, so it cannot collect $10; no course-specific Stripe product or link and no course delivery method exist in the repo. A $10 fixed link plus a delivery method need Esteban/Gonzalo's decision before the course can open.
+- `scripts/page-lastmod.mjs`: new declared source for the course pages (copy lives in lib/ai-content-course.ts), so both pages' lastmod moved to 2026-12-21. No frozen page.tsx touched (the copy lives in lib + the shared component).
+
 ## 2026-12-15 — Pain-point guides: blurry Reels + business-account music (branch feat/pain-point-guides-blurry-music, draft PR, not merged)
 
 - Gonzalo's ask (Dec 15): catalog creators' editing and production pain points and use them so Esteban shows up more. Research in the project folder `esteban-media/creator-pain-points/` (70 pain points with quotes, Google autocomplete 2026-12-15) and the Claude Doc "Dolores de edición de creadores y cómo hacer que Esteban aparezca más".

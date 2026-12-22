@@ -197,6 +197,18 @@ export const DECLARED_SOURCES = [
     },
   },
   {
+    // AI content course pages (2026-12-21): /ai-content-course and
+    // /es/curso-de-contenido-con-ia print all their copy from
+    // lib/ai-content-course.ts, so a course copy change (the 2026-12-20
+    // Operación 5 Marcas update) never moved their visible "Updated" date.
+    name: "AI content course copy (lib/ai-content-course.ts)",
+    contentFile: "lib/ai-content-course.ts",
+    uses: /<AiContentCoursePage\b/,
+    blocks(root) {
+      return [blockBetween(root, "lib/ai-content-course.ts", /^/, /(?!)/)].filter(Boolean);
+    },
+  },
+  {
     name: "events hub copy (EVENTS_HUB_COPY)",
     contentFile: EVENT_BUILDERS_FILE,
     uses: /<EventsHubPage\b/,

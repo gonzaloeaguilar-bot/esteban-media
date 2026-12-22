@@ -9,6 +9,19 @@ import { COURSE_AI_CONTENT, courseLaunchPriceText, usd } from "@/lib/pricing";
  * brand, showing what can be done, the results, how to use them and the
  * prompts. Promoted on Esteban's social channels for about 15 days.
  *
+ * Update 2026-12-20 (Esteban's progress email, "Proyecto modelo IA"): the
+ * project behind the course is named "Operación 5 Marcas": 15 days with the
+ * same AI model working for 5 brands, Esteban teaching on camera, a comment
+ * MODELO waitlist CTA on social, and a $10 course target opening of
+ * January 3, 2027 ONLY if payment and delivery are proven first. Esteban
+ * asked for no page changes that day ("Sin cambios pedidos hoy"), so this
+ * update only brings the page current with those facts: no new design, no
+ * checkout, waitlist stays manual via WhatsApp from the page. Day 1 was
+ * published on Instagram, TikTok and YouTube Shorts (links in the project
+ * section below). The project videos also live in the Drive folder
+ * "Modelo IA - Esteban Moreno Media", shared only with Esteban and the
+ * operator, so they are not publicly embeddable and are not embedded here.
+ *
  * Demand note for the inventory gate: owner-requested offer, not a GSC query
  * (the 90-day GSC query+page export of 2026-12-13 has 0 rows for "curso",
  * "course" or "prompt" intent). The traffic comes from the social promotion,
@@ -30,6 +43,7 @@ export const COURSE_PATHS = {
 
 export type CourseFaq = { question: string; answer: string };
 export type CourseCover = { id: string; title: string; body: string };
+export type CourseProjectLink = { label: string; href: string; cta: string };
 
 export type CourseContent = {
   metaTitle: string;
@@ -55,6 +69,11 @@ export type CourseContent = {
   coverAnswer: string;
   cover: CourseCover[];
   coverNote: string;
+  projectHeading: string;
+  projectAnswer: string;
+  projectBody: string;
+  projectLinks: CourseProjectLink[];
+  launchLine: string;
   reelCaption: string;
   reelAlt: string;
   priceHeading: string;
@@ -118,6 +137,18 @@ export const COURSE_ES: CourseContent = {
     },
   ],
   coverNote: "El temario completo se publica el día del lanzamiento.",
+  projectHeading: "Operación 5 Marcas: el proyecto detrás del curso",
+  projectAnswer:
+    "Durante 15 días, Esteban trabaja con la misma modelo creada con IA para 5 marcas distintas y enseña el proceso frente a cámara. Ese proyecto, paso a paso, es lo que el curso va a enseñar.",
+  projectBody:
+    "El día 1 ya está publicado. Míralo en tu red favorita y, para anotarte desde ahí, comenta MODELO en la publicación. También puedes anotarte aquí por WhatsApp: es gratis y no te compromete a nada.",
+  projectLinks: [
+    { label: "Día 1 en Instagram", href: "https://www.instagram.com/reel/DhMDu23gEhm/", cta: "ai_course_project_instagram" },
+    { label: "Día 1 en TikTok", href: "https://www.tiktok.com/@estebanmorenomedia/video/7721532715455089951", cta: "ai_course_project_tiktok" },
+    { label: "Día 1 en YouTube", href: "https://youtube.com/shorts/AUrQ4K5pFrU", cta: "ai_course_project_youtube" },
+  ],
+  launchLine:
+    "Apertura prevista: 3 de enero de 2027, solo si el pago y la entrega están probados antes. Si no están listos para esa fecha, el curso abre cuando esté listo y te avisamos por la lista de espera. Hoy no se cobra nada.",
   reelCaption: "Del canal de Esteban: las tres preguntas que le hace a la IA antes de editar.",
   reelAlt: "Reel animado de Esteban Moreno Media: antes de abrir CapCut",
   priceHeading: "¿Cuánto cuesta y cuándo sale?",
@@ -134,7 +165,7 @@ export const COURSE_ES: CourseContent = {
     {
       question: "¿Cuándo sale el curso?",
       answer:
-        "Pronto. Todavía no tiene fecha publicada. Anótate por WhatsApp o por correo y Esteban te avisa en cuanto salga.",
+        "Pronto. La apertura prevista es el 3 de enero de 2027, solo si el pago y la entrega están probados antes. Si no están listos, abre cuando esté listo. Anótate por WhatsApp o por correo y Esteban te avisa.",
     },
     {
       question: "¿Cuánto cuesta?",
@@ -205,6 +236,18 @@ export const COURSE_EN: CourseContent = {
     },
   ],
   coverNote: "The full outline is published on launch day.",
+  projectHeading: "Operación 5 Marcas: the project behind the course",
+  projectAnswer:
+    "For 15 days, Esteban works with the same AI-created model for 5 different brands and teaches the process on camera. That project, step by step, is what the course will teach.",
+  projectBody:
+    "Day 1 is already published. Watch it on your channel of choice and, to join from there, comment MODELO on the post. You can also join here on WhatsApp: joining is free and does not commit you to anything.",
+  projectLinks: [
+    { label: "Day 1 on Instagram", href: "https://www.instagram.com/reel/DhMDu23gEhm/", cta: "ai_course_project_instagram" },
+    { label: "Day 1 on TikTok", href: "https://www.tiktok.com/@estebanmorenomedia/video/7721532715455089951", cta: "ai_course_project_tiktok" },
+    { label: "Day 1 on YouTube", href: "https://youtube.com/shorts/AUrQ4K5pFrU", cta: "ai_course_project_youtube" },
+  ],
+  launchLine:
+    "Target opening: January 3, 2027, only if payment and delivery are proven first. If they are not ready by then, the course opens when it is ready and the waitlist gets notified. Nothing is charged today.",
   reelCaption: "From Esteban's channel: the three questions he asks AI before he edits.",
   reelAlt: "Animated Reel by Esteban Moreno Media: before opening CapCut",
   priceHeading: "How much is it and when does it launch?",
@@ -221,7 +264,7 @@ export const COURSE_EN: CourseContent = {
     {
       question: "When does the course launch?",
       answer:
-        "Soon. There is no published date yet. Sign up on WhatsApp or by email and Esteban will let you know as soon as it is out.",
+        "Soon. The target opening is January 3, 2027, only if payment and delivery are proven first. If they are not ready, it opens when it is ready. Sign up on WhatsApp or by email and Esteban will let you know.",
     },
     {
       question: "How much does it cost?",
