@@ -207,6 +207,7 @@
 
 /* Sections. */
 .emc-cover,
+.emc-project,
 .emc-price,
 .emc-faq {
   padding: 56px 0;
@@ -330,6 +331,7 @@
     order: -1;
   }
   .emc-cover,
+  .emc-project,
   .emc-price,
   .emc-faq {
     padding: 88px 0;

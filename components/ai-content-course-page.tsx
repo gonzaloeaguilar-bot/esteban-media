@@ -70,7 +70,7 @@ export function aiContentCourseJsonLd(locale: CourseLocale) {
   };
 }
 
-function NotifyActions({ locale, place }: { locale: CourseLocale; place: "hero" | "price" }) {
+function NotifyActions({ locale, place }: { locale: CourseLocale; place: "hero" | "price" | "project" }) {
   const c = courseContent(locale);
   return (
     <div className="emc-actions">
@@ -180,6 +180,35 @@ export function AiContentCoursePage({ locale }: { locale: CourseLocale }) {
         </Container>
       </section>
 
+      {/* Operación 5 Marcas (Esteban's email, 2026-12-20): the live project the course teaches.
+          Day 1 links are the published posts; the Drive project videos are not publicly
+          embeddable, so they are not embedded here. */}
+      <section className="emc-project" aria-labelledby="emc-project-heading" data-section="ai-course-project">
+        <Container size="xl">
+          <h2 id="emc-project-heading" className="emc-h2">
+            {c.projectHeading}
+          </h2>
+          <p className="emc-answer">{c.projectAnswer}</p>
+          <p className="emc-body">{c.projectBody}</p>
+          <div className="emc-actions">
+            {c.projectLinks.map((link) => (
+              <a
+                key={link.cta}
+                className="emc-link"
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta={link.cta}
+              >
+                {link.label}
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </a>
+            ))}
+          </div>
+          <NotifyActions locale={locale} place="project" />
+        </Container>
+      </section>
+
       {/* Price and status: the figure leads, the words sit under it. */}
       <section className="emc-price" aria-labelledby="emc-price-heading" data-section="ai-course-price">
         <Container size="xl">
@@ -194,6 +223,7 @@ export function AiContentCoursePage({ locale }: { locale: CourseLocale }) {
               </h2>
               <p className="emc-answer">{c.priceAnswer}</p>
               <p className="emc-body">{c.priceDetail}</p>
+              <p className="emc-body">{c.launchLine}</p>
               <NotifyActions locale={locale} place="price" />
             </div>
           </div>

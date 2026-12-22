@@ -35,10 +35,19 @@ const allText = (c: CourseContent) =>
     c.status,
     c.coverAnswer,
     ...c.cover.flatMap((i) => [i.title, i.body]),
+    c.projectHeading,
+    c.projectAnswer,
+    c.projectBody,
+    c.launchLine,
     c.priceAnswer,
     c.priceDetail,
     ...c.faqs.flatMap((f) => [f.question, f.answer]),
   ].join("\n");
+
+// The one owner-stated date (Esteban's email, 2026-12-20): a target opening
+// of Jan 3, 2027, conditional on payment and delivery being proven first.
+// It is not an invented date, so the no-dates guard below strips it first.
+const OWNER_TARGET_DATE = /January 3, 2027|3 de enero de 2027/g;
 
 describe("AI content course: waitlist, not a sale", () => {
   it("price is owner-stated and the status is waitlist", () => {
@@ -74,11 +83,29 @@ describe("AI content course: waitlist, not a sale", () => {
     });
 
     it(`${locale}: invents no modules, durations, dates, testimonials or counts`, () => {
-      const text = allText(c);
+      const text = allText(c).replace(OWNER_TARGET_DATE, "");
       expect(text).not.toMatch(/\b\d+\s*(m[oó]dulos?|modules?|lecciones|lessons|horas|hours|alumnos|students|estudiantes)\b/i);
       expect(text).not.toMatch(/testimon|reseña|review/i);
       expect(text).not.toMatch(/\b(20\d\d|enero|febrero|january|february)\b/i);
       expect(text).not.toMatch(/disponible ya|available now|on sale now/i);
+    });
+
+    it(`${locale}: names Operación 5 Marcas, the MODELO CTA and the conditional Jan 3 target`, () => {
+      expect(html).toContain("Operación 5 Marcas");
+      expect(html).toContain("MODELO");
+      expect(html).toContain(locale === "es" ? "15 días" : "15 days");
+      expect(html).toContain(locale === "es" ? "5 marcas" : "5 different brands");
+      expect(c.launchLine).toMatch(locale === "es" ? /3 de enero de 2027/ : /January 3, 2027/);
+      expect(c.launchLine).toMatch(locale === "es" ? /solo si el pago y la entrega/ : /only if payment and delivery/);
+      for (const link of c.projectLinks) {
+        expect(html).toContain(link.href);
+        expect(html).toContain(`data-cta="${link.cta}"`);
+      }
+      expect(c.projectLinks.map((l) => l.href)).toEqual([
+        "https://www.instagram.com/reel/DhMDu23gEhm/",
+        "https://www.tiktok.com/@estebanmorenomedia/video/7721532715455089951",
+        "https://youtube.com/shorts/AUrQ4K5pFrU",
+      ]);
     });
 
     it(`${locale}: schema has a Course without offers and the visible FAQ`, () => {
