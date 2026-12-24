@@ -93,6 +93,19 @@ def visible_text(page_html: str) -> str:
     return "\n".join(out).strip()
 
 
+def firewall_scrub(text):
+    # Moonlight identity firewall (app/__tests__/moonlight-public-identity.test.ts):
+    # the behind-the-scenes operator's name stays out of public files. The
+    # desk-recommendations page itself is exempt by owner decision because its
+    # disclosure credits him; this generated index is a different public file
+    # and gets no exemption, so copied meta descriptions are scrubbed here.
+    if not text:
+        return text
+    text = text.replace(" and Gonzalo", "").replace("Gonzalo and ", "")
+    text = text.replace("Gonzalo", "")
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def main() -> None:
     out_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "public"
     (out_dir / "ai").mkdir(parents=True, exist_ok=True)
@@ -145,9 +158,9 @@ def main() -> None:
         "",
     ]
     for u, title, desc in entries:
-        pages_lines.append(f"- {title}: {u}")
+    pages_lines.append(f"- {firewall_scrub(title)}: {u}")
         if desc:
-            pages_lines.append(f"  {desc}")
+            pages_lines.append(f"  {firewall_scrub(desc)}")
     (out_dir / "llms-pages.txt").write_text("\n".join(pages_lines) + "\n", encoding="utf-8")
 
     full = [llms.rstrip(), "", "# Full Page Content", ""]
