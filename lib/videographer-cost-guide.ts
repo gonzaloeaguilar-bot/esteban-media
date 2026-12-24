@@ -96,6 +96,11 @@ export type VideographerCostSection = {
 
 export const VIDEOGRAPHER_COST_SECTIONS: VideographerCostSection[] = [
   {
+    id: "charge",
+    question: "How much do you charge for a video production?",
+    answer: `At Esteban Moreno Media, filming is ${HALF} for a half day of up to ${FILMING_RATES.halfDayHours} hours and ${FULL} for a full day of up to ${FILMING_RATES.fullDayHours} hours, with one videographer, a Sony Alpha 7 IV 4K camera and audio included, and ${EXTRA} for each extra hour. Editing is a separate line, from ${EDIT} per video, so a finished production is the filming day plus the edits you order, confirmed in a written quote before the date is booked. The sections below break down what a day rate includes, what other South Florida studios publish, and how to compare quotes line by line.`,
+  },
+  {
     id: "day-rate",
     question: "What does a videographer day rate include?",
     answer: `A day rate pays for the time on location, the camera and the audio, and it does not include editing unless the quote says so. At Esteban Moreno Media a half day is ${HALF} for up to ${FILMING_RATES.halfDayHours} hours and a full day is ${FULL} for up to ${FILMING_RATES.fullDayHours} hours, with one videographer, a Sony Alpha 7 IV 4K camera and audio. Time beyond that is ${EXTRA} per hour. A finished video is a second line on the quote: editing starts from ${EDIT} per video, and a round of changes is included. When two angles or a second person for vertical Reels are needed, a two-person crew is ${usd(CREW_RECORDING_RATES.twoPerson.halfDay)} for a half day and ${usd(CREW_RECORDING_RATES.twoPerson.fullDay)} for a full day. Every shoot is confirmed in a written quote before the date is booked.`,

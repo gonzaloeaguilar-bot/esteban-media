@@ -156,7 +156,7 @@ function buildIndex(): string {
     if (!group) continue;
     const url = `${siteUrl}${path === "/" ? "/" : path}`;
     const label = labels.get(path);
-    buckets.get(group.heading)!.push(label ? `- ${label}: ${url}` : `- ${url}`);
+    buckets.get(group.heading)!.push(label ? `- [${label}](${url})` : `- [${path}](${url})`);
   }
 
   const sections = [...buckets.entries()]
