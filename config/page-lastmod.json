@@ -12,8 +12,8 @@
   "hash": "8b8f51a19618b82e"
  },
  "/ai-video-services": {
-  "date": "2026-12-18",
-  "hash": "186df4cda9967ade"
+  "date": "2026-12-24",
+  "hash": "0c3d9e6008f0ac1a"
  },
  "/areas": {
   "date": "2026-11-26",
@@ -52,8 +52,8 @@
   "hash": "076c3ee0824a902b"
  },
  "/case-studies/dupont-ai-commercial": {
-  "date": "2026-12-14",
-  "hash": "a81292ac0f0f613a"
+  "date": "2026-12-24",
+  "hash": "1493adcdc84299d7"
  },
  "/case-studies/dupont-realty-international": {
   "date": "2026-10-24",
@@ -184,8 +184,8 @@
   "hash": "076c3ee0824a902b"
  },
  "/es/casos-de-estudio/dupont-ai-commercial": {
-  "date": "2026-12-14",
-  "hash": "13cff93602c2132e"
+  "date": "2026-12-24",
+  "hash": "7f4d6d986f82ddfb"
  },
  "/es/casos-de-estudio/dupont-realty-international": {
   "date": "2026-10-24",
@@ -1738,6 +1738,10 @@
  "/portfolio/ai-lead-automation": {
   "date": "2026-11-29",
   "hash": "41062306f2c5c7cf"
+ },
+ "/portfolio/ai-work": {
+  "date": "2026-12-24",
+  "hash": "4ed382130fdec211"
  },
  "/portfolio/banacol": {
   "date": "2026-11-30",

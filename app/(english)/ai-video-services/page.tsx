@@ -15,9 +15,9 @@ const content: GeoServicePageContent = {
   locationLabel: "Brickell / Miami / Fort Lauderdale / Remote",
   proofTitle: "See AI-assisted brand work",
   proofText:
-    "Review the AI commercial and AI content service pages for examples of the formats brands order, then send your offer, logo, and product photos so Esteban can scope the right AI video for your campaign.",
-  proofHref: "/services/ai-commercial-video-reels-miami",
-  proofLabel: "See AI commercial video examples",
+    "Watch the finished AI examples in the AI work portfolio, then send your offer, logo, and product photos so Esteban can scope the right AI video for your campaign.",
+  proofHref: "/portfolio/ai-work",
+  proofLabel: "See the AI work portfolio",
   primaryCta: "Ask about AI video",
   contactSource: "ai-video-services",
   secondaryHref: "/services/ai-video-content-small-business-miami",

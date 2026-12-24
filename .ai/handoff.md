@@ -1,3 +1,12 @@
+## 2026-12-24 — AI work portfolio page (branch feat/ai-work-portfolio-2026-12-24, PR pending merge)
+
+- New /portfolio/ai-work: the nine AI examples Esteban approved for public use on 2026-12-23 (shared board), green-lit 2026-12-24. Data in lib/ai-work.ts (approved titles/descriptions only, Drive source id per file); media self-hosted in public/portfolio/ai-work/ (web copies from the approved Drive folder: videos transcoded to max 720 wide, .MOV converted to mp4, PNGs to jpg) because Drive preview embeds are unreliable and .MOV does not play in browsers. All nine Drive files verified publicly downloadable on 2026-12-24.
+- The restoration brand is never named: its piece runs as "Hidden Mold, AI Restoration Reel" (guard in app/__tests__/ai-work.test.ts).
+- Design follows /portfolio: warm paper, ink hero, serif display, one rust accent, Container + PageUpdated, CollectionPage/ItemList schema with VideoObject/ImageObject. Inbound link: /ai-video-services proof block now points here.
+- Sitemap 638 -> 639: freeze count + sha updated with an ownerOrderedAdditions entry (follow-up 2027-01-24), WATCH_URLS + watch/cohort/prune baselines +1, page-lastmod rule in scripts/page-lastmod.mjs excludes the static ai-work slug from the [id] watch rule.
+- Gates: rail-kit, rail-adoption, lint, typecheck, all 4,966 tests, build, and the Spanish hub check pass. pnpm text-parity fails with the same 892 problems on clean origin/main (stale Spanish baseline, pre-existing; verified by building origin/main separately).
+- Mobile QA (390x844, local prod server): hero, featured video, grid, images, and CTA screenshot-checked; all 6 video posters and 3 images render, no horizontal overflow.
+
 ## 2026-12-21 — AI course page brought current with Esteban's Dec 20 Modelo IA email
 
 - Source: Esteban's email of 2026-12-20 ("Proyecto modelo IA, avance del 20 de diciembre"): strategy named "Operación 5 Marcas" (15 days, same AI model, 5 brands, Esteban teaching on camera), comment MODELO waitlist CTA, $10 course target opening Jan 3, 2027 only if payment and delivery are proven first. His page note was "Sin cambios pedidos hoy", so no design or new copy beyond those facts.
