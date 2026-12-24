@@ -22,6 +22,7 @@ export const LEGACY_V1_WATCH_URLS = [
   "https://estebanmorenomedia.com/",
   "https://estebanmorenomedia.com/services",
   "https://estebanmorenomedia.com/portfolio",
+  "https://estebanmorenomedia.com/portfolio/ai-work",
   "https://estebanmorenomedia.com/areas",
   "https://estebanmorenomedia.com/areas/palm-beach-county",
   "https://estebanmorenomedia.com/about",
