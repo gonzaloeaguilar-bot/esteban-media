@@ -40,14 +40,14 @@
 .em-carte-card[data-kind=connect] .em-carte-effect i:nth-child(3){left:72%}
 @media(max-width:1023px){.em-carte-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:599px){
- .em-carte{padding:42px 0}
- .em-carte-grid{grid-template-columns:1fr;gap:18px;margin-top:24px}
+ .em-carte{padding:30px 0}
+ .em-carte-grid{grid-template-columns:1fr;gap:12px;margin-top:20px}
  .em-carte-disclosure .rail-disclosure__summary{display:grid;grid-template-columns:44% minmax(0,1fr);align-items:center}
  .em-carte-art{border-radius:12px;margin:10px 0 10px 10px}
- .em-carte-copy{padding:15px 14px 7px;gap:6px;min-height:150px}
+ .em-carte-copy{padding:15px 14px 7px;gap:6px;min-height:118px}
  .em-carte-title{font-size:21px;line-height:1.16}
  .em-carte-note{font-size:13px;line-height:1.45}
- .em-carte-hint{font-size:13px;min-height:38px}
+ .em-carte-hint{font-size:13px;min-height:36px}
  .em-carte-link{margin:0 16px}
  .em-carte-preparation{padding:15px 16px}
 }

@@ -74,10 +74,12 @@
 .em-plan-full-rows dd{font-weight:600;text-align:right;flex-shrink:0}
 .em-visual-plans :is(a,button,summary):focus-visible{outline:2px solid #9f3c27;outline-offset:4px}
 @media(max-width:850px){
- .em-visual-plans{padding-top:36px;padding-bottom:40px}
+ .em-visual-plans{padding-top:28px;padding-bottom:26px}
  .em-visual-plan{grid-template-columns:1fr;grid-template-areas:"overview" "art" "content";max-width:540px;margin-inline:auto}
  .em-plan-overview{padding:21px 21px 4px}.em-plan-content{padding:8px 21px 21px}
  .em-plan-art>p{padding:8px 21px;font-size:11px}
+ /* 2026-12-24: cap the plan art height on phones, page-height gate. */
+ .em-plan-art>img{height:180px;object-fit:cover}
  .em-plan-name h3{font-size:29px}
  .em-plan-choice{margin:24px 0 18px}
  .em-plan-highlights{gap:12px}

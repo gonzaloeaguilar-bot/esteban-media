@@ -19,7 +19,7 @@ export function PricingDoors({ locale }: { locale: "en" | "es" }) {
     { n: "3", title: "Monthly, handled", price: usd(you), unit: "a month", lines: [`You film on your phone: ${usd(you)}/month. We film: ${usd(we)}/month.`, `12-13 posts, 7 platforms: ${perPost(you)} per post you filming, ${perPost(we)} we filming.`, `3-month start: ${usd(you * 3)} total, or ${usd(we * 3)} we filming.`], cta: "Start monthly", href: "/contact" },
   ];
   return (
-    <section className="bg-em-paper py-6 text-em-ink sm:py-10" data-section="pricing_doors">
+    <section className="bg-em-paper py-5 text-em-ink sm:py-10" data-section="pricing_doors">
       <Container size="xl">
         <h2 className="font-serif text-2xl sm:text-4xl">{es ? `Tres formas de empezar. La primera cuesta ${usd(SHORT_FORM.perVideoFrom)}.` : `Three ways to start. The first one is ${usd(SHORT_FORM.perVideoFrom)}.`}</h2>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-em-body">{es ? "Sin contrato mensual para empezar. Eliges una puerta; todo lo demás (bienes raíces, celebraciones, yates, comerciales, podcast) está abajo, con su precio." : "No monthly contract to start. Pick one door; everything else (real estate, celebrations, yachts, commercials, podcast) sits below, with its price."}</p>
