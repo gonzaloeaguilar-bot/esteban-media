@@ -17,7 +17,9 @@ const AI_CRAWLERS = [
   "ChatGPT-User", // ChatGPT live user-initiated fetch
   "ClaudeBot", // Anthropic crawl
   "Claude-User", // Claude live user-initiated fetch
+  "Claude-SearchBot", // Claude search index
   "PerplexityBot", // Perplexity index
+  "Perplexity-User", // Perplexity live user-initiated fetch
   "Google-Extended", // Gemini / AI Overviews grounding
 ] as const;
 
