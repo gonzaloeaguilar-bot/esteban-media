@@ -52,7 +52,8 @@ describe("season calendar", () => {
     [2026, 12, 14, "christmas"],
     [2026, 12, 1, "christmas"],
     [2026, 12, 25, "christmas"],
-    [2026, 12, 26, "new-year"],
+    [2026, 12, 26, "christmas"],
+    [2026, 12, 27, "new-year"],
     [2027, 1, 6, "new-year"],
     [2027, 1, 7, ""],
     [2027, 2, 14, "valentines"],
@@ -108,6 +109,8 @@ describe("season boot script", () => {
     expect(boot().season).toBe("christmas");
     // 03:00 UTC on Dec 26 is still Dec 25 in Miami.
     expect(boot({ now: "2026-12-26T03:00:00Z" }).season).toBe("christmas");
+    // 03:00 UTC on Dec 28 is still Dec 27 in Miami.
+    expect(boot({ now: "2026-12-28T03:00:00Z" }).season).toBe("new-year");
     expect(boot({ now: "2027-08-10T12:00:00Z" }).season).toBeUndefined();
   });
 
