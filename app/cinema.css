@@ -867,8 +867,10 @@ html.rail-anim .em-pkcard.rail-reveal.is-in .em-pkcard__scene {
   flex: 1;
   align-content: start;
   display: grid;
-  gap: 10px;
-  margin: 18px 0 0;
+  /* 2026-12-24: gap 10 -> 6 and top margin 18 -> 12 on the closed card,
+     page-height gate. */
+  gap: 6px;
+  margin: 12px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -1146,13 +1148,13 @@ a.em-pk-carte__item:focus-visible { outline: 2px solid var(--cine-accent-deep); 
   background: var(--cine-paper);
   /* Art pass 5 (2026-12-14): 64px -> 40px bottom; the next section brings
      its own top air (page-height gate, 11.5 phone screens). */
-  padding: 20px 0 40px;
+  padding: 16px 0 26px;
 }
 .em-pk-steps__list {
   position: relative;
   display: grid;
-  gap: 12px;
-  margin: 26px 0 0;
+  gap: 10px;
+  margin: 22px 0 0;
   padding: 0;
   list-style: none;
   counter-reset: none;
@@ -1215,7 +1217,7 @@ html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(3) { transition
 
 .em-pk-faq {
   background: var(--cine-paper);
-  padding: 8px 0 40px;
+  padding: 8px 0 32px;
 }
 .em-pk-faq__list { margin-top: 20px; max-width: 760px; }
 
@@ -1575,12 +1577,13 @@ html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(3) { transition
 .em-pk-guide {
   background: var(--cine-paper);
   color: var(--cine-text);
-  padding: 44px 0 52px;
+  /* 2026-12-24: 44/52 -> 36/40, page-height gate (see the scene note below). */
+  padding: 36px 0 40px;
 }
 .em-pk-cards {
   display: grid;
   gap: 14px;
-  margin: 26px 0 0;
+  margin: 20px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -1629,8 +1632,11 @@ html.rail-anim .em-pk-steps__list.rail-reveal.is-in li:nth-child(3) { transition
   display: block;
   /* Art pass 5 (2026-12-14): 34svh -> 30svh (287 -> 253px at 390x844); four
      cards, 136px back toward the 11.5-screen budget. Still the largest image
-     on the card. */
-  height: clamp(190px, 30svh, 300px);
+     on the card.
+     2026-12-24: 30svh -> 22svh (253 -> 186px at 390x844). /pricing measured
+     10310px against the 9706 gate after the Dec 16 pricing ladder lengthened
+     the package cards; same lever, same reason. */
+  height: clamp(140px, 17svh, 300px);
   overflow: hidden;
   background: var(--cine-ink-2);
   transition: height 0.45s var(--cine-ease);
@@ -3149,8 +3155,13 @@ iframe.em-funnel__video { border: 0; }
 .em-route-card > summary {
   min-height: 0;
   /* Art pass 5 (2026-12-14): 4/3 -> 7/5 on phones (268 -> 256px at 390);
-     nine cards, ~108px toward the 11.5-screen budget. */
-  aspect-ratio: 7 / 5;
+     nine cards, ~108px toward the 11.5-screen budget.
+     2026-12-24: 7/5 -> 2/1 on phones (256 -> 179px at 390). The Dec 17-20
+     GEO waves pushed / and /es back over the 11.5-screen gate (10089 and
+     10207px against the 9706 limit); the eight chooser cards are the
+     tallest repeated block on both home pages, and this is the same
+     lever pass 5 used. Desktop keeps 16/10. */
+  aspect-ratio: 2 / 1;
   align-items: flex-end;
 }
 @media (min-width: 640px) {

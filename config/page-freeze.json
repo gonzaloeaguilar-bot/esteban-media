@@ -17,11 +17,11 @@
     "app/(english)/services/content-creator-video-editing-miami/page.tsx": "76ecad4e6cc0f166607b6e08fec2626c5ff3fdd25f62ffa7f1b02a3d51119ec4",
     "app/(english)/services/fitness-gym-video-marketing-miami/page.tsx": "2027af7903ffbea8f14ea6009c2359255f445cfa8a7d754fa0f8371866d6f900",
     "app/(english)/services/food-and-places-creator-video-editing-miami/page.tsx": "ccf3cc2bb4d0232f4ce158c4e39de008fe370adc2198b241fe3537d6357938ee",
-    "app/(english)/services/page.tsx": "517a2ae2e7522cf4584c3abc9467445bfb50c6d22f5b67a92f8ef086e4829eb7",
+    "app/(english)/services/page.tsx": "1333520dcccd6fbee4f14de7005f0683a99648ff6f8d242e2a5e47bc82213a4c",
     "app/(english)/services/private-party-videographer-south-florida/page.tsx": "fa4c3ba1b9dff378de98789918fe120b52acc8e7092832a5db19ff8d77025c64",
     "app/(english)/services/product-photography-miami/page.tsx": "87f1044c5634ec20972497a3a01f1d7db2ed8134c78726c3ffb430fb45133b30",
     "app/(english)/services/quinceanera-and-small-business-video-hialeah/page.tsx": "37f82af0dce88de3240daf0cc55fa50f6d17d489d9a812b1a23aa06649c5bebf",
-    "app/(english)/services/real-estate-reels-video-editor-south-florida/page.tsx": "09aceee2d08831589fca464fce5b0faaa049ece7151ddbca78f9298a398ab5d0",
+    "app/(english)/services/real-estate-reels-video-editor-south-florida/page.tsx": "f8267b50e580602b8a51fb1b2e4bb9992a1ec34b8a099e08eb72df095cb4336a",
     "app/(english)/services/reels-editor-fort-lauderdale/page.tsx": "1c92bd62300842ff03372e66a4980ab684c2b8244f3239a6508acb1f0c257f22",
     "app/(english)/services/restaurant-promo-video-editing-miami/page.tsx": "8190ba93b10dc5e77e164f8e8cd0f09704576c41b31e28a02dba2b3186dbb56b",
     "app/(english)/services/short-form-video-editor-miami/page.tsx": "d243046d3efe1b8b3c95dad113845a1d0186263a97e65c5973efc1255f6f2df9",
@@ -44,5 +44,16 @@
     "app/(spanish)/es/video-para-quinceaneras-y-negocios-hialeah/page.tsx": "bbf69284138c2e44bdd2dea3bb3e01b0112745bb2412aa23a7aebcc48cb7bf1b",
     "app/(spanish)/es/videografo-para-fiestas-privadas-sur-de-florida/page.tsx": "b6f22ab887980b0541364edf645e2c8cc0179870f67be26d8b8cdc6df2c228a1"
   },
-  "releases": []
+  "releases": [
+    {
+      "date": "2026-12-24",
+      "file": "app/(english)/services/page.tsx",
+      "reason": "PR #1080 Wave 4 GEO (merged 2026-12-20) changed this page after the freeze was set and no release was recorded; registering the release now with the change already live"
+    },
+    {
+      "date": "2026-12-24",
+      "file": "app/(english)/services/real-estate-reels-video-editor-south-florida/page.tsx",
+      "reason": "PR #1080 Wave 4 GEO (merged 2026-12-20) changed this page after the freeze was set and no release was recorded; registering the release now with the change already live"
+    }
+  ]
 }

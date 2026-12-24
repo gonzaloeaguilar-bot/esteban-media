@@ -35,6 +35,15 @@ Estos PRs del 2026-12-14 pusieron precios en páginas nuevas, pero no cambiaron 
 
 <!-- nuevas-entradas: pnpm precios:registrar las agrega aquí, la más nueva arriba -->
 
+### 2026-12-24 · [#1087](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1087)
+
+**Por qué:** Correccion del registro: en #1072 quedaron registrados los campos de texto currency y seconds, pero el historial solo sigue los campos de texto unit, status y billing (lib/price-history.ts). Los valores siguen existiendo en lib/pricing.ts como campos descriptivos no seguidos; ningun precio cambio.
+
+Condiciones y estado (horas, cantidades, unidades, si está confirmado):
+- Quitado: AI_CONTENT_PACK · currency (era USD)
+- Quitado: AI_CONTENT_PACK · seconds (era 15-30)
+- Quitado: PODCAST_EPISODE · currency (era USD)
+
 ### 2026-12-16 · [#1072](https://github.com/gonzaloeaguilar-bot/esteban-media/pull/1072)
 
 **Por qué:** Escalera de precios en 3 puertas (orden de Gonzalo, 16 dic 2026): entrada $100 visible, pack de contenido con IA $350, podcast viable, paquete de 10 Reels sin anti-descuento.

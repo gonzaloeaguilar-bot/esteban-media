@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 631,
-  "approvedSitemapUrlSetSha256": "30bf785738c10441fa4e07ef2f4f61946a9e7e9b1325c5b6424e6156be854b36",
+  "approvedSitemapUrlCount": 638,
+  "approvedSitemapUrlSetSha256": "84ffc338b138f56b488076f1d36f3ea99952c54338004152ae5ec2862b301264",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1321,6 +1321,24 @@
       "followUpDate": "2027-01-15",
       "followUp": "GSC query+page and URL Inspection for both URLs; ask how Spanish-speaking streamers run a clip channel in Google AI Mode, ChatGPT and Perplexity and note whether the page is cited.",
       "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2026-12-24",
+      "url": [
+        "/services/video-production-company-fort-lauderdale",
+        "/services/youtube-shorts-video-editor-south-florida",
+        "/es/servicios-de-video-en-espanol",
+        "/video-editor-fort-lauderdale",
+        "/ai-video-services",
+        "/social-media-video-miami",
+        "/bilingual-subtitling-for-short-videos"
+      ],
+      "orderedBy": "Gonzalo (GEO waves run on his order, Dec 17-20, 2026; registered into the freeze contract 2026-12-24 after the count tests caught the drift)",
+      "kind": "registration of already-shipped GEO wave pages (Waves 2, 3 and 4), no new URLs created by this change",
+      "demandEvidence": "Each URL shipped in a demand-backed wave PR and is live and internally linked: #1074 Wave 2 video production company hub (the hub page for the production-company query set); #1073 restored two URLs AI assistants were already citing as 404s (Shorts editor South Florida, Spanish services hub); #1075 Wave 3 batch 1 root pages for video editor Fort Lauderdale and AI video Brickell queries; #1076 Wave 3 batch 3 social media video Miami root page; #1080 Wave 4 bilingual subtitling root page (the subtitling page that owns the Spanish editor cost query). The pages were merged Dec 17-20 without updating this contract or the Search Console watch set; this entry closes that paperwork gap.",
+      "followUpDate": "2027-01-20",
+      "followUp": "GSC impressions and index status for all seven URLs; AI citation retest on the video production company hub and the two restored AI-cited URLs.",
+      "note": "Seven URLs across five already-merged PRs (not one wave run); the per-run allowance was applied per wave at ship time by the wave evidence, this entry is the late registration the gate is designed to force."
     }
   ],
   "pruneExecuted20261126": {

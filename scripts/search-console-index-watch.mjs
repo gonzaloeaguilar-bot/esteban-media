@@ -721,6 +721,16 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/calculadora-de-tamano-y-tiempo-de-subida-de-video",
   "https://estebanmorenomedia.com/youtube-thumbnail-size",
   "https://estebanmorenomedia.com/es/tamano-de-miniatura-de-youtube",
+  // Added 2026-12-24 (registered late): the Dec 17-20 GEO wave pages that
+  // shipped in PRs #1073, #1074, #1075, #1076 and #1080 but were never added
+  // to the fixed watch set, so the set drifted 7 short of the sitemap.
+  "https://estebanmorenomedia.com/services/video-production-company-fort-lauderdale",
+  "https://estebanmorenomedia.com/services/youtube-shorts-video-editor-south-florida",
+  "https://estebanmorenomedia.com/es/servicios-de-video-en-espanol",
+  "https://estebanmorenomedia.com/video-editor-fort-lauderdale",
+  "https://estebanmorenomedia.com/ai-video-services",
+  "https://estebanmorenomedia.com/social-media-video-miami",
+  "https://estebanmorenomedia.com/bilingual-subtitling-for-short-videos",
 ];
 
 const WATCH_SET_EXPANSION_SCHEMA =
