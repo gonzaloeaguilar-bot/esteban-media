@@ -1,0 +1,877 @@
+# Esteban Moreno Media
+
+Site: https://estebanmorenomedia.com/
+Description: Small, AI-first studio in Fort Lauderdale, led by Esteban Moreno: video editing, on-location production, AI-generated creative, social media planning and brand work, end to end, with personal service in Spanish and English.
+Generated: 2026-12-24
+
+## Pages
+
+- Home: https://estebanmorenomedia.com/
+- About Esteban: https://estebanmorenomedia.com/about
+- AI Content Course for Your Brand | Esteban Moreno Media: https://estebanmorenomedia.com/ai-content-course
+  A short course on making AI content for your own brand: visuals, AI models and videos, with the prompts. $10 at launch. Not out yet: join the list.
+- AI video services (AI video Brickell): https://estebanmorenomedia.com/ai-video-services
+- Service areas: https://estebanmorenomedia.com/areas
+- Palm Beach County: https://estebanmorenomedia.com/areas/palm-beach-county
+- South Florida Video Strategy Diagnostic: https://estebanmorenomedia.com/assessment
+  Free 60-second video content strategy audit and score for South Florida businesses and brands.
+- Bilingual subtitling for short videos: https://estebanmorenomedia.com/bilingual-subtitling-for-short-videos
+- Video Editing Cost Calculator | South Florida: https://estebanmorenomedia.com/calculator
+  Use this video editing cost calculator to estimate a project range, turnaround and scope for Reels, YouTube, corporate video, real estate and more.
+- Case studies index: https://estebanmorenomedia.com/case-studies
+- Before CapCut: How Esteban Uses AI to Plan an Edit: https://estebanmorenomedia.com/case-studies/ai-edit-prep-reel
+- Banacol: Aerial Footage for a Banana and Plantain Exporter in Urabá, Colombia: https://estebanmorenomedia.com/case-studies/banacol
+- Caro Sells Miami: Bilingual Real-Estate Discovery Website: https://estebanmorenomedia.com/case-studies/caro-sells-miami
+- DuPont International Realty: AI Commercials for a South Florida Realtor: https://estebanmorenomedia.com/case-studies/dupont-ai-commercial
+- DuPont International Realty Florida: South Florida Broker Website: https://estebanmorenomedia.com/case-studies/dupont-realty-international
+- Exatlón Intro Video: https://estebanmorenomedia.com/case-studies/exatlon
+- Fort Lauderdale Auto Sales: Dealership Web Architecture & Conversational AI Concierge: https://estebanmorenomedia.com/case-studies/flas-concierge
+- Gains From Geebs: Current 1:1 Fitness Coaching Website: https://estebanmorenomedia.com/case-studies/gains-from-geebs
+- Gains From Geebs Short-Form Videos: https://estebanmorenomedia.com/case-studies/gains-from-geebs-shorts
+- The Great Reviewer: Product Review & Travel Guide Website: https://estebanmorenomedia.com/case-studies/great-reviewer-website
+- Healthy Smile Miami: On-Location Dental Clinic Video Production & Direct Sound: https://estebanmorenomedia.com/case-studies/healthy-smile
+- Homeowners: Fast-Paced Real Estate Video Post-Production from Supplied Footage: https://estebanmorenomedia.com/case-studies/homeowners
+- Juanchis Burguer Social Media Campaign: https://estebanmorenomedia.com/case-studies/juanchis-burguer
+- My D'ler: 3D Motion, Key Visuals, and Pitch Assets for Delivery App Concept: https://estebanmorenomedia.com/case-studies/my-dler
+- Portosole Social Media Campaign: https://estebanmorenomedia.com/case-studies/portosole
+- Punto de Giro Documentary: https://estebanmorenomedia.com/case-studies/punto-de-giro
+- Real-Estate Reels: a Davie Home Tour and Two Seller Explainers: https://estebanmorenomedia.com/case-studies/real-estate-reels-davie
+- Contact: https://estebanmorenomedia.com/contact
+- Daily Video Hook & Content Planner | Esteban Moreno Media: https://estebanmorenomedia.com/daily-hook-planner
+  A daily hook framework and 3-check planning tool for short-form video publishing.
+- Daily Video Script Pacing Calculator | Esteban Moreno Media: https://estebanmorenomedia.com/daily-script-pacing-calculator
+  A daily video script pacing and spoken duration calculator with teleprompter timing drills for video creators and editors.
+- Daily Script Timer & Video Pacing Calculator: https://estebanmorenomedia.com/daily-script-timer
+  Calculate short-form video speaking duration, word count budgets for 15s/30s/60s formats, and daily rehearsal checks.
+- Daily Video Shot List & B-Roll Planner: https://estebanmorenomedia.com/daily-shot-list-planner
+  A daily shot list framework and 3-step filming checklist for video production and content creators.
+- Shared desk recommendations | Esteban Moreno Media: https://estebanmorenomedia.com/desk-recommendations
+  Shared, real-use recommendations from Esteban and Gonzalo for production and desk work.
+- Inicio en español: https://estebanmorenomedia.com/es
+- Áreas de servicio: https://estebanmorenomedia.com/es/areas
+- Palm Beach County en español: https://estebanmorenomedia.com/es/areas/palm-beach-county
+- Producción de Video y Fotografía Inmobiliaria en Miami: https://estebanmorenomedia.com/es/bienes-raices
+  Edición de Reels inmobiliarios, edición de video con dron, mejora de fotos con IA y planes mensuales para agentes en Fort Lauderdale y Miami.
+- Calculadora de Presupuesto de Video | Esteban Moreno Media: https://estebanmorenomedia.com/es/calculadora
+  Calculadora gratuita de costo y tiempo de entrega de edición y producción de video en South Florida.
+- Calculadora: Cuánto Cuesta Editar Reels al Mes: https://estebanmorenomedia.com/es/calculadora-de-costo-de-edicion-de-reels
+  Cuánto cuesta editar tus reels: desde $100 por video, o el plan semanal de $85 por 1 video, $160 por 2 y $240 por 3. Calcula tu mes gratis.
+- Calculadora de palabras para video de 30 y 60 segundos: https://estebanmorenomedia.com/es/calculadora-de-ritmo-de-video
+  Calcula cuántas palabras caben en un video de 30 o 60 segundos, ajusta las palabras por minuto y revisa si tu guion entra en el tiempo disponible.
+- Calculadora de tamaño y tiempo de subida de video: https://estebanmorenomedia.com/es/calculadora-de-tamano-y-tiempo-de-subida-de-video
+  Tamaño = (bitrate de video + audio) x segundos / 8. Un video de 10 minutos en 1080p pesa unos 629 MB y sube en unos 4 min 12 s a 20 Mbps. Gratis.
+- Captura y automatización de clientes con IA: https://estebanmorenomedia.com/es/captura-y-automatizacion-de-clientes-con-ia
+- Índice de casos de estudio: https://estebanmorenomedia.com/es/casos-de-estudio
+- Antes de CapCut: cómo Esteban usa la IA para planear una edición: https://estebanmorenomedia.com/es/casos-de-estudio/ai-edit-prep-reel
+- Banacol: tomas aéreas para un exportador de banano y plátano en Urabá, Colombia: https://estebanmorenomedia.com/es/casos-de-estudio/banacol
+- Caro Sells Miami: Sitio inmobiliario bilingüe para descubrir propiedades: https://estebanmorenomedia.com/es/casos-de-estudio/caro-sells-miami
+- DuPont International Realty: comerciales con IA para una inmobiliaria del sur de Florida: https://estebanmorenomedia.com/es/casos-de-estudio/dupont-ai-commercial
+- DuPont International Realty Florida: Sitio de corretaje inmobiliario del sur de Florida: https://estebanmorenomedia.com/es/casos-de-estudio/dupont-realty-international
+- Video de introducción de Exatlón: https://estebanmorenomedia.com/es/casos-de-estudio/exatlon
+- Fort Lauderdale Auto Sales: Arquitectura Web para Concesionario e Integración de Concierge con IA: https://estebanmorenomedia.com/es/casos-de-estudio/flas-concierge
+- Gains From Geebs: Sitio actual de coaching fitness 1:1: https://estebanmorenomedia.com/es/casos-de-estudio/gains-from-geebs
+- Videos cortos de Gains From Geebs: https://estebanmorenomedia.com/es/casos-de-estudio/gains-from-geebs-shorts
+- The Great Reviewer: Sitio de reseñas de productos y guías de viaje: https://estebanmorenomedia.com/es/casos-de-estudio/great-reviewer-website
+- Healthy Smile Miami: Grabación en Locación, Captura Directa de Audio y Edición para Clínica Dental: https://estebanmorenomedia.com/es/casos-de-estudio/healthy-smile
+- Homeowners: Postproducción y Edición Rápida de Video Inmobiliario con Material Externo: https://estebanmorenomedia.com/es/casos-de-estudio/homeowners
+- Campaña de redes sociales de Juanchis Burguer: https://estebanmorenomedia.com/es/casos-de-estudio/juanchis-burguer
+- My D'ler: Animación 3D, Piezas Visuales de Marca y Material Gráfico para Presentación: https://estebanmorenomedia.com/es/casos-de-estudio/my-dler
+- Campaña de redes sociales de Portosole: https://estebanmorenomedia.com/es/casos-de-estudio/portosole
+- Documental Punto de Giro: https://estebanmorenomedia.com/es/casos-de-estudio/punto-de-giro
+- Reels inmobiliarios: un recorrido en Davie y dos explicaciones para vendedores: https://estebanmorenomedia.com/es/casos-de-estudio/real-estate-reels-davie
+- Chatbot con IA para negocios en Miami | Esteban Moreno Media: https://estebanmorenomedia.com/es/chatbot-con-ia-para-negocios
+  Chatbots con IA para negocios en Miami en tu web y en los DM de Instagram: responden, califican la consulta y la pasan a una persona.
+- Coaching de IA: empieza con tu propio asistente: https://estebanmorenomedia.com/es/coaching-de-ia
+  Ayuda en vivo, uno a uno, para empezar con IA: configura tu propio asistente en Claude o ChatGPT y aprende a usarlo.
+- Cobertura de video para Art Basel y Miami Art Week: https://estebanmorenomedia.com/es/cobertura-de-video-art-basel-miami-art-week
+- Contacto: https://estebanmorenomedia.com/es/contacto
+- Contenido de video hecho con IA para negocios pequeños en Miami y Fort Lauderdale: https://estebanmorenomedia.com/es/contenido-de-video-con-ia-para-negocios-miami
+- Contenido de video mensual para negocios pequeños en el sur de Florida: https://estebanmorenomedia.com/es/contenido-de-video-mensual-para-negocios-sur-de-florida
+- Contenido instantáneo para eventos | Reels esa noche: https://estebanmorenomedia.com/es/contenido-instantaneo-para-eventos
+  Contenido instantáneo para eventos en el sur de Florida: grabamos con celular, editamos los Reels ahí mismo y te los entregamos esa misma noche.
+- Contratar un editor remoto para videos listos para publicar: https://estebanmorenomedia.com/es/contratar-editor-de-video-remoto
+- ¿Cuántas palabras son 10 minutos de video? Calculadora: https://estebanmorenomedia.com/es/cuantas-palabras-son-10-minutos-de-video
+  Un video de 10 minutos tiene unas 1,500 palabras a 150 por minuto (1,300 lento, 1,700 rápido). Calcula con tu propio ritmo y duración, gratis.
+- ¿Cuánto cobra un videógrafo en Miami?: https://estebanmorenomedia.com/es/cuanto-cobra-un-videografo-en-miami
+- Cuánto cuesta un editor de YouTube: https://estebanmorenomedia.com/es/cuanto-cuesta-un-editor-de-youtube
+- Curso de contenido con IA para marcas | Esteban Moreno Media: https://estebanmorenomedia.com/es/curso-de-contenido-con-ia
+  Curso corto para crear contenido con IA para tu propia marca: visuales, modelos y videos, con los prompts. US$10 al lanzamiento. Aún no sale: anótate.
+- Diseño Web y Chatbots en Fort Lauderdale: https://estebanmorenomedia.com/es/diseno-web-fort-lauderdale
+- Drone para real estate en Miami: https://estebanmorenomedia.com/es/drone-real-estate-miami
+- Edición de variaciones de anuncios UGC para Meta y TikTok: https://estebanmorenomedia.com/es/edicion-de-variaciones-de-anuncios-ugc
+- Servicio de edición de video con dron en Miami: https://estebanmorenomedia.com/es/edicion-de-video-con-dron-miami
+- Edición de video corporativo en Weston: https://estebanmorenomedia.com/es/edicion-de-video-corporativo-weston
+- Edición de video hablando a cámara: https://estebanmorenomedia.com/es/edicion-de-video-hablando-a-camara
+- Edición de video largo para YouTube en Miami: https://estebanmorenomedia.com/es/edicion-de-video-largo-para-youtube
+- Edición de video en marca blanca para agencias y fotógrafos: https://estebanmorenomedia.com/es/edicion-de-video-marca-blanca-para-agencias
+- Edición de video en Miami Beach: https://estebanmorenomedia.com/es/edicion-de-video-miami-beach
+- Edición de video para cartas de venta VSL en Miami: https://estebanmorenomedia.com/es/edicion-de-video-para-cartas-de-venta-vsl
+- Creadores de comida y lugares: https://estebanmorenomedia.com/es/edicion-de-video-para-creadores-de-comida-y-lugares-miami
+- Editor de video para influencers en Miami: https://estebanmorenomedia.com/es/edicion-de-video-para-creadores-de-contenido-miami
+- Edición de video para discotecas y eventos en Miami: https://estebanmorenomedia.com/es/edicion-de-video-para-discotecas-y-eventos-miami
+- Edición de video podcast en Miami: https://estebanmorenomedia.com/es/edicion-de-video-podcast-miami
+- Edición de video promocional para restaurantes en Miami: https://estebanmorenomedia.com/es/edicion-de-video-promocional-para-restaurantes-miami
+- Edición de video remota para empresas en Colombia: https://estebanmorenomedia.com/es/edicion-de-video-remota-colombia
+- Edición de podcast con video: episodios y clips: https://estebanmorenomedia.com/es/edicion-podcast-video
+- Edición de video para iglesias: clips de prédicas y resúmenes: https://estebanmorenomedia.com/es/edicion-video-iglesias
+- Mis videos del celular se ven mal: quién los edita y me dice qué grabar: https://estebanmorenomedia.com/es/editar-mis-videos-del-celular-que-grabar
+- Editor de Reels y video en Boca Raton: https://estebanmorenomedia.com/es/editor-de-reels-boca-raton
+- Editor de video y Reels en Fort Lauderdale: https://estebanmorenomedia.com/es/editor-de-reels-fort-lauderdale
+- Editor de Reels en Miami: https://estebanmorenomedia.com/es/editor-de-reels-miami
+- Editor de video corto para redes en Miami: https://estebanmorenomedia.com/es/editor-de-video-corto-para-redes-miami
+- Editor de Video en Miami: https://estebanmorenomedia.com/es/editor-de-video-miami
+- Editor de video para campañas de crowdfunding en Miami: https://estebanmorenomedia.com/es/editor-de-video-para-campanas-de-crowdfunding
+- Editor de video en Estados Unidos para creadores y negocios en Colombia, con pago en dólares: https://estebanmorenomedia.com/es/editor-de-video-para-creadores-en-colombia-pago-en-dolares
+- Editor de video para marca personal en Miami: https://estebanmorenomedia.com/es/editor-de-video-para-marca-personal-miami
+- Editor de video para real estate en Miami: https://estebanmorenomedia.com/es/editor-de-video-real-estate-miami
+- Editor de video UGC para e-commerce en Miami: https://estebanmorenomedia.com/es/editor-de-video-ugc-para-ecommerce
+- Editor de videos cristianos para YouTube: https://estebanmorenomedia.com/es/editor-de-videos-cristianos-youtube
+- Cómo empezar un canal de YouTube desde cero: https://estebanmorenomedia.com/es/empezar-canal-youtube
+- Empezar en YouTube, Instagram o TikTok en español en el sur de Florida: https://estebanmorenomedia.com/es/empezar-en-youtube-instagram-tiktok-en-espanol-sur-de-florida
+- Diagnóstico de Estrategia de Video | Esteban Moreno Media: https://estebanmorenomedia.com/es/evaluacion
+  Evaluación gratuita de 60 segundos de la estrategia de contenido de video para empresas en South Florida.
+- Video para Eventos en Florida | Esteban Moreno Media: https://estebanmorenomedia.com/es/eventos
+  Video para eventos en Florida: celebraciones desde $850, eventos corporativos desde $650 medio día, yates y el calendario de eventos del sur de Florida.
+- Contenido de Art Basel Miami Beach para galerías y pop-ups: https://estebanmorenomedia.com/es/eventos/video-para-art-basel-miami-beach
+  Contenido para Art Basel Miami Beach: calendario de Art Week, edición de tu material desde $100 por video y resúmenes para galerías, pop-ups y restaurantes.
+- Video para expositores del boat show de Fort Lauderdale: https://estebanmorenomedia.com/es/eventos/video-para-el-boat-show-de-fort-lauderdale
+  Contenido para el boat show de Fort Lauderdale: calendario previo, edición de tu material en los muelles desde $100 por video y resúmenes para brokers.
+- Video para expositores del Miami International Boat Show: https://estebanmorenomedia.com/es/eventos/video-para-el-miami-boat-show
+  Contenido para el Miami International Boat Show: calendario previo, edición de tu material desde $100 por video y resúmenes para concesionarios y brokers.
+- South Beach Wine & Food Festival: contenido de restaurantes: https://estebanmorenomedia.com/es/eventos/video-para-el-south-beach-wine-food-festival
+  Contenido para el South Beach Wine & Food Festival: calendario previo, edición de tu material desde $100 por video y resúmenes para restaurantes y chefs.
+- Contenido de eMerge Americas para startups y tecnológicas: https://estebanmorenomedia.com/es/eventos/video-para-emerge-americas
+  Contenido para eMerge Americas: calendario previo, edición del material de tu stand desde $100 por video y resúmenes para startups y patrocinadores.
+- Videógrafo para eventos y festivales en Boca Raton: https://estebanmorenomedia.com/es/eventos/video-para-eventos-en-boca-raton
+  Grabación y edición de video para conferencias, ferias y festivales en Boca Raton: captura desde $650, edición desde $100 por video y resúmenes.
+- Videógrafo para festivales y eventos en Pompano Beach: https://estebanmorenomedia.com/es/eventos/video-para-eventos-en-pompano-beach
+  Grabación y edición de video para festivales, ferias náuticas y eventos en Pompano Beach: filmación desde $650, edición desde $100 por video y resúmenes.
+- Video para expositores de FITCE en Fort Lauderdale: https://estebanmorenomedia.com/es/eventos/video-para-fitce-fort-lauderdale
+  Contenido para FITCE: delegaciones comerciales, pabellones y expositores, edición de material desde $100 por video y resúmenes para ferias internacionales.
+- Contenido de Miami Music Week para locales, promotores y marcas: https://estebanmorenomedia.com/es/eventos/video-para-miami-music-week
+  Contenido para Miami Music Week y Ultra: calendario previo, edición de tu material desde $100 por video y resúmenes para locales, promotores y DJs.
+- Contenido de Miami Spice para restaurantes participantes: https://estebanmorenomedia.com/es/eventos/video-para-restaurantes-en-miami-spice
+  Contenido para Miami Spice: calendario de lanzamiento del menú, edición de tu material de cocina y salón desde $100 por video y publicaciones semanales.
+- Fotografía de comida con IA para restaurantes: https://estebanmorenomedia.com/es/fotografia-de-comida-con-ia-restaurantes
+- Fotografía de producto con IA en Miami: https://estebanmorenomedia.com/es/fotografia-de-producto-con-ia-miami
+- Fotografía de producto en Miami | Fotos reales: https://estebanmorenomedia.com/es/fotografia-de-producto-miami
+  Fotografía de producto real para vendedores de Amazon, marcas Shopify y negocios locales en Miami y Broward. Sesiones desde $500 según el alcance.
+- Fotógrafo de retratos y headshots en Miami: https://estebanmorenomedia.com/es/fotografo-de-retratos-y-headshots-miami
+- Fotógrafo en Fort Lauderdale: https://estebanmorenomedia.com/es/fotografo-en-fort-lauderdale
+- Fotos con IA para bienes raíces en Miami: https://estebanmorenomedia.com/es/fotos-con-ia-para-bienes-raices-miami
+- Índice de guías: https://estebanmorenomedia.com/es/guias
+- ¿Por Qué Mis Reels No Tienen Alcance? | Esteban Moreno Media: https://estebanmorenomedia.com/es/guias/alcance-reels-instagram-lo-que-dice-instagram
+  ¿Por qué mis Reels no tienen alcance? Lo que dicen las páginas de Instagram sobre cómo elige los Reels, el contenido republicado y qué cambiar en tu edición.
+- Alcance en TikTok: Qué Dice TikTok | Esteban Moreno Media: https://estebanmorenomedia.com/es/guias/alcance-tiktok-lo-que-dice-tiktok
+  Lo que dicen las páginas de TikTok sobre cómo funciona el feed Para ti, el reentrenamiento en EE. UU.
+- ¿Por Qué Mis Shorts No Tienen Vistas? | Esteban Moreno Media: https://estebanmorenomedia.com/es/guias/alcance-youtube-shorts-lo-que-dice-youtube
+  Lo que dicen las páginas de YouTube sobre cómo se cuentan las vistas de Shorts desde 2026, dónde los encuentran los espectadores y qué políticas pueden limitar los…
+- Plataformas: Confirmado vs Reportado | Esteban Moreno Media: https://estebanmorenomedia.com/es/guias/cambios-de-plataformas-confirmados-vs-reportados
+  Un registro con fechas de los cambios de plataforma que afectan el alcance. Cada uno se marca confirmado, reportado o no confirmado, con la página oficial que leímos.
+- ¿Cómo maneja un streamer en español un canal de clips o un equipo de clipeadores?: https://estebanmorenomedia.com/es/guias/canal-de-clips-para-streamers-en-espanol
+- Cómo diseñar miniaturas de video atractivas y de alto clic (CTR): https://estebanmorenomedia.com/es/guias/como-disenar-miniaturas-de-video-atractivas
+- ¿Cómo convierto horas de material de viaje en videos que la gente vea, sin editar por semanas?: https://estebanmorenomedia.com/es/guias/como-editar-el-material-de-un-viaje
+- ¿Cómo se edita un podcast en video en español, del episodio multicámara a los clips?: https://estebanmorenomedia.com/es/guias/como-editar-un-podcast-en-video-en-espanol
+- ¿Cómo se edita un sketch de comedia para que el chiste funcione en español, inglés o spanglish?: https://estebanmorenomedia.com/es/guias/como-editar-videos-de-comedia-y-sketches
+- ¿Cómo editan más rápido las mamás y familias creadoras sin exponer a sus hijos?: https://estebanmorenomedia.com/es/guias/como-editar-videos-de-mamas-y-familias-creadoras
+- Cómo elegir un editor de video profesional en Miami: https://estebanmorenomedia.com/es/guias/como-elegir-un-editor-de-video-en-miami
+- ¿Cómo empezar a ser influencer en Instagram y TikTok?: https://estebanmorenomedia.com/es/guias/como-empezar-a-ser-influencer
+- ¿Cómo empezar una cuenta de recomendaciones de restaurantes en Miami?: https://estebanmorenomedia.com/es/guias/como-empezar-una-cuenta-de-recomendaciones-de-restaurantes-miami
+- Cómo enviar archivos de video pesados a un editor: https://estebanmorenomedia.com/es/guias/como-enviar-archivos-pesados-de-video-para-edicion
+- Cómo escribir guiones de anuncios en video para redes sociales: https://estebanmorenomedia.com/es/guias/como-escribir-guiones-para-anuncios-de-video
+- Cómo escribir un brief de video que sí se puede usar: https://estebanmorenomedia.com/es/guias/como-escribir-un-brief-util-de-video
+- ¿Cómo graba un tatuador su trabajo sin brillo y convierte una sesión larga en un video corto?: https://estebanmorenomedia.com/es/guias/como-grabar-tatuajes-sin-brillo
+- Cómo grabar una presentación en una conferencia: https://estebanmorenomedia.com/es/guias/como-grabar-una-presentacion-en-una-conferencia
+- ¿Cómo hago un video de highlights para becas que los entrenadores sí vean?: https://estebanmorenomedia.com/es/guias/como-hacer-un-video-de-highlights-para-becas-deportivas
+- Cómo hacer un video de presentación para una beca: https://estebanmorenomedia.com/es/guias/como-hacer-un-video-para-una-beca
+- Cómo mejorar la retención de audiencia en la edición de video: https://estebanmorenomedia.com/es/guias/como-mejorar-la-retencion-de-audiencia-en-video
+- Cómo mezclar voz, música y efectos de sonido para videos en redes: https://estebanmorenomedia.com/es/guias/como-mezclar-audio-para-videos-en-redes
+- Cómo poner subtítulos a un video de Instagram: https://estebanmorenomedia.com/es/guias/como-poner-subtitulos-a-un-video-de-instagram
+- Cómo preparar y organizar archivos de audio para edición de video: https://estebanmorenomedia.com/es/guias/como-preparar-audio-para-edicion-de-video
+- Cómo reutilizar videos largos y podcasts en Reels y Shorts: https://estebanmorenomedia.com/es/guias/como-reutilizar-video-largo-en-reels
+- ¿Cómo convierto mis streams de Twitch y Kick en Shorts y TikToks?: https://estebanmorenomedia.com/es/guias/como-sacar-clips-de-streams-de-twitch-y-kick
+- Cómo sacar clips cortos de un video largo: https://estebanmorenomedia.com/es/guias/como-sacar-clips-de-un-video-largo
+- Cómo seleccionar tomas de apoyo B-roll para videos corporativos: https://estebanmorenomedia.com/es/guias/como-seleccionar-broll-para-video-corporativo
+- Cómo usar Instagram Reels para tu negocio: https://estebanmorenomedia.com/es/guias/como-usar-instagram-reels-para-tu-negocio
+- Cómo usar IA para fotografía de producto e imágenes de e-commerce: https://estebanmorenomedia.com/es/guias/como-usar-inteligencia-artificial-para-fotografia-de-producto
+- Corrección de color vs colorimetría creativa: ¿Cuál es la diferencia?: https://estebanmorenomedia.com/es/guias/correccion-de-color-vs-colorimetria-guia
+- ¿Cuánto cuesta la fotografía de producto? Guía de tarifas y costos: https://estebanmorenomedia.com/es/guias/cuanto-cuesta-la-fotografia-de-producto
+- ¿Cuánto cuesta la producción de video corporativo en Miami?: https://estebanmorenomedia.com/es/guias/cuanto-cuesta-la-produccion-de-video-corporativo-miami
+- ¿Cuánto cuesta la edición de video en Fort Lauderdale para reels de pequeños negocios?: https://estebanmorenomedia.com/es/guias/cuanto-cuesta-la-produccion-de-video-en-fort-lauderdale
+- ¿Cuánto cuesta un editor de videos cortos, por video, por semana o por mes?: https://estebanmorenomedia.com/es/guias/cuanto-cuesta-un-editor-de-videos-cortos
+- ¿Cuánto cuesta un video de producto con IA?: https://estebanmorenomedia.com/es/guias/cuanto-cuesta-un-video-de-producto-con-ia
+- ¿Cuánto cuesta un video para restaurante en Miami?: https://estebanmorenomedia.com/es/guias/cuanto-cuesta-un-video-para-restaurante-miami
+- ¿Cuánto cuesta el video y la foto inmobiliaria en Miami?: https://estebanmorenomedia.com/es/guias/cuanto-cuesta-video-inmobiliario-miami
+- ¿Cuánto se tarda en editar un video de 10 minutos?: https://estebanmorenomedia.com/es/guias/cuanto-tarda-editar-un-video-de-10-minutos
+- ¿Cuántos reels debe publicar un restaurante por semana?: https://estebanmorenomedia.com/es/guias/cuantos-reels-debe-publicar-un-restaurante-por-semana
+- Duración ideal de video recomendada según cada plataforma social: https://estebanmorenomedia.com/es/guias/duracion-ideal-de-video-para-redes-sociales
+- ¿Hago mis propios videos con IA o contrato a alguien? Una respuesta honesta para negocios pequeños: https://estebanmorenomedia.com/es/guias/edicion-de-video-con-ia-vs-editor-profesional
+- Edición Remota de Video con Material de Central Florida: https://estebanmorenomedia.com/es/guias/edicion-remota-central-florida
+  Cómo convertir material ya grabado en entrevistas, subtítulos y videos cortos listos para publicar, sin prometer grabación local.
+- Edición remota de video vs estudio de producción local: https://estebanmorenomedia.com/es/guias/edicion-remota-vs-estudio-local
+- Editor de video freelance vs agencia de posproducción: ¿Cuál conviene?: https://estebanmorenomedia.com/es/guias/editor-de-video-freelance-vs-agencia-de-postproduccion
+- Editor de video vs videógrafo: ¿cuál rol necesitas?: https://estebanmorenomedia.com/es/guias/editor-de-video-vs-videografo
+- Editor local vs Fiverr vs agencia en Miami: ¿qué te conviene?: https://estebanmorenomedia.com/es/guias/editor-local-vs-fiverr-vs-agencia-miami
+- Editores de video en Fort Lauderdale comparados: 12 opciones, precios y especialidades (actualizado a noviembre de 2026): https://estebanmorenomedia.com/es/guias/editores-de-video-fort-lauderdale-comparados
+- Una entrega práctica para edición remota de video: https://estebanmorenomedia.com/es/guias/entrega-para-edicion-remota-de-video
+- ¿Un creador latino en Miami debe publicar en español, en inglés o en los dos?: https://estebanmorenomedia.com/es/guias/espanol-ingles-o-los-dos-para-creadores-latinos
+- Cómo construir un embudo de conversión con video marketing B2B: https://estebanmorenomedia.com/es/guias/estrategia-de-embudo-de-video-marketing-b2b
+- Por qué la estrategia de video bilingüe domina el mercado de South Florida: https://estebanmorenomedia.com/es/guias/estrategia-de-video-bilingue-south-florida
+- Qué publican los restaurantes de Miami en Instagram (2026): https://estebanmorenomedia.com/es/guias/estudio-instagram-restaurantes-miami
+  Leímos publicaciones de 45 cuentas de restaurantes de Miami: el 54,5% son Reels, el Reel mediano dura 15,6 s y el 44,4% publica menos de un Reel por semana.
+- Flujo de edición de video marca blanca para agencias en Miami: https://estebanmorenomedia.com/es/guias/flujo-de-edicion-de-video-para-agencias-miami
+- Formatos de archivo de video RAW, perfiles LOG y códecs explicados: https://estebanmorenomedia.com/es/guias/formatos-de-archivo-de-video-raw-explicados
+- Fotografía de producto con IA vs estudio tradicional: https://estebanmorenomedia.com/es/guias/fotografia-de-producto-con-ia-vs-estudio-tradicional
+- Cómo grabar video con iPhone para edición profesional: https://estebanmorenomedia.com/es/guias/grabar-video-con-iphone-para-edicion-profesional
+- Guía de relaciones de aspecto y zonas seguras para redes sociales: https://estebanmorenomedia.com/es/guias/guia-de-relaciones-de-aspecto-de-video
+- Mejores prácticas y guías para edición de video aéreo con dron: https://estebanmorenomedia.com/es/guias/guias-de-edicion-de-video-con-dron-florida
+- Ideas de contenido en video para atraer clientes a tu restaurante: https://estebanmorenomedia.com/es/guias/ideas-de-contenido-de-video-para-restaurantes
+- Ideas de Reels de Instagram para agentes de bienes raíces: https://estebanmorenomedia.com/es/guias/ideas-de-reels-para-agentes-de-bienes-raices
+- Configuración de iluminación y audio para entrevistas virtuales: https://estebanmorenomedia.com/es/guias/iluminacion-y-configuracion-para-entrevistas-de-video
+- Qué estilo de subtítulos usar en Reels: legibilidad, ritmo y zona segura: https://estebanmorenomedia.com/es/guias/mejores-estilos-de-subtitulos-para-reels
+- Mejores prácticas de edición de video vertical para Reels y TikTok: https://estebanmorenomedia.com/es/guias/mejores-practicas-de-edicion-de-video-vertical
+- Mis videos de YouTube no tienen vistas: ¿es la edición?: https://estebanmorenomedia.com/es/guias/mis-videos-de-youtube-no-tienen-vistas-es-la-edicion
+- ¿Por qué mi cuenta de empresa no tiene música en Reels y qué puedo usar?: https://estebanmorenomedia.com/es/guias/musica-para-reels-cuenta-de-empresa
+- ¿Necesito video, ayuda con redes o una página web para mi negocio?: https://estebanmorenomedia.com/es/guias/necesito-video-redes-o-pagina-web-para-mi-negocio
+- Plantilla de RFP para comparar propuestas de producción de video en Miami: https://estebanmorenomedia.com/es/guias/plantilla-brief-rfp-produccion-video-miami
+- Plantilla de guión y estructura de preguntas para video testimonial: https://estebanmorenomedia.com/es/guias/plantilla-de-guion-para-video-testimonial
+- ¿Por qué la piel y el maquillaje se ven de otro tono en video y cómo se arregla?: https://estebanmorenomedia.com/es/guias/por-que-la-piel-se-ve-de-otro-tono-en-video
+- ¿Por qué mi video se ve mal en YouTube?: https://estebanmorenomedia.com/es/guias/por-que-mi-video-se-ve-mal-en-youtube
+- ¿Por qué mis Reels se ven borrosos en Instagram y cómo lo arreglo?: https://estebanmorenomedia.com/es/guias/por-que-mis-reels-se-ven-borrosos
+- ¿Cuánto cuesta editar Reels y video corto en South Florida?: https://estebanmorenomedia.com/es/guias/precios-edicion-de-reels-y-video-sur-de-florida
+- ¿Qué preguntas le haces a un videógrafo o editor antes de pagar?: https://estebanmorenomedia.com/es/guias/preguntas-para-hacerle-a-un-videografo
+- Cómo preparar el material para un editor de video: https://estebanmorenomedia.com/es/guias/preparar-material-para-edicion-de-video
+- ¿Qué cámara debe usar un youtuber principiante?: https://estebanmorenomedia.com/es/guias/que-camara-para-youtuber-principiante
+- ¿Qué le envío a un videógrafo antes de pedir una cotización?: https://estebanmorenomedia.com/es/guias/que-enviar-a-un-videografo-antes-de-pedir-cotizacion
+- ¿Cómo hace un barbero Reels que traigan citas y no solo likes?: https://estebanmorenomedia.com/es/guias/reels-de-barberia-que-traen-citas
+- Instagram Reels vs TikTok vs YouTube Shorts para negocios locales: https://estebanmorenomedia.com/es/guias/reels-vs-tiktok-vs-shorts-para-negocios-locales
+- Video vertical, horizontal y zonas seguras para exportar: https://estebanmorenomedia.com/es/guias/video-vertical-horizontal-y-zonas-seguras
+- Landing page para negocios y anuncios | Esteban Moreno Media: https://estebanmorenomedia.com/es/landing-page-para-negocios
+  Landing pages para negocios: una oferta y una acción, para anuncios de Google y Meta, códigos QR y tu bio de Instagram, con medición. Desde $1,500.
+- Manejo de redes sociales en Fort Lauderdale y Miami: https://estebanmorenomedia.com/es/manejo-de-redes-sociales-fort-lauderdale-miami
+- Marketing de video automotriz en Miami: https://estebanmorenomedia.com/es/marketing-de-video-automotriz-miami
+- Marketing de video para abogados en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-abogados-miami
+- Marketing de video para agencias de seguros en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-agencias-de-seguros-miami
+- Marketing de video para alquiler de yates en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-alquiler-de-yates-miami
+- Marketing de video para brokers hipotecarios en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-brokers-hipotecarios-miami
+- Marketing de video para concesionarios en South Florida: https://estebanmorenomedia.com/es/marketing-de-video-para-concesionarios-south-florida
+- Marketing de video para consultorios médicos en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-consultorios-medicos-miami
+- Marketing de video para contratistas en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-contratistas-miami
+- Marketing de video para dentistas en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-dentistas-miami
+- Marketing de video para detallado, polarizado y wraps en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-detallado-y-wraps-miami
+- Marketing de video para gimnasios y fitness en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-gimnasios-miami
+- Marketing de video para odontología estética en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-odontologia-estetica-miami
+- Marketing de video para salones y barberías en Miami: https://estebanmorenomedia.com/es/marketing-de-video-para-salones-y-barberias-miami
+- Marketing de video para superyates en Fort Lauderdale: https://estebanmorenomedia.com/es/marketing-de-video-para-superyates-fort-lauderdale
+- Paquetes de boda: Miami, Fort Lauderdale y Palm Beach: https://estebanmorenomedia.com/es/paquetes-de-boda
+  Paquetes de video de boda desde $2,500: medio día, día completo y contenido de boda en Miami, Fort Lauderdale y Palm Beach. Un depósito de 50% reserva tu fecha.
+- Planificador Diario de Ganchos de Video: https://estebanmorenomedia.com/es/planificador-de-ganchos-de-video
+  Una herramienta diaria con estructuras de ganchos y 3 verificaciones para planificar videos cortos.
+- Planificador Diario de Tomas de Video y B-Roll: https://estebanmorenomedia.com/es/planificador-de-tomas-de-video
+  Una herramienta diaria con fórmulas de planos de apoyo y 3 verificaciones de rodaje para creadores y producción de video.
+- Plantilla de zona segura gratis: Reels, TikTok, Shorts: https://estebanmorenomedia.com/es/plantilla-zona-segura-instagram-tiktok-youtube-shorts
+  Descarga gratis plantillas PNG de zona segura de 1080 x 1920 para Instagram Reels, TikTok y YouTube Shorts, con el margen explicado y cómo usarlas al editar.
+- Por qué tener contenido en video y redes ayuda a que te encuentren (Google y la IA): https://estebanmorenomedia.com/es/por-que-el-contenido-en-video-y-redes-ayuda-a-que-te-encuentren
+- Portafolio: https://estebanmorenomedia.com/es/portafolio
+- Chatbots de IA Conversacionales (Geebs IG DM Bot y FLAS): https://estebanmorenomedia.com/es/portafolio/ai-lead-automation
+- Banacol: https://estebanmorenomedia.com/es/portafolio/banacol
+- Bar Door Monkey Miami: https://estebanmorenomedia.com/es/portafolio/bar-door-monkey
+- Sitio inmobiliario de Caro Sells Miami: https://estebanmorenomedia.com/es/portafolio/caro-sells-miami
+- Diana & Jack: https://estebanmorenomedia.com/es/portafolio/diana-jack
+- Sitio de DuPont International Realty Florida: https://estebanmorenomedia.com/es/portafolio/dupont-realty-international
+- Video de introducción de Exatlón: https://estebanmorenomedia.com/es/portafolio/exatlon
+- Fort Lauderdale Auto Sale (Concierge IA FLAS): https://estebanmorenomedia.com/es/portafolio/flas-concierge
+- Frontline Auto Repair: concierge de servicio con IA: https://estebanmorenomedia.com/es/portafolio/front-line-auto
+- Sitio de coaching de Gains From Geebs: https://estebanmorenomedia.com/es/portafolio/gains-from-geebs
+- Gains From Geebs Shorts | Editados por Esteban Moreno Media: https://estebanmorenomedia.com/es/portafolio/gains-from-geebs-shorts
+- The Great Reviewer: Reel del iPhone 18 Pro Max: https://estebanmorenomedia.com/es/portafolio/great-reviewer-iphone-18
+- Sitio y biblioteca de productos de The Great Reviewer: https://estebanmorenomedia.com/es/portafolio/great-reviewer-website
+- Healthy Smile Miami: https://estebanmorenomedia.com/es/portafolio/healthy-smile
+- Homeowners: https://estebanmorenomedia.com/es/portafolio/homeowners
+- Campaña de redes sociales de Juanchis Burguer: https://estebanmorenomedia.com/es/portafolio/juanchis-burguer
+- La Huelga: https://estebanmorenomedia.com/es/portafolio/la-huelga
+- ML Colombia: https://estebanmorenomedia.com/es/portafolio/ml-colombia
+- My D'ler: https://estebanmorenomedia.com/es/portafolio/my-dler
+- Campaña de redes sociales de Portosole: https://estebanmorenomedia.com/es/portafolio/portosole
+- Documental Punto de Giro: https://estebanmorenomedia.com/es/portafolio/punto-de-giro
+- Plataforma TitanForge y bot de IA: https://estebanmorenomedia.com/es/portafolio/titanforge
+- Postproducción de videos musicales en Miami: https://estebanmorenomedia.com/es/postproduccion-de-videos-musicales-miami
+- Precios: https://estebanmorenomedia.com/es/precios
+- Arranque — Edición remota | Esteban Moreno Media: https://estebanmorenomedia.com/es/precios/arranque
+  El paquete Arranque es desde $100 por video. Ideal para emprendedores y negocios que generan su propio material.
+- Crecimiento — Plan social mensual | Esteban Moreno Media: https://estebanmorenomedia.com/es/precios/crecimiento
+  El paquete Crecimiento es desde $1,500 al mes. Ideal para marcas que ya publican pero necesitan orden, ritmo y una sola persona responsable del contenido.
+- Precios de fotografía inmobiliaria — Fort Lauderdale y Miami: https://estebanmorenomedia.com/es/precios/inmobiliaria
+  Fotografía de propiedades en el sur de Florida con precio publicado por tamaño de la casa, más dron, recorrido 3D de Zillow y video premium. Tarifas, no estimados.
+- Presencia Local — Producción en sitio | Esteban Moreno Media: https://estebanmorenomedia.com/es/precios/presencia-local
+  El paquete Presencia Local es desde $2,200 al mes. Pre-producción y captura en locación. Edición post-captura. Entregables según formato.
+- Todo Incluido — Ecosistema digital | Esteban Moreno Media: https://estebanmorenomedia.com/es/precios/todo-incluido
+  El paquete Todo Incluido es cotizado a medida. Sitio web de conversión. Chatbot y captura de clientes con IA. Perfil y presencia local (Google Business, Maps).
+- Presencia local, SEO y preparación para búsqueda con IA: https://estebanmorenomedia.com/es/presencia-local-seo
+- Producción creativa e inteligencia de contenido: https://estebanmorenomedia.com/es/produccion-creativa
+- Casos de estudio en video para empresas en Miami: https://estebanmorenomedia.com/es/produccion-de-casos-de-estudio-en-video-para-empresas-miami
+- Producción de video para podcasts con multicámara en Miami: https://estebanmorenomedia.com/es/produccion-de-podcast-con-multicamara-miami
+- Producción de video en Delray Beach: https://estebanmorenomedia.com/es/produccion-de-video-delray-beach
+- Producción de video en Fort Lauderdale: https://estebanmorenomedia.com/es/produccion-de-video-fort-lauderdale
+- Producción de video para asesores financieros en Miami: https://estebanmorenomedia.com/es/produccion-de-video-para-asesores-financieros-miami
+- Producción de video para cursos online y formación en Miami: https://estebanmorenomedia.com/es/produccion-de-video-para-cursos-online-miami
+- Producción de video para entrenadores personales en Miami: https://estebanmorenomedia.com/es/produccion-de-video-para-entrenadores-personales-miami
+- Producción de video para hoteles y hospitalidad en Miami: https://estebanmorenomedia.com/es/produccion-de-video-para-hoteles-miami
+- Producción de video reel para conferencistas en Miami: https://estebanmorenomedia.com/es/produccion-de-video-reel-para-conferencistas-miami
+- Producción masiva de video para redes en Miami: https://estebanmorenomedia.com/es/produccion-masiva-de-video-para-redes-miami
+- Kit de Guiones y Zonas Seguras de Video: https://estebanmorenomedia.com/es/recursos/kit-video-social
+  Plantillas gratuitas de guiones de video anuncios y especificaciones de zonas seguras 9:16 para Reels, TikTok y Shorts.
+- Reels comerciales con IA en Miami: https://estebanmorenomedia.com/es/reels-comerciales-con-ia-miami
+- Reels para negocios en Miami: https://estebanmorenomedia.com/es/reels-para-negocios-miami
+- Serie de video para LinkedIn ejecutivo en Miami: https://estebanmorenomedia.com/es/serie-de-video-para-linkedin-ejecutivo-miami
+- Servicio de edición de video para YouTube en Miami: https://estebanmorenomedia.com/es/servicio-de-edicion-de-video-para-youtube-miami
+- Servicio de subtitulado bilingüe de video: https://estebanmorenomedia.com/es/servicio-de-subtitulado-bilingue-de-video
+- Servicios: https://estebanmorenomedia.com/es/servicios
+- Servicios de video en español en Fort Lauderdale y Miami: https://estebanmorenomedia.com/es/servicios-de-video-en-espanol
+- Sitios web de conversión: https://estebanmorenomedia.com/es/sitios-web-de-conversion
+- Sobre Esteban: https://estebanmorenomedia.com/es/sobre-esteban
+- Socio de Video Mensual en el Sur de Florida: https://estebanmorenomedia.com/es/socio-de-video-mensual-sur-de-florida
+  ¿Buscas un socio de video continuo en el sur de Florida? Esteban Moreno Media graba, edita y entrega video mensual a empresas con acuerdo escrito.
+- Tamaño de miniatura de YouTube: 3840 x 2160 (Shorts 2160 x 3840): https://estebanmorenomedia.com/es/tamano-de-miniatura-de-youtube
+  YouTube recomienda 3840 x 2160 para miniaturas de video (16:9) y 2160 x 3840 para Shorts (9:16), JPG o PNG, hasta 50 MB. Fuente: Ayuda de YouTube, leída el 2026-12-07.
+- Temporizador y Calculadora de Ritmo de Guiones: https://estebanmorenomedia.com/es/temporizador-de-guiones-de-video
+  Calcula la duración de habla en video corto, presupuestos de palabras para 15s/30s/60s y verificaciones diarias de ensayo.
+- Video comercial para marinas e instalaciones náuticas en Fort Lauderdale: https://estebanmorenomedia.com/es/video-comercial-para-marinas-fort-lauderdale
+- Producción de video creativo en Wynwood: https://estebanmorenomedia.com/es/video-creativo-wynwood-miami
+- Video de admisiones para colegios privados en Miami: https://estebanmorenomedia.com/es/video-de-admisiones-para-colegios-privados-miami
+- Video de biografía ejecutiva y perfiles corporativos en Miami: https://estebanmorenomedia.com/es/video-de-biografia-ejecutiva-miami
+- Video de demostración de producto y desempaque en Miami: https://estebanmorenomedia.com/es/video-de-demostracion-de-producto-miami
+- Video de marca de lujo en Jupiter y Palm Beach Gardens: https://estebanmorenomedia.com/es/video-de-marca-de-lujo-jupiter
+- Video explicativo de software SaaS para empresas en Miami: https://estebanmorenomedia.com/es/video-explicativo-de-software-saas-miami
+- Video para academias de baile y música en Miami: https://estebanmorenomedia.com/es/video-para-academias-de-baile-y-musica-miami
+- Video para alquileres vacacionales en Fort Lauderdale: https://estebanmorenomedia.com/es/video-para-alquileres-vacacionales-fort-lauderdale
+- Video para arquitectura y diseño de interiores en Miami: https://estebanmorenomedia.com/es/video-para-arquitectura-y-diseno-miami
+- Video para asambleas y reuniones corporativas en South Florida: https://estebanmorenomedia.com/es/video-para-asambleas-corporativas-south-florida
+- Video para astilleros y reparación de yates en Fort Lauderdale: https://estebanmorenomedia.com/es/video-para-astilleros-y-reparacion-de-yates-fort-lauderdale
+- Video para aviación privada y jets en Miami: https://estebanmorenomedia.com/es/video-para-aviacion-privada-y-jets-miami
+- Producción de video para Bar y Bat Mitzvah en Boca Raton: https://estebanmorenomedia.com/es/video-para-bar-y-bat-mitzvah-boca-raton
+- Video para bienes raíces comerciales en Miami: https://estebanmorenomedia.com/es/video-para-bienes-raices-comerciales-miami
+- Video para clínicas de medicina regenerativa en Miami: https://estebanmorenomedia.com/es/video-para-clinicas-de-medicina-regenerativa-miami
+- Video para clubes de golf y country clubs en Palm Beach: https://estebanmorenomedia.com/es/video-para-clubes-de-golf-y-country-clubs-palm-beach
+- Video para diseñadores de interiores y ebanistería en Miami: https://estebanmorenomedia.com/es/video-para-disenadores-de-interiores-y-ebanisteria-miami
+- Video para expositores del boat show en Fort Lauderdale: https://estebanmorenomedia.com/es/video-para-expositores-del-boat-show-fort-lauderdale
+- Video para Marcas Colombianas que Entran a EE. UU.: https://estebanmorenomedia.com/es/video-para-marcas-colombianas-que-entran-a-estados-unidos
+  Esteban Moreno Media, en Fort Lauderdale, graba y edita video en español e inglés para marcas latinoamericanas en Miami y Broward, desde $650.
+- Video para marcas de cosméticos y cuidado de la piel en Miami: https://estebanmorenomedia.com/es/video-para-marcas-de-cosmeticos-miami
+- Video para marcas de moda y trajes de baño en Miami: https://estebanmorenomedia.com/es/video-para-marcas-de-moda-miami
+- Video para spas médicos y cirujanos plásticos en Miami: https://estebanmorenomedia.com/es/video-para-med-spas-y-cirujanos-plasticos-miami
+- Video para pequeños negocios en Pembroke Pines: https://estebanmorenomedia.com/es/video-para-pequenos-negocios-pembroke-pines
+- Video de pitch para startups y rondas de inversión en Miami: https://estebanmorenomedia.com/es/video-para-pitches-de-startups-miami
+- Video para productos de Amazon y marcas de e-commerce en Miami: https://estebanmorenomedia.com/es/video-para-productos-de-amazon-miami
+- Video para quinceañeras en Miami: https://estebanmorenomedia.com/es/video-para-quinceaneras-miami
+- Video de Quinceañera en Hialeah | Esteban Moreno Media: https://estebanmorenomedia.com/es/video-para-quinceaneras-y-negocios-hialeah
+  Video de quinceañera en Hialeah desde $850 (hasta 4 horas y 2 Reels) y video para negocios desde $100 por video, en español. Sin cargo de traslado.
+- Video para relojes de lujo y joyería en Miami: https://estebanmorenomedia.com/es/video-para-relojes-de-lujo-miami
+- Video para restaurantes frente al agua en Fort Lauderdale: https://estebanmorenomedia.com/es/video-para-restaurantes-frente-al-agua-fort-lauderdale
+- Video para restaurantes en Miami: https://estebanmorenomedia.com/es/video-para-restaurantes-miami
+- Video para venta de barcos y corretaje náutico en Fort Lauderdale: https://estebanmorenomedia.com/es/video-para-venta-de-barcos-fort-lauderdale
+- Video para yates y hospitalidad en Fort Lauderdale: https://estebanmorenomedia.com/es/video-para-yates-y-hospitalidad-fort-lauderdale
+- Video real y con IA para negocios pequeños: precios simples: https://estebanmorenomedia.com/es/video-real-y-con-ia-precios
+- Video resumen de conferencias en el sur de Florida: https://estebanmorenomedia.com/es/video-resumen-de-conferencias
+- Videografía con Dron Fort Lauderdale | Piloto Part 107: https://estebanmorenomedia.com/es/videografia-con-dron-fort-lauderdale
+  Videografía con dron Fort Lauderdale y sur de Florida: tomas aéreas de un piloto aliado con licencia FAA Part 107; Esteban Moreno Media dirige y edita.
+- Videógrafo de bodas en Fort Lauderdale y Miami: https://estebanmorenomedia.com/es/videografo-de-bodas-fort-lauderdale
+- Videógrafo de bodas en Miami: https://estebanmorenomedia.com/es/videografo-de-bodas-miami
+- Videógrafo de pesca deportiva y torneos náuticos en South Florida: https://estebanmorenomedia.com/es/videografo-de-pesca-deportiva-miami
+- Videógrafo de polo y equitación en Wellington: https://estebanmorenomedia.com/es/videografo-de-polo-y-equitacion-wellington
+- Productora audiovisual en Doral: video corporativo en español: https://estebanmorenomedia.com/es/videografo-en-doral
+- Videógrafo en Fort Lauderdale: https://estebanmorenomedia.com/es/videografo-en-fort-lauderdale
+- Videógrafo en Miami: https://estebanmorenomedia.com/es/videografo-en-miami
+- Videógrafo para activación de marca y pop-ups en Miami: https://estebanmorenomedia.com/es/videografo-para-activacion-de-marca-miami
+- Videógrafo para bodas de destino de fin de semana en Palm Beach: https://estebanmorenomedia.com/es/videografo-para-bodas-de-destino-palm-beach
+- Videógrafo para conferencias en Fort Lauderdale: https://estebanmorenomedia.com/es/videografo-para-conferencias-fort-lauderdale
+- Videógrafo para día de contenido en Miami: https://estebanmorenomedia.com/es/videografo-para-dia-de-contenido-miami
+- Videógrafo para entrevistas a asistentes de eventos en Miami: https://estebanmorenomedia.com/es/videografo-para-entrevistas-a-asistentes-de-eventos-miami
+- Videógrafo para entrevistas ejecutivas en Miami: https://estebanmorenomedia.com/es/videografo-para-entrevistas-ejecutivas-miami
+- Videógrafo para eventos corporativos en Fort Lauderdale: https://estebanmorenomedia.com/es/videografo-para-eventos-corporativos-fort-lauderdale
+- Videógrafo para eventos en yates en Miami: https://estebanmorenomedia.com/es/videografo-para-eventos-en-yates-miami
+- Videógrafo para ferias comerciales en Fort Lauderdale: https://estebanmorenomedia.com/es/videografo-para-ferias-comerciales-fort-lauderdale
+- Videógrafo para Fiestas Privadas en South Florida: https://estebanmorenomedia.com/es/videografo-para-fiestas-privadas-sur-de-florida
+  Video para cumpleaños, bautizos, graduaciones, quinceañeras, baby showers, fiestas navideñas y despedidas en South Florida; grabación y edición por cotización.
+- Videógrafo para masterminds y retiros en Miami: https://estebanmorenomedia.com/es/videografo-para-masterminds-miami
+- Videógrafo para propuestas de matrimonio en Miami: https://estebanmorenomedia.com/es/videografo-para-propuestas-de-matrimonio-miami
+- Videógrafo para retiros ejecutivos y offsites en Florida Keys: https://estebanmorenomedia.com/es/videografo-para-retiros-ejecutivos-florida-keys
+- Videógrafo para vlogs en Miami: https://estebanmorenomedia.com/es/videografo-para-vlogs-miami
+- South Florida Event Content Calendar | Esteban Moreno Media: https://estebanmorenomedia.com/events
+  Content for small businesses at South Florida events, by season: calendars, your footage edited from $100 per video, recaps. Not affiliated with any event.
+- Art Basel Miami Beach Content for Galleries & Pop-Ups: https://estebanmorenomedia.com/events/art-basel-miami-beach-video
+  Art Basel Miami Beach content for galleries, pop-ups, restaurants and venues: an Art Week calendar, your footage edited from $100 per video, and recaps.
+- Boca Raton Event Videographer & Business Festival Content: https://estebanmorenomedia.com/events/boca-raton-events-video
+  Video production and editing for Boca Raton business conferences, expos, and festivals: calendars, raw capture from $650, edits from $100 per video.
+- eMerge Americas Content for Tech Exhibitors & Startups: https://estebanmorenomedia.com/events/emerge-americas-video
+  eMerge Americas content for startups, tech companies and sponsors: a pre-conference calendar, booth and stage footage edited from $100 per video, recaps.
+- FITCE Fort Lauderdale Video Content for International Exhibitors: https://estebanmorenomedia.com/events/fitce-fort-lauderdale-video
+  FITCE content for global trade delegations, exhibitors and sponsors: pre-expo calendars, booth footage edited from $100 per video, and recaps.
+- Fort Lauderdale Boat Show Video & Content for Exhibitors: https://estebanmorenomedia.com/events/fort-lauderdale-boat-show-video
+  Fort Lauderdale Boat Show content for yacht brokers, charters and marine brands: a pre-show calendar, your dock footage edited from $100 per video, recaps.
+- Miami Boat Show Video & Content for Marine Exhibitors: https://estebanmorenomedia.com/events/miami-boat-show-video
+  Miami International Boat Show content for dealers, brokers and charters: a pre-show calendar, your footage edited from $100 per video, and post-show recaps.
+- Miami Music Week Content for Venues, Promoters & Brands: https://estebanmorenomedia.com/events/miami-music-week-video
+  Miami Music Week and Ultra content for venues, promoters, DJs and brands: a pre-week calendar, your footage edited from $100 per video, and recaps.
+- Miami Spice Content for Participating Restaurants: https://estebanmorenomedia.com/events/miami-spice-restaurant-video
+  Miami Spice content for restaurants: a menu launch calendar, your kitchen and dining-room footage edited from $100 per video, and weekly posts.
+- Pompano Beach Event Videographer & Festival Video Coverage: https://estebanmorenomedia.com/events/pompano-beach-events-video
+  Videography and editing for Pompano Beach annual festivals, nautical expos, and civic celebrations: raw capture from $650, edits from $100 per video.
+- South Beach Wine & Food Festival Content for Restaurants: https://estebanmorenomedia.com/events/south-beach-wine-food-festival-video
+  South Beach Wine & Food Festival content for restaurants, chefs and drink brands: a pre-festival calendar, your footage edited from $100 per video, recaps.
+- Video Editing & Content Support in Fort Lauderdale: https://estebanmorenomedia.com/fort-lauderdale
+  Remote video editing, social media reels, AI-assisted content, and selective on-location capture for Fort Lauderdale and Broward County businesses.
+- Guides index: https://estebanmorenomedia.com/guides
+- AI product photography vs traditional studio photography: https://estebanmorenomedia.com/guides/ai-product-photography-vs-traditional-studio
+- Should I use AI to make my own videos or hire someone? An honest answer for small businesses: https://estebanmorenomedia.com/guides/ai-video-editing-vs-human-editor
+- How to build a B2B video marketing conversion funnel: https://estebanmorenomedia.com/guides/b2b-video-marketing-funnel-strategy
+- How do barbers make Reels that bring bookings, not just likes?: https://estebanmorenomedia.com/guides/barber-reels-that-get-bookings
+- Best Instagram Reel caption styles for readable subtitles: https://estebanmorenomedia.com/guides/best-caption-styles-for-instagram-reels
+- Why bilingual English & Spanish video content wins in South Florida: https://estebanmorenomedia.com/guides/bilingual-video-marketing-strategy-south-florida
+- Remote Video Editing for Central Florida Footage: https://estebanmorenomedia.com/guides/central-florida-footage-editing
+  A practical way for Central Florida teams to turn footage they already recorded into interview cuts, captions, and publish-ready social video.
+- How do Spanish-speaking streamers run a clip channel or a team of clippers?: https://estebanmorenomedia.com/guides/clip-channel-for-spanish-speaking-streamers
+- Color grading vs color correction: What is the difference?: https://estebanmorenomedia.com/guides/color-grading-vs-color-correction-guide
+- Miami corporate video production cost: what to budget and compare: https://estebanmorenomedia.com/guides/corporate-video-production-cost-miami
+- Customer testimonial video question framework & script template: https://estebanmorenomedia.com/guides/customer-testimonial-video-script-template
+- Do I need video, social media help, or a website for my small business?: https://estebanmorenomedia.com/guides/do-i-need-video-social-media-or-a-website-for-my-small-business
+- Drone & aerial video editing best practices and guidelines: https://estebanmorenomedia.com/guides/drone-video-editing-guidelines-florida
+- Fastest way to send large video files to an editor: https://estebanmorenomedia.com/guides/fastest-way-to-send-large-video-files-to-editor
+- Freelance video editor vs post-production agency: Which fits?: https://estebanmorenomedia.com/guides/freelance-video-editor-vs-post-agency
+- How long does it take to edit a 10-minute video?: https://estebanmorenomedia.com/guides/how-long-does-it-take-to-edit-a-10-minute-video
+- How many Reels should a restaurant post per week?: https://estebanmorenomedia.com/guides/how-many-reels-should-a-restaurant-post-per-week
+- How much does a short-form video editor cost, per video, weekly or monthly?: https://estebanmorenomedia.com/guides/how-much-does-a-short-form-video-editor-cost
+- How Much Does a Videographer Cost in Miami and South Florida?: https://estebanmorenomedia.com/guides/how-much-does-a-videographer-cost-in-miami
+  A videographer in Miami and South Florida costs $650 for a half day of up to 4 hours and $1,100 for a full day of up to 8 hours with Esteban Moreno Media; editing is…
+- How much does an AI product video cost?: https://estebanmorenomedia.com/guides/how-much-does-an-ai-product-video-cost
+- How much does product photography cost? Rates & pricing guide: https://estebanmorenomedia.com/guides/how-much-does-product-photography-cost
+- How much does real estate photo and video cost in Miami?: https://estebanmorenomedia.com/guides/how-much-does-real-estate-video-cost-miami
+- How much does a restaurant video cost in Miami?: https://estebanmorenomedia.com/guides/how-much-does-restaurant-video-cost-miami
+- How to add captions or subtitles to a video for Instagram: https://estebanmorenomedia.com/guides/how-to-add-captions-to-a-video-for-instagram
+- How to choose a professional video editor in Miami: https://estebanmorenomedia.com/guides/how-to-choose-a-video-editor-in-miami
+- How to design high-CTR clickable video thumbnails: https://estebanmorenomedia.com/guides/how-to-design-clickable-video-thumbnails
+- How do you edit a Spanish-language video podcast, from multicam episode to clips?: https://estebanmorenomedia.com/guides/how-to-edit-a-spanish-language-video-podcast
+- How do you edit comedy sketches so the joke lands, in Spanish, English or Spanglish?: https://estebanmorenomedia.com/guides/how-to-edit-comedy-sketch-videos
+- How do mom and family creators edit faster and keep their kids safe on camera?: https://estebanmorenomedia.com/guides/how-to-edit-mom-and-family-creator-videos
+- How do you turn hours of travel footage into videos people watch, without editing for weeks?: https://estebanmorenomedia.com/guides/how-to-edit-travel-footage-into-videos
+- How do tattoo artists film fresh work without glare and turn a long session into a short video?: https://estebanmorenomedia.com/guides/how-to-film-tattoos-without-glare
+- How to improve audience retention rates in video editing: https://estebanmorenomedia.com/guides/how-to-improve-video-retention-rate
+- How do you make a recruiting highlight video college coaches will watch?: https://estebanmorenomedia.com/guides/how-to-make-a-recruiting-highlight-video
+- How to make a video for a scholarship application: https://estebanmorenomedia.com/guides/how-to-make-a-video-for-a-scholarship-application
+- How do you turn Twitch and Kick streams into Shorts and TikToks?: https://estebanmorenomedia.com/guides/how-to-make-clips-from-twitch-and-kick-streams
+- How to mix speech, music, and sound effects for social video: https://estebanmorenomedia.com/guides/how-to-mix-audio-for-social-video
+- How to prepare and organize audio files for video editing: https://estebanmorenomedia.com/guides/how-to-prepare-audio-for-video-editing
+- How to pull short clips from a long video: https://estebanmorenomedia.com/guides/how-to-pull-clips-from-a-long-video
+- How to record a conference presentation: https://estebanmorenomedia.com/guides/how-to-record-a-conference-presentation
+- How to repurpose long-form video podcasts into social Reels: https://estebanmorenomedia.com/guides/how-to-repurpose-long-form-video-into-reels
+- How to script high-converting social video ads: https://estebanmorenomedia.com/guides/how-to-script-social-video-ads
+- How to select supporting B-roll footage for corporate videos: https://estebanmorenomedia.com/guides/how-to-select-broll-for-corporate-video
+- How do you start a restaurant recommendation account in Miami?: https://estebanmorenomedia.com/guides/how-to-start-a-restaurant-recommendation-account-miami
+- How do you start as an influencer on Instagram?: https://estebanmorenomedia.com/guides/how-to-start-as-an-influencer
+- How to use AI for product photography and e-commerce images: https://estebanmorenomedia.com/guides/how-to-use-ai-for-product-photography
+- How to use Instagram Reels for business: https://estebanmorenomedia.com/guides/how-to-use-instagram-reels-for-business
+- Ideal video length best practices across social platforms: https://estebanmorenomedia.com/guides/ideal-video-length-for-social-platforms
+- Instagram Reels ideas for real estate agents: https://estebanmorenomedia.com/guides/instagram-reels-ideas-for-real-estate
+- Why Are My Reels Not Getting Views? | Esteban Moreno Media: https://estebanmorenomedia.com/guides/instagram-reels-reach-what-instagram-says
+  Why are my Reels not getting views? What Instagram's own pages say about how Reels are chosen, reposted or watermarked content, and what to change in the edit.
+- Lighting and microphone setup for home video interviews: https://estebanmorenomedia.com/guides/lighting-setup-for-video-interviews-at-home
+- Local editor vs Fiverr vs an agency in Miami: which fits?: https://estebanmorenomedia.com/guides/local-editor-vs-fiverr-vs-agency-miami
+- What Miami Restaurants Post on Instagram (2026 Study): https://estebanmorenomedia.com/guides/miami-restaurant-instagram-study
+  We read the posts of 45 Miami restaurant Instagram accounts: 54.5% are Reels, the median Reel runs 15.6 seconds, and 44.4% post under one Reel a week.
+- Why can't my business account use music on Reels, and what can I use?: https://estebanmorenomedia.com/guides/music-for-instagram-reels-business-account
+- My YouTube videos get no views: is it the editing?: https://estebanmorenomedia.com/guides/my-youtube-videos-get-no-views-is-it-the-editing
+- Platform Changes: Confirmed vs Reported: https://estebanmorenomedia.com/guides/platform-changes-confirmed-vs-reported
+  A dated log of platform changes that affect reach. Each one is labelled confirmed, reported or unverified, with the official page we read and what to change in the edit.
+- How to prepare footage for a video editor: https://estebanmorenomedia.com/guides/prepare-footage-for-video-editing
+- What questions should you ask a videographer or video editor before you pay?: https://estebanmorenomedia.com/guides/questions-to-ask-a-videographer-before-hiring
+- RAW video file formats, LOG profiles, and codecs explained: https://estebanmorenomedia.com/guides/raw-video-file-formats-explained
+- How to record video content with an iPhone for professional editing: https://estebanmorenomedia.com/guides/record-video-with-iphone-for-professional-editing
+- What do Reels and short-form video edits cost in South Florida?: https://estebanmorenomedia.com/guides/reels-video-editing-prices-south-florida
+- Instagram Reels vs TikTok vs YouTube Shorts for local business: https://estebanmorenomedia.com/guides/reels-vs-tiktok-vs-shorts-for-local-business
+- A practical handoff for remote video editing: https://estebanmorenomedia.com/guides/remote-video-editing-handoff
+- Remote video editing vs local production studio: https://estebanmorenomedia.com/guides/remote-vs-local-video-editing
+- Should Latino creators in Miami post in Spanish, English or both?: https://estebanmorenomedia.com/guides/spanish-english-or-both-for-latino-creators
+- TikTok Reach: What TikTok Says | Esteban Moreno Media: https://estebanmorenomedia.com/guides/tiktok-reach-what-tiktok-says
+  What TikTok's own pages say about how the For You feed works, the 2026 US retrain claim we could not confirm, and what in your edit can keep a video out.
+- Vertical and horizontal video exports: a safe-zone guide: https://estebanmorenomedia.com/guides/vertical-horizontal-video-exports-and-safe-zones
+- Vertical video editing best practices for Reels, Shorts & TikTok: https://estebanmorenomedia.com/guides/vertical-video-editing-best-practices
+- Video aspect ratios and safe zones cheat sheet for social media: https://estebanmorenomedia.com/guides/video-aspect-ratios-cheat-sheet
+- Video content ideas that bring customers to your restaurant: https://estebanmorenomedia.com/guides/video-content-ideas-for-restaurants
+- White-label video editing workflow for marketing agencies in Miami: https://estebanmorenomedia.com/guides/video-editing-workflow-for-agencies-miami
+- Video editor vs videographer: which role do you need?: https://estebanmorenomedia.com/guides/video-editor-vs-videographer
+- Video editors in Fort Lauderdale compared: 12 options, prices and specialties (updated November 2026): https://estebanmorenomedia.com/guides/video-editors-fort-lauderdale-compared
+- How much does video editing cost in Fort Lauderdale for small business reels?: https://estebanmorenomedia.com/guides/video-production-cost-fort-lauderdale
+- Video production RFP template for comparing Miami proposals: https://estebanmorenomedia.com/guides/video-production-rfp-template-miami
+- What camera should a beginner YouTuber use?: https://estebanmorenomedia.com/guides/what-camera-for-a-beginner-youtuber
+- What should I send a videographer before asking for a quote?: https://estebanmorenomedia.com/guides/what-to-send-a-videographer-before-asking-for-a-quote
+- Why are my Reels blurry on Instagram, and how do I fix it?: https://estebanmorenomedia.com/guides/why-are-my-reels-blurry-on-instagram
+- Why does my video look bad on YouTube?: https://estebanmorenomedia.com/guides/why-does-my-video-look-bad-on-youtube
+- Why do skin tones and makeup look wrong on camera, and how do you fix it?: https://estebanmorenomedia.com/guides/why-does-skin-look-different-on-camera
+- How to write a video brief an editor can use: https://estebanmorenomedia.com/guides/write-a-useful-video-brief
+- Why Are My Shorts Not Getting Views? | Esteban Moreno Media: https://estebanmorenomedia.com/guides/youtube-shorts-reach-what-youtube-says
+  What YouTube's own pages say about how Shorts views are counted since 2026, where viewers find Shorts, and which content policies can limit earnings. Sources linked.
+- How Many Words Is a 10-Minute Video? Calculator: https://estebanmorenomedia.com/how-many-words-is-a-10-minute-video
+  A 10-minute video is about 1,500 words at 150 words per minute (1,300 slow, 1,700 fast). Set your own pace and length in the free calculator.
+- Free Safe Zone Overlay PNG: Reels, TikTok, Shorts: https://estebanmorenomedia.com/instagram-tiktok-youtube-shorts-safe-zone-template
+  Download free 1080 x 1920 safe-zone overlay PNGs for Instagram Reels, TikTok and YouTube Shorts, with the margin explained and how to use it in your editor.
+- The Lens | How a Video Gets Made | Esteban Moreno Media: https://estebanmorenomedia.com/lens
+  A scroll-driven look at how Esteban Moreno Media builds a video: the lens opens one stop at a time, and each stop is a decision made before anyone presses record.
+- Portfolio: https://estebanmorenomedia.com/portfolio
+- Conversational AI Lead Chatbots (Geebs IG DM Bot & FLAS): https://estebanmorenomedia.com/portfolio/ai-lead-automation
+- Banacol: https://estebanmorenomedia.com/portfolio/banacol
+- Bar Door Monkey Miami: https://estebanmorenomedia.com/portfolio/bar-door-monkey
+- Caro Sells Miami Real Estate Website: https://estebanmorenomedia.com/portfolio/caro-sells-miami
+- Diana & Jack: https://estebanmorenomedia.com/portfolio/diana-jack
+- DuPont International Realty Florida Website: https://estebanmorenomedia.com/portfolio/dupont-realty-international
+- Exatlón Intro Video: https://estebanmorenomedia.com/portfolio/exatlon
+- Fort Lauderdale Auto Sale (FLAS AI Concierge): https://estebanmorenomedia.com/portfolio/flas-concierge
+- Frontline Auto Repair & AI Service Concierge: https://estebanmorenomedia.com/portfolio/front-line-auto
+- Gains From Geebs Coaching Website: https://estebanmorenomedia.com/portfolio/gains-from-geebs
+- Gains From Geebs Short Videos | Edited by Esteban Moreno Media: https://estebanmorenomedia.com/portfolio/gains-from-geebs-shorts
+- The Great Reviewer: iPhone 18 Pro Max Content Reel: https://estebanmorenomedia.com/portfolio/great-reviewer-iphone-18
+- The Great Reviewer Website & Product Library: https://estebanmorenomedia.com/portfolio/great-reviewer-website
+- Healthy Smile Miami: https://estebanmorenomedia.com/portfolio/healthy-smile
+- Homeowners: https://estebanmorenomedia.com/portfolio/homeowners
+- Juanchis Burguer Social Media Campaign: https://estebanmorenomedia.com/portfolio/juanchis-burguer
+- La Huelga: https://estebanmorenomedia.com/portfolio/la-huelga
+- ML Colombia: https://estebanmorenomedia.com/portfolio/ml-colombia
+- My D'ler: https://estebanmorenomedia.com/portfolio/my-dler
+- Portosole Social Media Campaign: https://estebanmorenomedia.com/portfolio/portosole
+- Punto de Giro Documentary: https://estebanmorenomedia.com/portfolio/punto-de-giro
+- TitanForge Platform & AI Bot: https://estebanmorenomedia.com/portfolio/titanforge
+- Pricing: https://estebanmorenomedia.com/pricing
+- All-In — Digital ecosystem | Esteban Moreno Media: https://estebanmorenomedia.com/pricing/all-in
+  The All-In package is quoted per project. For businesses starting their digital presence from zero, or combining several vendors into one.
+- Growth — Monthly social plan | Esteban Moreno Media: https://estebanmorenomedia.com/pricing/growth
+  The Growth package is from $1,500 per month. For brands that already post but need order, rhythm and one person responsible for content.
+- Local Presence — On-site production | Esteban Moreno Media: https://estebanmorenomedia.com/pricing/local-presence
+  The Local Presence package is from $2,200 per month. Pre-production and on-location capture. Post-capture editing. Deliverables in the formats you need.
+- Real Estate Photography Pricing — Fort Lauderdale & Miami: https://estebanmorenomedia.com/pricing/real-estate
+  What listing photography costs in South Florida, priced by home size, plus drone, Zillow 3D tour and premium listing video. Published rates, not an estimate.
+- Starter — Remote editing | Esteban Moreno Media: https://estebanmorenomedia.com/pricing/starter
+  The Starter package is from $100 per video. For founders and businesses that already shoot their own footage.
+- Real Estate Video Production & Photography in Miami: https://estebanmorenomedia.com/real-estate
+  Real estate video editing, listing Reels, drone post-production, AI photo enhancement, and monthly content plans in Fort Lauderdale, Miami, and Broward.
+- Reels Editing Cost Calculator: From $100 a Video: https://estebanmorenomedia.com/reels-editing-cost-calculator
+  What editing your Reels costs every 4 weeks: per video at $100 or the weekly plan at $85 for 1 video, $160 for 2 and $240 for 3. Free calculator with the method shown.
+- AI product photo truth checklist: https://estebanmorenomedia.com/resources/ai-product-photo-truth-checklist
+- Remote editing handoff checklist: https://estebanmorenomedia.com/resources/remote-editing-handoff-checklist
+- Social Video Ad Script & Safe-Zone Kit: https://estebanmorenomedia.com/resources/social-video-kit
+  Free direct-response video ad script frameworks and 9:16 vertical safe zone overlay specifications for Instagram Reels, TikTok & Shorts.
+- Video project brief template: https://estebanmorenomedia.com/resources/video-project-brief-template
+- Services hub: https://estebanmorenomedia.com/services
+- AI Chatbot for Fort Lauderdale Small Businesses: https://estebanmorenomedia.com/services/ai-chatbot-for-small-business
+  AI chatbots for Fort Lauderdale small businesses on your website and Instagram DMs: answer questions, qualify leads, hand them to you.
+- AI Chatbots & Lead Automation Fort Lauderdale: https://estebanmorenomedia.com/services/ai-chatbots-lead-automation-fort-lauderdale
+  AI chatbots and lead automation for Fort Lauderdale small businesses: website concierges and Instagram DM bots in English and Spanish. Setup from $2,500.
+- AI Coaching: Get Started With Your Own AI Assistant: https://estebanmorenomedia.com/services/ai-coaching
+  Live one-on-one help to start with AI: set up your own assistant in Claude or ChatGPT and learn to use it. From $150 for the first session, then $250 an hour.
+- AI Video Ads & Commercial Reels Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/ai-commercial-video-reels-miami
+  AI video ads for Miami small businesses from $750 per 15–30 second video, no footage needed, plus AI-assisted Reels from your own footage. Clear AI disclosure.
+- AI Food Photography Restaurants Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/ai-food-photography-restaurants
+  AI-assisted food photography and lifestyle menu image creation for restaurants and culinary brands in Miami.
+- AI lead capture & lifecycle automation: https://estebanmorenomedia.com/services/ai-lead-capture-automation
+- AI product photography: https://estebanmorenomedia.com/services/ai-product-photography-miami
+- AI real estate photo enhancement: https://estebanmorenomedia.com/services/ai-real-estate-photo-enhancement
+- AI Video Content for Small Business | Esteban Moreno Media: https://estebanmorenomedia.com/services/ai-video-content-small-business-miami
+  AI-made video content for Miami and Fort Lauderdale small businesses: a 15–30 second AI commercial from $750, no footage needed. AI use is always disclosed.
+- Airbnb Luxe Vacation Rental Video Miami Beach: https://estebanmorenomedia.com/services/airbnb-luxe-vacation-rental-video-miami-beach
+  Luxury vacation rental and Airbnb Luxe video production in Miami Beach: sunset lighting, waterfront pool amenities, and guest experience reels.
+- Amazon Product Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/amazon-product-video-production-miami
+  Amazon product video production in Miami: filming at your location, unboxing demonstrations, 16:9 main listing videos, and vertical Amazon Inspire clips.
+- Art Basel & Miami Art Week Video | Esteban Moreno Media: https://estebanmorenomedia.com/services/art-basel-miami-art-week-video
+  Who films brand content during Art Basel Miami Beach? Esteban Moreno Media: filming from $650 for a half day, editing your footage from $100 per video.
+- Automotive Video Marketing Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/automotive-video-marketing-miami
+  Cinematic video editing and promo content for auto detailing shops, ceramic coating, and exotic car dealerships in Miami.
+- B2B Client Case Study Video Production Miami: https://estebanmorenomedia.com/services/b2b-client-case-study-video-production-miami
+  B2B client case study video production in Miami: executive customer interviews, enterprise ROI proof, workflow B-roll, and testimonial films.
+- B2B SaaS Explainer Video Production Miami: https://estebanmorenomedia.com/services/b2b-saas-explainer-video-miami
+  B2B SaaS explainer video production in Miami: UI motion graphics, product screencasts, feature walkthroughs, and investor pitch videos.
+- Bar Bat Mitzvah Videographer Boca Raton: https://estebanmorenomedia.com/services/bar-bat-mitzvah-videographer-boca-raton
+  Cinematic Bar and Bat Mitzvah video production in Boca Raton and Aventura: synagogue service archives, family legacy portraits, and high-energy evening party recaps.
+- Bilingual video subtitling service (English and Spanish): https://estebanmorenomedia.com/services/bilingual-video-subtitling-service
+- Bilingual Web Design & Video South Florida: https://estebanmorenomedia.com/services/bilingual-web-design-video-south-florida
+  Bilingual website design and commercial video in South Florida. Native English and Spanish pages, with Reels that point to the offer. Landing pages from $1,500.
+- Boat Listing Video Fort Lauderdale | Esteban Moreno Media: https://estebanmorenomedia.com/services/boat-listing-video-fort-lauderdale
+  Boat listing video production and yacht brokerage walkthroughs in Fort Lauderdale with dockside staging, helm console reviews, and cabin layout tours.
+- Boat Show Exhibitor Video Fort Lauderdale: https://estebanmorenomedia.com/services/boat-show-exhibitor-video-fort-lauderdale
+  Boat show exhibitor video in Fort Lauderdale: marine booth displays, yacht walkthroughs, equipment demos, and rapid recap films for FLIBS exhibitors.
+- Brand Activation Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/brand-activation-videographer-miami
+  Brand activation and experiential pop-up videography in Miami: immersive retail showcases, launch events, influencer interactions, and rapid-turnaround social reels.
+- Brand Video Production Miami | From $650: https://estebanmorenomedia.com/services/brand-video-production-miami
+  Brand story videos, founder interviews, and company films in Miami. Filming on location from $650 half day, editing from $100. Bilingual EN/ES.
+- Brewery Craft Distillery Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/brewery-craft-distillery-video-miami
+  Craft brewery and distillery video production in Miami: stainless brewhouse cinematography, canning line slow motion, taproom reels, and grain-to-glass storytelling.
+- Car Dealership Video Marketing South Florida: https://estebanmorenomedia.com/services/car-dealership-video-marketing-south-florida
+  Car dealership video marketing in South Florida: monthly inventory walkarounds, service department credibility, customer deliveries, and brand films.
+- Catering Company Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/catering-company-video-miami
+  Catering company video production in Miami: chef carving stations, live plating, banquet prep, and corporate catering proposal highlight reels.
+- Chiropractic Video Marketing Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/chiropractic-video-marketing-miami
+  Chiropractic video marketing in Miami: spinal adjustment acoustics, mobility assessments, posture rehabilitation explainers, and new patient onboarding reels.
+- Christian YouTube Video Editor | Esteban Moreno Media: https://estebanmorenomedia.com/services/christian-youtube-video-editor
+  Remote video editing for Christian and devotional YouTube creators: cut home teachings, overlay scripture citations, balance audio, and cut vertical Shorts.
+- Church sermon clips: https://estebanmorenomedia.com/services/church-sermon-clip-editing-miami
+- Church Video Editing: Sermon Clips and Recaps: https://estebanmorenomedia.com/services/church-video-editing
+  Church video editing: sermon clips from $100 each, captions in English or Spanish, livestream recaps. Filming a service from $650. Remote editing.
+- Commercial Real Estate Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/commercial-real-estate-video-miami
+  Commercial real estate video production in Miami and Doral with architectural walkthroughs, Class A office tours, and logistics warehouse video for leasing brokers.
+- Conference Recap Video in South Florida: https://estebanmorenomedia.com/services/conference-recap-video
+  Conference recap video in Broward and Miami-Dade: filming from $650 a half day, $1,100 a full day, or an event day package at $1,800 with a recap and 5 clips.
+- Conference Videographer Fort Lauderdale: https://estebanmorenomedia.com/services/conference-videographer-fort-lauderdale
+  Conference videography and convention filming in Fort Lauderdale and Broward venues, including keynote speeches, panel discussions, and highlight recaps.
+- Construction Progress Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/construction-progress-video-miami
+  Construction progress video and custom home builder videography in Miami and Coral Gables with milestone tracking, architectural framing, and inspection walkthroughs.
+- Video Editor for Influencers in Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/content-creator-video-editing-miami
+  Video editor for influencers and creators in Miami and Fort Lauderdale: Reels, TikToks and Shorts from your clips, or filmed with you. Spanish and English.
+- Content Day Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/content-day-videographer-miami
+  Content day batch videography in Miami for founders, brands, and coaches. Record a full month of short-form reels and shorts in a single organized shoot.
+- Content Repurposing Service Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/content-repurposing-service-miami
+  Transform long-form videos, webinars, and podcasts into engaging short clips, Reels, and Shorts for social media.
+- HVAC & Contractor Video Production Florida | Esteban Moreno Media: https://estebanmorenomedia.com/services/contractor-video-marketing-florida
+  HVAC and contractor video production in Florida: jobsite video for roofing, HVAC, and solar companies with crew features and storm-season reviews.
+- Conversion websites: https://estebanmorenomedia.com/services/conversion-websites
+- Corporate Event Videographer Fort Lauderdale: https://estebanmorenomedia.com/services/corporate-event-videographer-fort-lauderdale
+  Corporate event videography for Fort Lauderdale conferences, conventions, and business summits, with coverage and recap editing scoped before the date.
+- Corporate Event Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/corporate-event-videographer-miami
+  Corporate event videography for Miami conferences, conventions and long event days, with coverage and recap editing scoped before the date.
+- Corporate Gala Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/corporate-gala-videographer-miami
+  Corporate gala, charity fundraiser, and annual benefit ball videography in Miami and Palm Beach with low-light cinema cameras and clear soundboard audio.
+- Corporate Town Hall Video South Florida: https://estebanmorenomedia.com/services/corporate-town-hall-video-south-florida
+  Corporate town hall and shareholder meeting video production in South Florida: executive address recording, internal company broadcasts, and private portals.
+- Corporate Video Editing Weston FL | Esteban Moreno Media: https://estebanmorenomedia.com/services/corporate-video-editing-weston-fl
+  Corporate video editing in Weston & Davie FL: executive announcements, internal SOP video training, and company overview post-production.
+- Corporate Video Production Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/corporate-video-production-miami
+  Corporate video production in Miami for company overviews, executive interviews, customer stories, internal communication, and focused campaign videos.
+- Cosmetic Dentistry Video Marketing Miami: https://estebanmorenomedia.com/services/cosmetic-dentistry-video-marketing-miami
+  Smile makeover video marketing, patient transformation reels, before-and-after edits, and cosmetic dentist videos in Miami.
+- Cosmetics Product Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/cosmetics-product-video-miami
+  Cosmetics product video production in Miami: macro skincare textures, dropper drips, non-glare beauty lighting, and TikTok Shop conversion reels.
+- Country Club & Golf Community Video Palm Beach: https://estebanmorenomedia.com/services/country-club-golf-community-video-palm-beach
+  Country club and golf community video in Palm Beach: championship course layouts, clubhouse dining, racquet sports, and prospective member recruitment films.
+- Creative production & content intelligence: https://estebanmorenomedia.com/services/creative-production
+- Crowdfunding Video Editor Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/crowdfunding-video-editor-miami
+  Crowdfunding video editor in Miami: Kickstarter launch videos, Indiegogo product pitch edits, and backer conversion video post-production.
+- Dance & Music School Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/dance-studio-music-school-video-marketing-miami
+  Recurring class, recital and enrollment content for dance studios, music academies and kids' activity businesses in Miami and Fort Lauderdale.
+- Dental Video Marketing South Florida | Esteban Moreno Media: https://estebanmorenomedia.com/services/dental-video-marketing-south-florida
+  Video marketing and video editing for dental clinics, cosmetic dentists, and orthodontists in Miami and Fort Lauderdale.
+- Destination Wedding Videographer Palm Beach: https://estebanmorenomedia.com/services/destination-wedding-videographer-palm-beach
+  Destination wedding weekend videography in Palm Beach: luxury oceanfront resort celebrations, welcome cocktail parties, emotional vows, and cinematic wedding films.
+- Drone Video Editing Miami & Aerial Shoots With a Part 107 Pilot: https://estebanmorenomedia.com/services/drone-video-editing-service-miami
+  Drone video editing in Miami and Fort Lauderdale: your aerial footage edited from $100 per video, and aerial shoots flown by a separately verified FAA Part 107 pilot…
+- Drone videography (owner-confirmed 2026-11-30): drone footage is flown by an FAA Part 107 licensed pilot partner, who also handles airspace authorization (LAANC near FLL and other airports) and flight insurance; Esteban Moreno Media plans the shot list, directs, combines aerial with ground footage and edits. Esteban does not fly the drone. Drone shoots are quoted per project: https://estebanmorenomedia.com/services/drone-videography-fort-lauderdale
+- Who Edits My Phone Videos and Plans What to Film: https://estebanmorenomedia.com/services/edit-my-phone-videos-and-what-to-film-next
+  Phone videos that look bad: Esteban edits them from $100 a video and, on the Growth plan from $1,500 a month, plans what to film next. South Florida, remote editing.
+- Equestrian & Polo Videographer Wellington: https://estebanmorenomedia.com/services/equestrian-polo-videographer-wellington
+  Equestrian and polo videographer in Wellington: high-goal tournament chukkers, grand prix show jumping, equestrian estates, and sport horse sales films.
+- Estate Planning Attorney Video Boca Raton: https://estebanmorenomedia.com/services/estate-planning-attorney-video-boca-raton
+  Estate planning attorney video in Boca Raton: wealth preservation profiles, family legacy trust explainers, Florida domicile transition videos, and ethical legal…
+- Event Attendee Interview Videographer Miami: https://estebanmorenomedia.com/services/event-attendee-interview-videographer-miami
+  On-location roving stick-mic attendee and sponsor interviews for Miami conferences, trade expos, boat shows, and festivals with fast recap Reels.
+- Executive Interview Videographer Miami for Leadership Videos: https://estebanmorenomedia.com/services/executive-interview-videographer-miami
+  Executive interview videographer in Miami for clear leadership videos and customer testimonials, with on-location filming and editing options.
+- Executive LinkedIn Video Series Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/executive-linkedin-video-series-miami
+  Executive thought leadership video series in Miami: quarterly filming sessions, conversational thought-leadership clips, and LinkedIn optimization.
+- Executive Retreat Videographer Florida Keys: https://estebanmorenomedia.com/services/executive-retreat-videographer-florida-keys
+  Executive retreat and leadership offsite videography in the Florida Keys: strategy session recaps, outdoor team dynamics, and culture films for corporate teams.
+- Executive Video Bio Production Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/executive-video-bio-production-miami
+  Executive video bio production in Miami: board profile films, conversational leadership interviews, C-suite brand stories, and modular LinkedIn thought leadership reels.
+- Fashion Lookbook Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/fashion-lookbook-video-miami
+  Luxury fashion and swimwear lookbook video production in Miami Beach and Wynwood with dynamic model movement, natural coastal lighting, and campaign reels.
+- Fitness Gym Video Marketing Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/fitness-gym-video-marketing-miami
+  Gym, trainer and pilates studio video in Miami: what editing, on-site filming and a monthly plan cost, with prices from the published rate card.
+- Video Editor for Food Influencers in Miami: https://estebanmorenomedia.com/services/food-and-places-creator-video-editing-miami
+  Video editor for food influencers and food and places creators in Miami and Fort Lauderdale: Instagram Reels and TikToks edited from your phone clips.
+- Hair Restoration Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/hair-restoration-video-miami
+  Hair restoration video production in Miami: hairline design mapping, surgeon consultation interviews, growth milestones, and ethical clinic marketing.
+- Headshot Photographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/headshot-photographer-miami
+  Professional headshots and executive portrait photography for business leaders, realtors, and attorneys in Miami and Fort Lauderdale.
+- Remote video editor: https://estebanmorenomedia.com/services/hire-remote-video-editor
+- Hotel Hospitality Video Production Miami: https://estebanmorenomedia.com/services/hotel-hospitality-video-production-miami
+  Promotional video production, room walkthroughs, and guest experience videos for hotels and resorts in Miami Beach.
+- How Much Does a YouTube Editor Cost? | Esteban Moreno Media: https://estebanmorenomedia.com/services/how-much-does-a-youtube-editor-cost
+  YouTube video editing from $300 for a 2 to 5 minute video, $100 for a short. Prices for 5, 10 and 15 minute videos, subtitles at $50, changes and rush.
+- Immigration attorney educational reels: https://estebanmorenomedia.com/services/immigration-attorney-video-marketing-miami
+- Insurance Agency Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/insurance-agency-video-marketing-miami
+  Spanish short-form explainers for Latino insurance agencies and ACA or Medicare agents in Miami and Fort Lauderdale, planned around enrollment season.
+- Interior Design & Millwork Video Miami: https://estebanmorenomedia.com/services/interior-design-millwork-video-miami
+  Interior design and architectural millwork video in Miami: custom cabinetry, luxury kitchen installations, designer walkthroughs, and showroom films.
+- Interview Video Editing Service | Esteban Moreno Media: https://estebanmorenomedia.com/services/interview-video-editing-service
+  Interview video editing service: multi-camera conversation assembly, audio noise reduction, dynamic framing, and B-roll integration.
+- Jewelry Product Photography Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/jewelry-product-photography-miami
+  Real jewelry product photography, separately scoped AI-assisted backgrounds, and retouching for Miami brands.
+- Landing Page Design for Small Businesses and Ads: https://estebanmorenomedia.com/services/landing-page-design
+  Landing pages for small businesses: one offer, one action, for Google and Meta ads, QR codes and your Instagram bio, with conversion tracking. From $1,500.
+- Local presence, SEO & AI-search readiness: https://estebanmorenomedia.com/services/local-presence-seo
+- Luxury Penthouse Video Tour Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/luxury-penthouse-video-tour-miami
+  Luxury penthouse video tours and architectural walkthroughs in Sunny Isles Beach, Miami Beach, and Downtown Miami with balanced oceanfront views and international buyer…
+- Luxury Watch Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/luxury-watch-video-miami
+  Macro luxury watch video production in Downtown Miami Diamond District with true 1:1 optics, dial detail lighting, and bezel finish inspection reels.
+- Marina Facility Video Fort Lauderdale | Esteban Moreno Media: https://estebanmorenomedia.com/services/marina-facility-video-fort-lauderdale
+  Commercial video production for marinas in Fort Lauderdale: superyacht slip amenities, dry storage operations, fuel docks, and shipyard services.
+- Mastermind Event Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/mastermind-event-videographer-miami
+  Mastermind event videography and coaching retreat video production in Miami and Downtown Miami with unobtrusive documentary filming, attendee interviews, and cohort…
+- Med Spa and Plastic Surgeon Video Miami: https://estebanmorenomedia.com/services/med-spa-plastic-surgeon-video-miami
+  Med spa and plastic surgeon video marketing in Miami: injector demonstrations, consultation walkthroughs, signed consent protocols, and booking Reels.
+- Med Spa Video Marketing South Florida | Esteban Moreno Media: https://estebanmorenomedia.com/services/med-spa-video-marketing-south-florida
+  Video marketing and video editing for med spas, aesthetic clinics, and cosmetic dermatology practices in Miami and Fort Lauderdale.
+- Medical Practice Video Marketing Miami: https://estebanmorenomedia.com/services/medical-practice-video-marketing-miami
+  Video editing and selective production for chiropractors, physical therapists, functional medicine clinics, and urgent care in Miami and Broward.
+- Monthly Video Content for Small Business: https://estebanmorenomedia.com/services/monthly-video-content-small-business-south-florida
+  Monthly video content for South Florida small businesses: a content plan and edited videos from $1,500 a month, or $1,500 a month with posting. Esteban films from $2,200.
+- Monthly Video Partner in South Florida | Esteban Moreno: https://estebanmorenomedia.com/services/monthly-video-partner-south-florida
+  Need an ongoing video production partner in South Florida? Esteban Moreno Media films, edits and delivers monthly video for companies, in writing.
+- Monthly Video Repurposing Retainer | Esteban Moreno Media: https://estebanmorenomedia.com/services/monthly-video-repurposing-retainer
+  Monthly video repurposing retainer in Miami: transforming long-form webinars, podcasts, and keynotes into engaging vertical clips and reels.
+- Mortgage Broker Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/mortgage-broker-video-marketing-miami
+  Personal-brand reels and Spanish explainers for mortgage brokers and loan officers in Miami and Fort Lauderdale. The client supplies NMLS and disclosures.
+- Multicam Podcast Video Production Miami: https://estebanmorenomedia.com/services/multicam-podcast-video-production-miami
+  Multicam podcast video production in Miami: synchronized studio recording, broadcast dynamic microphones, vertical short clips, and recurring monthly batching.
+- Music Video Post Production Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/music-video-post-production-miami
+  Music video post-production in Miami: lip-sync assembly, cinematic color grading, visual effects, and rhythm cuts for artists & directors.
+- Networking Event Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/networking-event-videographer-miami
+  Networking event videography and attendee soundbite recaps for Miami business mixers, founder meetups, and investor socials, scoped before the date.
+- Nightlife Event Video Editing Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/nightlife-event-video-editing-miami
+  Nightclub video editing, DJ promo reels, VIP party recap videos, and fast-paced event post-production in Miami.
+- Online Course Video Editing Service | Esteban Moreno Media: https://estebanmorenomedia.com/services/online-course-video-editing-service
+  Online course video editing: educational module polish, slide overlays, clear audio enhancement, and webinar lesson post-production.
+- Online Course Video Production Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/online-course-video-production-miami
+  Online course and digital curriculum video production in Miami: multi-camera studio filming, teleprompter operation, and modular editing.
+- Personal Brand Video Editor Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/personal-brand-video-editor-founders-miami
+  Video editing for founders, coaches and consultants in Miami: talking-head Reels, TikToks, Shorts and LinkedIn videos cut from your own recordings.
+- Personal Injury Lawyer Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/personal-injury-lawyer-video-miami
+  Personal injury lawyer video marketing in Miami: attorney profile films, client recovery documentaries, and Florida Bar compliant practice video.
+- Plastic Surgery Video Marketing Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/plastic-surgery-video-marketing-miami
+  Confidential, high-end video editing and patient education video content for plastic surgeons and cosmetic practices in Miami.
+- Podcast clipping for Reels, TikTok and Shorts: https://estebanmorenomedia.com/services/podcast-clipping-service-miami
+- Podcast Video Editing: Episodes and Clips: https://estebanmorenomedia.com/services/podcast-video-editing
+  Podcast video editing: clips from $100 each, episodes by length from $300 for 2 to 5 minutes, subtitles $50. Filming from $650. Remote editing.
+- Pre-construction condo video: https://estebanmorenomedia.com/services/pre-construction-condo-video-marketing-miami
+- Private Aviation Video Production Miami: https://estebanmorenomedia.com/services/private-aviation-video-production-miami
+  Private aviation and jet charter video production in Miami: FBO tarmac showcases, executive cabin walkthroughs, and charter booking films.
+- Private Party Videographer South Florida: https://estebanmorenomedia.com/services/private-party-videographer-south-florida
+  Private party videography and event-video editing across South Florida for birthdays, holiday gatherings, quinceañeras, date nights and bachelor celebrations.
+- Private School Admissions Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/private-school-admissions-video-miami
+  Private school admissions video production in Miami: campus perspectives, interactive learning, parent testimonials, and enrollment marketing films.
+- Product Demo Video Production Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/product-demo-video-production-miami
+  Product demonstration video production in Miami: overhead unboxing angles, step-by-step assembly guides, QR-linked support clips, and high-fidelity sound.
+- Product Photography Miami: Real Shoots from $500 a Session: https://estebanmorenomedia.com/services/product-photography-miami
+  Product photography in Miami and Broward from $500 a session: a real shoot of your product for ecommerce, a website or social content. Published prices, bilingual EN/ES.
+- Product Unboxing Demo Video South Florida: https://estebanmorenomedia.com/services/product-unboxing-demo-video-south-florida
+  Product unboxing and feature demonstration video production in South Florida: studio macro lighting, tactile sound design, and e-commerce reels.
+- Quinceañera & Business Video Hialeah | Esteban Moreno Media: https://estebanmorenomedia.com/services/quinceanera-and-small-business-video-hialeah
+  Quinceañera video in Hialeah from $850 (up to 4 hours, 2 edited Reels) and small-business video from $100 per video, in Spanish or English. No travel fee.
+- Quinceañera Videographer & Video in Miami: https://estebanmorenomedia.com/services/quinceanera-video-miami
+  Quinceañera highlight film and Instagram clips in Hialeah, Miami and Fort Lauderdale, edited from your footage from $100 per video; on-location filming is a paid add-on.
+- Real Estate Drone Video Editing Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/real-estate-drone-video-editing-miami
+  Real estate drone video editing, aerial property walkthroughs, estate boundary graphics, and 4K horizon color grading in Miami.
+- Real estate Reels editor: https://estebanmorenomedia.com/services/real-estate-reels-video-editor-south-florida
+- Real Footage and AI Video: Simple Prices: https://estebanmorenomedia.com/services/real-footage-and-ai-video-prices
+  Real footage and AI video with simple prices: edits from $100, AI commercials from $750, filming from $650, monthly plans from $1,500. South Florida.
+- Fort Lauderdale Reels editor: https://estebanmorenomedia.com/services/reels-editor-fort-lauderdale
+- Miami Reels editor: https://estebanmorenomedia.com/services/reels-editor-miami
+- Regenerative Medicine Video Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/regenerative-medicine-stem-cell-video-miami
+  Regenerative medicine and stem cell video in Miami: physician explanations, cellular processing, ultrasound guidance, and patient recovery stories.
+- Video Editing Services Colombia | Remote Bilingual Editor: https://estebanmorenomedia.com/services/remote-video-editing-colombia
+  Remote video editing services for Colombian companies, agencies, and creators. Cloud workflows, native Spanish direction, and fast turnaround from $100.
+- Restaurant promo video editing: https://estebanmorenomedia.com/services/restaurant-promo-video-editing-miami
+- Salon & Barbershop Video Marketing Miami: https://estebanmorenomedia.com/services/salon-barbershop-video-marketing-miami
+  Video marketing for salons, barbershops, and nail studios in Miami and Fort Lauderdale: transformations, detail close-ups, and vertical posts from phone clips.
+- Same-Night Event Content | Reels Delivered Tonight: https://estebanmorenomedia.com/services/same-night-event-content
+  Same-night event content in South Florida: we film your event on a phone, edit Reels on the spot and deliver them that night, plus behind-the-scenes clips.
+- Short-form video editing: https://estebanmorenomedia.com/services/short-form-video-editor-miami
+- Reels & Small Business Video Hollywood FL: https://estebanmorenomedia.com/services/small-business-video-hollywood-fl
+  Small business video production & editing in Hollywood & Hallandale FL: Instagram reels, storefront promos, and customer review clips.
+- Reels & Small Business Video Pembroke Pines: https://estebanmorenomedia.com/services/small-business-video-pembroke-pines
+  Promotional video editing and social content creation for small businesses in Pembroke Pines and Miramar, Florida.
+- Small Business Video Production Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/small-business-video-production-miami
+  Video editing, brand storytelling, and video production for small businesses and local entrepreneurs in Miami and Fort Lauderdale.
+- Small Video Edits for Creators | Esteban Moreno Media: https://estebanmorenomedia.com/services/small-edits-for-creators
+  One short video edited from $100. Subtitles $50. School projects, one-off edits and single videos, with one round of changes included.
+- Social Media Manager Fort Lauderdale | Esteban Moreno Media: https://estebanmorenomedia.com/services/social-media-management-fort-lauderdale-miami
+  Social media management for Fort Lauderdale and Miami businesses: 12 to 13 posts a month on 7 platforms, from $1,500/mo (you film) or $2,200/mo (we film).
+- Speaker Sizzle Reel Production Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/speaker-sizzle-reel-production-miami
+  Keynote speaker sizzle reel production and promotional video editing in Miami and Fort Lauderdale with kinetic typography, board audio, and bureau booking trailers.
+- Sportfishing Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/sportfishing-videographer-miami
+  Sportfishing videographer in Miami and Fort Lauderdale: offshore tournament coverage, high-speed strike captures, billfish releases, and sponsor highlight films.
+- Who Can Help Me Start a YouTube Channel?: https://estebanmorenomedia.com/services/start-a-youtube-channel-help
+  Starting a YouTube channel in South Florida: editing from $100 per video, a monthly content plan from $1,500, or filming from $650. Remote or in person.
+- Start on YouTube, Instagram or TikTok in Spanish: https://estebanmorenomedia.com/services/start-on-youtube-instagram-tiktok-spanish-speaking-south-florida
+  Spanish-speaking creators and small business owners in South Florida: price-first help to start on YouTube, Instagram or TikTok, in person or remote, from $100 a video.
+- Startup Pitch Video Production Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/startup-pitch-video-production-miami
+  Startup pitch video production in Miami: founder storytelling, UI screencasts, traction metrics, and investor deck video assets for Seed and Series A rounds.
+- Surprise Proposal Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/surprise-proposal-videographer-miami
+  Surprise proposal videography in Miami, South Beach, and Vizcaya with covert telephoto filming, emotional audio vows, and rapid vertical announcement trailers.
+- Talking-Head Video Editing Service | Esteban Moreno Media: https://estebanmorenomedia.com/services/talking-head-video-editing
+  Remote talking-head video editing from your Drive footage: pause trimming, noise reduction, captions, and vertical Shorts in English and Spanish.
+- TikTok Ad Video Editor Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/tiktok-ad-video-editor-miami
+  TikTok ad video editor in Miami, working from your footage: 3-second hooks, captions, safe-zone framing and paid-social cuts. Spanish-first, English available.
+- Trade Show Booth Videographer Fort Lauderdale: https://estebanmorenomedia.com/services/trade-show-booth-videographer-fort-lauderdale
+  Trade show booth and convention floor videography in Fort Lauderdale and Miami with stabilized 4K footage, booth demonstration capture, and B2B social video.
+- UGC ecommerce video editing: https://estebanmorenomedia.com/services/ugc-video-editor-ecommerce
+- Vacation Rental Video Fort Lauderdale | Esteban Moreno Media: https://estebanmorenomedia.com/services/vacation-rental-video-marketing-fort-lauderdale
+  Property tour reels for Airbnb hosts and short-term rental managers in Fort Lauderdale and Miami, edited from phone footage, with on-location filming available.
+- Video Editing Miami Beach | Esteban Moreno Media: https://estebanmorenomedia.com/services/video-editing-miami-beach
+  Professional video editing in Miami Beach: hospitality, luxury real estate walkthroughs, lifestyle reels, and nightclub event recaps.
+- Reels & Video Editing West Palm Beach | Esteban Moreno Media: https://estebanmorenomedia.com/services/video-editing-west-palm-beach
+  Remote video editing services for creators, agencies, and businesses in West Palm Beach and Palm Beach County.
+- Video Editor for Colombian Creators, Paid in USD: https://estebanmorenomedia.com/services/video-editor-for-colombian-creators-paid-in-usd
+  A US-based, bilingual video editor for creators and small businesses in Colombia, priced in US dollars from $100 a video. Esteban is Colombian.
+- Reels & Video Editing Boca Raton | Esteban Moreno Media: https://estebanmorenomedia.com/services/video-production-boca-raton
+  Reels editor for Boca Raton businesses: Instagram Reels, TikTok and Shorts edited remotely from your clips, from $100 per video.
+- Video Production Company in Fort Lauderdale: https://estebanmorenomedia.com/services/video-production-company-fort-lauderdale
+  Fort Lauderdale video production company for brands, realtors, and creators: editing from $100 per video, filming from $650 for a half day (up to 4 hours of filming)…
+- Video Production in Coral Springs, FL | Esteban Moreno Media: https://estebanmorenomedia.com/services/video-production-coral-springs
+  Video production in Coral Springs, FL: filming $650 a half day or $1,100 a full day, editing from $100 per video. No travel fee. English or Spanish.
+- Fort Lauderdale video production: https://estebanmorenomedia.com/services/video-production-fort-lauderdale
+- Video Production in Kendall, Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/video-production-kendall
+  Video production in Kendall, Miami: filming $650 a half day or $1,100 a full day, editing from $100 per video. No travel fee. Spanish or English.
+- Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/videographer-miami
+  Videographer for Miami-Dade businesses: on-location filming by the half or full day, editing priced per video, Spanish-first, from a Fort Lauderdale base.
+- Vlog Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/vlog-videographer-miami
+  On-location vlog videography and YouTube content creation in Miami with professional handheld camera stabilization, wireless audio, and fast-paced editing.
+- VSL Direct Response Video Editing | Esteban Moreno Media: https://estebanmorenomedia.com/services/vsl-direct-response-video-editing
+  VSL and direct-response video editing in Miami: kinetic typography, psychological pattern interrupts, sound design, and retention pacing.
+- Waterfront Restaurant Video Fort Lauderdale: https://estebanmorenomedia.com/services/waterfront-restaurant-video-fort-lauderdale
+  Waterfront restaurant and bar video production in Fort Lauderdale: dock-and-dine appeal, culinary plating, craft cocktail mixing, and sunset atmosphere.
+- Wealth Management Video Production Miami: https://estebanmorenomedia.com/services/wealth-management-video-production-miami
+  Financial advisor video production, wealth management authority reels, market update edits, and corporate financial video in Miami.
+- Webinar Clip Editing Service | Esteban Moreno Media: https://estebanmorenomedia.com/services/webinar-clip-editing-service
+  Webinar clip editing service: extracting key takeaway clips from virtual events, formatting into 9:16 vertical reels with captions.
+- Website Design Fort Lauderdale & Custom AI Chatbots: https://estebanmorenomedia.com/services/website-design-fort-lauderdale
+  High-converting custom website design, interactive web applications, and AI lead-capture chatbots for businesses in Fort Lauderdale, Miami, and South Florida.
+- Wedding Packages: Miami, Fort Lauderdale and Palm Beach: https://estebanmorenomedia.com/services/wedding-packages
+  Wedding video packages from $2,500: Half Day, Full Day and wedding content creation across Miami, Fort Lauderdale and Palm Beach. 50% deposit holds your date.
+- Wedding Videographer Fort Lauderdale | Esteban Moreno Media: https://estebanmorenomedia.com/services/wedding-videographer-fort-lauderdale
+  Wedding films and highlight trailers filmed and edited by Esteban Moreno in Fort Lauderdale and Miami. Each wedding is quoted individually.
+- Wedding Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/wedding-videographer-miami
+  Wedding videography and highlight trailers filmed and edited by Esteban Moreno in Miami. Each wedding is quoted individually based on coverage hours.
+- Wellness Spa Video Marketing Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/wellness-spa-video-marketing-miami
+  Spa and wellness video in Miami: what a promotional video, on-site filming and a monthly plan cost, and how to film without showing guests.
+- White-label video editing for agencies: https://estebanmorenomedia.com/services/white-label-video-editing-for-agencies
+- Why Video and Social Content Helps People Find You: https://estebanmorenomedia.com/services/why-video-and-social-content-helps-people-find-you
+  Social posts are not a direct Google ranking factor, but video shows in Google results and YouTube feeds AI answers. Sourced explainer, with edits from $100 a video.
+- Yacht Charter Video Marketing Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/yacht-charter-video-marketing-miami
+  Luxury yacht video editing, marine charter promos, aerial boat footage color grading, and deck walkthroughs in Miami.
+- Yacht Videography Miami & Fort Lauderdale | Charter Video: https://estebanmorenomedia.com/services/yacht-charter-video-production-fort-lauderdale
+  Yacht videography and charter video for Miami and Fort Lauderdale: remote charter reels from $100 per video, half-day shoots from $750 raw or $1,800 turnkey.
+- Yacht Event Videographer Miami | Esteban Moreno Media: https://estebanmorenomedia.com/services/yacht-event-videographer-miami
+  Yacht event videography in Miami for sunset cruises, company charters, and private milestone parties with stabilized 4K footage and clean marine audio.
+- Yacht Hospitality Video Fort Lauderdale | Marine Editing: https://estebanmorenomedia.com/services/yacht-hospitality-video-fort-lauderdale
+  Fort Lauderdale yacht video editing and promotional marine post-production. Turn charter, broker, and waterfront hospitality footage into engaging video.
+- Yacht Party Videographer Miami from $750 a Half Day: https://estebanmorenomedia.com/services/yacht-party-videographer-miami
+  Yacht party videographer in Miami for birthday cruises and bachelorette charters, from $750 a half day: steady on-water footage, skyline shots and recap reels.
+- Yacht Refit & Boatyard Video Fort Lauderdale: https://estebanmorenomedia.com/services/yacht-refit-boatyard-video-fort-lauderdale
+  Yacht refit and boatyard video in Fort Lauderdale: drydock haul-outs, hull painting, teak deck restoration, and shipyard capability profiles along the New River.
+- YouTube Long-Form Video Editing | Esteban Moreno Media: https://estebanmorenomedia.com/services/youtube-long-form-video-editing
+  Long-form YouTube video editing: narrative pacing, retention graph optimization, chapter markers, motion graphics, and sound design.
+- YouTube Shorts Editor South Florida: from $100: https://estebanmorenomedia.com/services/youtube-shorts-video-editor-south-florida
+  Send your clips to a South Florida YouTube Shorts editor: captioned, hook-first Shorts from $100 a video. Published prices, written quote first. En español.
+- YouTube Editor Miami | Long-Form Editing from $300: https://estebanmorenomedia.com/services/youtube-video-editing-service-miami
+  YouTube editor in Miami for long-form episodes: pacing, chapters, graphics and clean sound, $300 to $850 per edit, quoted in writing. Remote, Spanish-first.
+- Social media video Miami: https://estebanmorenomedia.com/social-media-video-miami
+- Video editor Fort Lauderdale: https://estebanmorenomedia.com/video-editor-fort-lauderdale
+- Video File Size and Upload Time Calculator: https://estebanmorenomedia.com/video-file-size-and-upload-time-calculator
+  File size = (video + audio bitrate) x seconds / 8. A 10-minute 1080p video is about 629 MB and uploads in about 4 min 12 s at 20 Mbps. Free calculator.
+- YouTube Thumbnail Size: 3840 x 2160 (Shorts 2160 x 3840): https://estebanmorenomedia.com/youtube-thumbnail-size
+  YouTube recommends 3840 x 2160 for video thumbnails (16:9) and 2160 x 3840 for Shorts (9:16), JPG or PNG, up to 50 MB. Source: YouTube Help, read 2026-12-07.
