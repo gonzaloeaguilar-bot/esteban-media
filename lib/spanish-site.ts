@@ -6718,8 +6718,8 @@ export const spanishNichePages: SpanishNichePage[] = [
     // 2026-12-14: answer-first with the price. GSC 90d: "editor de reels fort
     // lauderdale" is the top non-brand query (108 impressions, position 17.3).
     lead:
-      `Esteban Moreno Media es un editor de Reels y editor de videos cortos en Fort Lauderdale que edita a distancia los clips que ya tienes, desde ${usd(SHORT_FORM.perVideoFrom)} por video, con atención en español primero. Si buscas un editor de video en Fort Lauderdale y ya tienes clips, en esta página están los pasos: archivos originales, una idea por video y la red donde vas a publicar; la grabación local se cotiza por proyecto cuando hace falta material nuevo.`,
-    answerFirst: `Esteban Moreno Media ofrece edición de Instagram Reels para negocios en Fort Lauderdale. Como editor de video en Fort Lauderdale, trabaja con tus clips y no con material de archivo. Si buscas un editor de videos cortos en Fort Lauderdale, Esteban edita con los archivos originales que ya tienes, una idea por video y la red donde vas a publicar; los convierte en Reels, TikToks o Shorts con subtítulos dentro de las zonas seguras y una acción clara al final. La edición es remota y la conversación es en español primero, con inglés fluido disponible. El paquete Arranque parte desde ${esStarterFrom} por video y cada proyecto recibe una cotización escrita. Cuando los clips todavía no muestran la oferta, una grabación local en South Florida se define y cotiza por separado; no se asume dentro de la edición. Así el alcance, las versiones y la fecha de entrega quedan claros antes de empezar.`,
+      `Esteban Moreno Media es un editor de Reels y editor de videos cortos en Fort Lauderdale que edita a distancia los clips que ya tienes, desde ${usd(SHORT_FORM.perVideoFrom)} por video, con atención en español primero. Si buscas un editor de video en Fort Lauderdale y ya tienes clips, en esta página están los pasos: archivos originales, una idea por video y la red donde vas a publicar; la grabación local se cotiza por proyecto cuando hace falta material nuevo: va ${filmingPriceText("es")}. Si publicas cada mes, el paquete Crecimiento va ${priceSentence("es", "crecimiento")}.`,
+    answerFirst: `Esteban Moreno Media ofrece edición de Instagram Reels para negocios en Fort Lauderdale. Como editor de video en Fort Lauderdale, trabaja con tus clips y no con material de archivo. Si buscas un editor de videos cortos en Fort Lauderdale, Esteban edita con los archivos originales que ya tienes, una idea por video y la red donde vas a publicar; los convierte en Reels, TikToks o Shorts con subtítulos dentro de las zonas seguras y una acción clara al final. La edición es remota y la conversación es en español primero, con inglés fluido disponible. El paquete Arranque parte desde ${esStarterFrom} por video y cada proyecto recibe una cotización escrita. Cuando los clips todavía no muestran la oferta, una grabación local en South Florida se define y cotiza por separado; no se asume dentro de la edición. Así el alcance, las versiones y la fecha de entrega quedan claros antes de empezar. Para publicar cada mes, el paquete Crecimiento va ${priceSentence("es", "crecimiento")}.`,
     keyword: "editor de video en Fort Lauderdale",
     location: "Fort Lauderdale / Broward County",
     availability: "confirmed",
@@ -6797,6 +6797,17 @@ export const spanishNichePages: SpanishNichePage[] = [
           "Con ese mensaje corto, Esteban puede distinguir si el material existente alcanza para editar o si hace falta cotizar una grabación aparte. También evita que un Reel se convierta en una lista de ofertas sin relación. Para preparar la carpeta y las notas antes de enviar archivos, revisa la [guía de entrega para edición remota](/es/guias/entrega-para-edicion-remota-de-video).",
         ],
       },
+      {
+        // 2026-12-27: verbatim ES harvest rows 2026-12-24 (brand=esteban):
+        // "editor de reels para instagram", "editor de video reels" y
+        // "editor de reels freelancer" llegaron sin pagina propia; esta es
+        // la pagina duena y ahora las responde con precios publicados.
+        heading: "¿Qué incluye un editor de reels para instagram y un editor de video reels?",
+        paragraphs: [
+          `Si buscas un editor de reels para instagram o un editor de video reels en Fort Lauderdale, el servicio es el mismo: envías los clips originales, una idea por video y la plataforma donde vas a publicar, y recibes el corte vertical con subtítulos dentro de las zonas seguras y una acción clara al final. La edición es remota, en español primero, y parte del paquete Arranque, ${esShortForm}.`,
+          `Si lo que necesitas es publicar cada mes, el paquete Crecimiento va ${priceSentence("es", "crecimiento")} y los precios publicados están en [precios](/es/precios). Si todavía no tienes material, la grabación en locación se cotiza aparte, ${filmingPriceText("es")}, con alcance escrito antes de agendar.`,
+        ],
+      },
       ...ES_REELS_FORT_LAUDERDALE_CONVERSATIONAL,
     ],
     faqs: [
@@ -6829,6 +6840,29 @@ export const spanishNichePages: SpanishNichePage[] = [
         question: "¿Necesito estar en Fort Lauderdale para editar Reels?",
         answer:
           "No. La edición puede realizarse de forma totalmente remota. Fort Lauderdale importa si el proyecto requiere captura en locación o una referencia local específica.",
+      },
+      {
+        // 2026-12-27: verbatim ES harvest 2026-12-24 (brand=esteban):
+        // "editor de reels freelancer".
+        question: "¿Puedo pedir un editor de reels freelancer para un solo video?",
+        answer:
+          `Puedes pedir solo la edición de un video. Esteban Moreno Media trabaja como estudio pequeño, con cotización escrita antes de empezar: la edición con tus clips parte del paquete Arranque, desde ${esStarterFrom} por video, y es remota.`,
+      },
+      {
+        // 2026-12-27: verbatim ES harvest 2026-12-24 (brand=esteban):
+        // "cuanto cuesta un video para mi negocio tenga muchas ventas" y
+        // "cuanto cuesta un video para mi negocio de limpieza"; se responde
+        // el costo publicado, sin prometer ventas.
+        question: "¿Cuánto cuesta un video para mi negocio si publico cada mes?",
+        answer:
+          `Con tus clips, la edición parte desde ${esStarterFrom} por video con el paquete Arranque. Si publicas cada mes, el paquete Crecimiento va ${priceSentence("es", "crecimiento")}. Si todavía no tienes material, la grabación va ${filmingPriceText("es")} y se cotiza por proyecto.`,
+      },
+      {
+        // 2026-12-27: verbatim ES harvest 2026-12-24 (brand=esteban):
+        // "mejor editor de reels".
+        question: "¿Cómo sé si es el mejor editor de reels para mi negocio?",
+        answer:
+          "Revisa trabajo real publicado antes de escribir: el portafolio muestra piezas que Esteban dirigió y editó, y esta página enlaza casos con el material que envió cada cliente. La cotización es escrita y el alcance se define antes de empezar; no se prometen resultados de ventas ni de alcance.",
       },
     ],
   },

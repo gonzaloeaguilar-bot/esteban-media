@@ -36,7 +36,7 @@
     "app/(spanish)/es/contacto/page.tsx": "850e89df544fbc8e89e85cef1e67f95cc372b459dbf5f4a4bf135cc3b26b1781",
     "app/(spanish)/es/cuanto-cobra-un-videografo-en-miami/page.tsx": "4fb4e8644f1197fd72587ac22845afeab929077d6fdefbd2664f2c3dd7cfbd84",
     "app/(spanish)/es/curso-de-contenido-con-ia/page.tsx": "3612fd9e413617c0304d4a1b4262c2a52d6e18a1c54c3a604920659877fb7ff7",
-    "app/(spanish)/es/page.tsx": "873fc64bd1c85ee5f917acf554e9d2b21fcefd0f61942f5edcf7f9c552101714",
+    "app/(spanish)/es/page.tsx": "6a46b1b3aeeb7ed7d5b4b2add9fb8a663a17086e4488a7a69d84b6584a3b91b2",
     "app/(spanish)/es/portafolio/page.tsx": "7f9dba504d4c7b1688319eb9649a54ce237be1b4b515e573f721dc298f33abc8",
     "app/(spanish)/es/precios/page.tsx": "3ec61be4dc06a4632d18eeafe3a6e20479e59aaa26ec56fefa6104e90effc955",
     "app/(spanish)/es/servicios/page.tsx": "08e6cdac4fd12dfc722bbedc5a0b21d0caebe54c23894b9c8d0386b5716dc96c",
@@ -54,6 +54,11 @@
       "date": "2026-12-24",
       "file": "app/(english)/services/real-estate-reels-video-editor-south-florida/page.tsx",
       "reason": "PR #1080 Wave 4 GEO (merged 2026-12-20) changed this page after the freeze was set and no release was recorded; registering the release now with the change already live"
+    },
+    {
+      "date": "2026-12-27",
+      "file": "app/(spanish)/es/page.tsx",
+      "reason": "Gonzalo order 2026-12-27: add verbatim GSC anchor links from Spanish home to /es/editor-de-reels-fort-lauderdale for editor de videos cortos fort lauderdale (pos 23.0), editor de reels fort lauderdale (23.3) and editor de video fort lauderdale (24.8), GSC Dec 17-23"
     }
   ]
 }

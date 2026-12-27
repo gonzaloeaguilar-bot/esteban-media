@@ -123,6 +123,14 @@ export default function SpanishHomePage() {
             <Link href="/es/editor-de-reels-fort-lauderdale" className="min-h-11 inline-flex items-center text-em-muted underline underline-offset-4 hover:text-em-accent-ink">
               Editor de video y Reels en Fort Lauderdale
             </Link>
+            {/* 2026-12-27: verbatim GSC query (24 imp, pos 23.0, Dec 17-23) as
+                anchor text from the Spanish home to its owner page. */}
+            <Link href="/es/editor-de-reels-fort-lauderdale" className="min-h-11 inline-flex items-center text-em-muted underline underline-offset-4 hover:text-em-accent-ink">
+              Editor de videos cortos Fort Lauderdale
+            </Link>
+            <Link href="/es/editor-de-reels-fort-lauderdale" className="min-h-11 inline-flex items-center text-em-muted underline underline-offset-4 hover:text-em-accent-ink">
+              Editor de video Fort Lauderdale
+            </Link>
           </nav>
         </Container>
       </section>
