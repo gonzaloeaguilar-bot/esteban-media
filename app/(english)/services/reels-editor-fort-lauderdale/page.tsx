@@ -140,6 +140,11 @@ const content: GeoServicePageContent = {
         "Yes. Reels editing is a strong fit for remote work when the business can send original files, a short brief, references, and one person to approve changes. A local shoot is only needed when there is no usable footage or the business needs new scenes, people, products, or location details captured.",
     },
     {
+      question: "reel editor fort lauderdale",
+      answer:
+        `Esteban Moreno Media is a reel editor in Fort Lauderdale for businesses that already have clips: you send the original footage, a short brief and one reference, and the edit comes back captioned and inside the platform safe zones. A single short video starts from ${usd(SHORT_FORM.perVideoFrom)} with the Arranque package, and filming can be scoped separately when the footage does not exist yet.`,
+    },
+    {
       question: "Can a South Florida business request filming as well as Reels editing?",
       answer:
         "Yes. Esteban is based in Fort Lauderdale and can scope on-location work across South Florida, from Palm Beach through the Keys, when a project needs footage that does not exist yet. The quote confirms the exact site, access, schedule, capture needs, finished versions, and any transportation cost for a distant location. If your team already has usable clips, remote editing can start from those files without a shoot.",
