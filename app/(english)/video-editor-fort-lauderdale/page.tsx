@@ -1,4 +1,5 @@
 import { GeoServicePage, type GeoServicePageContent } from "@/components/geo-service-page";
+import { reviewSourceUrl } from "@/lib/client-reviews";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { ARRANQUE_WEEKLY_TERMS, SHORT_FORM, shortFormPriceText, turnaroundFor, usd } from "@/lib/pricing";
 
@@ -29,6 +30,10 @@ const content: GeoServicePageContent = {
   spanishVersion: {
     href: "/es/editor-de-video-miami",
     label: "¿Prefieres en español? Editor de video en Miami",
+  },
+  localProof: {
+    href: reviewSourceUrl,
+    label: "Read public Google reviews before you ask",
   },
   serviceName: "Video Editor in Fort Lauderdale",
   pricingQuestion: "How much does a video editor in Fort Lauderdale cost?",

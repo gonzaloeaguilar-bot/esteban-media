@@ -32,6 +32,7 @@ export type LeadSource =
   | "kissimmee-bilingual-event-edit"
   | "sanford-testimonial-edit"
   | "reels-editor-fort-lauderdale"
+  | "video-editor-fort-lauderdale"
   | "short-form-editor-miami"
   | "event-attendee-interview"
   | "caption-guide"
@@ -71,6 +72,7 @@ const LEAD_SOURCES = new Set<LeadSource>([
   "kissimmee-bilingual-event-edit",
   "sanford-testimonial-edit",
   "reels-editor-fort-lauderdale",
+  "video-editor-fort-lauderdale",
   "short-form-editor-miami",
   "event-attendee-interview",
   "caption-guide",
