@@ -8,6 +8,9 @@ on:
   schedule:
     - cron: "50 11 * * *"
   workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/seo-production-verify.yml'
 
 permissions:
   contents: read
@@ -15,10 +18,30 @@ permissions:
 jobs:
   verify:
     name: Production SEO boundary
-    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}  # self-hosted Mac when CI_RUNNER is set ($0 minutes)
+    runs-on: ubuntu-latest  # Standard hosted runner is free for this public repo; isolate from Mac disk pressure.
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
+        with:
+          # The checks use Node built-ins, two inventories and live HTTP responses, not media assets.
+          sparse-checkout: |
+            /scripts/verify-technical-seo.mjs
+            /scripts/verify-technical-seo-inventory.mjs
+            /scripts/crawler-availability.mjs
+            /config/indexable-inventory-freeze.json
+            /config/video-sitemap-inventory.json
+          sparse-checkout-cone-mode: false
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Check runner disk and required inputs
+        run: |
+          df -h .
+          test ! -d public
+          test -f scripts/verify-technical-seo.mjs
+          test -f scripts/verify-technical-seo-inventory.mjs
+          test -f scripts/crawler-availability.mjs
+          test -f config/indexable-inventory-freeze.json
+          test -f config/video-sitemap-inventory.json
       - uses: actions/setup-node@v7
         with:
           node-version: 22
