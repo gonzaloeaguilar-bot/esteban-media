@@ -119,6 +119,10 @@ export const sitemapRoutes = [
   // Restored 2026-12-17: AI-cited URL that 404d; Spanish hub rides spanishRoutes.
   { path: "/services/youtube-shorts-video-editor-south-florida", priority: 0.88 },
   { path: "/services/reels-editor-miami", priority: 0.88 },
+  // 2027-01-01 production deploy: live URLs that were uploaded to Vercel
+  // without landing on main. Folded here so a later main deploy keeps them.
+  { path: "/services/ugc-video-editor-miami", priority: 0.88 },
+  { path: "/services/hvac-video-production-florida", priority: 0.88 },
   { path: "/services/real-estate-reels-video-editor-south-florida", priority: 0.88 },
   { path: "/services/website-design-fort-lauderdale", priority: 0.85 },
   // Web/landing/chatbot line, 2026-10-14 (vault esteban-web-chatbot-seo-geo-2026-10-14).

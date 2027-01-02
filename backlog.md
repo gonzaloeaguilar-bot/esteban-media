@@ -1,3 +1,8 @@
+## 2027-01-02 — Reconcile Jan 1 production drift with main
+
+- [x] Fold live `/services/ugc-video-editor-miami` and `/services/hvac-video-production-florida` into main and register them in the sitemap contracts, so a future deploy from GitHub keeps the Jan 1 production pages.
+- [ ] Gonzalo: review and merge the reconciliation PR. Do not deploy from this agent. After merge+deploy, smoke-test the two folded URLs and the routes/files live production currently 404s.
+
 ## 2026-12-04 — Remote editor content-depth refinement
 
 - [x] Prepare `/es/contratar-editor-de-video-remoto` for the existing remote-editor intent: outcome-specific metadata and H1, two-sentence answer-first opening, a server-rendered remote-editing-vs-new-filming decision section, practical quote-handoff FAQ, two existing Spanish guide links, and an updated page-date ledger. Local gates passed: `npm run typecheck --silent`, `npm test`, `pnpm rail-adoption:check`, `pnpm build`, and raw production-build HTML inspection.

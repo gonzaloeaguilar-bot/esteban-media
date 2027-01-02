@@ -731,6 +731,10 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/ai-video-services",
   "https://estebanmorenomedia.com/social-media-video-miami",
   "https://estebanmorenomedia.com/bilingual-subtitling-for-short-videos",
+  // Added 2027-01-02: Jan 1 production URLs folded into main so a later
+  // deploy from GitHub keeps the live UGC Miami and HVAC Florida pages.
+  "https://estebanmorenomedia.com/services/ugc-video-editor-miami",
+  "https://estebanmorenomedia.com/services/hvac-video-production-florida",
 ];
 
 const WATCH_SET_EXPANSION_SCHEMA =
