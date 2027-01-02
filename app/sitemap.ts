@@ -339,6 +339,8 @@ export const sitemapRoutes = [
   { path: "/services/dance-studio-music-school-video-marketing-miami", priority: 0.85 },
   { path: "/desk-recommendations", priority: 0.85 },
   { path: "/portfolio", priority: 0.9 },
+  // 2026-12-24: AI work portfolio, the nine Esteban-approved AI examples.
+  { path: "/portfolio/ai-work", priority: 0.85 },
   { path: "/areas", priority: 0.85 },
   { path: "/areas/palm-beach-county", priority: 0.85 },
   { path: "/about", priority: 0.7 },

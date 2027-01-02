@@ -252,7 +252,7 @@ export const DECLARED_SOURCES = [
     name: "portfolio watch copy (messages/<locale>.json Portfolio.items)",
     contentFile: "messages/en.json",
     // A dynamic [id] route has no static route folder, so the rule matches by path.
-    paths: /^\/(portfolio|es\/portafolio)\/[^/]+$/,
+    paths: /^\/(portfolio|es\/portafolio)\/(?!ai-work$)[^/]+$/, // ai-work is a static page (lib/ai-work.ts), not a [id] watch page
     uses: /<PortfolioWatchPage\b/,
     blocks(root, text, path) {
       const locale = path?.startsWith("/es/") ? "es" : "en";
