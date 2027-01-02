@@ -1,0 +1,50 @@
+{
+  "project": "esteban-media",
+  "target_type": "pr",
+  "target_id": "PR-1079",
+  "status": "review_pending",
+  "evidence": {
+    "obsidian_context": "Daily demand wave 2026-12-20: GSC 28d window 2026-11-19..2026-12-16 (review-2026-12-19.json) 23 clicks, 2,153 impressions, avg pos 15.4. candidates-2026-12-19.json flags https://estebanmorenomedia.com/pricing/all-in under internal_links while higher-impression content_depth candidates (/services/short-form-video-editor-miami, /services/reels-editor-fort-lauderdale, /contact) are frozen in config/page-freeze.json until 2027-01-11 and /portfolio/gains-from-geebs-shorts already has full depth + FAQPage JSON-LD.",
+    "project_routing": "Repo gonzaloeaguilar-bot/esteban-media, worktree .worktrees/demand-wave-20261220, branch feat/demand-wave-20261220, move class internal_link_orphan_en_es. Lead cto-seo-lead, verifier cto-qa-lead.",
+    "hard_stops_checked": "Checked and clear. No invented clients/prices/reviews/stats/guarantees, no street address, no drone/Part 107 claims, no aggregateRating, no % figures, no delivery-time promises. Zero frozen pages touched. Zero new URLs (inventory freeze untouched). Full EN/ES parity (/pricing/all-in + /es/precios/todo-incluido).",
+    "verification": "pnpm lint 0 errors; pnpm typecheck exit 0; pnpm exec vitest run app/__tests__/demand-wave-all-in-links-2026-12-20.test.ts 2/2 passed; git diff --check clean. Full pnpm test on origin/main (d3a1ee18) has 13 pre-existing unrelated failing test files (sitemap 637 vs 631/633, price-history, page-freeze, page-lastmod).",
+    "reviewer_ensemble": {
+      "builder": {
+        "status": "ok",
+        "note": "Implemented EN/ES contextual links to /pricing/all-in and /es/precios/todo-incluido in lib/priority-links.ts with regression test app/__tests__/demand-wave-all-in-links-2026-12-20.test.ts."
+      },
+      "skeptic": {
+        "status": "ok",
+        "note": "Verified zero frozen pages touched, zero new URLs, zero banned claims, and exact EN/ES parity (3 EN guides, 3 ES guides)."
+      },
+      "taste": {
+        "status": "ok",
+        "note": "Copy matches lib/packages.ts canonical All-In / Todo Incluido description plainly without hype or invented numbers."
+      }
+    },
+    "reviewer_disagreement_reviewed": "No disagreement. Pre-existing main test failures (13 files on origin/main d3a1ee18) are explicitly documented rather than masked or bundled into this bounded demand-wave PR.",
+    "winner_rationale": "Chosen move: contextual internal links from unfrozen high-impression guides (/guides/best-caption-styles-for-instagram-reels 347 impr / 5 clicks / pos 7.75, /guides/fastest-way-to-send-large-video-files-to-editor 55 impr / pos 10.44, and ES twins) to /pricing/all-in and /es/precios/todo-incluido, respecting the 2027-01-11 page freeze.",
+    "tests_or_validation": "pnpm lint exit 0; pnpm typecheck exit 0; vitest app/__tests__/demand-wave-all-in-links-2026-12-20.test.ts 2/2 passed; git diff --check clean.",
+    "debt_delta": "Net negative debt: adds regression test pinning EN/ES All-In contextual links with zero new routes or dependencies.",
+    "obsidian_handoff": "Updated /Users/gonzalo/obsidian-wiki/client-esteban-media/wiki/esteban-media-hot.md with PR #1079, branch feat/demand-wave-20261220, move class, and GSC evidence."
+  },
+  "reviewer_ensemble": {
+    "builder": {
+      "status": "ok",
+      "note": "Implemented EN/ES contextual links to /pricing/all-in and /es/precios/todo-incluido in lib/priority-links.ts with regression test app/__tests__/demand-wave-all-in-links-2026-12-20.test.ts."
+    },
+    "skeptic": {
+      "status": "ok",
+      "note": "Verified zero frozen pages touched, zero new URLs, zero banned claims, and exact EN/ES parity (3 EN guides, 3 ES guides)."
+    },
+    "taste": {
+      "status": "ok",
+      "note": "Copy matches lib/packages.ts canonical All-In / Todo Incluido description plainly without hype or invented numbers."
+    }
+  },
+  "winner_rationale": "Chosen move: contextual internal links from unfrozen high-impression guides (/guides/best-caption-styles-for-instagram-reels 347 impr / 5 clicks / pos 7.75, /guides/fastest-way-to-send-large-video-files-to-editor 55 impr / pos 10.44, and ES twins) to /pricing/all-in and /es/precios/todo-incluido, respecting the 2027-01-11 page freeze.",
+  "reviewer_disagreement_reviewed": "No disagreement. Pre-existing main test failures (13 files on origin/main d3a1ee18) are explicitly documented rather than masked or bundled into this bounded demand-wave PR.",
+  "tests_or_validation": "pnpm lint exit 0; pnpm typecheck exit 0; vitest app/__tests__/demand-wave-all-in-links-2026-12-20.test.ts 2/2 passed; git diff --check clean.",
+  "debt_delta": "Net negative debt: adds regression test pinning EN/ES All-In contextual links with zero new routes or dependencies.",
+  "obsidian_handoff": "Updated /Users/gonzalo/obsidian-wiki/client-esteban-media/wiki/esteban-media-hot.md with PR #1079, branch feat/demand-wave-20261220, move class, and GSC evidence."
+}
