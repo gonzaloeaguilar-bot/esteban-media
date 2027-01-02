@@ -1,3 +1,12 @@
+## 2027-01-02 — Fold Jan 1 production pages into main (reconciliation PR, not merged)
+
+- Production drifted from GitHub: last GitHub Production deployment is Dec 27 `c7e69cfa`. Live `estebanmorenomedia.com` was uploaded to Vercel on Jan 1 (~01:21 UTC) and now serves `/services/ugc-video-editor-miami` and `/services/hvac-video-production-florida` (both 200, both in the live sitemap). Draft PR #1092 has the UGC page; live HVAC copy is a later rewrite of that draft.
+- This branch starts from `main` and folds those two live pages in, with sitemap / lastmod / inventory-freeze / GSC watch-set registration (sitemap 638 → 640). HVAC copy is reconstructed from live HTML. No merge, no deploy, no Vercel setting changes.
+- Restored vs live by keeping current `main` (do not roll prices or Dec 16-27 work backward): `/llms-full.txt`, `/llms-pages.txt`, `/ai/facts.json`, `/video-editor-fort-lauderdale` and the other Dec 15-27 sitemap URLs that 404 on live (35 main-only sitemap paths), Colombian nationality in Person JSON-LD, Dec 27 Spanish homepage anchors, `Claude-SearchBot` and `Perplexity-User` in robots.txt.
+- Not folded: live filming `$500` / `$1,000` / `$120` (main keeps the 2026-12-18 owner rates `$650` / `$1,100` / `$150`); PR #1093 GBP conversion edits (page 404s on live); PR #1094 CI-only workflow. Exact Jan 1 Vercel upload tree is not a GitHub commit.
+- Note only: `public/leads/suppression-list.json` is publicly served at `/leads/suppression-list.json` (empty lists today).
+- Gonzalo approves merges. After an authorized deploy from main, smoke-test the two new URLs plus the restored routes and AI files.
+
 ## 2026-12-21 — AI course page brought current with Esteban's Dec 20 Modelo IA email
 
 - Source: Esteban's email of 2026-12-20 ("Proyecto modelo IA, avance del 20 de diciembre"): strategy named "Operación 5 Marcas" (15 days, same AI model, 5 brands, Esteban teaching on camera), comment MODELO waitlist CTA, $10 course target opening Jan 3, 2027 only if payment and delivery are proven first. His page note was "Sin cambios pedidos hoy", so no design or new copy beyond those facts.

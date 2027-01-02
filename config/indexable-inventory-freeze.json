@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 638,
-  "approvedSitemapUrlSetSha256": "84ffc338b138f56b488076f1d36f3ea99952c54338004152ae5ec2862b301264",
+  "approvedSitemapUrlCount": 640,
+  "approvedSitemapUrlSetSha256": "3677a14f945543d4d0917f0cb91a340dd2d559ade1787d9b5a6411dc99608bc1",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -930,6 +930,19 @@
     }
   ],
   "approvedAdditions": [
+    {
+      "on": "2027-01-01",
+      "url": [
+        "/services/ugc-video-editor-miami",
+        "/services/hvac-video-production-florida"
+      ],
+      "orderedBy": "Jan 1 2027 production deploy (live on estebanmorenomedia.com); draft PR #1092 cited GSC query editor de videos ugc miami (16 impressions) and a related HVAC query (13 impressions) in the 2026-12-28 query universe",
+      "kind": "reconciliation of two English service URLs already served by production",
+      "demandEvidence": "Draft PR #1092 (2027-01-01): GSC query universe 2026-12-28, 'editor de videos ugc miami' 16 impressions and related HVAC query 13 impressions. Both URLs returned 200 on live production on 2027-01-02 and were already in the live sitemap.",
+      "followUpDate": "2027-02-01",
+      "followUp": "GSC query+page and URL Inspection for both URLs after main is the production source again.",
+      "note": "Two URLs within the 4-URL demand gate allowance. Folded so a future deploy from main does not drop the live Jan 1 pages."
+    },
     {
       "on": "2026-12-13",
       "url": [
