@@ -144,9 +144,9 @@ const content: GeoServicePageContent = {
 };
 
 export const metadata = buildPageMetadata({
-  title: "Video Editor in Fort Lauderdale",
+  title: `Video Editor Fort Lauderdale | From ${usd(SHORT_FORM.perVideoFrom)} (${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin}-${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax}h)`,
   description:
-    `Video editor Fort Lauderdale businesses hire for Reels, Shorts, YouTube, and ads: editing from ${usd(SHORT_FORM.perVideoFrom)} per video, weekly plans delivered in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin} to ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax} hours, English and Spanish.`,
+    `Hire a Fort Lauderdale video editor from ${usd(SHORT_FORM.perVideoFrom)}/video. Reels, Shorts, YouTube & ads edited from your footage in ${ARRANQUE_WEEKLY_TERMS.deliveryHoursMin}-${ARRANQUE_WEEKLY_TERMS.deliveryHoursMax}h on weekly plans. EN & ES.`,
   path: content.path,
   locale: "en",
 });
