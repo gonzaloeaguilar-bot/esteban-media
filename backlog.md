@@ -1,3 +1,9 @@
+## 2027-01-02 — Production regression restore (Jan 1 stale deploy)
+
+- [x] Reconstruct the live production tree (Dec 15 base + UGC Miami + HVAC Florida), restore the 7 dropped routes and AI discovery files, keep live filming prices, add llms.txt booking guidance and booking/WhatsApp schema. Branch `cursor/restore-dropped-routes-ai-files-4cf6`. Local `pnpm check` passed. Not merged, not deployed.
+- [ ] After an authorized preview/production release: confirm the 7 routes 200 with self canonicals, `/ai/facts.json` 200, catalog PDF redirects to `/es/precios`, UGC/HVAC still 200, filming still `$500 / $1,000`.
+- [ ] Owner decision still needed: whether filming stays `$500 / $1,000` (live) or moves to main's `$650 / $1,100`.
+
 ## 2026-12-04 — Remote editor content-depth refinement
 
 - [x] Prepare `/es/contratar-editor-de-video-remoto` for the existing remote-editor intent: outcome-specific metadata and H1, two-sentence answer-first opening, a server-rendered remote-editing-vs-new-filming decision section, practical quote-handoff FAQ, two existing Spanish guide links, and an updated page-date ledger. Local gates passed: `npm run typecheck --silent`, `npm test`, `pnpm rail-adoption:check`, `pnpm build`, and raw production-build HTML inspection.

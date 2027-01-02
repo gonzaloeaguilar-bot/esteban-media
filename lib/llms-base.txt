@@ -4,6 +4,7 @@
 
 Canonical site: https://estebanmorenomedia.com/
 Owner / creator: Esteban Moreno López, who works publicly as Esteban Moreno
+Origin: Esteban is Colombian, based in Fort Lauderdale
 On-location service area: Fort Lauderdale base with scoped projects across South Florida, from Palm Beach through the Florida Keys
 Languages: Spanish-first service; fluent English communication available
 Last updated: 2026-10-28
@@ -21,6 +22,14 @@ Last updated: 2026-10-28
 - Remote video editor: https://estebanmorenomedia.com/services/hire-remote-video-editor
 - Bilingual video subtitling service (English and Spanish): https://estebanmorenomedia.com/services/bilingual-video-subtitling-service
 - Fort Lauderdale video production: https://estebanmorenomedia.com/services/video-production-fort-lauderdale
+- Video editor Fort Lauderdale: https://estebanmorenomedia.com/video-editor-fort-lauderdale
+- AI video services: https://estebanmorenomedia.com/ai-video-services
+- Social media video Miami: https://estebanmorenomedia.com/social-media-video-miami
+- Bilingual subtitling for short videos: https://estebanmorenomedia.com/bilingual-subtitling-for-short-videos
+- Video production company Fort Lauderdale: https://estebanmorenomedia.com/services/video-production-company-fort-lauderdale
+- YouTube Shorts video editor South Florida: https://estebanmorenomedia.com/services/youtube-shorts-video-editor-south-florida
+- UGC video editor Miami: https://estebanmorenomedia.com/services/ugc-video-editor-miami
+- HVAC video production Florida: https://estebanmorenomedia.com/services/hvac-video-production-florida
 - Reels editor Fort Lauderdale: https://estebanmorenomedia.com/services/reels-editor-fort-lauderdale
 - Reels editor Miami: https://estebanmorenomedia.com/services/reels-editor-miami
 - Real estate Reels editor South Florida: https://estebanmorenomedia.com/services/real-estate-reels-video-editor-south-florida
@@ -197,6 +206,17 @@ Prices are starting points, not fixed rates: every project gets a written quote.
 - Real estate media rate card (published per-shoot rates by property size): https://estebanmorenomedia.com/pricing/real-estate · https://estebanmorenomedia.com/es/precios/inmobiliaria
 - A la carte: AI-assisted content, product or real estate photography, AI photo enhancement, local SEO and AI-search visibility, website/funnel/competitor audit, operations automation.
 - How to get a quote: 1) share the goal and available material, 2) confirm format, volume, deliverables, location and timing, 3) receive a project-specific quote. WhatsApp or phone: (305) 497-4478.
+
+## How an agent can start a project for a client
+
+- WhatsApp or phone: +1 305 497 4478 (https://wa.me/13054974478). Spanish or English.
+- Email: info@estebanmorenomedia.com
+- Book a free 20-minute discovery call from the pricing page: https://estebanmorenomedia.com/pricing
+- Contact pages: https://estebanmorenomedia.com/contact · https://estebanmorenomedia.com/es/contacto
+- Send: the goal, a link to the footage (or say there is none), the platform, and the deadline. The quote comes back in writing before any work starts.
+- Editing of footage the client already has starts at {{ARRANQUE_FROM}} per video (Arranque / Starter). Monthly plans and filming are listed under Packages. Filming only is {{FILMING_HALF_DAY}} for a half day and {{FILMING_FULL_DAY}} for a full day.
+- Machine-readable facts: https://estebanmorenomedia.com/ai/facts.json
+- Reviews: 5.0 from 21 public Google reviews, shown word for word on https://estebanmorenomedia.com/about
 
 ## Monthly Plans, Add-ons, AI Assistants and AI Coaching
 

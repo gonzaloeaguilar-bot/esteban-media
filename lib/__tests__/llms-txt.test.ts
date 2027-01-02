@@ -18,7 +18,13 @@ function siteUrls(text: string): string[] {
 
 describe("llms.txt stays in step with the sitemap (audit 2026-10-10, fix 4)", () => {
   const sitemapUrls = new Set(sitemap().map((entry) => entry.url));
-  const discovery = new Set([`${SITE}/sitemap.xml`, `${SITE}/video-sitemap.xml`]);
+  const discovery = new Set([
+    `${SITE}/sitemap.xml`,
+    `${SITE}/video-sitemap.xml`,
+    `${SITE}/ai/facts.json`,
+    `${SITE}/llms-full.txt`,
+    `${SITE}/llms-pages.txt`,
+  ]);
 
   it("only links URLs the sitemap advertises", () => {
     for (const url of siteUrls(llms)) {

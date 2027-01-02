@@ -2,8 +2,8 @@
   "status": "demand_gated",
   "effectiveDate": "2026-08-28",
   "baselineRevisedOn": "2026-11-26",
-  "approvedSitemapUrlCount": 603,
-  "approvedSitemapUrlSetSha256": "5e179bc3199674de3fb62324384973cbffd52e6e34e951b2f376218ce4a49973",
+  "approvedSitemapUrlCount": 612,
+  "approvedSitemapUrlSetSha256": "ab4f5ed866bea36119016cb9d236734826da1be0233b8a80b4fd12d7466ceea9",
   "allowedNewIndexableUrls": 4,
   "reason": "Freeze lifted by owner order 2026-08-28 (Gonzalo). New indexable URLs are allowed when demand-backed: each new URL must cite a GSC query/impression signal or an intent gap named in the wave evidence, ship with title/meta/schema/internal links, and register a GSC follow-up date. Blind volume expansion remains prohibited.",
   "consolidationExecuted": {
@@ -1205,6 +1205,37 @@
       "followUpDate": "2027-01-14",
       "followUp": "GSC query+page and URL Inspection for both URLs; rerun the L3 prompt in Google AI Mode and Perplexity.",
       "note": "Two URLs (1 bilingual pair) within the default 4-URL demand gate allowance."
+    },
+    {
+      "on": "2027-01-01",
+      "url": [
+        "/services/ugc-video-editor-miami",
+        "/services/hvac-video-production-florida"
+      ],
+      "orderedBy": "Jan 1 2027 production deploy kept these pages live; draft PR #1092 added the UGC page and an earlier HVAC draft. Live HVAC copy is the rewritten production page.",
+      "kind": "registration of pages already live on production after the Jan 1 deploy",
+      "demandEvidence": "GSC query universe 2026-12-28: editor de videos ugc miami (16 impressions) and the related HVAC query (13 impressions), as recorded on draft PR #1092.",
+      "followUpDate": "2027-01-15",
+      "followUp": "GSC query+page and URL Inspection for both URLs.",
+      "note": "Two URLs already served on production; registered here so the inventory contract matches the live sitemap."
+    },
+    {
+      "on": "2027-01-02",
+      "url": [
+        "/services/video-production-company-fort-lauderdale",
+        "/services/youtube-shorts-video-editor-south-florida",
+        "/es/servicios-de-video-en-espanol",
+        "/video-editor-fort-lauderdale",
+        "/ai-video-services",
+        "/social-media-video-miami",
+        "/bilingual-subtitling-for-short-videos"
+      ],
+      "orderedBy": "Restore of origin/main routes dropped when production was redeployed on 2027-01-01 from a Dec 15 checkout.",
+      "kind": "restoration of already-shipped GEO wave pages, no new URLs beyond the Dec 17-20 waves",
+      "demandEvidence": "These seven URLs shipped in merged PRs #1073, #1074, #1075, #1076 and #1080 and were live on origin/main through 2026-12-27. /video-editor-fort-lauderdale was submitted and indexed on 2026-12-22.",
+      "followUpDate": "2027-01-20",
+      "followUp": "GSC impressions and index status for all seven restored URLs.",
+      "note": "Seven restored URLs from already-merged waves; registered so the freeze contract matches the restored sitemap."
     }
   ],
   "pruneExecuted20261126": {

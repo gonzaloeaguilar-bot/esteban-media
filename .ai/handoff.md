@@ -1,3 +1,10 @@
+## 2027-01-02 — Restore routes and AI files dropped by the Jan 1 production deploy
+
+- Live production is not `origin/main` (`c7e69cfa`, Dec 27). GitHub production deployments stop at Dec 27. The Jan 1 Vercel deploy was a direct upload from a Dec 15 checkout (`088d9aad`) plus the new UGC Miami and HVAC Florida pages. Draft PR #1092 is based on main and was not the production source; live HVAC copy is a later rewrite of that draft.
+- Branch `cursor/restore-dropped-routes-ai-files-4cf6` starts from `088d9aad`, keeps live filming prices `$500 / $1,000 / $120`, keeps the live UGC and HVAC pages, and restores the 7 dropped routes, `/ai/facts.json`, `/llms-full.txt`, `/llms-pages.txt`, the catalog PDF redirect, Claude-SearchBot / Perplexity-User, and the Colombian origin fact. `llms-full.txt` and `llms-pages.txt` were regenerated from the restore build so they quote live prices, not main's unconfirmed `$650 / $1,100`.
+- Agent layer: llms.txt how-to-start/book section; facts.json booking/WhatsApp fields; WebSite `ReserveAction` and WhatsApp `ContactPoint`. No aggregateRating, no street address, no home or `/es/servicios` metadata change.
+- Sitemap 612. `pnpm check` passed. Do not merge or deploy from this note. Obsidian vault paths are not mounted in this environment.
+
 ## 2026-12-15 — Page freeze until 2027-01-11 (branch seo/freeze-titles-until-jan-11, draft PR)
 
 - Gonzalo's ask ("tu haz los 4", Dec 15): leave the pages changed Dec 12-14 (PRs 1013-1046) alone until Jan 11, so the Dec 28 and Jan 11 checks measure those changes cleanly. The reels editor Fort Lauderdale page had been retitled 5 times since Oct 28.

@@ -685,6 +685,17 @@ export const WATCH_URLS = [
   "https://estebanmorenomedia.com/es/calculadora-de-tamano-y-tiempo-de-subida-de-video",
   "https://estebanmorenomedia.com/youtube-thumbnail-size",
   "https://estebanmorenomedia.com/es/tamano-de-miniatura-de-youtube",
+  // Restored 2027-01-02: Dec 17-20 GEO wave pages dropped by the Jan 1 deploy.
+  "https://estebanmorenomedia.com/services/video-production-company-fort-lauderdale",
+  "https://estebanmorenomedia.com/services/youtube-shorts-video-editor-south-florida",
+  "https://estebanmorenomedia.com/es/servicios-de-video-en-espanol",
+  "https://estebanmorenomedia.com/video-editor-fort-lauderdale",
+  "https://estebanmorenomedia.com/ai-video-services",
+  "https://estebanmorenomedia.com/social-media-video-miami",
+  "https://estebanmorenomedia.com/bilingual-subtitling-for-short-videos",
+  // Kept from the Jan 1 production deploy.
+  "https://estebanmorenomedia.com/services/ugc-video-editor-miami",
+  "https://estebanmorenomedia.com/services/hvac-video-production-florida",
 ];
 
 const WATCH_SET_EXPANSION_SCHEMA =

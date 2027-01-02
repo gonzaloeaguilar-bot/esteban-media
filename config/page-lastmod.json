@@ -11,6 +11,10 @@
   "date": "2026-12-14",
   "hash": "3e226d1343c2826b"
  },
+ "/ai-video-services": {
+  "date": "2027-01-01",
+  "hash": "186df4cda9967ade"
+ },
  "/areas": {
   "date": "2026-11-26",
   "hash": "376b12d70fce73d6"
@@ -22,6 +26,10 @@
  "/assessment": {
   "date": "2026-10-11",
   "hash": "9654083a28a6cc98"
+ },
+ "/bilingual-subtitling-for-short-videos": {
+  "date": "2027-01-01",
+  "hash": "bfde200e8e9fbf6b"
  },
  "/calculator": {
   "date": "2026-11-29",
@@ -1027,6 +1035,10 @@
   "date": "2026-12-13",
   "hash": "447a4283f7b65423"
  },
+ "/es/servicios-de-video-en-espanol": {
+  "date": "2027-01-02",
+  "hash": "46053317e47c301a"
+ },
  "/es/sitios-web-de-conversion": {
   "date": "2026-12-03",
   "hash": "01177c312df0a968"
@@ -2031,6 +2043,10 @@
   "date": "2026-12-07",
   "hash": "ef65640eb2c021d8"
  },
+ "/services/hvac-video-production-florida": {
+  "date": "2027-01-01",
+  "hash": "1926afa018f52d0e"
+ },
  "/services/immigration-attorney-video-marketing-miami": {
   "date": "2026-10-14",
   "hash": "4d5ef90662372fc2"
@@ -2287,6 +2303,10 @@
   "date": "2026-11-29",
   "hash": "3676f1e3b97b2419"
  },
+ "/services/ugc-video-editor-miami": {
+  "date": "2027-01-01",
+  "hash": "dfec7214bfa375ba"
+ },
  "/services/vacation-rental-video-marketing-fort-lauderdale": {
   "date": "2026-10-13",
   "hash": "5908ad608261aa43"
@@ -2306,6 +2326,10 @@
  "/services/video-production-boca-raton": {
   "date": "2026-11-29",
   "hash": "9607efbffb7a853f"
+ },
+ "/services/video-production-company-fort-lauderdale": {
+  "date": "2027-01-01",
+  "hash": "606abd074eb68c67"
  },
  "/services/video-production-coral-springs": {
   "date": "2026-12-13",
@@ -2399,9 +2423,21 @@
   "date": "2026-12-02",
   "hash": "d81dc6887c3571e3"
  },
+ "/services/youtube-shorts-video-editor-south-florida": {
+  "date": "2027-01-01",
+  "hash": "2d71c2098ab1f2ee"
+ },
  "/services/youtube-video-editing-service-miami": {
   "date": "2026-12-04",
   "hash": "42e204d38a5b31a9"
+ },
+ "/social-media-video-miami": {
+  "date": "2027-01-01",
+  "hash": "0b92c80e5c3695e0"
+ },
+ "/video-editor-fort-lauderdale": {
+  "date": "2027-01-01",
+  "hash": "7b3b92955068b0bc"
  },
  "/video-file-size-and-upload-time-calculator": {
   "date": "2026-12-07",

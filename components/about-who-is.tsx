@@ -35,7 +35,7 @@ export function AboutWhoIs({ locale, path }: { locale: "en" | "es"; path: string
                 largos para negocios y creadores de Broward y Miami-Dade, planifica contenido para redes,
                 usa herramientas de IA cuando ayudan y graba en locación en proyectos seleccionados.
                 Esteban lleva más de 8 años grabando y editando video; Esteban Moreno Media es el nombre de
-                estudio con el que trabaja desde 2025.
+                estudio con el que trabaja desde 2025. Esteban es colombiano.
               </p>
               <p>
                 Atiende primero en español, con inglés fluido. La mayoría de los proyectos son remotos:
@@ -56,7 +56,7 @@ export function AboutWhoIs({ locale, path }: { locale: "en" | "es"; path: string
                 longer videos for businesses and creators in Broward and Miami-Dade, plans social content,
                 uses AI tools where they help, and films on location for selected projects.
                 Esteban has filmed and edited video for 8+ years; Esteban Moreno Media is the studio name he
-                has worked under since 2025.
+                has worked under since 2025. Esteban is Colombian.
               </p>
               <p>
                 He works in Spanish first, with fluent English. Most projects are remote: you send the

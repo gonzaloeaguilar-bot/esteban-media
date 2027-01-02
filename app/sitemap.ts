@@ -98,9 +98,20 @@ export const sitemapRoutes = [
   { path: "/services", priority: 0.9 },
   { path: "/services/hire-remote-video-editor", priority: 0.9 },
   { path: "/services/video-production-fort-lauderdale", priority: 0.88 },
+  // Restored 2027-01-02: these routes exist on origin/main but were dropped
+  // from production by the Jan 1 direct deploy built on the Dec 15 base.
+  { path: "/services/video-production-company-fort-lauderdale", priority: 0.88 },
+  { path: "/video-editor-fort-lauderdale", priority: 0.88 },
+  { path: "/ai-video-services", priority: 0.85 },
+  { path: "/social-media-video-miami", priority: 0.85 },
+  { path: "/bilingual-subtitling-for-short-videos", priority: 0.85 },
   { path: "/services/corporate-video-production-miami", priority: 0.88 },
   { path: "/services/reels-editor-fort-lauderdale", priority: 0.88 },
+  { path: "/services/youtube-shorts-video-editor-south-florida", priority: 0.88 },
   { path: "/services/reels-editor-miami", priority: 0.88 },
+  // Kept from the Jan 1 production deploy (draft PR #1092 plus the live HVAC rewrite).
+  { path: "/services/ugc-video-editor-miami", priority: 0.88 },
+  { path: "/services/hvac-video-production-florida", priority: 0.88 },
   { path: "/services/real-estate-reels-video-editor-south-florida", priority: 0.88 },
   { path: "/services/website-design-fort-lauderdale", priority: 0.85 },
   // Web/landing/chatbot line, 2026-10-14 (vault esteban-web-chatbot-seo-geo-2026-10-14).
